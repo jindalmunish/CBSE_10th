@@ -153,14 +153,11 @@
     <!-- TAB 2B: FORMULAS & DAILY DRILL -->
     <section id="formulasTab" class="tab-panel">
       <div class="card">
-        <div class="row-between">
+        <h2>Part 1: Chapter-Wise Formulas &amp; Key Rules to Remember</h2>
+        <div class="grid-2">
           <div>
-            <h2>Formulas, Equations &amp; Daily Memory Drill</h2>
-            <p class="hint">Revise these high-yield CBSE Class 10 formulas &amp; rules every day and tick each section once recalled.</p>
-          </div>
-          <div style="min-width:200px;">
-            <label>Filter Subject</label>
-            <select id="formulaSubjectFilter" onchange="renderFormulas()">
+            <label>Subject</label>
+            <select id="formulaSubjectFilter" onchange="onFormulaSubjectChange()">
               <option value="ALL">All Subjects</option>
               <option value="Mathematics">Mathematics (041)</option>
               <option value="Science">Science (086)</option>
@@ -169,8 +166,25 @@
               <option value="IT">IT (402)</option>
             </select>
           </div>
+          <div>
+            <label>Chapter / Topic Group</label>
+            <select id="formulaChapterFilter" onchange="renderFormulas()">
+              <option value="ALL">All Chapters</option>
+            </select>
+          </div>
         </div>
         <div id="formulasContainer"></div>
+      </div>
+
+      <div class="card">
+        <div class="row-between">
+          <div>
+            <h2>Part 2: Daily Quick Formula &amp; Concept MCQs</h2>
+            <p class="hint">Practice 5 rapid-fire MCQs (chapter-wise or mixed) every day to lock formulas into memory.</p>
+          </div>
+          <button id="startDrillBtn" class="btn btn-primary" onclick="startFormulaMcqDrill()">Start 5-MCQ Daily Drill</button>
+        </div>
+        <div id="drillMcqContainer" style="margin-top:14px;"></div>
       </div>
     </section>
 

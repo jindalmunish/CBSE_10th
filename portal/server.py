@@ -14,6 +14,7 @@ from pydantic import BaseModel
 
 from gemini_engine import (
     generate_exam_paper,
+    generate_formula_mcqs,
     generate_study_guidance,
     grade_written_answers,
 )
@@ -69,6 +70,12 @@ class GenerateExamRequest(BaseModel):
 class GitActionRequest(BaseModel):
     action: str  # "pull" | "push" | "status"
     message: str = "Student portal sync"
+
+
+class DrillMcqRequest(BaseModel):
+    subject: str = "ALL"
+    chapter: str = "ALL"
+    count: int = 5
 
 
 def _build_materials_inventory(syllabus: Dict[str, Any]) -> List[Dict[str, Any]]:
@@ -516,6 +523,14 @@ def api_guidance() -> Dict[str, Any]:
     weak_areas = _read_json(DATA_DIR / "weak_areas.json", [])
     try:
         return generate_study_guidance(profile, history, weak_areas)
+    except Exception as exc:
+        raise HTTPException(status_code=500, detail=str(exc))
+
+
+@app.post("/api/drill/mcqs")
+def api_drill_mcqs(req: DrillMcqRequest) -> Dict[str, Any]:
+    try:
+        return generate_formula_mcqs(req.subject, req.chapter, max(3, min(10, req.count)))
     except Exception as exc:
         raise HTTPException(status_code=500, detail=str(exc))
 

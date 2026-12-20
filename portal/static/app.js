@@ -77,7 +77,7 @@ async function bootstrap() {
   populateSubjects();
   renderDailyBriefing();
   renderDailyTargets();
-  renderFormulas();
+  onFormulaSubjectChange();
   renderAnalytics();
   renderCoverage();
   renderInventory();
@@ -837,16 +837,35 @@ const DAILY_FORMULAS = [
   }
 ];
 
+function onFormulaSubjectChange() {
+  const subj = (document.getElementById('formulaSubjectFilter') || {}).value || 'ALL';
+  const chSel = document.getElementById('formulaChapterFilter');
+  if (chSel) {
+    chSel.innerHTML = '<option value="ALL">All Chapters (Mixed)</option>';
+    DAILY_FORMULAS.forEach(sec => {
+      if (subj === 'ALL' || sec.subject === subj) {
+        const opt = document.createElement('option');
+        opt.value = sec.id;
+        opt.textContent = `[${sec.subject}] ${sec.title}`;
+        chSel.appendChild(opt);
+      }
+    });
+  }
+  renderFormulas();
+}
+
 function renderFormulas() {
   const container = document.getElementById('formulasContainer');
   if (!container) return;
   const filter = (document.getElementById('formulaSubjectFilter') || {}).value || 'ALL';
+  const chFilter = (document.getElementById('formulaChapterFilter') || {}).value || 'ALL';
   const todayKey = `formulas_${new Date().toISOString().slice(0, 10)}`;
   const doneMap = JSON.parse(localStorage.getItem(todayKey) || '{}');
 
   let html = '';
   DAILY_FORMULAS.forEach(sec => {
     if (filter !== 'ALL' && sec.subject !== filter) return;
+    if (chFilter !== 'ALL' && sec.id !== chFilter) return;
     const isDone = !!doneMap[sec.id];
     html += `
       <div class="q-card ${isDone ? 'q-right' : ''}" style="margin-top:14px;">
@@ -864,6 +883,71 @@ function renderFormulas() {
   });
   container.innerHTML = html;
   renderMath(container);
+}
+
+let currentDrillMcqs = [];
+
+async function startFormulaMcqDrill() {
+  const btn = document.getElementById('startDrillBtn');
+  const box = document.getElementById('drillMcqContainer');
+  btn.disabled = true;
+  btn.textContent = 'Generating 5 MCQs...';
+  const subj = (document.getElementById('formulaSubjectFilter') || {}).value || 'ALL';
+  const chId = (document.getElementById('formulaChapterFilter') || {}).value || 'ALL';
+  const chObj = DAILY_FORMULAS.find(f => f.id === chId);
+  const chLabel = chObj ? chObj.title : 'ALL';
+
+  try {
+    const res = await fetch('/api/drill/mcqs', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ subject: subj, chapter: chLabel, count: 5 }),
+    });
+    const data = await res.json();
+    if (!res.ok) throw new Error(data.detail || 'Failed');
+    currentDrillMcqs = data.mcqs || [];
+    let html = '';
+    currentDrillMcqs.forEach(q => {
+      const opts = (q.options || []).map((opt, idx) => {
+        const letter = ['A', 'B', 'C', 'D'][idx] || opt.charAt(0);
+        return `<label class="mcq-opt"><input type="radio" name="drill_${q.q_no}" value="${letter}" /> ${opt}</label>`;
+      }).join('');
+      html += `
+        <div class="q-card" id="drillcard_${q.q_no}">
+          <div class="q-head"><span>Q${q.q_no}</span><span>${q.subject || ''}</span></div>
+          <div class="q-text">${q.question_text}</div>
+          ${opts}
+          <div id="drillfb_${q.q_no}" class="hidden" style="margin-top:8px;font-size:0.88rem;"></div>
+        </div>`;
+    });
+    html += `<button class="btn btn-primary" onclick="checkFormulaMcqDrill()">Check Answers</button>`;
+    box.innerHTML = html;
+    renderMath(box);
+  } catch (err) {
+    showToast('Error: ' + err.message);
+  } finally {
+    btn.disabled = false;
+    btn.textContent = 'Start 5-MCQ Daily Drill';
+  }
+}
+
+function checkFormulaMcqDrill() {
+  let score = 0;
+  currentDrillMcqs.forEach(q => {
+    const chosen = document.querySelector(`input[name="drill_${q.q_no}"]:checked`);
+    const ans = chosen ? chosen.value.toUpperCase() : '';
+    const right = (q.correct_option || '').toUpperCase();
+    const ok = ans && ans === right;
+    if (ok) score++;
+    const card = document.getElementById(`drillcard_${q.q_no}`);
+    const fb = document.getElementById(`drillfb_${q.q_no}`);
+    if (card) card.className = `q-card ${ok ? 'q-right' : 'q-wrong'}`;
+    if (fb) {
+      fb.classList.remove('hidden');
+      fb.innerHTML = `<strong>${ok ? 'Correct!' : `Incorrect (Correct: ${right})`}</strong> — ${q.explanation || ''}`;
+    }
+  });
+  showToast(`Daily Formula Drill Score: ${score} / ${currentDrillMcqs.length}`);
 }
 
 function toggleFormulaDrill(id) {

@@ -122,10 +122,14 @@ def gather_subject_context(subject_meta: Dict[str, Any], subject_name: str) -> s
         search_root = sub_folder if sub_folder.exists() else folder
         if not search_root.exists():
             continue
-        for pdf in sorted(search_root.rglob("*.pdf"))[:3]:
+        count = 0
+        for pdf in sorted(search_root.rglob("*.pdf")):
             txt = extract_pdf_snippet(pdf, max_chars=2500)
-            if txt:
+            if txt and len(txt.strip()) >= 100 and not txt.startswith("[Could not"):
                 parts.append(f"--- {folder_name.upper()}: {pdf.name} ---\n{txt}")
+                count += 1
+            if count >= 3:
+                break
 
     return "\n\n".join(parts)
 
@@ -166,11 +170,18 @@ ADAPTIVE WEAK-AREA FOCUS (Student previously got questions wrong or spent excess
         else f"Follow this exact requested difficulty / focus: {difficulty}."
     )
 
+    medium_note = (
+        f"Write all questions in {subject} language."
+        if subject in ("Hindi Course-A", "Punjabi")
+        else "Student is English Medium: write ALL questions, options, and explanations strictly in clear English."
+    )
+
     prompt = f"""
 You are a senior CBSE Class 10 board paper setter for Academic Session 2026-27.
 Create a strictly syllabus-compliant test paper with these exact specifications:
 
 - Subject: {subject} (Code: {subject_meta.get('code', '')})
+- {medium_note}
 - Maths Level (if Maths): {maths_level}
 - Selected Chapters / Scope: {', '.join(chapters) if chapters else 'Full Syllabus'}
 - Difficulty / Focus: {difficulty} ({difficulty_rule})
@@ -346,3 +357,33 @@ Provide actionable, specific guidance in JSON:
 }}
 """
     return _generate_json_with_fallback(client, prompt, temperature=0.3)
+
+
+def generate_formula_mcqs(subject: str, chapter: str, count: int = 5) -> Dict[str, Any]:
+    """Generate a quick 5-MCQ daily formula/concept drill (chapter-wise or mixed)."""
+    client = _get_client()
+    scope_subj = "Mixed (Mathematics, Science, Social Science, English Grammar, IT 402)" if subject == "ALL" else subject
+    scope_ch = "Mixed Chapters" if not chapter or chapter == "ALL" else chapter
+    prompt = f"""
+You are a CBSE Class 10 tutor creating a quick {count}-question Daily Formula & Concept MCQ Drill (English medium).
+- Subject Scope: {scope_subj}
+- Chapter Scope: {scope_ch}
+- Focus: Core formulas, equations, theorems, definitions, grammar rules, and high-yield board facts that students must recall daily.
+- Format all math expressions cleanly using LaTeX `$...$`.
+
+Return ONLY valid JSON:
+{{
+  "mcqs": [
+    {{
+      "q_no": 1,
+      "subject": "subject name",
+      "chapter": "chapter name",
+      "question_text": "question text",
+      "options": ["A) ...", "B) ...", "C) ...", "D) ..."],
+      "correct_option": "A" | "B" | "C" | "D",
+      "explanation": "1-sentence formula/rule explanation"
+    }}
+  ]
+}}
+"""
+    return _generate_json_with_fallback(client, prompt, temperature=0.5)
