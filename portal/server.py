@@ -71,17 +71,67 @@ class GitActionRequest(BaseModel):
     message: str = "Student portal sync"
 
 
+def _build_materials_inventory(syllabus: Dict[str, Any]) -> List[Dict[str, Any]]:
+    slug_map = {
+        "Mathematics": "maths",
+        "Science": "science",
+        "Social Science": "social_science",
+        "English": "english",
+        "Hindi Course-A": "hindi_a",
+        "Punjabi": "punjabi",
+        "Information Technology (IT)": "it_402",
+    }
+    rows: List[Dict[str, Any]] = []
+    for subj, meta in syllabus.items():
+        slug = slug_map.get(subj, subj.lower().split()[0])
+        syl_ok = bool(meta.get("syllabus_pdf") and (ROOT_DIR / meta["syllabus_pdf"]).exists())
+
+        sqp_files = [Path(p).name for p in meta.get("sqp_pdfs", []) if (ROOT_DIR / p).exists()]
+        if subj == "Mathematics":
+            sqp_files = [f for f in sqp_files if "Standard" in f]
+
+        old_dir = ROOT_DIR / "materials" / "old_papers" / slug
+        old_pdfs = sorted(old_dir.rglob("*.pdf")) if old_dir.exists() else []
+        by_tag: Dict[str, int] = {}
+        for p in old_pdfs:
+            rel_parts = p.relative_to(old_dir).parts
+            tag = rel_parts[0] if len(rel_parts) > 1 else "other"
+            by_tag[tag] = by_tag.get(tag, 0) + 1
+        if subj == "Information Technology (IT)" and (ROOT_DIR / "materials" / "old_papers" / "IT_402_Board_MS_2025.pdf").exists():
+            by_tag["2025_ms"] = by_tag.get("2025_ms", 0) + 1
+
+        ncert_dir = ROOT_DIR / "materials" / "ncert_books" / slug
+        ncert_pdfs = list(ncert_dir.rglob("*.pdf")) if ncert_dir.exists() else []
+
+        rows.append(
+            {
+                "subject": subj,
+                "code": meta.get("code", ""),
+                "syllabus": "2026-27 Official PDF" if syl_ok else "Missing",
+                "sample_papers_count": len(sqp_files),
+                "sample_papers_summary": ", ".join(sqp_files) if sqp_files else "None",
+                "old_papers_count": len(old_pdfs) + (1 if "2025_ms" in by_tag else 0),
+                "old_papers_summary": ", ".join(f"{k}: {v}" for k, v in sorted(by_tag.items())) or "None",
+                "ncert_count": len(ncert_pdfs),
+                "ncert_summary": f"{len(ncert_pdfs)} PDFs" if ncert_pdfs else "Missing",
+            }
+        )
+    return rows
+
+
 @app.get("/api/bootstrap")
 def bootstrap() -> Dict[str, Any]:
     api_key = os.getenv("GEMINI_API_KEY", "").strip()
     key_ready = bool(api_key and api_key != "your_gemini_api_key_here")
+    syllabus = _read_json(PORTAL_DIR / "syllabus_index.json", {})
     return {
         "api_key_configured": key_ready,
         "profile": _read_json(DATA_DIR / "student_profile.json", {}),
-        "syllabus": _read_json(PORTAL_DIR / "syllabus_index.json", {}),
+        "syllabus": syllabus,
         "history": _read_json(DATA_DIR / "exam_history.json", []),
         "weak_areas": _read_json(DATA_DIR / "weak_areas.json", []),
         "uploads": _read_json(UPLOADS_DIR / "uploads_log.json", []),
+        "materials_inventory": _build_materials_inventory(syllabus),
     }
 
 

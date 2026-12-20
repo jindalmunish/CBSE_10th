@@ -42,6 +42,7 @@ document.querySelectorAll('.tab').forEach(btn => {
     if (tabId === 'targetsTab') renderDailyTargets();
     if (tabId === 'formulasTab') renderFormulas();
     if (tabId === 'coverageTab') renderCoverage();
+    if (tabId === 'inventoryTab') renderInventory();
     if (tabId === 'analyticsTab') renderAnalytics();
   });
 });
@@ -61,6 +62,7 @@ async function bootstrap() {
   state.history = data.history || [];
   state.weakAreas = data.weak_areas || [];
   state.uploads = data.uploads || [];
+  state.inventory = data.materials_inventory || [];
 
   const apiBadge = document.getElementById('apiBadge');
   if (data.api_key_configured) {
@@ -78,36 +80,33 @@ async function bootstrap() {
   renderFormulas();
   renderAnalytics();
   renderCoverage();
+  renderInventory();
   renderUploads();
   renderDateSheet();
   populateSettings();
   recalcMarks();
-  autoPullOnOpen();
 }
 
-async function autoPullOnOpen() {
-  if (!sessionStorage.getItem('autoPulled')) {
-    sessionStorage.setItem('autoPulled', '1');
-    await _runSilentPull();
+function renderInventory() {
+  const el = document.getElementById('inventoryContainer');
+  if (!el) return;
+  const rows = state.inventory || [];
+  if (!rows.length) {
+    el.innerHTML = '<p class="hint">No inventory data available.</p>';
+    return;
   }
-  if (!window._autoPullTimer) {
-    window._autoPullTimer = setInterval(_runSilentPull, 5 * 60 * 1000);
-  }
-}
-
-async function _runSilentPull() {
-  try {
-    const res = await fetch('/api/git/sync', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ action: 'pull', message: 'Auto-pull sync' }),
-    });
-    const data = await res.json();
-    if (data.ok && data.output && !data.output.includes('Already up to date')) {
-      showToast('Synced latest updates from GitHub! Reloading...');
-      setTimeout(() => window.location.reload(), 1200);
-    }
-  } catch (_) {}
+  let html = '<table><tr><th>Subject</th><th>Syllabus</th><th>Sample Papers</th><th>Old Board Papers (Unique Sets)</th><th>NCERT Books</th></tr>';
+  rows.forEach(r => {
+    html += `<tr>
+      <td><strong>${r.subject}</strong> <small>(${r.code})</small></td>
+      <td>${r.syllabus}</td>
+      <td><strong>${r.sample_papers_count}</strong><br><small style="color:#64748b">${r.sample_papers_summary}</small></td>
+      <td><strong>${r.old_papers_count}</strong><br><small style="color:#64748b">${r.old_papers_summary}</small></td>
+      <td><strong>${r.ncert_count}</strong><br><small style="color:#64748b">${r.ncert_summary}</small></td>
+    </tr>`;
+  });
+  html += '</table>';
+  el.innerHTML = html;
 }
 
 function getCoverageSummary() {
