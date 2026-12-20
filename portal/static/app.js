@@ -94,8 +94,8 @@ async function autoPullOnOpen() {
     });
     const data = await res.json();
     if (data.ok && data.output && !data.output.includes('Already up to date')) {
-      showToast('Synced latest updates from GitHub!');
-      await bootstrap();
+      showToast('Synced latest updates from GitHub! Reloading...');
+      setTimeout(() => window.location.reload(), 1200);
     }
   } catch (_) {}
 }
@@ -835,7 +835,13 @@ async function gitSync(action) {
   });
   const data = await res.json();
   showToast(data.output || (data.ok ? 'Sync complete' : 'Sync failed'));
-  if (action === 'pull' && data.ok) await bootstrap();
+  if (action === 'pull' && data.ok) {
+    if (data.output && !data.output.includes('Already up to date')) {
+      setTimeout(() => window.location.reload(), 1200);
+    } else {
+      await bootstrap();
+    }
+  }
 }
 
 bootstrap();

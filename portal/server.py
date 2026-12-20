@@ -7,7 +7,7 @@ from pathlib import Path
 from typing import Any, Dict, List
 
 from dotenv import load_dotenv
-from fastapi import FastAPI, File, Form, HTTPException, UploadFile
+from fastapi import FastAPI, File, Form, HTTPException, Request, UploadFile
 from fastapi.responses import FileResponse, HTMLResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
@@ -28,6 +28,14 @@ UPLOADS_DIR = ROOT_DIR / "materials" / "student_uploads"
 load_dotenv(ROOT_DIR / ".env")
 
 app = FastAPI(title="CBSE Class 10 Exam Prep Portal")
+
+
+@app.middleware("http")
+async def no_cache_static(request: Request, call_next):
+    response = await call_next(request)
+    if request.url.path == "/" or request.url.path.startswith("/static/"):
+        response.headers["Cache-Control"] = "no-store, must-revalidate"
+    return response
 
 
 def _read_json(path: Path, default: Any) -> Any:

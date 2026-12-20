@@ -28,7 +28,7 @@ cat > "$APP_PATH/Contents/MacOS/launch" <<EOF
 REPO_DIR="$REPO_DIR"
 if ! lsof -ti:8000 >/dev/null 2>&1; then
   cd "\$REPO_DIR/portal"
-  nohup "\$REPO_DIR/.venv/bin/uvicorn" server:app --host 127.0.0.1 --port 8000 >/tmp/cbse10_portal.log 2>&1 &
+  nohup "\$REPO_DIR/.venv/bin/uvicorn" server:app --host 127.0.0.1 --port 8000 --reload >/tmp/cbse10_portal.log 2>&1 &
   for i in {1..20}; do
     if lsof -ti:8000 >/dev/null 2>&1; then
       break
