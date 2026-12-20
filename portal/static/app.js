@@ -435,14 +435,18 @@ function updateTimerDisplay() {
   if (box) box.classList.toggle('urgent', sec > 0 && sec <= 300);
 }
 
-function cancelActiveExam() {
+async function cancelActiveExam() {
   if (state.timerInterval) clearInterval(state.timerInterval);
+  const examId = state.activeExam && state.activeExam.exam_id;
   state.activeExam = null;
   state.activeQuestionNo = null;
   state.questionStartMs = 0;
   state.isSubmitting = false;
   document.getElementById('activeExamCard').classList.add('hidden');
   document.getElementById('examBuilder').classList.remove('hidden');
+  if (examId) {
+    try { await fetch(`/api/exams/${examId}/cancel`, { method: 'POST' }); } catch (_) {}
+  }
 }
 
 async function submitExam() {
@@ -678,6 +682,7 @@ function renderCoverage() {
         <td>${timeStr}</td>
         <td><strong>${status}</strong></td>
         <td>${effort}</td>
+        <td><button class="btn btn-secondary btn-sm" onclick="openAudioSummary('${subj.replace(/'/g, "\\'")}', '${chName.replace(/'/g, "\\'")}')">Listen Summary</button></td>
       </tr>`;
     });
 
@@ -688,7 +693,7 @@ function renderCoverage() {
           <h3 style="margin:0;">${subj} (${coveredCount}/${chapters.length} chapters touched — ${pctCov}%)</h3>
         </div>
         <table>
-          <tr><th>Chapter / Unit</th><th>Tests</th><th>Accuracy</th><th>Time</th><th>Status</th><th>Effort Needed</th></tr>
+          <tr><th>Chapter / Unit</th><th>Tests</th><th>Accuracy</th><th>Time</th><th>Status</th><th>Effort Needed</th><th>Audio</th></tr>
           ${rows}
         </table>
       </div>`;
@@ -723,14 +728,17 @@ function renderDailyTargets() {
     const weakHint = weakEntry ? ` | Focus weak area: ${weakEntry.chapter}` : '';
     const isDone = !!savedDone[idx];
     html += `
-      <label class="target-item ${isDone ? 'done' : ''}">
-        <input type="checkbox" ${isDone ? 'checked' : ''} onchange="toggleDailyTarget(${idx})" style="width:auto;margin-top:4px;" />
-        <div>
-          <strong>${item.subject} — ${mins} mins</strong>
-          <div style="font-size:0.88rem;color:#334155;margin-top:2px;">Next Topic: <strong>${nextChapter}</strong>${weakHint}</div>
-          <div style="font-size:0.82rem;color:#64748b;margin-top:2px;">${item.tip}</div>
-        </div>
-      </label>`;
+      <div class="target-item ${isDone ? 'done' : ''}" style="justify-content:space-between;align-items:center;flex-wrap:wrap;">
+        <label style="display:flex;align-items:flex-start;gap:12px;margin:0;cursor:pointer;flex:1;">
+          <input type="checkbox" ${isDone ? 'checked' : ''} onchange="toggleDailyTarget(${idx})" style="width:auto;margin-top:4px;" />
+          <div>
+            <strong>${item.subject} — ${mins} mins</strong>
+            <div style="font-size:0.88rem;color:#334155;margin-top:2px;">Next Topic: <strong>${nextChapter}</strong>${weakHint}</div>
+            <div style="font-size:0.82rem;color:#64748b;margin-top:2px;">${item.tip}</div>
+          </div>
+        </label>
+        <button class="btn btn-primary btn-sm" type="button" onclick="startDailyTargetFlow('${item.subject.replace(/'/g, "\\'")}', '${nextChapter.replace(/'/g, "\\'")}')">Start Target →</button>
+      </div>`;
   });
   listEl.innerHTML = html;
 }
@@ -1067,5 +1075,206 @@ async function gitSync(action) {
     }
   }
 }
+
+async function startDailyTargetFlow(subject, chapter) {
+  const box = document.getElementById('targetGuidedFlow');
+  box.classList.remove('hidden');
+  box.innerHTML = `<p>Loading basics &amp; key pointers for <strong>${subject} — ${chapter}</strong>...</p>`;
+  box.scrollIntoView({ behavior: 'smooth' });
+
+  try {
+    const res = await fetch('/api/chapters/briefing', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ subject, chapter }),
+    });
+    const b = await res.json();
+    if (!res.ok) throw new Error(b.detail || 'Failed to load briefing');
+
+    box.innerHTML = `
+      <div class="row-between">
+        <h3 style="margin:0;">Step 1: Basics &amp; Key Pointers — ${subject} (${chapter})</h3>
+        <button class="btn btn-secondary btn-sm" onclick="document.getElementById('targetGuidedFlow').classList.add('hidden')">Close</button>
+      </div>
+      <p style="margin-top:10px;">${b.overview || ''}</p>
+      <strong>Key Concepts &amp; Formulas:</strong>
+      <ul>${(b.key_concepts || []).map(c => `<li>${c}</li>`).join('')}</ul>
+      <strong>Board Exam Tips:</strong>
+      <ul>${(b.exam_tips || []).map(t => `<li>${t}</li>`).join('')}</ul>
+      <div class="row-gap">
+        <button class="btn btn-primary btn-lg" onclick="launchTargetExam('${subject.replace(/'/g, "\\'")}', '${chapter.replace(/'/g, "\\'")}')">Step 2: Generate &amp; Start Practice Test →</button>
+      </div>
+    `;
+    renderMath(box);
+  } catch (err) {
+    box.innerHTML = `<p style="color:#dc2626;">Error: ${err.message}</p>`;
+  }
+}
+
+async function launchTargetExam(subject, chapter) {
+  document.querySelector('.tab[data-tab="examTab"]').click();
+  const subjSel = document.getElementById('subjectSelect');
+  subjSel.value = subject;
+  onSubjectChange();
+
+  document.querySelectorAll('#chapterList input[type="checkbox"]').forEach(cb => {
+    cb.checked = (cb.value === chapter);
+  });
+  document.getElementById('qMcq').value = 5;
+  document.getElementById('qVsa').value = 2;
+  document.getElementById('qSa').value = 1;
+  document.getElementById('qCase').value = 0;
+  document.getElementById('qLa').value = 0;
+  recalcMarks();
+  await generateExam();
+}
+
+let audioState = {
+  paragraphs: [],
+  idx: 0,
+  playing: false,
+  paused: false,
+  rate: 1.0,
+  open: false,
+};
+
+async function openAudioSummary(subject, chapter) {
+  stopAudioSummary();
+  const player = document.getElementById('audioSummaryPlayer');
+  player.classList.remove('hidden');
+  audioState.open = true;
+  player.innerHTML = `<p>Preparing 10–15 minute spoken summary for <strong>${subject} — ${chapter}</strong> (first time takes ~10–15s, cached thereafter)...</p>`;
+  player.scrollIntoView({ behavior: 'smooth' });
+
+  try {
+    const res = await fetch('/api/chapters/audio-summary', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ subject, chapter }),
+    });
+    const data = await res.json();
+    if (!res.ok) throw new Error(data.detail || 'Failed to load summary');
+
+    audioState.paragraphs = data.spoken_paragraphs || [];
+    audioState.idx = 0;
+    audioState.playing = false;
+    audioState.paused = false;
+
+    const pointersHtml = (data.key_pointers || []).map(p => `<li>${p}</li>`).join('');
+    player.innerHTML = `
+      <div class="row-between">
+        <div>
+          <strong>Spoken Chapter Summary: ${subject} — ${data.chapter || chapter}</strong>
+          <div class="hint" style="margin:2px 0 0;">~${data.estimated_minutes || 12} min lesson • Press <strong>Spacebar</strong> anytime to Pause / Resume</div>
+        </div>
+        <div class="row-gap" style="margin-top:0;align-items:center;">
+          <select id="audioRateSelect" onchange="audioState.rate=+this.value" style="width:auto;padding:5px 8px;">
+            <option value="0.9">0.9x</option>
+            <option value="1" selected>1.0x</option>
+            <option value="1.15">1.15x</option>
+            <option value="1.3">1.3x</option>
+          </select>
+          <button id="audioPlayPauseBtn" class="btn btn-primary btn-sm" onclick="toggleAudioPause()">Play</button>
+          <button class="btn btn-secondary btn-sm" onclick="restartAudioSummary()">Restart</button>
+          <button class="btn btn-secondary btn-sm" onclick="closeAudioSummary()">Close</button>
+        </div>
+      </div>
+      <div id="audioStatusLine" class="hint" style="margin-top:8px;font-weight:600;">Ready to play (${audioState.paragraphs.length} sections)</div>
+      <details style="margin-top:10px;" open>
+        <summary style="cursor:pointer;font-weight:700;">Important Pointers (${(data.key_pointers || []).length})</summary>
+        <ul style="margin-top:6px;">${pointersHtml}</ul>
+      </details>
+      <details style="margin-top:8px;">
+        <summary style="cursor:pointer;font-weight:700;">Read Full Spoken Script</summary>
+        <div style="margin-top:6px;line-height:1.6;">${audioState.paragraphs.map((p, i) => `<p id="audiop_${i}">${p}</p>`).join('')}</div>
+      </details>
+    `;
+    toggleAudioPause();
+  } catch (err) {
+    player.innerHTML = `<p style="color:#dc2626;">Error: ${err.message}</p>`;
+  }
+}
+
+function speakNextParagraph() {
+  if (!audioState.playing || audioState.paused) return;
+  if (audioState.idx >= audioState.paragraphs.length) {
+    audioState.playing = false;
+    const btn = document.getElementById('audioPlayPauseBtn');
+    const st = document.getElementById('audioStatusLine');
+    if (btn) btn.textContent = 'Play';
+    if (st) st.textContent = 'Finished summary!';
+    return;
+  }
+  const st = document.getElementById('audioStatusLine');
+  if (st) st.textContent = `Speaking section ${audioState.idx + 1} of ${audioState.paragraphs.length}...`;
+
+  const utt = new SpeechSynthesisUtterance(audioState.paragraphs[audioState.idx]);
+  utt.lang = 'en-IN';
+  utt.rate = audioState.rate || 1.0;
+  utt.onend = () => {
+    if (audioState.playing && !audioState.paused) {
+      audioState.idx++;
+      speakNextParagraph();
+    }
+  };
+  window.speechSynthesis.speak(utt);
+}
+
+function toggleAudioPause() {
+  if (!window.speechSynthesis || !audioState.paragraphs.length) return;
+  const btn = document.getElementById('audioPlayPauseBtn');
+  const st = document.getElementById('audioStatusLine');
+  if (!audioState.playing) {
+    window.speechSynthesis.cancel();
+    audioState.playing = true;
+    audioState.paused = false;
+    if (btn) btn.textContent = 'Pause';
+    speakNextParagraph();
+  } else if (!audioState.paused) {
+    window.speechSynthesis.pause();
+    audioState.paused = true;
+    if (btn) btn.textContent = 'Resume';
+    if (st) st.textContent = `Paused at section ${audioState.idx + 1} of ${audioState.paragraphs.length} (Press Spacebar to resume)`;
+  } else {
+    window.speechSynthesis.resume();
+    audioState.paused = false;
+    if (btn) btn.textContent = 'Pause';
+    if (st) st.textContent = `Speaking section ${audioState.idx + 1} of ${audioState.paragraphs.length}...`;
+  }
+}
+
+function restartAudioSummary() {
+  if (!window.speechSynthesis) return;
+  window.speechSynthesis.cancel();
+  audioState.idx = 0;
+  audioState.playing = true;
+  audioState.paused = false;
+  const btn = document.getElementById('audioPlayPauseBtn');
+  if (btn) btn.textContent = 'Pause';
+  speakNextParagraph();
+}
+
+function stopAudioSummary() {
+  if (window.speechSynthesis) window.speechSynthesis.cancel();
+  audioState.playing = false;
+  audioState.paused = false;
+}
+
+function closeAudioSummary() {
+  stopAudioSummary();
+  audioState.open = false;
+  const player = document.getElementById('audioSummaryPlayer');
+  if (player) player.classList.add('hidden');
+}
+
+document.addEventListener('keydown', (e) => {
+  if (e.code === 'Space' && audioState.open) {
+    const tag = (document.activeElement && document.activeElement.tagName) || '';
+    if (!['INPUT', 'TEXTAREA', 'SELECT', 'BUTTON'].includes(tag)) {
+      e.preventDefault();
+      toggleAudioPause();
+    }
+  }
+});
 
 bootstrap();

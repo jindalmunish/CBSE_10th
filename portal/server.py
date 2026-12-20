@@ -13,6 +13,8 @@ from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
 
 from gemini_engine import (
+    generate_chapter_audio_summary,
+    generate_chapter_briefing,
     generate_exam_paper,
     generate_formula_mcqs,
     generate_study_guidance,
@@ -76,6 +78,11 @@ class DrillMcqRequest(BaseModel):
     subject: str = "ALL"
     chapter: str = "ALL"
     count: int = 5
+
+
+class ChapterTopicRequest(BaseModel):
+    subject: str
+    chapter: str
 
 
 def _build_materials_inventory(syllabus: Dict[str, Any]) -> List[Dict[str, Any]]:
@@ -531,6 +538,45 @@ def api_guidance() -> Dict[str, Any]:
 def api_drill_mcqs(req: DrillMcqRequest) -> Dict[str, Any]:
     try:
         return generate_formula_mcqs(req.subject, req.chapter, max(3, min(10, req.count)))
+    except Exception as exc:
+        raise HTTPException(status_code=500, detail=str(exc))
+
+
+@app.post("/api/exams/{exam_id}/cancel")
+def api_cancel_exam(exam_id: str) -> Dict[str, Any]:
+    path = EXAMS_DIR / f"{exam_id}.json"
+    if path.exists():
+        ex = _read_json(path, {})
+        if ex.get("status") == "in_progress":
+            ex["status"] = "not_attempted"
+            _write_json(path, ex)
+    return {"ok": True}
+
+
+@app.post("/api/chapters/briefing")
+def api_chapter_briefing(req: ChapterTopicRequest) -> Dict[str, Any]:
+    syllabus = _read_json(PORTAL_DIR / "syllabus_index.json", {})
+    if req.subject not in syllabus:
+        raise HTTPException(status_code=400, detail="Unknown subject")
+    try:
+        return generate_chapter_briefing(req.subject, syllabus[req.subject], req.chapter)
+    except Exception as exc:
+        raise HTTPException(status_code=500, detail=str(exc))
+
+
+@app.post("/api/chapters/audio-summary")
+def api_chapter_audio_summary(req: ChapterTopicRequest) -> Dict[str, Any]:
+    syllabus = _read_json(PORTAL_DIR / "syllabus_index.json", {})
+    if req.subject not in syllabus:
+        raise HTTPException(status_code=400, detail="Unknown subject")
+    safe_key = "".join(c if c.isalnum() else "_" for c in f"{req.subject}_{req.chapter}")[:90]
+    cache_path = DATA_DIR / "summaries" / f"{safe_key}.json"
+    if cache_path.exists():
+        return _read_json(cache_path, {})
+    try:
+        data = generate_chapter_audio_summary(req.subject, syllabus[req.subject], req.chapter)
+        _write_json(cache_path, data)
+        return data
     except Exception as exc:
         raise HTTPException(status_code=500, detail=str(exc))
 

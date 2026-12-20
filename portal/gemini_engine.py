@@ -387,3 +387,63 @@ Return ONLY valid JSON:
 }}
 """
     return _generate_json_with_fallback(client, prompt, temperature=0.5)
+
+
+def generate_chapter_briefing(
+    subject: str, subject_meta: Dict[str, Any], chapter: str
+) -> Dict[str, Any]:
+    """Generate concise basics & key pointers for a chapter before starting a daily target test."""
+    client = _get_client()
+    context = gather_subject_context(subject_meta, subject)
+    excluded = subject_meta.get("excluded_topics", [])
+    prompt = f"""
+You are a CBSE Class 10 tutor (2026-27). The student is about to practice:
+- Subject: {subject}
+- Chapter/Topic: {chapter}
+- Excluded/Non-summative topics (do NOT teach these): {json.dumps(excluded)}
+
+Reference context:
+{context[:6000]}
+
+Return ONLY valid JSON with clear basics to review in 5 minutes before taking a test:
+{{
+  "chapter": "{chapter}",
+  "overview": "2-3 sentence clear overview of what this chapter is about",
+  "key_concepts": ["4 to 6 crisp bullet points of core concepts / rules / formulas (use LaTeX $...$ for math)"],
+  "exam_tips": ["2 to 3 common CBSE board mistakes to avoid"]
+}}
+"""
+    return _generate_json_with_fallback(client, prompt, temperature=0.3)
+
+
+def generate_chapter_audio_summary(
+    subject: str, subject_meta: Dict[str, Any], chapter: str
+) -> Dict[str, Any]:
+    """Generate a rich 10-15 minute (~1500+ words) spoken-format chapter summary + key pointers."""
+    client = _get_client()
+    context = gather_subject_context(subject_meta, subject)
+    excluded = subject_meta.get("excluded_topics", [])
+    prompt = f"""
+You are an engaging, encouraging CBSE Class 10 teacher recording a 10 to 15 minute spoken audio lesson for an English-medium student.
+- Subject: {subject}
+- Chapter/Topic: {chapter}
+- Excluded/Non-summative topics (mention briefly to skip if needed, or exclude): {json.dumps(excluded)}
+
+Reference context:
+{context[:8000]}
+
+Write a thorough, easy-to-follow spoken-format lecture (~1400 to 1800 words) written in natural spoken English (no raw LaTeX backslashes in spoken_paragraphs — say things clearly in spoken words like "x squared plus b x plus c equals zero", "square root of 2", "sine squared theta plus cosine squared theta equals 1").
+
+Return ONLY valid JSON:
+{{
+  "chapter": "{chapter}",
+  "estimated_minutes": 12,
+  "key_pointers": ["6 to 10 crisp bulleted takeaway pointers for quick visual revision"],
+  "spoken_paragraphs": [
+    "Paragraph 1: Warm welcome and big-picture introduction...",
+    "Paragraph 2+: Detailed step-by-step explanation of every major concept, formula, reaction, or theme in spoken teacher style...",
+    "Final Paragraph: Quick 60-second recap and board-exam confidence boost."
+  ]
+}}
+"""
+    return _generate_json_with_fallback(client, prompt, temperature=0.4)
