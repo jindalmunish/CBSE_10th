@@ -1,0 +1,21 @@
+# Secrets & local environment
+.env
+*.env
+
+# Python virtual environment & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# macOS & editor files
+.DS_Store
+.AppleDouble
+.LSOverride
+*.swp
+.vscode/
+.idea/
+
+# Node (if used later)
+node_modules/

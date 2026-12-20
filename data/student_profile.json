@@ -1,0 +1,18 @@
+{
+  "student_name": "Class 10 Student",
+  "board": "CBSE",
+  "session": "2026-27",
+  "maths_level": "Standard (041)",
+  "target_syllabus_completion": "2027-01-31",
+  "rehearsal_start": "2027-02-01",
+  "rehearsal_end": "2027-02-10",
+  "date_sheet": [
+    {"subject": "Mathematics", "code": "041/241", "date": "2027-02-17", "time": "10:30 AM - 1:30 PM", "duration_min": 180, "max_marks": 80, "gap_note": "First exam"},
+    {"subject": "Science", "code": "086", "date": "2027-02-22", "time": "10:30 AM - 1:30 PM", "duration_min": 180, "max_marks": 80, "gap_note": "4 full days"},
+    {"subject": "Information Technology (IT)", "code": "402", "date": "2027-02-24", "time": "10:30 AM - 12:30 PM", "duration_min": 120, "max_marks": 50, "gap_note": "1 full day (Feb 23)"},
+    {"subject": "English (Lang & Lit)", "code": "184", "date": "2027-02-26", "time": "10:30 AM - 1:30 PM", "duration_min": 180, "max_marks": 80, "gap_note": "1 full day (Feb 25)"},
+    {"subject": "Hindi Course-A", "code": "002", "date": "2027-03-03", "time": "10:30 AM - 1:30 PM", "duration_min": 180, "max_marks": 80, "gap_note": "4 full days"},
+    {"subject": "Punjabi", "code": "004", "date": "2027-03-04", "time": "10:30 AM - 1:30 PM", "duration_min": 180, "max_marks": 80, "gap_note": "0 days (back-to-back!)"},
+    {"subject": "Social Science (SST)", "code": "087", "date": "2027-03-08", "time": "10:30 AM - 1:30 PM", "duration_min": 180, "max_marks": 80, "gap_note": "3 full days"}
+  ]
+}

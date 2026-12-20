@@ -1,0 +1,182 @@
+{
+  "Mathematics": {
+    "code": "041 / 241",
+    "max_marks": 80,
+    "duration_min": 180,
+    "syllabus_pdf": "materials/syllabus_2026_27/Maths_SecP1X_2026-27.pdf",
+    "sqp_pdfs": [
+      "materials/sample_papers_2026_27/MathsStandard-SQP.pdf",
+      "materials/sample_papers_2026_27/MathsStandard-MS.pdf",
+      "materials/sample_papers_2026_27/MathsBasic-SQP.pdf",
+      "materials/sample_papers_2026_27/MathsBasic-MS.pdf"
+    ],
+    "excluded_topics": [
+      "Euclid's Division Lemma",
+      "Cross-multiplication method for pair of linear equations",
+      "Division algorithm for polynomials",
+      "Area of a triangle (Coordinate Geometry)",
+      "Frustum of a cone",
+      "Step-deviation method / Ogive (Statistics)",
+      "Constructions (entire chapter deleted in NCERT)"
+    ],
+    "chapters": [
+      {"name": "Ch 1: Real Numbers", "unit": "Number Systems", "unit_marks": 6},
+      {"name": "Ch 2: Polynomials", "unit": "Algebra", "unit_marks": 20},
+      {"name": "Ch 3: Pair of Linear Equations in Two Variables", "unit": "Algebra", "unit_marks": 20},
+      {"name": "Ch 4: Quadratic Equations", "unit": "Algebra", "unit_marks": 20},
+      {"name": "Ch 5: Arithmetic Progressions", "unit": "Algebra", "unit_marks": 20},
+      {"name": "Ch 6: Triangles", "unit": "Geometry", "unit_marks": 15},
+      {"name": "Ch 7: Coordinate Geometry", "unit": "Coordinate Geometry", "unit_marks": 6},
+      {"name": "Ch 8: Introduction to Trigonometry", "unit": "Trigonometry", "unit_marks": 12},
+      {"name": "Ch 9: Some Applications of Trigonometry", "unit": "Trigonometry", "unit_marks": 12},
+      {"name": "Ch 10: Circles", "unit": "Geometry", "unit_marks": 15},
+      {"name": "Ch 11: Areas Related to Circles", "unit": "Mensuration", "unit_marks": 10},
+      {"name": "Ch 12: Surface Areas and Volumes", "unit": "Mensuration", "unit_marks": 10},
+      {"name": "Ch 13: Statistics", "unit": "Statistics & Probability", "unit_marks": 11},
+      {"name": "Ch 14: Probability", "unit": "Statistics & Probability", "unit_marks": 11}
+    ]
+  },
+  "Science": {
+    "code": "086",
+    "max_marks": 80,
+    "duration_min": 180,
+    "syllabus_pdf": "materials/syllabus_2026_27/Science_SecP1_2026-27.pdf",
+    "sqp_pdfs": [
+      "materials/sample_papers_2026_27/Science-SQP.pdf",
+      "materials/sample_papers_2026_27/Science-MS.pdf"
+    ],
+    "excluded_topics": [
+      "Periodic Classification of Elements (formative-only reading material, NOT summative)",
+      "Evolution (formative-only reading material, NOT summative)",
+      "Sources of Energy",
+      "Sustainable Management of Natural Resources (internal assessment only)",
+      "Electric Motor & Electromagnetic Induction / Electric Generator (deleted)"
+    ],
+    "chapters": [
+      {"name": "Ch 1: Chemical Reactions and Equations", "unit": "Chemical Substances", "unit_marks": 25},
+      {"name": "Ch 2: Acids, Bases and Salts", "unit": "Chemical Substances", "unit_marks": 25},
+      {"name": "Ch 3: Metals and Non-metals", "unit": "Chemical Substances", "unit_marks": 25},
+      {"name": "Ch 4: Carbon and its Compounds", "unit": "Chemical Substances", "unit_marks": 25},
+      {"name": "Ch 5: Life Processes", "unit": "World of Living", "unit_marks": 25},
+      {"name": "Ch 6: Control and Coordination", "unit": "World of Living", "unit_marks": 25},
+      {"name": "Ch 7: How do Organisms Reproduce?", "unit": "World of Living", "unit_marks": 25},
+      {"name": "Ch 8: Heredity (excluding Evolution)", "unit": "World of Living", "unit_marks": 25},
+      {"name": "Ch 9: Light - Reflection and Refraction", "unit": "Natural Phenomena", "unit_marks": 12},
+      {"name": "Ch 10: The Human Eye and the Colourful World", "unit": "Natural Phenomena", "unit_marks": 12},
+      {"name": "Ch 11: Electricity", "unit": "Effects of Current", "unit_marks": 13},
+      {"name": "Ch 12: Magnetic Effects of Electric Current", "unit": "Effects of Current", "unit_marks": 13},
+      {"name": "Ch 13: Our Environment", "unit": "Natural Resources", "unit_marks": 5}
+    ]
+  },
+  "Social Science": {
+    "code": "087",
+    "max_marks": 80,
+    "duration_min": 180,
+    "syllabus_pdf": "materials/syllabus_2026_27/SocialScience_SecP1X_2026-27.pdf",
+    "sqp_pdfs": [
+      "materials/sample_papers_2026_27/SocialScience-SQP.pdf",
+      "materials/sample_papers_2026_27/SocialScience-MS.pdf"
+    ],
+    "excluded_topics": [
+      "History Ch 3 (The Making of a Global World): Subtopics 2 to 4.4 are IDP only, NOT Board Exam",
+      "History Ch 4 (The Age of Industrialisation): Periodic Assessment only, NOT Board Exam",
+      "Geography Ch 7 (Lifelines of National Economy): Map pointing ONLY in Board Exam",
+      "Economics Ch 4 (Globalisation): Only 'What is Globalisation' & 'Factors enabling Globalisation' in Board Exam",
+      "Economics Ch 5 (Consumer Rights): Project Work only, NOT Board Exam"
+    ],
+    "chapters": [
+      {"name": "History Ch 1: The Rise of Nationalism in Europe", "unit": "History", "unit_marks": 20},
+      {"name": "History Ch 2: Nationalism in India", "unit": "History", "unit_marks": 20},
+      {"name": "History Ch 3: The Making of a Global World (Subtopics 1-1.3)", "unit": "History", "unit_marks": 20},
+      {"name": "History Ch 5: Print Culture and the Modern World", "unit": "History", "unit_marks": 20},
+      {"name": "Geography Ch 1: Resources and Development", "unit": "Geography", "unit_marks": 20},
+      {"name": "Geography Ch 2: Forest and Wildlife Resources", "unit": "Geography", "unit_marks": 20},
+      {"name": "Geography Ch 3: Water Resources", "unit": "Geography", "unit_marks": 20},
+      {"name": "Geography Ch 4: Agriculture", "unit": "Geography", "unit_marks": 20},
+      {"name": "Geography Ch 5: Minerals and Energy Resources", "unit": "Geography", "unit_marks": 20},
+      {"name": "Geography Ch 6: Manufacturing Industries", "unit": "Geography", "unit_marks": 20},
+      {"name": "Geography Ch 7: Lifelines of National Economy (Map Only)", "unit": "Geography", "unit_marks": 20},
+      {"name": "Pol Sci Ch 1: Power-sharing", "unit": "Political Science", "unit_marks": 20},
+      {"name": "Pol Sci Ch 2: Federalism", "unit": "Political Science", "unit_marks": 20},
+      {"name": "Pol Sci Ch 3: Gender, Religion and Caste", "unit": "Political Science", "unit_marks": 20},
+      {"name": "Pol Sci Ch 4: Political Parties", "unit": "Political Science", "unit_marks": 20},
+      {"name": "Pol Sci Ch 5: Outcomes of Democracy", "unit": "Political Science", "unit_marks": 20},
+      {"name": "Economics Ch 1: Development", "unit": "Economics", "unit_marks": 20},
+      {"name": "Economics Ch 2: Sectors of the Indian Economy", "unit": "Economics", "unit_marks": 20},
+      {"name": "Economics Ch 3: Money and Credit", "unit": "Economics", "unit_marks": 20},
+      {"name": "Economics Ch 4: Globalisation & Indian Economy (Selected Topics)", "unit": "Economics", "unit_marks": 20}
+    ]
+  },
+  "English": {
+    "code": "184",
+    "max_marks": 80,
+    "duration_min": 180,
+    "syllabus_pdf": "materials/syllabus_2026_27/English_LL_SecP1_2026-27.pdf",
+    "sqp_pdfs": [
+      "materials/sample_papers_2026_27/EnglishL-SQP.pdf",
+      "materials/sample_papers_2026_27/EnglishL-MS.pdf"
+    ],
+    "excluded_topics": [],
+    "chapters": [
+      {"name": "Section A: Reading Comprehension (Unseen Passages)", "unit": "Reading", "unit_marks": 20},
+      {"name": "Section B: Grammar (Determiners, Tenses, Modals, Concord, Reported Speech)", "unit": "Writing & Grammar", "unit_marks": 10},
+      {"name": "Section B: Creative Writing (Formal Letter & Analytical Paragraph)", "unit": "Writing & Grammar", "unit_marks": 10},
+      {"name": "Section C: First Flight (Prose & Poems)", "unit": "Literature", "unit_marks": 25},
+      {"name": "Section C: Footprints Without Feet (Supplementary)", "unit": "Literature", "unit_marks": 15}
+    ]
+  },
+  "Hindi Course-A": {
+    "code": "002",
+    "max_marks": 80,
+    "duration_min": 180,
+    "syllabus_pdf": "materials/syllabus_2026_27/Hindi_A_SecP1_2026-27.pdf",
+    "sqp_pdfs": [
+      "materials/sample_papers_2026_27/HindiCourseA-SQP.pdf",
+      "materials/sample_papers_2026_27/HindiCourseA-MS.pdf"
+    ],
+    "excluded_topics": [],
+    "chapters": [
+      {"name": "Khand Ka: Apathit Bodh (Unseen Prose & Poetry)", "unit": "Reading", "unit_marks": 14},
+      {"name": "Khand Kha: Vyavaharik Vyakaran (Grammar)", "unit": "Grammar", "unit_marks": 16},
+      {"name": "Khand Ga: Kshitij Bhag-2 (Prose & Poetry)", "unit": "Literature", "unit_marks": 22},
+      {"name": "Khand Ga: Kritika Bhag-2 (Supplementary)", "unit": "Literature", "unit_marks": 8},
+      {"name": "Khand Gha: Rachnatmak Lekhan (Essay, Letter, Email/Swa-vritt, Vigyapan/Sandesh)", "unit": "Writing", "unit_marks": 20}
+    ]
+  },
+  "Punjabi": {
+    "code": "004",
+    "max_marks": 80,
+    "duration_min": 180,
+    "syllabus_pdf": "materials/syllabus_2026_27/Punjabi_SecP1_2026-27.pdf",
+    "sqp_pdfs": [
+      "materials/sample_papers_2026_27/Punjabi-SQP.pdf",
+      "materials/sample_papers_2026_27/Punjabi-MS.pdf"
+    ],
+    "excluded_topics": [],
+    "chapters": [
+      {"name": "Bhaag I: Reading Comprehension (Unseen Passages)", "unit": "Reading", "unit_marks": 15},
+      {"name": "Bhaag II: Vyakaran (Grammar)", "unit": "Grammar", "unit_marks": 15},
+      {"name": "Bhaag III: Prabhavshali Likhan Kaushal (Writing Skills)", "unit": "Writing", "unit_marks": 20},
+      {"name": "Bhaag IV: Path-Pustak (Literature & Textbook)", "unit": "Literature", "unit_marks": 30}
+    ]
+  },
+  "Information Technology (IT)": {
+    "code": "402",
+    "max_marks": 50,
+    "duration_min": 120,
+    "syllabus_pdf": "",
+    "sqp_pdfs": [
+      "materials/old_papers/IT_402_Board_MS_2025.pdf"
+    ],
+    "excluded_topics": [
+      "Web Applications and Security (old 2022-23 Unit 4; replaced in current CBSE syllabus by Maintain Healthy, Safe and Secure Working Environment)"
+    ],
+    "chapters": [
+      {"name": "Part A: Employability Skills (Communication, Self-Mgmt, ICT, Entrepreneurial, Green)", "unit": "Part A", "unit_marks": 10},
+      {"name": "Part B Unit 1: Digital Documentation (Advanced)", "unit": "Part B", "unit_marks": 10},
+      {"name": "Part B Unit 2: Electronic Spreadsheet (Advanced)", "unit": "Part B", "unit_marks": 10},
+      {"name": "Part B Unit 3: Database Management System", "unit": "Part B", "unit_marks": 10},
+      {"name": "Part B Unit 4: Maintain Healthy, Safe and Secure Working Environment", "unit": "Part B", "unit_marks": 10}
+    ]
+  }
+}

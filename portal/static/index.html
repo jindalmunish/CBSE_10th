@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CBSE Class 10 (2026–27) Exam Prep Portal</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <h1>CBSE Class 10 Exam Prep <span class="badge">2026–27</span></h1>
+      <p id="countdownText" class="subtitle">Loading timeline...</p>
+    </div>
+    <div class="topbar-actions">
+      <span id="apiBadge" class="status-pill">Checking API...</span>
+      <button class="btn btn-secondary" onclick="gitSync('pull')">Pull Updates</button>
+      <button class="btn btn-primary" onclick="gitSync('push')">Push to GitHub</button>
+    </div>
+  </header>
+
+  <nav class="tabs">
+    <button class="tab active" data-tab="examTab">Take Exam</button>
+    <button class="tab" data-tab="analyticsTab">Progress &amp; Analytics</button>
+    <button class="tab" data-tab="uploadTab">Upload PDF &amp; Remarks</button>
+    <button class="tab" data-tab="scheduleTab">2027 Date Sheet</button>
+    <button class="tab" data-tab="settingsTab">Settings</button>
+  </nav>
+
+  <main class="container">
+    <div id="toast" class="toast hidden"></div>
+
+    <!-- TAB 1: TAKE EXAM -->
+    <section id="examTab" class="tab-panel active">
+      <div id="examBuilder" class="card">
+        <h2>Configure Your Test</h2>
+        <div class="grid-2">
+          <div>
+            <label>Subject</label>
+            <select id="subjectSelect" onchange="onSubjectChange()"></select>
+          </div>
+          <div>
+            <label>Difficulty / Focus</label>
+            <select id="difficultySelect">
+              <option>CBSE Standard Mix</option>
+              <option>Competency &amp; Case-Study Heavy</option>
+              <option>NCERT Fundamentals</option>
+              <option>High-Scoring / Tricky Board Questions</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="section-block">
+          <div class="row-between">
+            <label>Chapters / Units (leave all unchecked for Full Syllabus)</label>
+            <button class="btn-link" type="button" onclick="clearChapterSelection()">Clear Selection</button>
+          </div>
+          <div id="chapterList" class="chapter-grid"></div>
+        </div>
+
+        <div class="section-block">
+          <div class="row-between">
+            <label>Question Pattern &amp; Marks</label>
+            <button class="btn btn-secondary btn-sm" type="button" onclick="applyFullBoardPreset()">Apply Full Board Preset</button>
+          </div>
+          <div class="counts-grid">
+            <div><label>1M MCQ</label><input type="number" id="qMcq" min="0" value="5" onchange="recalcMarks()" /></div>
+            <div><label>2M VSA</label><input type="number" id="qVsa" min="0" value="2" onchange="recalcMarks()" /></div>
+            <div><label>3M SA</label><input type="number" id="qSa" min="0" value="2" onchange="recalcMarks()" /></div>
+            <div><label>4M Case</label><input type="number" id="qCase" min="0" value="1" onchange="recalcMarks()" /></div>
+            <div><label>5M LA</label><input type="number" id="qLa" min="0" value="1" onchange="recalcMarks()" /></div>
+            <div><label>Timer (min)</label><input type="number" id="examDuration" min="5" value="45" /></div>
+          </div>
+          <p id="marksPreview" class="hint"></p>
+        </div>
+
+        <button id="generateBtn" class="btn btn-primary btn-lg" onclick="generateExam()">Generate Exam Paper</button>
+      </div>
+
+      <!-- ACTIVE EXAM VIEW -->
+      <div id="activeExamCard" class="card hidden">
+        <div class="exam-header">
+          <div>
+            <h2 id="examTitle"></h2>
+            <p id="examMeta" class="subtitle"></p>
+          </div>
+          <div class="timer-box">
+            <span class="timer-label">Time Remaining</span>
+            <span id="timerDisplay" class="timer-value">00:00</span>
+          </div>
+        </div>
+
+        <div id="examInstructions" class="instructions-box"></div>
+        <div id="questionsContainer"></div>
+
+        <div class="upload-sheets-box">
+          <h3>Upload Handwritten Answer Sheets (for Written Questions)</h3>
+          <p class="hint">Write 2M / 3M / 4M / 5M answers on paper, take clear photos or scan as PDF, and upload below.</p>
+          <input type="file" id="answerSheetsInput" multiple accept="image/*,.pdf" />
+        </div>
+
+        <div class="row-gap">
+          <button id="submitExamBtn" class="btn btn-primary btn-lg" onclick="submitExam()">Submit Exam for CBSE Grading</button>
+          <button class="btn btn-secondary" onclick="cancelActiveExam()">Back to Builder</button>
+        </div>
+      </div>
+
+      <!-- EVALUATION RESULT VIEW -->
+      <div id="resultCard" class="card hidden">
+        <div class="row-between">
+          <h2>Exam Result &amp; CBSE Marking Feedback</h2>
+          <button class="btn btn-secondary" onclick="resetToBuilder()">Take Another Exam</button>
+        </div>
+        <div id="resultSummary" class="summary-cards"></div>
+        <div id="resultDetails"></div>
+      </div>
+    </section>
+
+    <!-- TAB 2: ANALYTICS -->
+    <section id="analyticsTab" class="tab-panel">
+      <div class="card">
+        <div class="row-between">
+          <h2>Performance, Speed &amp; Gap Analysis</h2>
+          <button id="guidanceBtn" class="btn btn-primary" onclick="loadGuidance()">Get AI Study Guidance</button>
+        </div>
+        <div id="guidanceBox" class="guidance-box hidden"></div>
+        <div id="subjectStats" class="summary-cards"></div>
+        <h3>Completed Exams Log</h3>
+        <div id="historyTableWrap"></div>
+      </div>
+    </section>
+
+    <!-- TAB 3: UPLOAD PDF WITH REMARKS -->
+    <section id="uploadTab" class="tab-panel">
+      <div class="card">
+        <h2>Upload PDF with Remarks (Syncs to Dad &amp; Antigravity)</h2>
+        <p class="hint">Upload school pre-board papers, NCERT chapters, IT (402) syllabus, or worksheets with remarks explaining what the file is.</p>
+        <div class="grid-2">
+          <div>
+            <label>Subject</label>
+            <select id="uploadSubject">
+              <option>Mathematics</option>
+              <option>Science</option>
+              <option>Information Technology (IT)</option>
+              <option>English</option>
+              <option>Hindi Course-A</option>
+              <option>Punjabi</option>
+              <option>Social Science</option>
+              <option>General</option>
+            </select>
+          </div>
+          <div>
+            <label>Folder Category</label>
+            <select id="uploadCategory">
+              <option value="student_uploads">Student Upload (General / School Paper)</option>
+              <option value="old_papers">Old Question Paper</option>
+              <option value="sample_papers_2026_27">Sample Paper 2026-27</option>
+              <option value="ncert_books">NCERT Book / Chapter</option>
+            </select>
+          </div>
+        </div>
+        <div class="section-block">
+          <label>PDF File</label>
+          <input type="file" id="uploadPdfFile" accept=".pdf" />
+        </div>
+        <div class="section-block">
+          <label>Remarks (What is this file? Any special instructions?)</label>
+          <textarea id="uploadRemarks" rows="3" placeholder="e.g., School Pre-Board 1 Science paper held on Dec 15, 2026. Please check if Q14 is in 2026-27 syllabus."></textarea>
+        </div>
+        <button class="btn btn-primary" onclick="uploadPdfWithRemarks()">Upload PDF</button>
+
+        <h3 style="margin-top: 24px;">Recent Uploads</h3>
+        <div id="uploadsList"></div>
+      </div>
+    </section>
+
+    <!-- TAB 4: SCHEDULE -->
+    <section id="scheduleTab" class="tab-panel">
+      <div class="card">
+        <h2>2027 CBSE Board Date Sheet &amp; Preparation Phases</h2>
+        <div class="phase-grid">
+          <div class="phase-card"><strong>Phase 1 (Now – Jan 31, 2027)</strong><p>Complete 100% syllabus, NCERTs, &amp; weak-chapter drills.</p></div>
+          <div class="phase-card"><strong>Phase 2 (Feb 1 – Feb 10, 2027)</strong><p>Full-paper 3-hour / 2-hour board rehearsals.</p></div>
+          <div class="phase-card"><strong>Phase 3 (Feb 11 – Mar 8, 2027)</strong><p>Paper-wise targeted revision per gap days.</p></div>
+        </div>
+        <div id="dateSheetTable"></div>
+      </div>
+    </section>
+
+    <!-- TAB 5: SETTINGS -->
+    <section id="settingsTab" class="tab-panel">
+      <div class="card">
+        <h2>Student Profile &amp; Preferences</h2>
+        <div class="grid-2">
+          <div>
+            <label>Student Name</label>
+            <input type="text" id="studentNameInput" />
+          </div>
+          <div>
+            <label>Mathematics Level</label>
+            <select id="mathsLevelSelect">
+              <option value="Standard (041)">Mathematics Standard (041)</option>
+              <option value="Basic (241)">Mathematics Basic (241)</option>
+            </select>
+          </div>
+        </div>
+        <button class="btn btn-primary" style="margin-top: 16px;" onclick="saveProfile()">Save Profile</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,286 @@
+import json
+import os
+from pathlib import Path
+from typing import Any, Dict, List, Optional
+
+import pypdf
+from dotenv import load_dotenv
+from google import genai
+from google.genai import types
+
+ROOT_DIR = Path(__file__).resolve().parent.parent
+load_dotenv(ROOT_DIR / ".env")
+
+
+def _get_client() -> genai.Client:
+    api_key = os.getenv("GEMINI_API_KEY", "").strip()
+    if not api_key or api_key == "your_gemini_api_key_here":
+        raise RuntimeError(
+            "GEMINI_API_KEY is not configured. Please add your key in the .env file."
+        )
+    return genai.Client(api_key=api_key)
+
+
+def _get_model() -> str:
+    return os.getenv("GEMINI_MODEL", "gemini-2.5-flash").strip() or "gemini-2.5-flash"
+
+
+def extract_pdf_snippet(pdf_path: Path, max_chars: int = 8000) -> str:
+    """Extract readable text from a PDF up to max_chars."""
+    if not pdf_path.exists():
+        return ""
+    try:
+        reader = pypdf.PdfReader(str(pdf_path))
+        chunks: List[str] = []
+        total = 0
+        for page in reader.pages:
+            txt = (page.extract_text() or "").strip()
+            if txt:
+                chunks.append(txt)
+                total += len(txt)
+            if total >= max_chars:
+                break
+        return "\n".join(chunks)[:max_chars]
+    except Exception as exc:
+        return f"[Could not extract {pdf_path.name}: {exc}]"
+
+
+def gather_subject_context(subject_meta: Dict[str, Any], subject_name: str) -> str:
+    """Collect syllabus, sample paper, and available NCERT/old-paper context."""
+    parts: List[str] = []
+
+    syl_rel = subject_meta.get("syllabus_pdf", "")
+    if syl_rel:
+        txt = extract_pdf_snippet(ROOT_DIR / syl_rel, max_chars=7000)
+        if txt:
+            parts.append(f"--- OFFICIAL 2026-27 SYLLABUS ({subject_name}) ---\n{txt}")
+
+    for sqp_rel in subject_meta.get("sqp_pdfs", [])[:2]:
+        txt = extract_pdf_snippet(ROOT_DIR / sqp_rel, max_chars=6000)
+        if txt:
+            parts.append(f"--- OFFICIAL SAMPLE PAPER / MS ({Path(sqp_rel).name}) ---\n{txt}")
+
+    # Include any NCERT / old papers / student uploads matching the subject folder or name
+    slug = subject_name.lower().split()[0]
+    for folder_name in ["ncert_books", "old_papers", "student_uploads"]:
+        folder = ROOT_DIR / "materials" / folder_name
+        if not folder.exists():
+            continue
+        for pdf in sorted(folder.rglob("*.pdf"))[:3]:
+            if slug in str(pdf).lower() or folder_name == "old_papers":
+                txt = extract_pdf_snippet(pdf, max_chars=3000)
+                if txt:
+                    parts.append(f"--- {folder_name.upper()}: {pdf.name} ---\n{txt}")
+
+    return "\n\n".join(parts)
+
+
+def generate_exam_paper(
+    subject: str,
+    subject_meta: Dict[str, Any],
+    chapters: List[str],
+    question_plan: Dict[str, int],
+    difficulty: str,
+    maths_level: str,
+    duration_min: int,
+) -> Dict[str, Any]:
+    """Generate a CBSE 2026-27 aligned exam paper as structured JSON."""
+    client = _get_client()
+    context = gather_subject_context(subject_meta, subject)
+    excluded = subject_meta.get("excluded_topics", [])
+
+    total_marks = (
+        question_plan.get("mcq_1m", 0) * 1
+        + question_plan.get("vsa_2m", 0) * 2
+        + question_plan.get("sa_3m", 0) * 3
+        + question_plan.get("case_4m", 0) * 4
+        + question_plan.get("la_5m", 0) * 5
+    )
+
+    prompt = f"""
+You are a senior CBSE Class 10 board paper setter for Academic Session 2026-27.
+Create a strictly syllabus-compliant test paper with these exact specifications:
+
+- Subject: {subject} (Code: {subject_meta.get('code', '')})
+- Maths Level (if Maths): {maths_level}
+- Selected Chapters / Scope: {', '.join(chapters) if chapters else 'Full Syllabus'}
+- Difficulty / Focus: {difficulty}
+- Total Duration: {duration_min} minutes
+- Exact Question Counts Required:
+  * 1-mark MCQs (or Assertion-Reason): {question_plan.get('mcq_1m', 0)}
+  * 2-mark VSA (written): {question_plan.get('vsa_2m', 0)}
+  * 3-mark SA (written): {question_plan.get('sa_3m', 0)}
+  * 4-mark Case/Source-Based (written, with sub-parts): {question_plan.get('case_4m', 0)}
+  * 5-mark LA (written): {question_plan.get('la_5m', 0)}
+- Total Marks: {total_marks}
+
+CRITICAL EXCLUSION RULE (2026-27 CBSE Syllabus):
+Do NOT include any questions from these deleted or formative-only topics:
+{json.dumps(excluded, indent=2)}
+
+REFERENCE MATERIALS FROM WORKSPACE:
+{context[:22000]}
+
+Return ONLY valid JSON matching this exact schema:
+{{
+  "title": "string",
+  "instructions": ["string"],
+  "questions": [
+    {{
+      "q_no": 1,
+      "section": "Section A",
+      "type": "mcq" | "written",
+      "marks": 1 | 2 | 3 | 4 | 5,
+      "chapter": "chapter name",
+      "question_text": "clear complete question text (include case passage & subparts if 4m)",
+      "options": ["A) ...", "B) ...", "C) ...", "D) ..."],
+      "correct_option": "A" | "B" | "C" | "D" | "",
+      "marking_scheme_points": ["exact CBSE step-wise marking points for grading"],
+      "word_limit": "e.g. 30-40 words or N/A"
+    }}
+  ]
+}}
+For "written" questions, set "options": [] and "correct_option": "".
+For "mcq" questions, provide 4 options and set "correct_option" to "A", "B", "C", or "D".
+"""
+
+    response = client.models.generate_content(
+        model=_get_model(),
+        contents=prompt,
+        config=types.GenerateContentConfig(
+            response_mime_type="application/json",
+            temperature=0.4,
+        ),
+    )
+    data = json.loads(response.text)
+    data["total_marks"] = sum(int(q.get("marks", 0)) for q in data.get("questions", []))
+    return data
+
+
+def grade_written_answers(
+    exam: Dict[str, Any],
+    uploaded_files: List[Dict[str, Any]],
+) -> Dict[str, Any]:
+    """Use Gemini Vision/PDF to grade uploaded handwritten answer sheets against CBSE marking scheme."""
+    written_qs = [q for q in exam.get("questions", []) if q.get("type") == "written"]
+    if not written_qs:
+        return {"written_evaluations": [], "overall_written_feedback": "No written questions in this test."}
+
+    if not uploaded_files:
+        return {
+            "written_evaluations": [
+                {
+                    "q_no": q["q_no"],
+                    "marks_awarded": 0,
+                    "max_marks": q["marks"],
+                    "what_was_correct": "No answer sheet uploaded.",
+                    "what_was_missing_or_wrong": "Written answer sheet was not uploaded.",
+                    "cbse_improvement_tip": "Write answers on paper and upload photos/PDF for step-wise CBSE evaluation.",
+                }
+                for q in written_qs
+            ],
+            "overall_written_feedback": "No handwritten sheets were uploaded for the written questions.",
+        }
+
+    client = _get_client()
+    prompt_text = f"""
+You are a strict, encouraging CBSE Class 10 Board Examiner (2026-27).
+Below are the written questions from the exam ({exam.get('subject')}) along with their official CBSE Marking Scheme points.
+Examine the student's uploaded handwritten answer sheet(s) carefully.
+
+WRITTEN QUESTIONS & MARKING SCHEMES:
+{json.dumps(written_qs, indent=2)}
+
+Grade each written question fairly using CBSE step-wise marking:
+- Give partial marks for correct steps/formulas/keywords even if the final answer has a minor slip.
+- Deduct marks if units, diagrams/labels, balanced equations, or key points are missing.
+- If a question was not attempted in the sheets, award 0 and state "Not attempted".
+
+Return ONLY valid JSON:
+{{
+  "written_evaluations": [
+    {{
+      "q_no": 1,
+      "marks_awarded": 0.0,
+      "max_marks": 2,
+      "what_was_correct": "specific praise of correct steps/points seen in handwriting",
+      "what_was_missing_or_wrong": "exact reason for any marks deducted",
+      "cbse_improvement_tip": "model CBSE point or presentation tip"
+    }}
+  ],
+  "overall_written_feedback": "2-3 sentences summarizing handwriting clarity, presentation, and step-wise accuracy"
+}}
+"""
+
+    contents: List[Any] = [prompt_text]
+    for item in uploaded_files:
+        contents.append(
+            types.Part.from_bytes(data=item["bytes"], mime_type=item["mime_type"])
+        )
+
+    response = client.models.generate_content(
+        model=_get_model(),
+        contents=contents,
+        config=types.GenerateContentConfig(
+            response_mime_type="application/json",
+            temperature=0.2,
+        ),
+    )
+    return json.loads(response.text)
+
+
+def generate_study_guidance(
+    profile: Dict[str, Any],
+    history: List[Dict[str, Any]],
+) -> Dict[str, Any]:
+    """Analyze exam history, speed, and gaps relative to Jan 31 & Feb-Mar 2027 date sheet."""
+    if not history:
+        return {
+            "summary": "No exams completed yet. Start with Chapter-wise tests in Maths, Science, and Punjabi (which is back-to-back with Hindi on Mar 4!).",
+            "priority_actions": [
+                "Confirm Maths level (Standard 041 vs Basic 241) in Profile.",
+                "Upload IT (402) 2026-27 Syllabus & Sample Paper PDF.",
+                "Target 100% syllabus completion by January 31, 2027.",
+            ],
+            "speed_insight": "Speed data will appear after your first timed test.",
+        }
+
+    client = _get_client()
+    compact_history = [
+        {
+            "date": h.get("completed_at"),
+            "subject": h.get("subject"),
+            "chapters": h.get("chapters"),
+            "score": h.get("score"),
+            "max_marks": h.get("max_marks"),
+            "percentage": h.get("percentage"),
+            "time_taken_min": h.get("time_taken_min"),
+            "allowed_min": h.get("duration_min"),
+        }
+        for h in history[-40:]
+    ]
+
+    prompt = f"""
+You are a CBSE Class 10 Academic Mentor.
+Analyze the student's exam history and date sheet:
+- Target Syllabus Completion: {profile.get('target_syllabus_completion')}
+- Rehearsal Phase: {profile.get('rehearsal_start')} to {profile.get('rehearsal_end')}
+- Date Sheet: {json.dumps(profile.get('date_sheet', []))}
+- Recent Exam History: {json.dumps(compact_history)}
+
+Provide actionable, specific guidance in JSON:
+{{
+  "summary": "overall readiness assessment",
+  "priority_actions": ["3 to 5 specific next actions by subject/chapter"],
+  "speed_insight": "analysis of minutes-per-mark vs CBSE board pace (2.25 min/mark for 80M/180min)"
+}}
+"""
+    response = client.models.generate_content(
+        model=_get_model(),
+        contents=prompt,
+        config=types.GenerateContentConfig(
+            response_mime_type="application/json",
+            temperature=0.3,
+        ),
+    )
+    return json.loads(response.text)
