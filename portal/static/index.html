@@ -25,6 +25,7 @@
   <nav class="tabs">
     <button class="tab active" data-tab="examTab">Take Exam</button>
     <button class="tab" data-tab="targetsTab">Daily Targets (3–5h)</button>
+    <button class="tab" data-tab="formulasTab">Formulas &amp; Daily Drill</button>
     <button class="tab" data-tab="analyticsTab">Progress &amp; Analytics</button>
     <button class="tab" data-tab="coverageTab">Chapter Coverage</button>
     <button class="tab" data-tab="uploadTab">Upload PDF &amp; Remarks</button>
@@ -145,6 +146,30 @@
           </div>
         </div>
         <div id="dailyTargetsList"></div>
+      </div>
+    </section>
+
+    <!-- TAB 2B: FORMULAS & DAILY DRILL -->
+    <section id="formulasTab" class="tab-panel">
+      <div class="card">
+        <div class="row-between">
+          <div>
+            <h2>Formulas, Equations &amp; Daily Memory Drill</h2>
+            <p class="hint">Revise these high-yield CBSE Class 10 formulas &amp; rules every day and tick each section once recalled.</p>
+          </div>
+          <div style="min-width:200px;">
+            <label>Filter Subject</label>
+            <select id="formulaSubjectFilter" onchange="renderFormulas()">
+              <option value="ALL">All Subjects</option>
+              <option value="Mathematics">Mathematics (041)</option>
+              <option value="Science">Science (086)</option>
+              <option value="Social Science">Social Science (087)</option>
+              <option value="English">English Grammar (184)</option>
+              <option value="IT">IT (402)</option>
+            </select>
+          </div>
+        </div>
+        <div id="formulasContainer"></div>
       </div>
     </section>
 

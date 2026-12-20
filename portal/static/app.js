@@ -40,6 +40,7 @@ document.querySelectorAll('.tab').forEach(btn => {
     const tabId = btn.dataset.tab;
     document.getElementById(tabId).classList.add('active');
     if (tabId === 'targetsTab') renderDailyTargets();
+    if (tabId === 'formulasTab') renderFormulas();
     if (tabId === 'coverageTab') renderCoverage();
     if (tabId === 'analyticsTab') renderAnalytics();
   });
@@ -74,6 +75,7 @@ async function bootstrap() {
   populateSubjects();
   renderDailyBriefing();
   renderDailyTargets();
+  renderFormulas();
   renderAnalytics();
   renderCoverage();
   renderUploads();
@@ -84,13 +86,21 @@ async function bootstrap() {
 }
 
 async function autoPullOnOpen() {
-  if (sessionStorage.getItem('autoPulled')) return;
-  sessionStorage.setItem('autoPulled', '1');
+  if (!sessionStorage.getItem('autoPulled')) {
+    sessionStorage.setItem('autoPulled', '1');
+    await _runSilentPull();
+  }
+  if (!window._autoPullTimer) {
+    window._autoPullTimer = setInterval(_runSilentPull, 5 * 60 * 1000);
+  }
+}
+
+async function _runSilentPull() {
   try {
     const res = await fetch('/api/git/sync', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ action: 'pull', message: 'Auto-pull on open' }),
+      body: JSON.stringify({ action: 'pull', message: 'Auto-pull sync' }),
     });
     const data = await res.json();
     if (data.ok && data.output && !data.output.includes('Already up to date')) {
@@ -732,6 +742,137 @@ function toggleDailyTarget(idx) {
   savedDone[idx] = !savedDone[idx];
   localStorage.setItem(todayKey, JSON.stringify(savedDone));
   renderDailyTargets();
+}
+
+const DAILY_FORMULAS = [
+  {
+    id: 'math_alg',
+    subject: 'Mathematics',
+    title: 'Real Numbers, Polynomials, Linear & Quadratic Equations, AP',
+    items: [
+      'Real Numbers: $\\text{HCF}(a,b) \\times \\text{LCM}(a,b) = a \\times b$',
+      'Quadratic Polynomial $ax^2+bx+c$: $\\alpha+\\beta = -\\frac{b}{a}$, $\\alpha\\beta = \\frac{c}{a}$',
+      'Linear Pair $a_1x+b_1y+c_1=0$, $a_2x+b_2y+c_2=0$: Intersecting ($\\frac{a_1}{a_2} \\neq \\frac{b_1}{b_2}$), Parallel ($\\frac{a_1}{a_2}=\\frac{b_1}{b_2}\\neq\\frac{c_1}{c_2}$), Coincident (all equal)',
+      'Quadratic Formula: $x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$, Discriminant $D = b^2 - 4ac$ ($D>0$ distinct real, $D=0$ equal real, $D<0$ no real)',
+      'AP: $a_n = a + (n-1)d$, $S_n = \\frac{n}{2}[2a + (n-1)d] = \\frac{n}{2}(a + l)$'
+    ]
+  },
+  {
+    id: 'math_geo_trig',
+    subject: 'Mathematics',
+    title: 'Coordinate Geometry, Trigonometry & Circles',
+    items: [
+      'Distance: $d = \\sqrt{(x_2-x_1)^2 + (y_2-y_1)^2}$ | Section Formula: $(\\frac{m_1x_2+m_2x_1}{m_1+m_2}, \\frac{m_1y_2+m_2y_1}{m_1+m_2})$',
+      'Identities: $\\sin^2\\theta + \\cos^2\\theta = 1$, $1 + \\tan^2\\theta = \\sec^2\\theta$, $1 + \\cot^2\\theta = \\csc^2\\theta$',
+      'Standard Angles: $\\sin 30^\\circ = \\frac{1}{2}, \\sin 45^\\circ = \\frac{1}{\\sqrt{2}}, \\sin 60^\\circ = \\frac{\\sqrt{3}}{2}$; $\\tan 30^\\circ = \\frac{1}{\\sqrt{3}}, \\tan 60^\\circ = \\sqrt{3}$',
+      'Circles: Tangent $\\perp$ radius at point of contact; tangents from an external point are equal in length'
+    ]
+  },
+  {
+    id: 'math_mens_stat',
+    subject: 'Mathematics',
+    title: 'Mensuration, Statistics & Probability',
+    items: [
+      'Sector: $\\text{Area} = \\frac{\\theta}{360^\\circ}\\pi r^2$, $\\text{Arc length} = \\frac{\\theta}{360^\\circ}(2\\pi r)$',
+      'Cylinder: $\\text{CSA}=2\\pi rh$, $\\text{TSA}=2\\pi r(r+h)$, $V=\\pi r^2 h$ | Cone: $\\text{CSA}=\\pi rl$, $V=\\frac{1}{3}\\pi r^2 h$, $l=\\sqrt{r^2+h^2}$',
+      'Sphere: $\\text{SA}=4\\pi r^2$, $V=\\frac{4}{3}\\pi r^3$ | Hemisphere: $\\text{CSA}=2\\pi r^2$, $\\text{TSA}=3\\pi r^2$, $V=\\frac{2}{3}\\pi r^3$',
+      'Statistics: $\\text{Mean} = a + \\frac{\\sum f_i d_i}{\\sum f_i}$, $\\text{Mode} = l + (\\frac{f_1-f_0}{2f_1-f_0-f_2})h$, $\\text{Median} = l + (\\frac{\\frac{n}{2}-cf}{f})h$',
+      'Empirical Relation: $3\\text{ Median} = \\text{Mode} + 2\\text{ Mean}$ | Probability: $P(E) + P(\\overline{E}) = 1$'
+    ]
+  },
+  {
+    id: 'sci_phy',
+    subject: 'Science',
+    title: 'Physics — Light & Electricity Formulas',
+    items: [
+      'Mirror Formula: $\\frac{1}{f} = \\frac{1}{v} + \\frac{1}{u}$, $m = -\\frac{v}{u} = \\frac{h_i}{h_o}$ | Lens Formula: $\\frac{1}{f} = \\frac{1}{v} - \\frac{1}{u}$, $m = \\frac{v}{u}$',
+      'Power of Lens: $P = \\frac{1}{f\\text{ (in m)}}$ (Dioptre, D) | Snell’s Law: $n = \\frac{\\sin i}{\\sin r} = \\frac{c}{v}$',
+      'Electricity: $I = \\frac{Q}{t}$, $V = \\frac{W}{Q}$, $V = IR$, $R = \\rho\\frac{l}{A}$',
+      'Resistors: Series $R_s = R_1 + R_2 + \\dots$ | Parallel $\\frac{1}{R_p} = \\frac{1}{R_1} + \\frac{1}{R_2} + \\dots$',
+      'Power & Heat: $P = VI = I^2R = \\frac{V^2}{R}$, $H = I^2Rt$, $1\\text{ kWh} = 3.6 \\times 10^6\\text{ J}$'
+    ]
+  },
+  {
+    id: 'sci_chem_bio',
+    subject: 'Science',
+    title: 'Chemistry Equations & Biology Key Processes',
+    items: [
+      'Common Salts: Bleaching Powder ($\\text{CaOCl}_2$), Baking Soda ($\\text{NaHCO}_3$), Washing Soda ($\\text{Na}_2\\text{CO}_3 \\cdot 10\\text{H}_2\\text{O}$), POP ($\\text{CaSO}_4 \\cdot \\frac{1}{2}\\text{H}_2\\text{O}$)',
+      'Reactivity Series: K > Na > Ca > Mg > Al > Zn > Fe > Pb > [H] > Cu > Hg > Ag > Au',
+      'Carbon: Alkane ($C_nH_{2n+2}$), Alkene ($C_nH_{2n}$), Alkyne ($C_nH_{2n-2}$); Esterification & Saponification reactions',
+      'Biology: Photosynthesis ($6\\text{CO}_2 + 6\\text{H}_2\\text{O} \\to \\text{C}_6\\text{H}_{12}\\text{O}_6 + 6\\text{O}_2$), Aerobic vs Anaerobic respiration, Reflex arc, Mendel’s Monohybrid (3:1) & Dihybrid (9:3:3:1) ratios'
+    ]
+  },
+  {
+    id: 'sst_key',
+    subject: 'Social Science',
+    title: 'History Dates, Map Items & Civics/Eco Key Facts',
+    items: [
+      'History Dates: 1815 Congress of Vienna | 1919 Rowlatt Act & Jallianwala Bagh | 1920 Non-Cooperation | 1930 Dandi March (Civil Disobedience) | 1942 Quit India',
+      'Geography Maps: Major Dams (Bhakra Nangal, Hirakud, Sardar Sarovar, Tehri), Iron/Steel Plants, Major Ports & Airports (Ch 7 Lifelines is Map-Only)',
+      'Civics: 3 Lists (Union, State, Concurrent), 73rd/74th Amendments (Local Govt), Criteria of a recognised National vs State Party',
+      'Economics: Per Capita Income, HDI (Income + Education + Health), Formal vs Informal Credit (RBI supervision), Globalisation factors (Tech & Liberalisation)'
+    ]
+  },
+  {
+    id: 'eng_gram',
+    subject: 'English',
+    title: 'Grammar Rules & Writing Formats',
+    items: [
+      'Reported Speech: Present $\\to$ Past; "will" $\\to$ "would", "can" $\\to$ "could"; "today" $\\to$ "that day", "tomorrow" $\\to$ "the next day"',
+      'Subject-Verb Concord: "Each/Every/Neither/Either" take singular verb; "A number of" takes plural, "The number of" takes singular',
+      'Formal Letter: Sender Address $\\to$ Date $\\to$ Receiver Address $\\to$ Subject $\\to$ Salutation $\\to$ Body (3 paras) $\\to$ Complimentary Close',
+      'Analytical Paragraph: 100–120 words, 1 single paragraph: Topic sentence $\\to$ Data comparison/trends $\\to$ Concluding overview'
+    ]
+  },
+  {
+    id: 'it_402',
+    subject: 'IT',
+    title: 'IT (402) Key Commands, Calc Functions & SQL',
+    items: [
+      'Writer: Styles & Formatting (F11), Fill Format Mode, Mail Merge, Table of Contents (based on Heading styles)',
+      'Calc: Consolidate, Subtotals, Goal Seek, Solver, Scenarios, Macros (Tools $\\to$ Macros)',
+      'DBMS/SQL: Primary Key (unique + NOT NULL), Foreign Key, SELECT ... FROM ... WHERE ... ORDER BY ...; INSERT, UPDATE, DELETE',
+      'Workplace Safety (Unit 4): Ergonomics, Fire classes (A/B/C/D), First-aid & Evacuation procedures'
+    ]
+  }
+];
+
+function renderFormulas() {
+  const container = document.getElementById('formulasContainer');
+  if (!container) return;
+  const filter = (document.getElementById('formulaSubjectFilter') || {}).value || 'ALL';
+  const todayKey = `formulas_${new Date().toISOString().slice(0, 10)}`;
+  const doneMap = JSON.parse(localStorage.getItem(todayKey) || '{}');
+
+  let html = '';
+  DAILY_FORMULAS.forEach(sec => {
+    if (filter !== 'ALL' && sec.subject !== filter) return;
+    const isDone = !!doneMap[sec.id];
+    html += `
+      <div class="q-card ${isDone ? 'q-right' : ''}" style="margin-top:14px;">
+        <div class="row-between">
+          <strong>[${sec.subject}] ${sec.title}</strong>
+          <label style="display:flex;align-items:center;gap:6px;margin:0;cursor:pointer;">
+            <input type="checkbox" ${isDone ? 'checked' : ''} onchange="toggleFormulaDrill('${sec.id}')" style="width:auto;" />
+            <span>Revised Today</span>
+          </label>
+        </div>
+        <ul style="margin:10px 0 0;padding-left:20px;line-height:1.7;">
+          ${sec.items.map(it => `<li>${it}</li>`).join('')}
+        </ul>
+      </div>`;
+  });
+  container.innerHTML = html;
+  renderMath(container);
+}
+
+function toggleFormulaDrill(id) {
+  const todayKey = `formulas_${new Date().toISOString().slice(0, 10)}`;
+  const doneMap = JSON.parse(localStorage.getItem(todayKey) || '{}');
+  doneMap[id] = !doneMap[id];
+  localStorage.setItem(todayKey, JSON.stringify(doneMap));
+  renderFormulas();
 }
 
 async function viewPastExam(examId) {

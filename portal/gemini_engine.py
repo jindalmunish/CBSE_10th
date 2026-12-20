@@ -105,17 +105,27 @@ def gather_subject_context(subject_meta: Dict[str, Any], subject_name: str) -> s
         if txt:
             parts.append(f"--- OFFICIAL SAMPLE PAPER / MS ({Path(sqp_rel).name}) ---\n{txt}")
 
-    # Include any NCERT / old papers / student uploads matching the subject folder or name
-    slug = subject_name.lower().split()[0]
+    # Include any NCERT / old papers / student uploads matching the subject folder
+    subj_map = {
+        "Mathematics": "maths",
+        "Science": "science",
+        "Social Science": "social_science",
+        "English": "english",
+        "Hindi Course-A": "hindi_a",
+        "Punjabi": "punjabi",
+        "Information Technology (IT)": "it_402",
+    }
+    slug = subj_map.get(subject_name, subject_name.lower().split()[0])
     for folder_name in ["ncert_books", "old_papers", "student_uploads"]:
         folder = ROOT_DIR / "materials" / folder_name
-        if not folder.exists():
+        sub_folder = folder / slug
+        search_root = sub_folder if sub_folder.exists() else folder
+        if not search_root.exists():
             continue
-        for pdf in sorted(folder.rglob("*.pdf"))[:3]:
-            if slug in str(pdf).lower() or folder_name == "old_papers":
-                txt = extract_pdf_snippet(pdf, max_chars=3000)
-                if txt:
-                    parts.append(f"--- {folder_name.upper()}: {pdf.name} ---\n{txt}")
+        for pdf in sorted(search_root.rglob("*.pdf"))[:3]:
+            txt = extract_pdf_snippet(pdf, max_chars=2500)
+            if txt:
+                parts.append(f"--- {folder_name.upper()}: {pdf.name} ---\n{txt}")
 
     return "\n\n".join(parts)
 
