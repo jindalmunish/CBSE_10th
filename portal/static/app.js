@@ -37,7 +37,11 @@ document.querySelectorAll('.tab').forEach(btn => {
     document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
     document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
     btn.classList.add('active');
-    document.getElementById(btn.dataset.tab).classList.add('active');
+    const tabId = btn.dataset.tab;
+    document.getElementById(tabId).classList.add('active');
+    if (tabId === 'targetsTab') renderDailyTargets();
+    if (tabId === 'coverageTab') renderCoverage();
+    if (tabId === 'analyticsTab') renderAnalytics();
   });
 });
 
@@ -76,6 +80,24 @@ async function bootstrap() {
   renderDateSheet();
   populateSettings();
   recalcMarks();
+  autoPullOnOpen();
+}
+
+async function autoPullOnOpen() {
+  if (sessionStorage.getItem('autoPulled')) return;
+  sessionStorage.setItem('autoPulled', '1');
+  try {
+    const res = await fetch('/api/git/sync', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ action: 'pull', message: 'Auto-pull on open' }),
+    });
+    const data = await res.json();
+    if (data.ok && data.output && !data.output.includes('Already up to date')) {
+      showToast('Synced latest updates from GitHub!');
+      await bootstrap();
+    }
+  } catch (_) {}
 }
 
 function getCoverageSummary() {
