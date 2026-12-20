@@ -544,4 +544,7 @@ app.mount("/static", StaticFiles(directory=str(PORTAL_DIR / "static")), name="st
 
 @app.get("/")
 def index() -> FileResponse:
-    return FileResponse(str(PORTAL_DIR / "static" / "index.html"))
+    return FileResponse(
+        str(PORTAL_DIR / "static" / "index.html"),
+        headers={"Cache-Control": "no-store"},
+    )
