@@ -1,1 +1,378 @@
-[]
+[
+  {
+    "exam_id": "exam_20261220_215636_85dfe9",
+    "completed_at": "2026-12-20T22:03:48",
+    "title": "CBSE Class 10 Mathematics (Standard) - Unit Test 1: Real Numbers (2026-27)",
+    "subject": "Mathematics",
+    "chapters": [
+      "Ch 1: Real Numbers"
+    ],
+    "score": 4.0,
+    "max_marks": 5.0,
+    "percentage": 80.0,
+    "time_taken_min": 7.2,
+    "duration_min": 10,
+    "question_timings": [
+      {
+        "q_no": 1,
+        "marks": 1.0,
+        "level": "Medium",
+        "chapter": "",
+        "time_sec": 0,
+        "is_correct": true
+      },
+      {
+        "q_no": 2,
+        "marks": 1.0,
+        "level": "Medium",
+        "chapter": "",
+        "time_sec": 0,
+        "is_correct": true
+      },
+      {
+        "q_no": 3,
+        "marks": 1.0,
+        "level": "Medium",
+        "chapter": "",
+        "time_sec": 0,
+        "is_correct": false
+      },
+      {
+        "q_no": 4,
+        "marks": 1.0,
+        "level": "Medium",
+        "chapter": "",
+        "time_sec": 0,
+        "is_correct": true
+      },
+      {
+        "q_no": 5,
+        "marks": 1.0,
+        "level": "Medium",
+        "chapter": "",
+        "time_sec": 0,
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "exam_id": "exam_20261220_222244_62ea14",
+    "completed_at": "2026-12-20T22:34:21",
+    "title": "Class 10 Mathematics Standard (041) - Chapter 4: Quadratic Equations - Unit Test 2026-27",
+    "subject": "Mathematics",
+    "chapters": [
+      "Ch 4: Quadratic Equations"
+    ],
+    "score": 3.0,
+    "max_marks": 5.0,
+    "percentage": 60.0,
+    "time_taken_min": 11.6,
+    "duration_min": 11,
+    "question_timings": [
+      {
+        "q_no": 1,
+        "marks": 1.0,
+        "level": "Medium",
+        "chapter": "Quadratic Equations",
+        "time_sec": 240,
+        "is_correct": false
+      },
+      {
+        "q_no": 2,
+        "marks": 1.0,
+        "level": "Easy",
+        "chapter": "Quadratic Equations",
+        "time_sec": 298,
+        "is_correct": true
+      },
+      {
+        "q_no": 3,
+        "marks": 1.0,
+        "level": "Medium",
+        "chapter": "Quadratic Equations",
+        "time_sec": 3,
+        "is_correct": false
+      },
+      {
+        "q_no": 4,
+        "marks": 1.0,
+        "level": "Hard",
+        "chapter": "Quadratic Equations",
+        "time_sec": 132,
+        "is_correct": true
+      },
+      {
+        "q_no": 5,
+        "marks": 1.0,
+        "level": "Medium",
+        "chapter": "Quadratic Equations",
+        "time_sec": 23,
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "exam_id": "exam_20261220_225258_efc423",
+    "completed_at": "2026-12-20T23:02:58",
+    "title": "Class X Mathematics Standard (041) - Unit Test: Real Numbers",
+    "subject": "Mathematics",
+    "chapters": [
+      "Ch 1: Real Numbers"
+    ],
+    "score": 5.0,
+    "max_marks": 5.0,
+    "percentage": 100.0,
+    "time_taken_min": 10.0,
+    "duration_min": 10,
+    "question_timings": [
+      {
+        "q_no": 1,
+        "marks": 1.0,
+        "level": "Medium",
+        "chapter": "Real Numbers",
+        "time_sec": 106,
+        "visits": 1,
+        "answered_at_sec": 68,
+        "is_correct": true
+      },
+      {
+        "q_no": 2,
+        "marks": 1.0,
+        "level": "Hard",
+        "chapter": "Real Numbers",
+        "time_sec": 77,
+        "visits": 1,
+        "answered_at_sec": 174,
+        "is_correct": true
+      },
+      {
+        "q_no": 3,
+        "marks": 1.0,
+        "level": "Medium",
+        "chapter": "Real Numbers",
+        "time_sec": 11,
+        "visits": 1,
+        "answered_at_sec": 251,
+        "is_correct": true
+      },
+      {
+        "q_no": 4,
+        "marks": 1.0,
+        "level": "Medium",
+        "chapter": "Real Numbers",
+        "time_sec": 191,
+        "visits": 1,
+        "answered_at_sec": 409,
+        "is_correct": true
+      },
+      {
+        "q_no": 5,
+        "marks": 1.0,
+        "level": "Medium",
+        "chapter": "Real Numbers",
+        "time_sec": 147,
+        "visits": 1,
+        "answered_at_sec": 358,
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "exam_id": "exam_20261220_231523_346942",
+    "completed_at": "2026-12-20T23:18:20",
+    "title": "CBSE Class 10 Hindi Course-A (002) - Kritika Bhag-2 Test Paper (Session 2026-27)",
+    "subject": "Hindi Course-A",
+    "chapters": [
+      "Khand Ga: Kritika Bhag-2 (Supplementary)"
+    ],
+    "score": 5.0,
+    "max_marks": 5.0,
+    "percentage": 100.0,
+    "time_taken_min": 2.95,
+    "duration_min": 10,
+    "question_timings": [
+      {
+        "q_no": 1,
+        "marks": 1.0,
+        "level": "Medium",
+        "chapter": "Mata ka Anchal",
+        "time_sec": 24,
+        "visits": 1,
+        "answered_at_sec": 21,
+        "is_correct": true
+      },
+      {
+        "q_no": 2,
+        "marks": 1.0,
+        "level": "Easy",
+        "chapter": "Sana-Sana Hath Jodi",
+        "time_sec": 27,
+        "visits": 1,
+        "answered_at_sec": 44,
+        "is_correct": true
+      },
+      {
+        "q_no": 3,
+        "marks": 1.0,
+        "level": "Hard",
+        "chapter": "Main Kyon Likhta Hoon?",
+        "time_sec": 39,
+        "visits": 1,
+        "answered_at_sec": 72,
+        "is_correct": true
+      },
+      {
+        "q_no": 4,
+        "marks": 1.0,
+        "level": "Medium",
+        "chapter": "Sana-Sana Hath Jodi",
+        "time_sec": 45,
+        "visits": 1,
+        "answered_at_sec": 111,
+        "is_correct": true
+      },
+      {
+        "q_no": 5,
+        "marks": 1.0,
+        "level": "Easy",
+        "chapter": "Mata ka Anchal",
+        "time_sec": 21,
+        "visits": 1,
+        "answered_at_sec": 156,
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "exam_id": "exam_20261220_232038_32c2ff",
+    "completed_at": "2026-12-20T23:26:48",
+    "title": "CBSE Class 10 Hindi Course-A (002) - Vyavaharik Vyakaran Test Paper (2026-27)",
+    "subject": "Hindi Course-A",
+    "chapters": [
+      "Khand Kha: Vyavaharik Vyakaran (Grammar)"
+    ],
+    "score": 4.0,
+    "max_marks": 5.0,
+    "percentage": 80.0,
+    "time_taken_min": 6.15,
+    "duration_min": 10,
+    "question_timings": [
+      {
+        "q_no": 1,
+        "marks": 1.0,
+        "level": "Medium",
+        "chapter": "Vakya ke Bhed (Rachna ke adhar par)",
+        "time_sec": 40,
+        "visits": 1,
+        "answered_at_sec": 26,
+        "is_correct": true
+      },
+      {
+        "q_no": 2,
+        "marks": 1.0,
+        "level": "Medium",
+        "chapter": "Vachya",
+        "time_sec": 42,
+        "visits": 1,
+        "answered_at_sec": 66,
+        "is_correct": true
+      },
+      {
+        "q_no": 3,
+        "marks": 1.0,
+        "level": "Hard",
+        "chapter": "Pad-Parichay",
+        "time_sec": 148,
+        "visits": 2,
+        "answered_at_sec": 368,
+        "is_correct": false
+      },
+      {
+        "q_no": 4,
+        "marks": 1.0,
+        "level": "Medium",
+        "chapter": "Alankar",
+        "time_sec": 91,
+        "visits": 1,
+        "answered_at_sec": 206,
+        "is_correct": true
+      },
+      {
+        "q_no": 5,
+        "marks": 1.0,
+        "level": "Hard",
+        "chapter": "Vachya",
+        "time_sec": 22,
+        "visits": 1,
+        "answered_at_sec": 297,
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "exam_id": "exam_20261220_232913_54e62a",
+    "completed_at": "2026-12-20T23:33:17",
+    "title": "Class 10 Mathematics Standard - Quadratic Equations (Unit II) - Weekly Test 2026-27",
+    "subject": "Mathematics",
+    "chapters": [
+      "Ch 4: Quadratic Equations"
+    ],
+    "score": 5.0,
+    "max_marks": 5.0,
+    "percentage": 100.0,
+    "time_taken_min": 4.07,
+    "duration_min": 10,
+    "question_timings": [
+      {
+        "q_no": 1,
+        "marks": 1.0,
+        "level": "Hard",
+        "chapter": "Quadratic Equations",
+        "time_sec": 103,
+        "visits": 1,
+        "answered_at_sec": 10,
+        "is_correct": true
+      },
+      {
+        "q_no": 2,
+        "marks": 1.0,
+        "level": "Medium",
+        "chapter": "Quadratic Equations",
+        "time_sec": 44,
+        "visits": 1,
+        "answered_at_sec": 241,
+        "is_correct": true
+      },
+      {
+        "q_no": 3,
+        "marks": 1.0,
+        "level": "Hard",
+        "chapter": "Quadratic Equations",
+        "time_sec": 57,
+        "visits": 1,
+        "answered_at_sec": 113,
+        "is_correct": true
+      },
+      {
+        "q_no": 4,
+        "marks": 1.0,
+        "level": "Medium",
+        "chapter": "Quadratic Equations",
+        "time_sec": 16,
+        "visits": 1,
+        "answered_at_sec": 170,
+        "is_correct": true
+      },
+      {
+        "q_no": 5,
+        "marks": 1.0,
+        "level": "Hard",
+        "chapter": "Quadratic Equations",
+        "time_sec": 14,
+        "visits": 1,
+        "answered_at_sec": 186,
+        "is_correct": true
+      }
+    ]
+  }
+]

@@ -1,0 +1,219 @@
+{
+  "exam_id": "exam_20261220_225258_efc423",
+  "created_at": "2026-12-20T22:52:58",
+  "subject": "Mathematics",
+  "chapters": [
+    "Ch 1: Real Numbers"
+  ],
+  "difficulty": "CBSE Standard Mix",
+  "duration_min": 10,
+  "total_marks": 5,
+  "title": "Class X Mathematics Standard (041) - Unit Test: Real Numbers",
+  "instructions": [
+    "This paper consists of 5 Multiple Choice Questions (MCQs) and Assertion-Reason type questions.",
+    "Each question carries 1 mark.",
+    "Total time allowed is 10 minutes.",
+    "Use of calculators is strictly prohibited.",
+    "All mathematical expressions are written in LaTeX format."
+  ],
+  "questions": [
+    {
+      "q_no": 1,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Real Numbers",
+      "question_text": "If two positive integers $a$ and $b$ are written as $a = x^3 y^2$ and $b = x y^3$, where $x$ and $y$ are prime numbers, then $HCF(a, b)$ is:",
+      "options": [
+        "A) $x y$",
+        "B) $x y^2$",
+        "C) $x^3 y^3$",
+        "D) $x^2 y^2$"
+      ],
+      "correct_option": "B",
+      "explanation": "The HCF is the product of the smallest power of each common prime factor. For $x$, the smallest power is $x^1$ and for $y$, the smallest power is $y^2$. Thus, $HCF = x y^2$.",
+      "marking_scheme_points": [
+        "1 mark for selecting the correct option (B)"
+      ],
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 2,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Real Numbers",
+      "question_text": "If the $HCF$ of 65 and 117 is expressible in the form $65m - 117$, then the value of $m$ is:",
+      "options": [
+        "A) 4",
+        "B) 2",
+        "C) 1",
+        "D) 3"
+      ],
+      "correct_option": "B",
+      "explanation": "Prime factors: $65 = 5 \\times 13$ and $117 = 3^2 \\times 13$. So, $HCF(65, 117) = 13$. Given $65m - 117 = 13 \\Rightarrow 65m = 130 \\Rightarrow m = 2$.",
+      "marking_scheme_points": [
+        "1 mark for selecting the correct option (B)"
+      ],
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 3,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Real Numbers",
+      "question_text": "The sum of the exponents of the prime factors in the prime factorization of 156 is:",
+      "options": [
+        "A) 3",
+        "B) 4",
+        "C) 5",
+        "D) 6"
+      ],
+      "correct_option": "B",
+      "explanation": "Prime factorization of $156 = 2^2 \\times 3^1 \\times 13^1$. The sum of the exponents is $2 + 1 + 1 = 4$.",
+      "marking_scheme_points": [
+        "1 mark for selecting the correct option (B)"
+      ],
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 4,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Real Numbers",
+      "question_text": "Direction: In the following question, a statement of Assertion (A) is followed by a statement of Reason (R). Choose the correct option.\n\nAssertion (A): The number $4^n$, where $n$ is a natural number, never ends with the digit 0.\nReason (R): The prime factorization of $4^n$ contains only the prime factor 2, whereas a number ends with 0 only if its prime factors include both 2 and 5.",
+      "options": [
+        "A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A).",
+        "B) Both Assertion (A) and Reason (R) are true but Reason (R) is not the correct explanation of Assertion (A).",
+        "C) Assertion (A) is true but Reason (R) is false.",
+        "D) Assertion (A) is false but Reason (R) is true."
+      ],
+      "correct_option": "A",
+      "explanation": "By the Fundamental Theorem of Arithmetic, $4^n = (2^2)^n = 2^{2n}$. Since 5 is not a prime factor, it cannot end in 0. The reason correctly explains the condition for a number to end in zero.",
+      "marking_scheme_points": [
+        "1 mark for selecting the correct option (A)"
+      ],
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 5,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Real Numbers",
+      "question_text": "Direction: In the following question, a statement of Assertion (A) is followed by a statement of Reason (R). Choose the correct option.\n\nAssertion (A): If $HCF(510, 92) = 2$, then their $LCM$ is 32460.\nReason (R): For any two positive integers $a$ and $b$, $HCF(a, b) \\times LCM(a, b) = a \\times b$.",
+      "options": [
+        "A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A).",
+        "B) Both Assertion (A) and Reason (R) are true but Reason (R) is not the correct explanation of Assertion (A).",
+        "C) Assertion (A) is true but Reason (R) is false.",
+        "D) Assertion (A) is false but Reason (R) is true."
+      ],
+      "correct_option": "D",
+      "explanation": "Using the formula $LCM = (a \\times b) / HCF$, we get $LCM = (510 \\times 92) / 2 = 46920 / 2 = 23460$. Thus, Assertion (A) is false, but the Reason (R) is a correct mathematical statement.",
+      "marking_scheme_points": [
+        "1 mark for selecting the correct option (D)"
+      ],
+      "word_limit": "N/A"
+    }
+  ],
+  "status": "completed",
+  "evaluation": {
+    "completed_at": "2026-12-20T23:02:58",
+    "time_taken_sec": 600,
+    "time_taken_min": 10.0,
+    "mcq_score": 5.0,
+    "mcq_max": 5.0,
+    "written_score": 0,
+    "written_max": 0,
+    "total_score": 5.0,
+    "max_marks": 5.0,
+    "percentage": 100.0,
+    "uploaded_sheets": [],
+    "mcq_results": [
+      {
+        "q_no": 1,
+        "chapter": "Real Numbers",
+        "level": "Medium",
+        "question_text": "If two positive integers $a$ and $b$ are written as $a = x^3 y^2$ and $b = x y^3$, where $x$ and $y$ are prime numbers, then $HCF(a, b)$ is:",
+        "chosen": "B",
+        "chosen_text": "B) $x y^2$",
+        "correct": "B",
+        "correct_text": "B) $x y^2$",
+        "explanation": "The HCF is the product of the smallest power of each common prime factor. For $x$, the smallest power is $x^1$ and for $y$, the smallest power is $y^2$. Thus, $HCF = x y^2$.",
+        "time_spent_sec": 106,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 2,
+        "chapter": "Real Numbers",
+        "level": "Hard",
+        "question_text": "If the $HCF$ of 65 and 117 is expressible in the form $65m - 117$, then the value of $m$ is:",
+        "chosen": "B",
+        "chosen_text": "B) 2",
+        "correct": "B",
+        "correct_text": "B) 2",
+        "explanation": "Prime factors: $65 = 5 \\times 13$ and $117 = 3^2 \\times 13$. So, $HCF(65, 117) = 13$. Given $65m - 117 = 13 \\Rightarrow 65m = 130 \\Rightarrow m = 2$.",
+        "time_spent_sec": 77,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 3,
+        "chapter": "Real Numbers",
+        "level": "Medium",
+        "question_text": "The sum of the exponents of the prime factors in the prime factorization of 156 is:",
+        "chosen": "B",
+        "chosen_text": "B) 4",
+        "correct": "B",
+        "correct_text": "B) 4",
+        "explanation": "Prime factorization of $156 = 2^2 \\times 3^1 \\times 13^1$. The sum of the exponents is $2 + 1 + 1 = 4$.",
+        "time_spent_sec": 11,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 4,
+        "chapter": "Real Numbers",
+        "level": "Medium",
+        "question_text": "Direction: In the following question, a statement of Assertion (A) is followed by a statement of Reason (R). Choose the correct option.\n\nAssertion (A): The number $4^n$, where $n$ is a natural number, never ends with the digit 0.\nReason (R): The prime factorization of $4^n$ contains only the prime factor 2, whereas a number ends with 0 only if its prime factors include both 2 and 5.",
+        "chosen": "A",
+        "chosen_text": "A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A).",
+        "correct": "A",
+        "correct_text": "A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A).",
+        "explanation": "By the Fundamental Theorem of Arithmetic, $4^n = (2^2)^n = 2^{2n}$. Since 5 is not a prime factor, it cannot end in 0. The reason correctly explains the condition for a number to end in zero.",
+        "time_spent_sec": 191,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 5,
+        "chapter": "Real Numbers",
+        "level": "Medium",
+        "question_text": "Direction: In the following question, a statement of Assertion (A) is followed by a statement of Reason (R). Choose the correct option.\n\nAssertion (A): If $HCF(510, 92) = 2$, then their $LCM$ is 32460.\nReason (R): For any two positive integers $a$ and $b$, $HCF(a, b) \\times LCM(a, b) = a \\times b$.",
+        "chosen": "D",
+        "chosen_text": "D) Assertion (A) is false but Reason (R) is true.",
+        "correct": "D",
+        "correct_text": "D) Assertion (A) is false but Reason (R) is true.",
+        "explanation": "Using the formula $LCM = (a \\times b) / HCF$, we get $LCM = (510 \\times 92) / 2 = 46920 / 2 = 23460$. Thus, Assertion (A) is false, but the Reason (R) is a correct mathematical statement.",
+        "time_spent_sec": 147,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      }
+    ],
+    "written_evaluations": [],
+    "overall_written_feedback": "No written questions in this test."
+  }
+}

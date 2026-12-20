@@ -1,0 +1,223 @@
+{
+  "exam_id": "exam_20261220_232913_54e62a",
+  "created_at": "2026-12-20T23:29:13",
+  "subject": "Mathematics",
+  "chapters": [
+    "Ch 4: Quadratic Equations"
+  ],
+  "difficulty": "High-Scoring / Tricky Board Questions",
+  "duration_min": 10,
+  "total_marks": 5,
+  "title": "Class 10 Mathematics Standard - Quadratic Equations (Unit II) - Weekly Test 2026-27",
+  "instructions": [
+    "This paper contains 5 Multiple Choice Questions (MCQs) carrying 1 mark each.",
+    "Time allowed is 10 minutes. Maximum marks: 5.",
+    "Use of calculators is strictly prohibited.",
+    "All mathematical expressions are provided in LaTeX format."
+  ],
+  "questions": [
+    {
+      "q_no": 1,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Quadratic Equations",
+      "question_text": "The values of $k$ for which the quadratic equation $2x^2 - kx + k = 0$ has equal roots is:",
+      "options": [
+        "A) $0$ only",
+        "B) $4$ only",
+        "C) $8$ only",
+        "D) $0, 8$"
+      ],
+      "correct_option": "D",
+      "explanation": "For equal roots, the discriminant $D = b^2 - 4ac = 0$. Here, $(-k)^2 - 4(2)(k) = 0 \\Rightarrow k^2 - 8k = 0 \\Rightarrow k(k - 8) = 0$. Thus, $k = 0$ or $k = 8$.",
+      "marking_scheme_points": [
+        "Identification of $a=2, b=-k, c=k$",
+        "Application of $D = b^2 - 4ac = 0$",
+        "Solving $k^2 - 8k = 0$ to get $k = 0, 8$"
+      ],
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 2,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Quadratic Equations",
+      "question_text": "Direction: In the following question, a statement of Assertion (A) is followed by a statement of Reason (R). \nAssertion (A): The quadratic equation $x^2 - 4x + 13 = 0$ has no real roots. \nReason (R): For a quadratic equation $ax^2 + bx + c = 0$, if the discriminant $D = b^2 - 4ac < 0$, then the equation has no real roots.",
+      "options": [
+        "A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A).",
+        "B) Both Assertion (A) and Reason (R) are true but Reason (R) is not the correct explanation of Assertion (A).",
+        "C) Assertion (A) is true but Reason (R) is false.",
+        "D) Assertion (A) is false but Reason (R) is true."
+      ],
+      "correct_option": "A",
+      "explanation": "For $x^2 - 4x + 13 = 0$, $D = (-4)^2 - 4(1)(13) = 16 - 52 = -36$. Since $D < 0$, there are no real roots. The reason correctly defines this condition.",
+      "marking_scheme_points": [
+        "Calculation of $D = -36$",
+        "Verification that $D < 0$ implies no real roots"
+      ],
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 3,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Quadratic Equations",
+      "question_text": "If the sum of the roots of the quadratic equation $kx^2 + 2x + 3k = 0$ is equal to their product, then the value of $k$ is:",
+      "options": [
+        "A) $\\frac{1}{3}$",
+        "B) $-\\frac{1}{3}$",
+        "C) $\\frac{2}{3}$",
+        "D) $-\\frac{2}{3}$"
+      ],
+      "correct_option": "D",
+      "explanation": "Sum of roots $= -\\frac{b}{a} = -\\frac{2}{k}$. Product of roots $= \\frac{c}{a} = \\frac{3k}{k} = 3$. Given $-\\frac{2}{k} = 3 \\Rightarrow 3k = -2 \\Rightarrow k = -\\frac{2}{3}$.",
+      "marking_scheme_points": [
+        "Formula for sum of roots $(-b/a)$ and product $(c/a)$",
+        "Equating $-2/k = 3$ and solving for $k$"
+      ],
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 4,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Quadratic Equations",
+      "question_text": "If one root of the quadratic equation $2x^2 + ax + 6 = 0$ is $2$, then the value of $a$ is:",
+      "options": [
+        "A) $7$",
+        "B) $-7$",
+        "C) $14$",
+        "D) $-14$"
+      ],
+      "correct_option": "B",
+      "explanation": "Substitute $x = 2$ into the equation: $2(2)^2 + a(2) + 6 = 0 \\Rightarrow 8 + 2a + 6 = 0 \\Rightarrow 2a = -14 \\Rightarrow a = -7$.",
+      "marking_scheme_points": [
+        "Substitution of $x=2$ into the equation",
+        "Solving the linear equation for $a$"
+      ],
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 5,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Quadratic Equations",
+      "question_text": "The quadratic equation $ax^2 + bx + c = 0$ has real and distinct roots if:",
+      "options": [
+        "A) $b^2 - 4ac > 0$",
+        "B) $b^2 - 4ac < 0$",
+        "C) $b^2 - 4ac = 0$",
+        "D) $b^2 - 4ac \\leq 0$"
+      ],
+      "correct_option": "A",
+      "explanation": "Real and distinct roots occur when the discriminant $D > 0$. If $D = 0$, roots are equal; if $D < 0$, roots are not real.",
+      "marking_scheme_points": [
+        "Condition for distinct real roots is $D > 0$"
+      ],
+      "word_limit": "N/A"
+    }
+  ],
+  "status": "completed",
+  "evaluation": {
+    "completed_at": "2026-12-20T23:33:17",
+    "time_taken_sec": 244,
+    "time_taken_min": 4.07,
+    "mcq_score": 5.0,
+    "mcq_max": 5.0,
+    "written_score": 0,
+    "written_max": 0,
+    "total_score": 5.0,
+    "max_marks": 5.0,
+    "percentage": 100.0,
+    "uploaded_sheets": [],
+    "mcq_results": [
+      {
+        "q_no": 1,
+        "chapter": "Quadratic Equations",
+        "level": "Hard",
+        "question_text": "The values of $k$ for which the quadratic equation $2x^2 - kx + k = 0$ has equal roots is:",
+        "chosen": "D",
+        "chosen_text": "D) $0, 8$",
+        "correct": "D",
+        "correct_text": "D) $0, 8$",
+        "explanation": "For equal roots, the discriminant $D = b^2 - 4ac = 0$. Here, $(-k)^2 - 4(2)(k) = 0 \\Rightarrow k^2 - 8k = 0 \\Rightarrow k(k - 8) = 0$. Thus, $k = 0$ or $k = 8$.",
+        "time_spent_sec": 103,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 2,
+        "chapter": "Quadratic Equations",
+        "level": "Medium",
+        "question_text": "Direction: In the following question, a statement of Assertion (A) is followed by a statement of Reason (R). \nAssertion (A): The quadratic equation $x^2 - 4x + 13 = 0$ has no real roots. \nReason (R): For a quadratic equation $ax^2 + bx + c = 0$, if the discriminant $D = b^2 - 4ac < 0$, then the equation has no real roots.",
+        "chosen": "A",
+        "chosen_text": "A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A).",
+        "correct": "A",
+        "correct_text": "A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A).",
+        "explanation": "For $x^2 - 4x + 13 = 0$, $D = (-4)^2 - 4(1)(13) = 16 - 52 = -36$. Since $D < 0$, there are no real roots. The reason correctly defines this condition.",
+        "time_spent_sec": 44,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 3,
+        "chapter": "Quadratic Equations",
+        "level": "Hard",
+        "question_text": "If the sum of the roots of the quadratic equation $kx^2 + 2x + 3k = 0$ is equal to their product, then the value of $k$ is:",
+        "chosen": "D",
+        "chosen_text": "D) $-\\frac{2}{3}$",
+        "correct": "D",
+        "correct_text": "D) $-\\frac{2}{3}$",
+        "explanation": "Sum of roots $= -\\frac{b}{a} = -\\frac{2}{k}$. Product of roots $= \\frac{c}{a} = \\frac{3k}{k} = 3$. Given $-\\frac{2}{k} = 3 \\Rightarrow 3k = -2 \\Rightarrow k = -\\frac{2}{3}$.",
+        "time_spent_sec": 57,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 4,
+        "chapter": "Quadratic Equations",
+        "level": "Medium",
+        "question_text": "If one root of the quadratic equation $2x^2 + ax + 6 = 0$ is $2$, then the value of $a$ is:",
+        "chosen": "B",
+        "chosen_text": "B) $-7$",
+        "correct": "B",
+        "correct_text": "B) $-7$",
+        "explanation": "Substitute $x = 2$ into the equation: $2(2)^2 + a(2) + 6 = 0 \\Rightarrow 8 + 2a + 6 = 0 \\Rightarrow 2a = -14 \\Rightarrow a = -7$.",
+        "time_spent_sec": 16,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 5,
+        "chapter": "Quadratic Equations",
+        "level": "Hard",
+        "question_text": "The quadratic equation $ax^2 + bx + c = 0$ has real and distinct roots if:",
+        "chosen": "A",
+        "chosen_text": "A) $b^2 - 4ac > 0$",
+        "correct": "A",
+        "correct_text": "A) $b^2 - 4ac > 0$",
+        "explanation": "Real and distinct roots occur when the discriminant $D > 0$. If $D = 0$, roots are equal; if $D < 0$, roots are not real.",
+        "time_spent_sec": 14,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      }
+    ],
+    "written_evaluations": [],
+    "overall_written_feedback": "No written questions in this test."
+  }
+}

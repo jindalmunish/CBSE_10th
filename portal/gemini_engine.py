@@ -18,11 +18,56 @@ def _get_client() -> genai.Client:
         raise RuntimeError(
             "GEMINI_API_KEY is not configured. Please add your key in the .env file."
         )
-    return genai.Client(api_key=api_key)
+    return genai.Client(api_key=api_key, http_options=types.HttpOptions(timeout=90000))
 
 
-def _get_model() -> str:
-    return os.getenv("GEMINI_MODEL", "gemini-2.5-flash").strip() or "gemini-2.5-flash"
+def _get_model_candidates() -> List[str]:
+    primary = os.getenv("GEMINI_MODEL", "gemini-3-flash-preview").strip() or "gemini-3-flash-preview"
+    fallbacks = [
+        primary,
+        "gemini-3-flash-preview",
+        "gemini-3.1-flash-lite",
+        "gemini-flash-lite-latest",
+        "gemini-flash-latest",
+    ]
+    seen = set()
+    return [m for m in fallbacks if not (m in seen or seen.add(m))]
+
+
+def _generate_json_with_fallback(
+    client: genai.Client, contents: Any, temperature: float
+) -> Dict[str, Any]:
+    last_exc: Optional[Exception] = None
+    for model_name in _get_model_candidates():
+        try:
+            response = client.models.generate_content(
+                model=model_name,
+                contents=contents,
+                config=types.GenerateContentConfig(
+                    response_mime_type="application/json",
+                    temperature=temperature,
+                ),
+            )
+            return json.loads(response.text)
+        except Exception as exc:
+            last_exc = exc
+            msg = str(exc)
+            if any(
+                code in msg
+                for code in (
+                    "503",
+                    "504",
+                    "404",
+                    "429",
+                    "UNAVAILABLE",
+                    "DEADLINE_EXCEEDED",
+                    "NOT_FOUND",
+                    "timeout",
+                )
+            ):
+                continue
+            raise
+    raise RuntimeError(f"All Gemini models failed. Last error: {last_exc}")
 
 
 def extract_pdf_snippet(pdf_path: Path, max_chars: int = 8000) -> str:
@@ -83,6 +128,7 @@ def generate_exam_paper(
     difficulty: str,
     maths_level: str,
     duration_min: int,
+    weak_areas: Optional[List[Dict[str, Any]]] = None,
 ) -> Dict[str, Any]:
     """Generate a CBSE 2026-27 aligned exam paper as structured JSON."""
     client = _get_client()
@@ -97,6 +143,19 @@ def generate_exam_paper(
         + question_plan.get("la_5m", 0) * 5
     )
 
+    weak_block = ""
+    if weak_areas:
+        weak_block = f"""
+ADAPTIVE WEAK-AREA FOCUS (Student previously got questions wrong or spent excessive time here — include more practice questions targeting these areas within the selected scope):
+{json.dumps(weak_areas[:8], indent=2)}
+"""
+
+    difficulty_rule = (
+        "Set the paper at authentic CBSE Board standard: predominantly Medium to High difficulty (~70% Medium/Hard competency & application questions, ~30% Easy fundamentals)."
+        if difficulty == "CBSE Standard Mix"
+        else f"Follow this exact requested difficulty / focus: {difficulty}."
+    )
+
     prompt = f"""
 You are a senior CBSE Class 10 board paper setter for Academic Session 2026-27.
 Create a strictly syllabus-compliant test paper with these exact specifications:
@@ -104,7 +163,7 @@ Create a strictly syllabus-compliant test paper with these exact specifications:
 - Subject: {subject} (Code: {subject_meta.get('code', '')})
 - Maths Level (if Maths): {maths_level}
 - Selected Chapters / Scope: {', '.join(chapters) if chapters else 'Full Syllabus'}
-- Difficulty / Focus: {difficulty}
+- Difficulty / Focus: {difficulty} ({difficulty_rule})
 - Total Duration: {duration_min} minutes
 - Exact Question Counts Required:
   * 1-mark MCQs (or Assertion-Reason): {question_plan.get('mcq_1m', 0)}
@@ -113,13 +172,16 @@ Create a strictly syllabus-compliant test paper with these exact specifications:
   * 4-mark Case/Source-Based (written, with sub-parts): {question_plan.get('case_4m', 0)}
   * 5-mark LA (written): {question_plan.get('la_5m', 0)}
 - Total Marks: {total_marks}
+{weak_block}
+CRITICAL FORMATTING RULE FOR MATH & SCIENCE:
+- Write all mathematical expressions cleanly using LaTeX `$...$` (e.g. `$x^2 + 5x + 6 = 0$`, `$\\frac{3}{4}$`, `$\\sqrt{2}$`, `$\\angle ABC = 90^\\circ$`) with proper spacing between English words and math expressions. Never mash numbers, variables, or symbols directly into English words.
 
 CRITICAL EXCLUSION RULE (2026-27 CBSE Syllabus):
 Do NOT include any questions from these deleted or formative-only topics:
 {json.dumps(excluded, indent=2)}
 
 REFERENCE MATERIALS FROM WORKSPACE:
-{context[:22000]}
+{context[:10000]}
 
 Return ONLY valid JSON matching this exact schema:
 {{
@@ -131,28 +193,22 @@ Return ONLY valid JSON matching this exact schema:
       "section": "Section A",
       "type": "mcq" | "written",
       "marks": 1 | 2 | 3 | 4 | 5,
+      "level": "Easy" | "Medium" | "Hard",
       "chapter": "chapter name",
       "question_text": "clear complete question text (include case passage & subparts if 4m)",
       "options": ["A) ...", "B) ...", "C) ...", "D) ..."],
       "correct_option": "A" | "B" | "C" | "D" | "",
+      "explanation": "1-2 sentence explanation of the correct answer / why common wrong choices fail",
       "marking_scheme_points": ["exact CBSE step-wise marking points for grading"],
       "word_limit": "e.g. 30-40 words or N/A"
     }}
   ]
 }}
 For "written" questions, set "options": [] and "correct_option": "".
-For "mcq" questions, provide 4 options and set "correct_option" to "A", "B", "C", or "D".
+For "mcq" questions, provide 4 options and set "correct_option" to "A", "B", "C", or "D", plus a clear "explanation".
 """
 
-    response = client.models.generate_content(
-        model=_get_model(),
-        contents=prompt,
-        config=types.GenerateContentConfig(
-            response_mime_type="application/json",
-            temperature=0.4,
-        ),
-    )
-    data = json.loads(response.text)
+    data = _generate_json_with_fallback(client, prompt, temperature=0.4)
     data["total_marks"] = sum(int(q.get("marks", 0)) for q in data.get("questions", []))
     return data
 
@@ -218,31 +274,28 @@ Return ONLY valid JSON:
             types.Part.from_bytes(data=item["bytes"], mime_type=item["mime_type"])
         )
 
-    response = client.models.generate_content(
-        model=_get_model(),
-        contents=contents,
-        config=types.GenerateContentConfig(
-            response_mime_type="application/json",
-            temperature=0.2,
-        ),
-    )
-    return json.loads(response.text)
+    return _generate_json_with_fallback(client, contents, temperature=0.2)
 
 
 def generate_study_guidance(
     profile: Dict[str, Any],
     history: List[Dict[str, Any]],
+    weak_areas: Optional[List[Dict[str, Any]]] = None,
 ) -> Dict[str, Any]:
-    """Analyze exam history, speed, and gaps relative to Jan 31 & Feb-Mar 2027 date sheet."""
+    """Analyze exam history, per-question speed vs level, and gaps relative to Jan 31 & 2027 date sheet."""
     if not history:
         return {
             "summary": "No exams completed yet. Start with Chapter-wise tests in Maths, Science, and Punjabi (which is back-to-back with Hindi on Mar 4!).",
             "priority_actions": [
-                "Confirm Maths level (Standard 041 vs Basic 241) in Profile.",
-                "Upload IT (402) 2026-27 Syllabus & Sample Paper PDF.",
                 "Target 100% syllabus completion by January 31, 2027.",
+                "Complete chapter-wise tests to identify weak concepts and track per-question speed.",
             ],
-            "speed_insight": "Speed data will appear after your first timed test.",
+            "speed_insight": "Per-question speed vs. difficulty level analysis will appear after your first timed test.",
+            "subject_wise_suggestions": [
+                {"subject": "Mathematics", "action": "Start with Ch 1 Real Numbers & Algebra chapters; practice step-wise solutions."},
+                {"subject": "Science", "action": "Begin Physics numericals & Chemistry equations; skip formative-only Periodic Classification & Evolution."},
+                {"subject": "Punjabi", "action": "Revise early — Punjabi (Mar 4) is back-to-back with Hindi (Mar 3) with 0 gap days."},
+            ],
         }
 
     client = _get_client()
@@ -256,31 +309,30 @@ def generate_study_guidance(
             "percentage": h.get("percentage"),
             "time_taken_min": h.get("time_taken_min"),
             "allowed_min": h.get("duration_min"),
+            "question_timings": h.get("question_timings", []),
         }
-        for h in history[-40:]
+        for h in history[-30:]
     ]
 
     prompt = f"""
 You are a CBSE Class 10 Academic Mentor.
-Analyze the student's exam history and date sheet:
+Analyze the student's exam history, per-question time vs question level/marks, weak areas, and date sheet:
 - Target Syllabus Completion: {profile.get('target_syllabus_completion')}
 - Rehearsal Phase: {profile.get('rehearsal_start')} to {profile.get('rehearsal_end')}
 - Date Sheet: {json.dumps(profile.get('date_sheet', []))}
-- Recent Exam History: {json.dumps(compact_history)}
+- Recent Exam History (with per-question time_sec, visits, level, marks, is_correct): {json.dumps(compact_history)}
+- Tracked Weak Areas: {json.dumps((weak_areas or [])[:15])}
+
+Note on Timing Gaps: If a student skips an unanswered question (e.g. visits > 1) and returns later, or forgets to click immediately when switching, per-question seconds may have minor overlap/gaps. Adjust for natural exam-switching behavior rather than taking minor anomalies literally; focus on clear speed patterns relative to question difficulty (Easy/Medium/Hard) and marks.
 
 Provide actionable, specific guidance in JSON:
 {{
   "summary": "overall readiness assessment",
-  "priority_actions": ["3 to 5 specific next actions by subject/chapter"],
-  "speed_insight": "analysis of minutes-per-mark vs CBSE board pace (2.25 min/mark for 80M/180min)"
+  "priority_actions": ["3 to 5 specific next actions by subject/chapter and weak concepts"],
+  "speed_insight": "detailed observation of where the student spent too much time relative to question difficulty level (Easy/Medium/Hard) and marks (target ~2.25 min/mark), and what concepts need more practice",
+  "subject_wise_suggestions": [
+    {{"subject": "Subject Name", "action": "specific next study/practice step for this subject"}}
+  ]
 }}
 """
-    response = client.models.generate_content(
-        model=_get_model(),
-        contents=prompt,
-        config=types.GenerateContentConfig(
-            response_mime_type="application/json",
-            temperature=0.3,
-        ),
-    )
-    return json.loads(response.text)
+    return _generate_json_with_fallback(client, prompt, temperature=0.3)

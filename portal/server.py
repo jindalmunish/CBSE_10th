@@ -8,7 +8,7 @@ from typing import Any, Dict, List
 
 from dotenv import load_dotenv
 from fastapi import FastAPI, File, Form, HTTPException, UploadFile
-from fastapi.responses import FileResponse
+from fastapi.responses import FileResponse, HTMLResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
 
@@ -72,6 +72,7 @@ def bootstrap() -> Dict[str, Any]:
         "profile": _read_json(DATA_DIR / "student_profile.json", {}),
         "syllabus": _read_json(PORTAL_DIR / "syllabus_index.json", {}),
         "history": _read_json(DATA_DIR / "exam_history.json", []),
+        "weak_areas": _read_json(DATA_DIR / "weak_areas.json", []),
         "uploads": _read_json(UPLOADS_DIR / "uploads_log.json", []),
     }
 
@@ -102,15 +103,35 @@ def api_generate_exam(req: GenerateExamRequest) -> Dict[str, Any]:
     if sum(question_plan.values()) == 0:
         raise HTTPException(status_code=400, detail="Select at least 1 question.")
 
+    subj_meta = syllabus[req.subject]
+    total_marks = (
+        question_plan["mcq_1m"] * 1
+        + question_plan["vsa_2m"] * 2
+        + question_plan["sa_3m"] * 3
+        + question_plan["case_4m"] * 4
+        + question_plan["la_5m"] * 5
+    )
+    board_marks = int(subj_meta.get("max_marks", 80)) or 80
+    board_mins = int(subj_meta.get("duration_min", 180)) or 180
+    if total_marks >= board_marks:
+        auto_duration_min = board_mins
+    else:
+        pace_base = 160 if board_mins == 180 else round(board_mins * (160 / 180))
+        auto_duration_min = max(4, round(total_marks * (pace_base / board_marks)))
+
+    all_weak = _read_json(DATA_DIR / "weak_areas.json", [])
+    subj_weak = [w for w in all_weak if w.get("subject") == req.subject]
+
     try:
         paper = generate_exam_paper(
             subject=req.subject,
-            subject_meta=syllabus[req.subject],
+            subject_meta=subj_meta,
             chapters=req.chapters,
             question_plan=question_plan,
             difficulty=req.difficulty,
             maths_level=profile.get("maths_level", "Standard (041)"),
-            duration_min=req.duration_min,
+            duration_min=auto_duration_min,
+            weak_areas=subj_weak,
         )
     except Exception as exc:
         raise HTTPException(status_code=500, detail=str(exc))
@@ -122,7 +143,7 @@ def api_generate_exam(req: GenerateExamRequest) -> Dict[str, Any]:
         "subject": req.subject,
         "chapters": req.chapters if req.chapters else ["Full Syllabus"],
         "difficulty": req.difficulty,
-        "duration_min": req.duration_min,
+        "duration_min": auto_duration_min,
         "total_marks": paper.get("total_marks", 0),
         "title": paper.get("title", f"{req.subject} Practice Test"),
         "instructions": paper.get("instructions", []),
@@ -141,10 +162,87 @@ def api_get_exam(exam_id: str) -> Dict[str, Any]:
     return _read_json(path, {})
 
 
+@app.get("/api/exams/{exam_id}/print", response_class=HTMLResponse)
+def api_print_exam(exam_id: str) -> HTMLResponse:
+    import html as html_lib
+    path = EXAMS_DIR / f"{exam_id}.json"
+    if not path.exists():
+        raise HTTPException(status_code=404, detail="Exam not found")
+    ex = _read_json(path, {})
+    ev = ex.get("evaluation") or {}
+    mcq_map = {r["q_no"]: r for r in ev.get("mcq_results", [])}
+    wr_map = {w["q_no"]: w for w in ev.get("written_evaluations", [])}
+
+    q_blocks: List[str] = []
+    for q in ex.get("questions", []):
+        qno = q["q_no"]
+        opts = "".join(f"<li>{html_lib.escape(o)}</li>" for o in q.get("options", []))
+        opts_html = f"<ul>{opts}</ul>" if opts else ""
+        ans_html = ""
+        if ex.get("status") == "completed":
+            if q.get("type") == "mcq":
+                r = mcq_map.get(qno, {})
+                ans_html = (
+                    f"<div class='ans'><strong>Your Answer:</strong> {html_lib.escape(str(r.get('chosen_text', r.get('chosen', '-'))))} | "
+                    f"<strong>Correct:</strong> {html_lib.escape(str(r.get('correct_text', r.get('correct', '-'))))} "
+                    f"({r.get('marks_awarded', 0)}/{r.get('max_marks', 1)} M, {r.get('time_spent_sec', 0)}s)<br>"
+                    f"<strong>Explanation:</strong> {html_lib.escape(str(r.get('explanation', q.get('explanation', ''))))}</div>"
+                )
+            else:
+                w = wr_map.get(qno, {})
+                pts = "".join(f"<li>{html_lib.escape(p)}</li>" for p in q.get("marking_scheme_points", []))
+                ans_html = (
+                    f"<div class='ans'><strong>Marks:</strong> {w.get('marks_awarded', 0)}/{q.get('marks', 0)} ({w.get('time_spent_sec', 0)}s)<br>"
+                    f"<strong>Correct:</strong> {html_lib.escape(str(w.get('what_was_correct', '')))}<br>"
+                    f"<strong>Missing/Wrong:</strong> {html_lib.escape(str(w.get('what_was_missing_or_wrong', '')))}<br>"
+                    f"<strong>CBSE Marking Scheme:</strong><ul>{pts}</ul></div>"
+                )
+        q_meta = (
+            f"Q{qno}. [{html_lib.escape(q.get('section',''))}] {html_lib.escape(q.get('chapter',''))} ({html_lib.escape(q.get('level','Medium'))})"
+            if ex.get("status") == "completed"
+            else f"Q{qno}. [{html_lib.escape(q.get('section',''))}]"
+        )
+        q_blocks.append(
+            f"<div class='q'><div class='qh'><span>{q_meta}</span>"
+            f"<span>{q.get('marks',1)} Mark(s)</span></div>"
+            f"<div class='qt'>{html_lib.escape(q.get('question_text',''))}</div>{opts_html}{ans_html}</div>"
+        )
+
+    score_line = (
+        f"<p><strong>Score:</strong> {ev.get('total_score',0)} / {ev.get('max_marks', ex.get('total_marks',0))} ({ev.get('percentage',0)}%) | "
+        f"<strong>Time Taken:</strong> {ev.get('time_taken_min',0)} min</p>"
+        if ex.get("status") == "completed" else ""
+    )
+    page = f"""<!DOCTYPE html><html><head><meta charset="utf-8"><title>{html_lib.escape(ex.get('title','Exam'))}</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body, {{delimiters:[{{left:'$$',right:'$$',display:true}},{{left:'$',right:'$',display:false}}]}});"></script>
+<style>
+  body {{ font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; max-width: 820px; margin: 24px auto; padding: 0 16px; color: #111; line-height: 1.5; }}
+  .no-print {{ display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; padding-bottom: 10px; border-bottom: 1px solid #ddd; }}
+  .btn {{ background: #2563eb; color: #fff; border: none; padding: 8px 16px; border-radius: 6px; font-weight: 600; cursor: pointer; }}
+  .q {{ border: 1px solid #ddd; border-radius: 8px; padding: 12px; margin-bottom: 12px; page-break-inside: avoid; }}
+  .qh {{ display: flex; justify-content: space-between; font-weight: 700; font-size: 0.9rem; margin-bottom: 6px; }}
+  .qt {{ white-space: pre-wrap; }}
+  .ans {{ background: #f8fafc; border-left: 3px solid #2563eb; padding: 8px 10px; margin-top: 8px; font-size: 0.88rem; }}
+  @media print {{ .no-print {{ display: none; }} body {{ margin: 0; }} }}
+</style></head><body>
+<div class="no-print"><span>Printable Question Paper &amp; Answers</span><button class="btn" onclick="window.print()">Print / Save as PDF</button></div>
+<h2>{html_lib.escape(ex.get('title','CBSE Practice Paper'))}</h2>
+<p><strong>Subject:</strong> {html_lib.escape(ex.get('subject',''))} | <strong>Max Marks:</strong> {ex.get('total_marks',0)} | <strong>Duration:</strong> {ex.get('duration_min',0)} min</p>
+{score_line}<hr/>
+{''.join(q_blocks)}
+</body></html>"""
+    return HTMLResponse(content=page)
+
+
 @app.post("/api/exams/{exam_id}/submit")
 async def api_submit_exam(
     exam_id: str,
     mcq_answers_json: str = Form("{}"),
+    question_times_json: str = Form("{}"),
+    question_meta_json: str = Form("{}"),
     time_taken_sec: int = Form(0),
     sheets: List[UploadFile] = File(default=[]),
 ) -> Dict[str, Any]:
@@ -154,8 +252,12 @@ async def api_submit_exam(
 
     exam = _read_json(exam_path, {})
     mcq_answers: Dict[str, str] = json.loads(mcq_answers_json)
+    question_times: Dict[str, int] = json.loads(question_times_json)
+    question_meta: Dict[str, Dict[str, Any]] = json.loads(question_meta_json)
 
-    # 1. Deterministic MCQ grading
+    q_by_no = {int(q["q_no"]): q for q in exam.get("questions", [])}
+
+    # 1. Deterministic MCQ grading with full details & per-question time
     mcq_results: List[Dict[str, Any]] = []
     mcq_score = 0.0
     mcq_max = 0.0
@@ -169,11 +271,21 @@ async def api_submit_exam(
             is_right = bool(chosen and chosen == correct)
             if is_right:
                 mcq_score += marks
+            options = q.get("options", [])
+            chosen_text = next((o for o in options if o.strip().upper().startswith(chosen)), chosen) if chosen else "Not answered"
+            correct_text = next((o for o in options if o.strip().upper().startswith(correct)), correct)
             mcq_results.append(
                 {
                     "q_no": q["q_no"],
+                    "chapter": q.get("chapter", ""),
+                    "level": q.get("level", "Medium"),
+                    "question_text": q.get("question_text", ""),
                     "chosen": chosen or "Not answered",
+                    "chosen_text": chosen_text,
                     "correct": correct,
+                    "correct_text": correct_text,
+                    "explanation": q.get("explanation", ""),
+                    "time_spent_sec": int(question_times.get(q_no, 0)),
                     "marks_awarded": marks if is_right else 0.0,
                     "max_marks": marks,
                     "is_correct": is_right,
@@ -210,6 +322,14 @@ async def api_submit_exam(
         raise HTTPException(status_code=500, detail=f"AI grading failed: {exc}")
 
     written_list = written_eval.get("written_evaluations", [])
+    for w in written_list:
+        q_orig = q_by_no.get(int(w.get("q_no", 0)), {})
+        w["chapter"] = q_orig.get("chapter", "")
+        w["level"] = q_orig.get("level", "Medium")
+        w["question_text"] = q_orig.get("question_text", "")
+        w["marking_scheme_points"] = q_orig.get("marking_scheme_points", [])
+        w["time_spent_sec"] = int(question_times.get(str(w.get("q_no", "")), 0))
+
     written_score = sum(float(w.get("marks_awarded", 0)) for w in written_list)
     written_max = sum(
         float(q.get("marks", 0))
@@ -243,6 +363,74 @@ async def api_submit_exam(
     exam["evaluation"] = evaluation
     _write_json(exam_path, exam)
 
+    # Build per-question timings summary & update weak_areas.json
+    question_timings = []
+    weak_path = DATA_DIR / "weak_areas.json"
+    weak_list = _read_json(weak_path, [])
+    weak_map = {(w["subject"], w["chapter"]): w for w in weak_list}
+
+    def _record_weakness(chapter_name: str, q_text: str, is_ok: bool) -> None:
+        key = (exam.get("subject", ""), chapter_name or "General")
+        entry = weak_map.get(
+            key,
+            {
+                "subject": key[0],
+                "chapter": key[1],
+                "attempts": 0,
+                "incorrect_count": 0,
+                "recent_mistakes": [],
+            },
+        )
+        entry["attempts"] += 1
+        if not is_ok:
+            entry["incorrect_count"] += 1
+            snippet = q_text[:120]
+            if snippet and snippet not in entry["recent_mistakes"]:
+                entry["recent_mistakes"] = ([snippet] + entry["recent_mistakes"])[:5]
+        weak_map[key] = entry
+
+    for r in mcq_results:
+        qm = question_meta.get(str(r["q_no"]), {})
+        question_timings.append(
+            {
+                "q_no": r["q_no"],
+                "marks": r["max_marks"],
+                "level": r["level"],
+                "chapter": r["chapter"],
+                "time_sec": r["time_spent_sec"],
+                "visits": qm.get("visits", 1),
+                "answered_at_sec": qm.get("answered_at_sec"),
+                "is_correct": r["is_correct"],
+            }
+        )
+        _record_weakness(r["chapter"], r["question_text"], r["is_correct"])
+
+    for w in written_list:
+        qm = question_meta.get(str(w.get("q_no", "")), {})
+        w_max = float(w.get("max_marks", 1)) or 1.0
+        is_ok = float(w.get("marks_awarded", 0)) >= (0.75 * w_max)
+        question_timings.append(
+            {
+                "q_no": w.get("q_no"),
+                "marks": w_max,
+                "level": w.get("level", "Medium"),
+                "chapter": w.get("chapter", ""),
+                "time_sec": w.get("time_spent_sec", 0),
+                "visits": qm.get("visits", 1),
+                "marked_answered": qm.get("answered", False),
+                "answered_at_sec": qm.get("answered_at_sec"),
+                "is_correct": is_ok,
+            }
+        )
+        _record_weakness(w.get("chapter", ""), w.get("question_text", ""), is_ok)
+
+    sorted_weak = sorted(
+        weak_map.values(),
+        key=lambda x: (x["incorrect_count"], x["incorrect_count"] / max(1, x["attempts"])),
+        reverse=True,
+    )
+    _write_json(weak_path, sorted_weak)
+
     history = _read_json(DATA_DIR / "exam_history.json", [])
     history.append(
         {
@@ -256,6 +444,7 @@ async def api_submit_exam(
             "percentage": pct,
             "time_taken_min": time_min,
             "duration_min": exam.get("duration_min", 0),
+            "question_timings": question_timings,
         }
     )
     _write_json(DATA_DIR / "exam_history.json", history)
@@ -266,8 +455,9 @@ async def api_submit_exam(
 def api_guidance() -> Dict[str, Any]:
     profile = _read_json(DATA_DIR / "student_profile.json", {})
     history = _read_json(DATA_DIR / "exam_history.json", [])
+    weak_areas = _read_json(DATA_DIR / "weak_areas.json", [])
     try:
-        return generate_study_guidance(profile, history)
+        return generate_study_guidance(profile, history, weak_areas)
     except Exception as exc:
         raise HTTPException(status_code=500, detail=str(exc))
 

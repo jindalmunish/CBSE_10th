@@ -5,6 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>CBSE Class 10 (2026–27) Exam Prep Portal</title>
   <link rel="stylesheet" href="/static/styles.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
 </head>
 <body>
   <header class="topbar">
@@ -21,7 +24,9 @@
 
   <nav class="tabs">
     <button class="tab active" data-tab="examTab">Take Exam</button>
+    <button class="tab" data-tab="targetsTab">Daily Targets (3–5h)</button>
     <button class="tab" data-tab="analyticsTab">Progress &amp; Analytics</button>
+    <button class="tab" data-tab="coverageTab">Chapter Coverage</button>
     <button class="tab" data-tab="uploadTab">Upload PDF &amp; Remarks</button>
     <button class="tab" data-tab="scheduleTab">2027 Date Sheet</button>
     <button class="tab" data-tab="settingsTab">Settings</button>
@@ -29,6 +34,7 @@
 
   <main class="container">
     <div id="toast" class="toast hidden"></div>
+    <div id="dailyBriefing" class="briefing-banner"></div>
 
     <!-- TAB 1: TAKE EXAM -->
     <section id="examTab" class="tab-panel active">
@@ -42,10 +48,12 @@
           <div>
             <label>Difficulty / Focus</label>
             <select id="difficultySelect">
-              <option>CBSE Standard Mix</option>
-              <option>Competency &amp; Case-Study Heavy</option>
-              <option>NCERT Fundamentals</option>
-              <option>High-Scoring / Tricky Board Questions</option>
+              <option value="CBSE Standard Mix">CBSE Standard Mix (Medium to High)</option>
+              <option value="Easy / Warm-up">Easy / Warm-up</option>
+              <option value="Medium Level">Medium Level</option>
+              <option value="Hard / Board Topper">Hard / Board Topper</option>
+              <option value="Competency & Case-Study Heavy">Competency &amp; Case-Study Heavy</option>
+              <option value="NCERT Fundamentals">NCERT Fundamentals</option>
             </select>
           </div>
         </div>
@@ -69,7 +77,7 @@
             <div><label>3M SA</label><input type="number" id="qSa" min="0" value="2" onchange="recalcMarks()" /></div>
             <div><label>4M Case</label><input type="number" id="qCase" min="0" value="1" onchange="recalcMarks()" /></div>
             <div><label>5M LA</label><input type="number" id="qLa" min="0" value="1" onchange="recalcMarks()" /></div>
-            <div><label>Timer (min)</label><input type="number" id="examDuration" min="5" value="45" /></div>
+            <div><label>Duration (min)</label><input type="number" id="examDuration" readonly style="background:#f1f5f9;font-weight:700;" /></div>
           </div>
           <p id="marksPreview" class="hint"></p>
         </div>
@@ -109,14 +117,38 @@
       <div id="resultCard" class="card hidden">
         <div class="row-between">
           <h2>Exam Result &amp; CBSE Marking Feedback</h2>
-          <button class="btn btn-secondary" onclick="resetToBuilder()">Take Another Exam</button>
+          <div class="row-gap" style="margin-top:0;">
+            <button id="printPdfBtn" class="btn btn-primary" onclick="openPrintPdf()">Print / Save PDF</button>
+            <button class="btn btn-secondary" onclick="resetToBuilder()">Take Another Exam</button>
+          </div>
         </div>
         <div id="resultSummary" class="summary-cards"></div>
         <div id="resultDetails"></div>
       </div>
     </section>
 
-    <!-- TAB 2: ANALYTICS -->
+    <!-- TAB 2: DAILY TARGETS -->
+    <section id="targetsTab" class="tab-panel">
+      <div class="card">
+        <div class="row-between">
+          <div>
+            <h2>Today's Study Targets (3–5 Hours Daily Plan)</h2>
+            <p class="hint" id="targetsSubtext">Balanced subject-wise plan based on pending chapters, weak areas, and Jan 31 deadline.</p>
+          </div>
+          <div style="min-width:160px;">
+            <label>Daily Study Goal</label>
+            <select id="dailyHoursSelect" onchange="renderDailyTargets()">
+              <option value="3">3 Hours / Day</option>
+              <option value="4" selected>4 Hours / Day</option>
+              <option value="5">5 Hours / Day</option>
+            </select>
+          </div>
+        </div>
+        <div id="dailyTargetsList"></div>
+      </div>
+    </section>
+
+    <!-- TAB 3: ANALYTICS -->
     <section id="analyticsTab" class="tab-panel">
       <div class="card">
         <div class="row-between">
@@ -125,12 +157,33 @@
         </div>
         <div id="guidanceBox" class="guidance-box hidden"></div>
         <div id="subjectStats" class="summary-cards"></div>
+        <h3>Weak Areas (Auto-Targeted in Future Tests)</h3>
+        <div id="weakAreasWrap" style="margin-bottom: 18px;"></div>
         <h3>Completed Exams Log</h3>
         <div id="historyTableWrap"></div>
       </div>
     </section>
 
-    <!-- TAB 3: UPLOAD PDF WITH REMARKS -->
+    <!-- TAB 4: CHAPTER COVERAGE -->
+    <section id="coverageTab" class="tab-panel">
+      <div class="card">
+        <div class="row-between">
+          <div>
+            <h2>Subject &amp; Chapter-Wise Effort &amp; Pending Tracker</h2>
+            <p class="hint">Shows what has been attempted, accuracy, time spent, and what is still pending before Jan 31, 2027.</p>
+          </div>
+          <div style="min-width:220px;">
+            <label>View Mode</label>
+            <select id="coverageSubjectFilter" onchange="renderCoverage()">
+              <option value="ALL">All Subjects (Overall)</option>
+            </select>
+          </div>
+        </div>
+        <div id="coverageContainer"></div>
+      </div>
+    </section>
+
+    <!-- TAB 4: UPLOAD PDF WITH REMARKS -->
     <section id="uploadTab" class="tab-panel">
       <div class="card">
         <h2>Upload PDF with Remarks (Syncs to Dad &amp; Antigravity)</h2>

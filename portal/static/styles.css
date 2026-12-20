@@ -132,8 +132,15 @@ input[type="text"], input[type="number"], select, textarea {
 .timer-value { font-size: 1.35rem; font-weight: 800; color: #78350f; font-variant-numeric: tabular-nums; }
 
 .instructions-box { background: #f8fafc; border-left: 4px solid var(--primary); padding: 10px 14px; border-radius: 6px; margin-bottom: 18px; font-size: 0.88rem; }
-.q-card { border: 1px solid var(--border); border-radius: 10px; padding: 14px; margin-bottom: 14px; }
-.q-head { display: flex; justify-content: space-between; font-weight: 700; font-size: 0.88rem; color: var(--primary); margin-bottom: 6px; }
+.q-card { border: 1px solid var(--border); border-radius: 10px; padding: 14px; margin-bottom: 14px; transition: border-color 0.15s, box-shadow 0.15s; }
+.q-card.q-active { border-color: var(--primary); box-shadow: 0 0 0 2px rgba(37,99,235,0.12); }
+.q-card.q-wrong { border-left: 4px solid var(--danger); background: #fef2f2; }
+.q-card.q-right { border-left: 4px solid var(--success); background: #f0fdf4; }
+.q-timer { font-size: 0.78rem; background: #e2e8f0; color: #334155; padding: 2px 8px; border-radius: 999px; font-variant-numeric: tabular-nums; }
+.q-card.q-active .q-timer { background: #dbeafe; color: #1d4ed8; font-weight: 700; }
+.q-answered-btn { margin-top: 8px; padding: 6px 12px; font-size: 0.82rem; border-radius: 6px; border: 1px solid var(--border); background: #f8fafc; color: #0f172a; font-weight: 600; cursor: pointer; }
+.q-answered-btn.done { background: #dcfce7; border-color: #16a34a; color: #166534; }
+.q-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-weight: 700; font-size: 0.88rem; color: var(--primary); margin-bottom: 6px; flex-wrap: wrap; }
 .q-text { white-space: pre-wrap; line-height: 1.5; margin-bottom: 10px; }
 .mcq-opt { display: block; padding: 6px 10px; border-radius: 6px; margin-bottom: 4px; cursor: pointer; background: #f8fafc; }
 .mcq-opt:hover { background: #eff6ff; }
@@ -152,6 +159,25 @@ input[type="text"], input[type="number"], select, textarea {
 table { width: 100%; border-collapse: collapse; font-size: 0.88rem; margin-top: 10px; }
 th, td { text-align: left; padding: 10px; border-bottom: 1px solid var(--border); }
 th { background: #f8fafc; font-weight: 700; }
+
+.briefing-banner {
+  background: linear-gradient(135deg, #eff6ff, #f0fdf4);
+  border: 1px solid #bfdbfe;
+  border-left: 5px solid var(--primary);
+  border-radius: 12px;
+  padding: 14px 18px;
+  margin-bottom: 18px;
+}
+.briefing-banner h3 { margin: 0 0 4px; font-size: 1rem; color: #1e3a8a; }
+.briefing-banner p { margin: 4px 0; font-size: 0.9rem; color: #1e293b; }
+.timer-box.urgent { background: #fee2e2; border-color: #dc2626; }
+.timer-box.urgent .timer-value, .timer-box.urgent .timer-label { color: #991b1b; }
+.target-item {
+  display: flex; align-items: flex-start; gap: 12px;
+  border: 1px solid var(--border); border-radius: 10px;
+  padding: 12px 14px; margin-top: 10px; background: #fff;
+}
+.target-item.done { background: #f0fdf4; border-color: #86efac; }
 
 .toast {
   position: fixed; bottom: 20px; right: 20px;

@@ -1,0 +1,218 @@
+{
+  "exam_id": "exam_20261220_232038_32c2ff",
+  "created_at": "2026-12-20T23:20:38",
+  "subject": "Hindi Course-A",
+  "chapters": [
+    "Khand Kha: Vyavaharik Vyakaran (Grammar)"
+  ],
+  "difficulty": "CBSE Standard Mix",
+  "duration_min": 10,
+  "total_marks": 5,
+  "title": "CBSE Class 10 Hindi Course-A (002) - Vyavaharik Vyakaran Test Paper (2026-27)",
+  "instructions": [
+    "इस प्रश्न-पत्र में कुल 5 बहुविकल्पीय प्रश्न हैं।",
+    "प्रत्येक प्रश्न 1 अंक का है।",
+    "सभी प्रश्नों के उत्तर देना अनिवार्य है।",
+    "समय सीमा: 10 मिनट।"
+  ],
+  "questions": [
+    {
+      "q_no": 1,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Vakya ke Bhed (Rachna ke adhar par)",
+      "question_text": "'जैसे ही माँ ने आँचल फैलाया, वैसे ही बच्चा शांत हो गया।' - रचना के आधार पर इस वाक्य का भेद पहचानिए:",
+      "options": [
+        "A) सरल वाक्य",
+        "B) संयुक्त वाक्य",
+        "C) मिश्र वाक्य",
+        "D) विधानवाचक वाक्य"
+      ],
+      "correct_option": "C",
+      "explanation": "जहाँ एक मुख्य उपवाक्य हो और अन्य आश्रित उपवाक्य हों तथा वे 'जैसे-वैसे', 'जब-तब' आदि योजकों से जुड़े हों, वह मिश्र वाक्य होता है।",
+      "marking_scheme_points": [
+        "सही उत्तर के लिए 1 अंक।"
+      ],
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 2,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Vachya",
+      "question_text": "'लेखक द्वारा 'मैं क्यों लिखता हूँ' पाठ लिखा गया।' - इस वाक्य में प्रयुक्त वाच्य का सही विकल्प चुनिए:",
+      "options": [
+        "A) कर्तृवाच्य",
+        "B) कर्मवाच्य",
+        "C) भाववाच्य",
+        "D) अकर्तृवाच्य"
+      ],
+      "correct_option": "B",
+      "explanation": "यहाँ कर्ता के साथ 'द्वारा' का प्रयोग हुआ है और क्रिया कर्म (पाठ) के अनुसार है, अतः यह कर्मवाच्य है।",
+      "marking_scheme_points": [
+        "सही उत्तर के लिए 1 अंक।"
+      ],
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 3,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Pad-Parichay",
+      "question_text": "\"सिक्किम के लोग **बहुत** मेहनती हैं।\" - रेखांकित पद का सही पद-परिचय होगा:",
+      "options": [
+        "A) विशेषण, गुणवाचक, पुल्लिंग, बहुवचन",
+        "B) प्रविशेषण, 'मेहनती' विशेषण की विशेषता बता रहा है",
+        "C) क्रिया-विशेषण, रीतिवाचक, 'हैं' क्रिया की विशेषता",
+        "D) अव्यय, विस्मयादिबोधक"
+      ],
+      "correct_option": "B",
+      "explanation": "'बहुत' शब्द यहाँ 'मेहनती' (विशेषण) की विशेषता बता रहा है, इसलिए यह प्रविशेषण है।",
+      "marking_scheme_points": [
+        "सही पद-परिचय की पहचान पर 1 अंक।"
+      ],
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 4,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Alankar",
+      "question_text": "\"पाहून ज्यों आए हों गाँव में शहर के।\" - इस काव्य पंक्ति में प्रयुक्त अलंकार है:",
+      "options": [
+        "A) उपमा अलंकार",
+        "B) रूपक अलंकार",
+        "C) उत्प्रेक्षा अलंकार",
+        "D) अतिशयोक्ति अलंकार"
+      ],
+      "correct_option": "C",
+      "explanation": "जहाँ 'ज्यों', 'मानो', 'जनु' जैसे शब्दों का प्रयोग कर संभावना व्यक्त की जाए, वहाँ उत्प्रेक्षा अलंकार होता है।",
+      "marking_scheme_points": [
+        "सही अलंकार की पहचान पर 1 अंक।"
+      ],
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 5,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Vachya",
+      "question_text": "कथन (A): 'मुझसे अब चला नहीं जाता' भाववाच्य का उदाहरण है। \nकारण (R): भाववाच्य में क्रिया सदैव अकर्मक, पुल्लिंग और एकवचन में होती है।",
+      "options": [
+        "A) कथन (A) सही है लेकिन कारण (R) गलत है।",
+        "B) कथन (A) गलत है लेकिन कारण (R) सही है।",
+        "C) कथन (A) और कारण (R) दोनों सही हैं और कारण (R), कथन (A) की सही व्याख्या करता है।",
+        "D) कथन (A) और कारण (R) दोनों सही हैं लेकिन कारण (R), कथन (A) की सही व्याख्या नहीं करता है।"
+      ],
+      "correct_option": "C",
+      "explanation": "भाववाच्य में असमर्थता का भाव होता है और क्रिया के नियम (एकवचन, पुल्लिंग, अकर्मक) कथन (A) में पूर्णतः लागू होते हैं।",
+      "marking_scheme_points": [
+        "तर्कसंगत उत्तर के लिए 1 अंक।"
+      ],
+      "word_limit": "N/A"
+    }
+  ],
+  "status": "completed",
+  "evaluation": {
+    "completed_at": "2026-12-20T23:26:48",
+    "time_taken_sec": 369,
+    "time_taken_min": 6.15,
+    "mcq_score": 4.0,
+    "mcq_max": 5.0,
+    "written_score": 0,
+    "written_max": 0,
+    "total_score": 4.0,
+    "max_marks": 5.0,
+    "percentage": 80.0,
+    "uploaded_sheets": [],
+    "mcq_results": [
+      {
+        "q_no": 1,
+        "chapter": "Vakya ke Bhed (Rachna ke adhar par)",
+        "level": "Medium",
+        "question_text": "'जैसे ही माँ ने आँचल फैलाया, वैसे ही बच्चा शांत हो गया।' - रचना के आधार पर इस वाक्य का भेद पहचानिए:",
+        "chosen": "C",
+        "chosen_text": "C) मिश्र वाक्य",
+        "correct": "C",
+        "correct_text": "C) मिश्र वाक्य",
+        "explanation": "जहाँ एक मुख्य उपवाक्य हो और अन्य आश्रित उपवाक्य हों तथा वे 'जैसे-वैसे', 'जब-तब' आदि योजकों से जुड़े हों, वह मिश्र वाक्य होता है।",
+        "time_spent_sec": 40,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 2,
+        "chapter": "Vachya",
+        "level": "Medium",
+        "question_text": "'लेखक द्वारा 'मैं क्यों लिखता हूँ' पाठ लिखा गया।' - इस वाक्य में प्रयुक्त वाच्य का सही विकल्प चुनिए:",
+        "chosen": "B",
+        "chosen_text": "B) कर्मवाच्य",
+        "correct": "B",
+        "correct_text": "B) कर्मवाच्य",
+        "explanation": "यहाँ कर्ता के साथ 'द्वारा' का प्रयोग हुआ है और क्रिया कर्म (पाठ) के अनुसार है, अतः यह कर्मवाच्य है।",
+        "time_spent_sec": 42,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 3,
+        "chapter": "Pad-Parichay",
+        "level": "Hard",
+        "question_text": "\"सिक्किम के लोग **बहुत** मेहनती हैं।\" - रेखांकित पद का सही पद-परिचय होगा:",
+        "chosen": "C",
+        "chosen_text": "C) क्रिया-विशेषण, रीतिवाचक, 'हैं' क्रिया की विशेषता",
+        "correct": "B",
+        "correct_text": "B) प्रविशेषण, 'मेहनती' विशेषण की विशेषता बता रहा है",
+        "explanation": "'बहुत' शब्द यहाँ 'मेहनती' (विशेषण) की विशेषता बता रहा है, इसलिए यह प्रविशेषण है।",
+        "time_spent_sec": 148,
+        "marks_awarded": 0.0,
+        "max_marks": 1.0,
+        "is_correct": false
+      },
+      {
+        "q_no": 4,
+        "chapter": "Alankar",
+        "level": "Medium",
+        "question_text": "\"पाहून ज्यों आए हों गाँव में शहर के।\" - इस काव्य पंक्ति में प्रयुक्त अलंकार है:",
+        "chosen": "C",
+        "chosen_text": "C) उत्प्रेक्षा अलंकार",
+        "correct": "C",
+        "correct_text": "C) उत्प्रेक्षा अलंकार",
+        "explanation": "जहाँ 'ज्यों', 'मानो', 'जनु' जैसे शब्दों का प्रयोग कर संभावना व्यक्त की जाए, वहाँ उत्प्रेक्षा अलंकार होता है।",
+        "time_spent_sec": 91,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 5,
+        "chapter": "Vachya",
+        "level": "Hard",
+        "question_text": "कथन (A): 'मुझसे अब चला नहीं जाता' भाववाच्य का उदाहरण है। \nकारण (R): भाववाच्य में क्रिया सदैव अकर्मक, पुल्लिंग और एकवचन में होती है।",
+        "chosen": "C",
+        "chosen_text": "C) कथन (A) और कारण (R) दोनों सही हैं और कारण (R), कथन (A) की सही व्याख्या करता है।",
+        "correct": "C",
+        "correct_text": "C) कथन (A) और कारण (R) दोनों सही हैं और कारण (R), कथन (A) की सही व्याख्या करता है।",
+        "explanation": "भाववाच्य में असमर्थता का भाव होता है और क्रिया के नियम (एकवचन, पुल्लिंग, अकर्मक) कथन (A) में पूर्णतः लागू होते हैं।",
+        "time_spent_sec": 22,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      }
+    ],
+    "written_evaluations": [],
+    "overall_written_feedback": "No written questions in this test."
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "exam_id": "exam_20261220_215636_85dfe9",
+  "created_at": "2026-12-20T21:56:36",
+  "subject": "Mathematics",
+  "chapters": [
+    "Ch 1: Real Numbers"
+  ],
+  "difficulty": "CBSE Standard Mix",
+  "duration_min": 10,
+  "total_marks": 5,
+  "title": "CBSE Class 10 Mathematics (Standard) - Unit Test 1: Real Numbers (2026-27)",
+  "instructions": [
+    "This paper contains 5 Multiple Choice Questions (MCQs) and Assertion-Reason based questions.",
+    "Each question carries 1 mark.",
+    "Total time allowed is 10 minutes.",
+    "Calculators are not permitted."
+  ],
+  "questions": [
+    {
+      "q_no": 1,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "chapter": "Real Numbers",
+      "question_text": "The HCF of two numbers is 23 and their LCM is 1449. If one of the numbers is 161, find the other number.",
+      "options": [
+        "A) 207",
+        "B) 301",
+        "C) 253",
+        "D) 184"
+      ],
+      "correct_option": "A",
+      "marking_scheme_points": [
+        "Using the relation: HCF × LCM = Product of two numbers",
+        "23 × 1449 = 161 × x",
+        "x = (23 × 1449) / 161 = 207"
+      ],
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 2,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "chapter": "Real Numbers",
+      "question_text": "The exponent of 2 in the prime factorization of 144 is:",
+      "options": [
+        "A) 2",
+        "B) 3",
+        "C) 4",
+        "D) 5"
+      ],
+      "correct_option": "C",
+      "marking_scheme_points": [
+        "Prime factorization of 144 = 2 × 2 × 2 × 2 × 3 × 3",
+        "144 = 2^4 × 3^2",
+        "Exponent of 2 is 4"
+      ],
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 3,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "chapter": "Real Numbers",
+      "question_text": "If p and q are two distinct prime numbers, then their HCF is:",
+      "options": [
+        "A) pq",
+        "B) 1",
+        "C) p",
+        "D) q"
+      ],
+      "correct_option": "B",
+      "marking_scheme_points": [
+        "Prime numbers have only 1 and the number itself as factors.",
+        "Distinct prime numbers have no common factors other than 1.",
+        "Therefore, HCF(p, q) = 1."
+      ],
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 4,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "chapter": "Real Numbers",
+      "question_text": "Which of the following is an irrational number?",
+      "options": [
+        "A) 3.14",
+        "B) 22/7",
+        "C) 3.141414...",
+        "D) 3.141141114..."
+      ],
+      "correct_option": "D",
+      "marking_scheme_points": [
+        "A) 3.14 is terminating (Rational)",
+        "B) 22/7 is in p/q form (Rational)",
+        "C) 3.141414... is non-terminating repeating (Rational)",
+        "D) 3.141141114... is non-terminating non-repeating (Irrational)"
+      ],
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 5,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "chapter": "Real Numbers",
+      "question_text": "Assertion (A): The number 5^n cannot end with the digit 0 for any natural number n.\nReason (R): Prime factorization of a number ending with 0 must contain both 2 and 5 as factors.",
+      "options": [
+        "A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A).",
+        "B) Both Assertion (A) and Reason (R) are true but Reason (R) is not the correct explanation of Assertion (A).",
+        "C) Assertion (A) is true but Reason (R) is false.",
+        "D) Assertion (A) is false but Reason (R) is true."
+      ],
+      "correct_option": "A",
+      "marking_scheme_points": [
+        "Prime factorization of 5^n is (5)^n, which only contains the prime factor 5.",
+        "For a number to end in 0, its prime factorization must contain at least one 2 and one 5.",
+        "Since 2 is missing in 5^n, it can never end with 0."
+      ],
+      "word_limit": "N/A"
+    }
+  ],
+  "status": "completed",
+  "evaluation": {
+    "completed_at": "2026-12-20T22:03:48",
+    "time_taken_sec": 432,
+    "time_taken_min": 7.2,
+    "mcq_score": 4.0,
+    "mcq_max": 5.0,
+    "written_score": 0,
+    "written_max": 0,
+    "total_score": 4.0,
+    "max_marks": 5.0,
+    "percentage": 80.0,
+    "uploaded_sheets": [],
+    "mcq_results": [
+      {
+        "q_no": 1,
+        "chosen": "A",
+        "correct": "A",
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 2,
+        "chosen": "C",
+        "correct": "C",
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 3,
+        "chosen": "A",
+        "correct": "B",
+        "marks_awarded": 0.0,
+        "max_marks": 1.0,
+        "is_correct": false
+      },
+      {
+        "q_no": 4,
+        "chosen": "D",
+        "correct": "D",
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 5,
+        "chosen": "A",
+        "correct": "A",
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      }
+    ],
+    "written_evaluations": [],
+    "overall_written_feedback": "No written questions in this test."
+  }
+}

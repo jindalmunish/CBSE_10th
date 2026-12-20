@@ -1,0 +1,229 @@
+{
+  "exam_id": "exam_20261220_222244_62ea14",
+  "created_at": "2026-12-20T22:22:44",
+  "subject": "Mathematics",
+  "chapters": [
+    "Ch 4: Quadratic Equations"
+  ],
+  "difficulty": "CBSE Standard Mix",
+  "duration_min": 11,
+  "total_marks": 5,
+  "title": "Class 10 Mathematics Standard (041) - Chapter 4: Quadratic Equations - Unit Test 2026-27",
+  "instructions": [
+    "Total Marks: 5",
+    "Time Allowed: 11 minutes",
+    "All questions are compulsory.",
+    "Each question carries 1 mark.",
+    "Select the most appropriate option for each question."
+  ],
+  "questions": [
+    {
+      "q_no": 1,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Quadratic Equations",
+      "question_text": "The values of k for which the quadratic equation 2x² - kx + k = 0 has equal roots is:",
+      "options": [
+        "A) 0 only",
+        "B) 4",
+        "C) 8 only",
+        "D) 0 or 8"
+      ],
+      "correct_option": "D",
+      "explanation": "For equal roots, Discriminant (D) = 0. Here, (-k)² - 4(2)(k) = 0, which gives k² - 8k = 0. Factoring gives k(k - 8) = 0, so k = 0 or k = 8.",
+      "marking_scheme_points": [
+        "Identification of condition for equal roots: D = b² - 4ac = 0",
+        "Substitution: k² - 8k = 0",
+        "Solving for k: k = 0, 8"
+      ],
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 2,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Easy",
+      "chapter": "Quadratic Equations",
+      "question_text": "If one root of the quadratic equation ax² + bx + c = 0 is the reciprocal of the other, then which of the following is true?",
+      "options": [
+        "A) a = c",
+        "B) a = b",
+        "C) b = c",
+        "D) a + b + c = 0"
+      ],
+      "correct_option": "A",
+      "explanation": "Let the roots be α and 1/α. Product of roots = c/a. Therefore, α * (1/α) = c/a, which implies 1 = c/a, or a = c.",
+      "marking_scheme_points": [
+        "Product of roots formula: αβ = c/a",
+        "Setting product to 1 for reciprocal roots",
+        "Conclusion: a = c"
+      ],
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 3,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Quadratic Equations",
+      "question_text": "Direction: In the following question, a statement of Assertion (A) is followed by a statement of Reason (R). \nAssertion (A): The quadratic equation x² + x + 1 = 0 has no real roots.\nReason (R): For a quadratic equation ax² + bx + c = 0, if the discriminant D = b² - 4ac < 0, then the roots are not real.",
+      "options": [
+        "A) Both (A) and (R) are true and (R) is the correct explanation of (A).",
+        "B) Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+        "C) (A) is true but (R) is false.",
+        "D) (A) is false but (R) is true."
+      ],
+      "correct_option": "A",
+      "explanation": "For x² + x + 1 = 0, D = (1)² - 4(1)(1) = -3. Since D < 0, the roots are not real. The reason correctly defines the condition for non-real roots.",
+      "marking_scheme_points": [
+        "Calculation of D for the given equation: D = -3",
+        "Validation of Assertion based on D < 0",
+        "Validation of Reason as the standard definition"
+      ],
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 4,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Quadratic Equations",
+      "question_text": "A rectangular park has an area of 300 m². If the length of the park (in metres) is one more than twice its breadth, which quadratic equation represents this situation where 'x' is the breadth of the park?",
+      "options": [
+        "A) 2x² + x - 300 = 0",
+        "B) 2x² - x - 300 = 0",
+        "C) x² + 2x - 300 = 0",
+        "D) 2x² + x + 300 = 0"
+      ],
+      "correct_option": "A",
+      "explanation": "Let breadth = x. Then length = 2x + 1. Area = length * breadth = x(2x + 1) = 300. Expanding gives 2x² + x = 300, or 2x² + x - 300 = 0.",
+      "marking_scheme_points": [
+        "Defining variables: Breadth = x, Length = 2x + 1",
+        "Area formula: x(2x + 1) = 300",
+        "Standard form: 2x² + x - 300 = 0"
+      ],
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 5,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Quadratic Equations",
+      "question_text": "The discriminant of the quadratic equation √3x² + 10x - 8√3 = 0 is:",
+      "options": [
+        "A) 100",
+        "B) 196",
+        "C) 4",
+        "D) 64"
+      ],
+      "correct_option": "B",
+      "explanation": "D = b² - 4ac. Here a = √3, b = 10, c = -8√3. D = (10)² - 4(√3)(-8√3) = 100 + 32(3) = 100 + 96 = 196.",
+      "marking_scheme_points": [
+        "Formula for Discriminant: D = b² - 4ac",
+        "Correct substitution of coefficients including signs",
+        "Final calculation: 196"
+      ],
+      "word_limit": "N/A"
+    }
+  ],
+  "status": "completed",
+  "evaluation": {
+    "completed_at": "2026-12-20T22:34:21",
+    "time_taken_sec": 696,
+    "time_taken_min": 11.6,
+    "mcq_score": 3.0,
+    "mcq_max": 5.0,
+    "written_score": 0,
+    "written_max": 0,
+    "total_score": 3.0,
+    "max_marks": 5.0,
+    "percentage": 60.0,
+    "uploaded_sheets": [],
+    "mcq_results": [
+      {
+        "q_no": 1,
+        "chapter": "Quadratic Equations",
+        "level": "Medium",
+        "question_text": "The values of k for which the quadratic equation 2x² - kx + k = 0 has equal roots is:",
+        "chosen": "C",
+        "chosen_text": "C) 8 only",
+        "correct": "D",
+        "correct_text": "D) 0 or 8",
+        "explanation": "For equal roots, Discriminant (D) = 0. Here, (-k)² - 4(2)(k) = 0, which gives k² - 8k = 0. Factoring gives k(k - 8) = 0, so k = 0 or k = 8.",
+        "time_spent_sec": 240,
+        "marks_awarded": 0.0,
+        "max_marks": 1.0,
+        "is_correct": false
+      },
+      {
+        "q_no": 2,
+        "chapter": "Quadratic Equations",
+        "level": "Easy",
+        "question_text": "If one root of the quadratic equation ax² + bx + c = 0 is the reciprocal of the other, then which of the following is true?",
+        "chosen": "A",
+        "chosen_text": "A) a = c",
+        "correct": "A",
+        "correct_text": "A) a = c",
+        "explanation": "Let the roots be α and 1/α. Product of roots = c/a. Therefore, α * (1/α) = c/a, which implies 1 = c/a, or a = c.",
+        "time_spent_sec": 298,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 3,
+        "chapter": "Quadratic Equations",
+        "level": "Medium",
+        "question_text": "Direction: In the following question, a statement of Assertion (A) is followed by a statement of Reason (R). \nAssertion (A): The quadratic equation x² + x + 1 = 0 has no real roots.\nReason (R): For a quadratic equation ax² + bx + c = 0, if the discriminant D = b² - 4ac < 0, then the roots are not real.",
+        "chosen": "Not answered",
+        "chosen_text": "Not answered",
+        "correct": "A",
+        "correct_text": "A) Both (A) and (R) are true and (R) is the correct explanation of (A).",
+        "explanation": "For x² + x + 1 = 0, D = (1)² - 4(1)(1) = -3. Since D < 0, the roots are not real. The reason correctly defines the condition for non-real roots.",
+        "time_spent_sec": 3,
+        "marks_awarded": 0.0,
+        "max_marks": 1.0,
+        "is_correct": false
+      },
+      {
+        "q_no": 4,
+        "chapter": "Quadratic Equations",
+        "level": "Hard",
+        "question_text": "A rectangular park has an area of 300 m². If the length of the park (in metres) is one more than twice its breadth, which quadratic equation represents this situation where 'x' is the breadth of the park?",
+        "chosen": "A",
+        "chosen_text": "A) 2x² + x - 300 = 0",
+        "correct": "A",
+        "correct_text": "A) 2x² + x - 300 = 0",
+        "explanation": "Let breadth = x. Then length = 2x + 1. Area = length * breadth = x(2x + 1) = 300. Expanding gives 2x² + x = 300, or 2x² + x - 300 = 0.",
+        "time_spent_sec": 132,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 5,
+        "chapter": "Quadratic Equations",
+        "level": "Medium",
+        "question_text": "The discriminant of the quadratic equation √3x² + 10x - 8√3 = 0 is:",
+        "chosen": "B",
+        "chosen_text": "B) 196",
+        "correct": "B",
+        "correct_text": "B) 196",
+        "explanation": "D = b² - 4ac. Here a = √3, b = 10, c = -8√3. D = (10)² - 4(√3)(-8√3) = 100 + 32(3) = 100 + 96 = 196.",
+        "time_spent_sec": 23,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      }
+    ],
+    "written_evaluations": [],
+    "overall_written_feedback": "No written questions in this test."
+  }
+}
