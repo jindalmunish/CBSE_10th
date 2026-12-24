@@ -1,6 +1,7 @@
 import json
 import os
 import subprocess
+import threading
 import uuid
 from datetime import datetime
 from pathlib import Path
@@ -13,6 +14,7 @@ from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
 
 from gemini_engine import (
+    ask_tutor_question,
     generate_chapter_audio_summary,
     generate_chapter_briefing,
     generate_exam_paper,
@@ -83,6 +85,25 @@ class DrillMcqRequest(BaseModel):
 class ChapterTopicRequest(BaseModel):
     subject: str
     chapter: str
+
+
+class TutorQuestionRequest(BaseModel):
+    question: str
+    subject: str = "General"
+
+
+def _auto_push_student_data(reason: str) -> None:
+    """Commit and push student progress/uploads in the background if Git is configured."""
+    def _worker():
+        if not (ROOT_DIR / ".git").exists():
+            return
+        try:
+            subprocess.run(["git", "add", "data", "materials/student_uploads"], cwd=str(ROOT_DIR), capture_output=True, timeout=20)
+            subprocess.run(["git", "commit", "-m", f"Auto-sync: {reason}"], cwd=str(ROOT_DIR), capture_output=True, timeout=20)
+            subprocess.run(["git", "push"], cwd=str(ROOT_DIR), capture_output=True, timeout=45)
+        except Exception:
+            pass
+    threading.Thread(target=_worker, daemon=True).start()
 
 
 def _build_materials_inventory(syllabus: Dict[str, Any]) -> List[Dict[str, Any]]:
@@ -267,6 +288,7 @@ def api_print_exam(exam_id: str) -> HTMLResponse:
                     f"<div class='ans'><strong>Marks:</strong> {w.get('marks_awarded', 0)}/{q.get('marks', 0)} ({w.get('time_spent_sec', 0)}s)<br>"
                     f"<strong>Correct:</strong> {html_lib.escape(str(w.get('what_was_correct', '')))}<br>"
                     f"<strong>Missing/Wrong:</strong> {html_lib.escape(str(w.get('what_was_missing_or_wrong', '')))}<br>"
+                    f"<strong>Suggested Exact Answer:</strong> {html_lib.escape(str(w.get('model_answer', w.get('suggested_exact_answer', ''))))}<br>"
                     f"<strong>CBSE Marking Scheme:</strong><ul>{pts}</ul></div>"
                 )
         q_meta = (
@@ -400,6 +422,7 @@ async def api_submit_exam(
         w["level"] = q_orig.get("level", "Medium")
         w["question_text"] = q_orig.get("question_text", "")
         w["marking_scheme_points"] = q_orig.get("marking_scheme_points", [])
+        w["model_answer"] = q_orig.get("model_answer") or w.get("suggested_exact_answer", "")
         w["time_spent_sec"] = int(question_times.get(str(w.get("q_no", "")), 0))
 
     written_score = sum(float(w.get("marks_awarded", 0)) for w in written_list)
@@ -520,6 +543,7 @@ async def api_submit_exam(
         }
     )
     _write_json(DATA_DIR / "exam_history.json", history)
+    _auto_push_student_data(f"exam {exam.get('subject', '')} ({total_score}/{max_marks})")
     return exam
 
 
@@ -581,6 +605,16 @@ def api_chapter_audio_summary(req: ChapterTopicRequest) -> Dict[str, Any]:
         raise HTTPException(status_code=500, detail=str(exc))
 
 
+@app.post("/api/tutor/ask")
+def api_tutor_ask(req: TutorQuestionRequest) -> Dict[str, Any]:
+    if not req.question.strip():
+        raise HTTPException(status_code=400, detail="Question cannot be empty.")
+    try:
+        return ask_tutor_question(req.question.strip(), req.subject)
+    except Exception as exc:
+        raise HTTPException(status_code=500, detail=str(exc))
+
+
 @app.post("/api/uploads/pdf")
 async def api_upload_pdf(
     pdf_file: UploadFile = File(...),
@@ -616,6 +650,7 @@ async def api_upload_pdf(
     }
     logs.insert(0, entry)
     _write_json(log_path, logs)
+    _auto_push_student_data(f"upload {clean_name}")
     return {"ok": True, "entry": entry}
 
 

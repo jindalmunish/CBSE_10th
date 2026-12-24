@@ -221,6 +221,7 @@ Return ONLY valid JSON matching this exact schema:
       "correct_option": "A" | "B" | "C" | "D" | "",
       "explanation": "1-2 sentence explanation of the correct answer / why common wrong choices fail",
       "marking_scheme_points": ["exact CBSE step-wise marking points for grading"],
+      "model_answer": "complete exact CBSE board-ready answer that the student should write in the exam (empty string for MCQ)",
       "word_limit": "e.g. 30-40 words or N/A"
     }}
   ]
@@ -282,7 +283,8 @@ Return ONLY valid JSON:
       "max_marks": 2,
       "what_was_correct": "specific praise of correct steps/points seen in handwriting",
       "what_was_missing_or_wrong": "exact reason for any marks deducted",
-      "cbse_improvement_tip": "model CBSE point or presentation tip"
+      "cbse_improvement_tip": "model CBSE point or presentation tip",
+      "suggested_exact_answer": "exact complete CBSE answer the student should write for full marks"
     }}
   ],
   "overall_written_feedback": "2-3 sentences summarizing handwriting clarity, presentation, and step-wise accuracy"
@@ -337,7 +339,7 @@ def generate_study_guidance(
 
     prompt = f"""
 You are a CBSE Class 10 Academic Mentor.
-Analyze the student's exam history, per-question time vs question level/marks, weak areas, and date sheet:
+Analyze the student's exam history strictly based on the work done so far, subject-wise performance, weekly progress, per-question time vs question level/marks, weak areas, and date sheet:
 - Target Syllabus Completion: {profile.get('target_syllabus_completion')}
 - Rehearsal Phase: {profile.get('rehearsal_start')} to {profile.get('rehearsal_end')}
 - Date Sheet: {json.dumps(profile.get('date_sheet', []))}
@@ -348,11 +350,12 @@ Note on Timing Gaps: If a student skips an unanswered question (e.g. visits > 1)
 
 Provide actionable, specific guidance in JSON:
 {{
-  "summary": "overall readiness assessment",
+  "summary": "overall readiness assessment based on actual tests completed so far",
+  "weekly_plan_recommendation": "how many hours per day and chapters per week he must spend from today until Jan 31 to complete the remaining syllabus on time",
   "priority_actions": ["3 to 5 specific next actions by subject/chapter and weak concepts"],
-  "speed_insight": "detailed observation of where the student spent too much time relative to question difficulty level (Easy/Medium/Hard) and marks (target ~2.25 min/mark), and what concepts need more practice",
+  "speed_insight": "detailed observation of where the student spent too much time relative to question difficulty level (Easy/Medium/Hard) and marks, and what concepts need more practice",
   "subject_wise_suggestions": [
-    {{"subject": "Subject Name", "action": "specific next study/practice step for this subject"}}
+    {{"subject": "Subject Name", "action": "analysis of work done so far in this subject + specific next study/practice step"}}
   ]
 }}
 """
@@ -424,7 +427,7 @@ def generate_chapter_audio_summary(
     context = gather_subject_context(subject_meta, subject)
     excluded = subject_meta.get("excluded_topics", [])
     prompt = f"""
-You are an engaging, encouraging CBSE Class 10 teacher recording a 10 to 15 minute spoken audio lesson for an English-medium student.
+You are a warm, experienced, encouraging Indian CBSE Class 10 school teacher recording a 10 to 15 minute spoken audio lesson for your student.
 - Subject: {subject}
 - Chapter/Topic: {chapter}
 - Excluded/Non-summative topics (mention briefly to skip if needed, or exclude): {json.dumps(excluded)}
@@ -432,7 +435,11 @@ You are an engaging, encouraging CBSE Class 10 teacher recording a 10 to 15 minu
 Reference context:
 {context[:8000]}
 
-Write a thorough, easy-to-follow spoken-format lecture (~1400 to 1800 words) written in natural spoken English (no raw LaTeX backslashes in spoken_paragraphs — say things clearly in spoken words like "x squared plus b x plus c equals zero", "square root of 2", "sine squared theta plus cosine squared theta equals 1").
+Speaking Style Rules (VERY IMPORTANT):
+- Speak naturally like an Indian classroom teacher explaining to a Class 10 student ("Hello beta, today let's understand...", "Now pay attention here, this is a favourite CBSE board question...", "Let's take a simple everyday example...").
+- Use short, clear, conversational sentences with natural pauses (commas and periods). Avoid stiff textbook/robotic phrasing.
+- Never include raw LaTeX symbols or backslashes in spoken_paragraphs — say math clearly in spoken words (e.g., "a x squared plus b x plus c equals zero", "root 2", "sine squared theta plus cosine squared theta equals 1").
+- Write ~1400 to 1800 words across 8-12 spoken paragraphs covering every key concept, formula, reaction, or theme, plus common board mistakes.
 
 Return ONLY valid JSON:
 {{
@@ -447,3 +454,25 @@ Return ONLY valid JSON:
 }}
 """
     return _generate_json_with_fallback(client, prompt, temperature=0.4)
+
+
+def ask_tutor_question(question: str, subject: str = "General") -> Dict[str, Any]:
+    """Answer a student's voice or text doubt in clear CBSE Class 10 teacher style."""
+    client = _get_client()
+    prompt = f"""
+You are a helpful Indian CBSE Class 10 teacher (Session 2026-27, English medium).
+The student asked: "{question}"
+Subject context: {subject}
+
+Answer clearly and concisely:
+1. Give a direct, easy-to-understand explanation (use LaTeX `$...$` for math in display_answer).
+2. Also provide a natural spoken version (no LaTeX symbols, plain spoken words) so the portal can read it aloud.
+
+Return ONLY valid JSON:
+{{
+  "display_answer": "clear explanation with $...$ math if needed",
+  "spoken_answer": "natural spoken explanation in Indian teacher style",
+  "quick_tip": "1-sentence CBSE exam tip related to this doubt"
+}}
+"""
+    return _generate_json_with_fallback(client, prompt, temperature=0.3)

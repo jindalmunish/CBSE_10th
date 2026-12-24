@@ -346,7 +346,8 @@ function startExamView(exam) {
   });
 
   renderMath(qc);
-  startTimer(exam.duration_min * 60);
+  const totalSec = Math.max(60, (Number(exam.duration_min) || 15) * 60);
+  startTimer(totalSec);
 }
 
 function flushActiveQuestionTime() {
@@ -423,7 +424,7 @@ function startTimer(totalSec) {
 }
 
 function updateTimerDisplay() {
-  const sec = state.secondsRemaining;
+  const sec = Math.max(0, Number(state.secondsRemaining) || 0);
   const h = Math.floor(sec / 3600);
   const m = Math.floor((sec % 3600) / 60);
   const s = sec % 60;
@@ -537,6 +538,7 @@ function showResult(exam) {
     html += '<h3 style="margin-top:18px;">Written Answers — CBSE Step-Wise Evaluation</h3>';
     ev.written_evaluations.forEach(w => {
       const pts = (w.marking_scheme_points || []).map(p => `<li>${p}</li>`).join('');
+      const exactAns = w.model_answer || w.suggested_exact_answer || '';
       const tStr = w.time_spent_sec ? `${w.time_spent_sec}s` : '-';
       html += `
         <div class="q-card">
@@ -548,7 +550,8 @@ function showResult(exam) {
           <p><strong>What was correct:</strong> ${w.what_was_correct}</p>
           <p><strong>Missing / Incorrect:</strong> ${w.what_was_missing_or_wrong}</p>
           <p><strong>CBSE Tip:</strong> ${w.cbse_improvement_tip}</p>
-          ${pts ? `<div><strong>Suggested CBSE Marking Points:</strong><ul>${pts}</ul></div>` : ''}
+          ${exactAns ? `<div style="background:#f0fdf4;border-left:3px solid #16a34a;padding:8px 10px;margin:8px 0;"><strong>Suggested Exact CBSE Answer:</strong><div class="q-text" style="margin-top:4px;">${exactAns}</div></div>` : ''}
+          ${pts ? `<div><strong>CBSE Marking Points:</strong><ul>${pts}</ul></div>` : ''}
         </div>`;
     });
   }
@@ -583,6 +586,44 @@ function renderAnalytics() {
         <div class="stat-lbl"><strong>${subj}</strong> (${s.tests} test${s.tests > 1 ? 's' : ''}, ${pace} min/mark)</div>
       </div>`;
   });
+
+  const weeklyWrap = document.getElementById('weeklyProgressWrap');
+  if (weeklyWrap) {
+    const cov = getCoverageSummary();
+    const pendingCount = cov.totalChapters - cov.coveredChapters;
+    const dJan = Math.max(1, Math.ceil((new Date('2027-01-31T23:59:59') - new Date()) / 86400000));
+    const weeksLeft = Math.max(1, (dJan / 7)).toFixed(1);
+    const chaptersPerWeek = (pendingCount / Math.max(1, dJan / 7)).toFixed(1);
+    const suggestedHrs = pendingCount > 45 ? '4.5–5 hrs/day' : pendingCount > 25 ? '3.5–4.5 hrs/day' : '3–3.5 hrs/day';
+
+    const weeks = {};
+    state.history.forEach(h => {
+      const dt = new Date(h.completed_at || Date.now());
+      const day = dt.getDay();
+      const monday = new Date(dt);
+      monday.setDate(dt.getDate() - ((day + 6) % 7));
+      const wkKey = monday.toISOString().slice(0, 10);
+      if (!weeks[wkKey]) weeks[wkKey] = { tests: 0, score: 0, max: 0, mins: 0 };
+      weeks[wkKey].tests++;
+      weeks[wkKey].score += (h.score || 0);
+      weeks[wkKey].max += (h.max_marks || 0);
+      weeks[wkKey].mins += (h.time_taken_min || 0);
+    });
+
+    let wkHtml = `<p class="hint" style="margin-bottom:8px;"><strong>Pace Target to Finish by Jan 31:</strong> ${pendingCount} chapters pending over ${weeksLeft} weeks → <strong>~${chaptersPerWeek} chapters/week</strong> • Recommended study time: <strong>${suggestedHrs}</strong>.</p>`;
+    const wkKeys = Object.keys(weeks).sort().reverse();
+    if (!wkKeys.length) {
+      wkHtml += '<p class="hint">Weekly breakdown will appear after your first completed exam.</p>';
+    } else {
+      wkHtml += '<table><tr><th>Week Starting</th><th>Tests</th><th>Avg Score</th><th>Total Time</th></tr>' +
+        wkKeys.map(k => {
+          const w = weeks[k];
+          const p = w.max ? ((w.score / w.max) * 100).toFixed(1) : '0.0';
+          return `<tr><td>${k}</td><td>${w.tests}</td><td>${p}%</td><td>${Math.round(w.mins)} min</td></tr>`;
+        }).join('') + '</table>';
+    }
+    weeklyWrap.innerHTML = wkHtml;
+  }
 
   const weakWrap = document.getElementById('weakAreasWrap');
   const weakItems = (state.weakAreas || []).filter(w => w.incorrect_count > 0);
@@ -986,10 +1027,11 @@ async function loadGuidance() {
     const subjList = (g.subject_wise_suggestions || []).map(s => `<li><strong>${s.subject}:</strong> ${s.action}</li>`).join('');
     box.innerHTML = `
       <p><strong>Readiness Summary:</strong> ${g.summary}</p>
+      ${g.weekly_plan_recommendation ? `<p><strong>Weekly &amp; Daily Time Needed:</strong> ${g.weekly_plan_recommendation}</p>` : ''}
       <p><strong>Speed Insight:</strong> ${g.speed_insight}</p>
       <strong>Priority Actions:</strong>
       <ul>${(g.priority_actions || []).map(a => `<li>${a}</li>`).join('')}</ul>
-      ${subjList ? `<strong>Subject-Wise Guidance:</strong><ul>${subjList}</ul>` : ''}
+      ${subjList ? `<strong>Subject-Wise Analysis &amp; Next Steps:</strong><ul>${subjList}</ul>` : ''}
     `;
   } catch (err) {
     showToast('Error: ' + err.message);
@@ -1195,6 +1237,18 @@ async function openAudioSummary(subject, chapter) {
   }
 }
 
+function getIndianTeacherVoice() {
+  if (!window.speechSynthesis) return null;
+  const voices = window.speechSynthesis.getVoices() || [];
+  return (
+    voices.find(v => /rishi|veena|lekha|isha|sangeeta/i.test(v.name)) ||
+    voices.find(v => v.lang === 'en-IN') ||
+    voices.find(v => (v.lang || '').startsWith('en-GB')) ||
+    voices.find(v => (v.lang || '').startsWith('en')) ||
+    null
+  );
+}
+
 function speakNextParagraph() {
   if (!audioState.playing || audioState.paused) return;
   if (audioState.idx >= audioState.paragraphs.length) {
@@ -1209,15 +1263,92 @@ function speakNextParagraph() {
   if (st) st.textContent = `Speaking section ${audioState.idx + 1} of ${audioState.paragraphs.length}...`;
 
   const utt = new SpeechSynthesisUtterance(audioState.paragraphs[audioState.idx]);
-  utt.lang = 'en-IN';
-  utt.rate = audioState.rate || 1.0;
+  const voice = getIndianTeacherVoice();
+  if (voice) utt.voice = voice;
+  utt.lang = (voice && voice.lang) || 'en-IN';
+  utt.pitch = 1.0;
+  utt.rate = Math.min(1.3, (audioState.rate || 1.0) * 0.95);
   utt.onend = () => {
     if (audioState.playing && !audioState.paused) {
       audioState.idx++;
-      speakNextParagraph();
+      setTimeout(speakNextParagraph, 350);
     }
   };
   window.speechSynthesis.speak(utt);
+}
+
+function startVoiceQuestion() {
+  const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  if (!SR) {
+    showToast('Voice input is supported in Chrome / Safari. You can also type your question below.');
+    return;
+  }
+  const btn = document.getElementById('micBtn');
+  const rec = new SR();
+  rec.lang = 'en-IN';
+  rec.interimResults = false;
+  btn.textContent = 'Listening... Speak now';
+  btn.disabled = true;
+  rec.onresult = (e) => {
+    const transcript = (e.results[0] && e.results[0][0] && e.results[0][0].transcript) || '';
+    document.getElementById('tutorQuestionInput').value = transcript;
+    btn.textContent = 'Speak Question';
+    btn.disabled = false;
+    if (transcript.trim()) askTutor();
+  };
+  rec.onerror = (e) => {
+    btn.textContent = 'Speak Question';
+    btn.disabled = false;
+    showToast('Mic error: ' + (e.error || 'Please allow microphone access'));
+  };
+  rec.onend = () => {
+    btn.textContent = 'Speak Question';
+    btn.disabled = false;
+  };
+  rec.start();
+}
+
+async function askTutor() {
+  const q = (document.getElementById('tutorQuestionInput').value || '').trim();
+  const subj = (document.getElementById('tutorSubject') || {}).value || 'General';
+  if (!q) return showToast('Please speak or type a question first.');
+
+  const btn = document.getElementById('askTutorBtn');
+  const box = document.getElementById('tutorAnswerBox');
+  btn.disabled = true;
+  btn.textContent = 'Thinking...';
+  try {
+    const res = await fetch('/api/tutor/ask', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ question: q, subject: subj }),
+    });
+    const data = await res.json();
+    if (!res.ok) throw new Error(data.detail || 'Failed');
+
+    box.classList.remove('hidden');
+    box.innerHTML = `
+      <p><strong>Answer:</strong></p>
+      <div class="q-text">${data.display_answer || ''}</div>
+      ${data.quick_tip ? `<p style="margin-top:8px;"><strong>CBSE Tip:</strong> ${data.quick_tip}</p>` : ''}
+    `;
+    renderMath(box);
+
+    if (window.speechSynthesis && data.spoken_answer) {
+      window.speechSynthesis.cancel();
+      const utt = new SpeechSynthesisUtterance(data.spoken_answer);
+      const v = getIndianTeacherVoice();
+      if (v) utt.voice = v;
+      utt.lang = (v && v.lang) || 'en-IN';
+      utt.rate = 0.95;
+      window.speechSynthesis.speak(utt);
+    }
+  } catch (err) {
+    showToast('Error: ' + err.message);
+  } finally {
+    btn.disabled = false;
+    btn.textContent = 'Get Answer';
+  }
 }
 
 function toggleAudioPause() {

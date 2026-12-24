@@ -26,6 +26,7 @@
     <button class="tab active" data-tab="examTab">Take Exam</button>
     <button class="tab" data-tab="targetsTab">Daily Targets (3–5h)</button>
     <button class="tab" data-tab="formulasTab">Formulas &amp; Daily Drill</button>
+    <button class="tab" data-tab="tutorTab">Ask Tutor (Voice)</button>
     <button class="tab" data-tab="analyticsTab">Progress &amp; Analytics</button>
     <button class="tab" data-tab="coverageTab">Chapter Coverage</button>
     <button class="tab" data-tab="inventoryTab">Materials Inventory</button>
@@ -189,6 +190,38 @@
       </div>
     </section>
 
+    <!-- TAB 2C: ASK AI TUTOR (VOICE & TEXT) -->
+    <section id="tutorTab" class="tab-panel">
+      <div class="card">
+        <h2>Ask AI Tutor (Voice or Text)</h2>
+        <p class="hint">Click <strong>Speak Question</strong> and ask any Class 10 doubt into your Mac mic (or type it below). The tutor will answer and read it aloud.</p>
+        <div class="grid-2" style="margin-bottom:12px;">
+          <div>
+            <label>Subject Context</label>
+            <select id="tutorSubject">
+              <option value="General">All / General</option>
+              <option value="Mathematics">Mathematics (041)</option>
+              <option value="Science">Science (086)</option>
+              <option value="Social Science">Social Science (087)</option>
+              <option value="English">English (184)</option>
+              <option value="Hindi Course-A">Hindi Course-A (002)</option>
+              <option value="Punjabi">Punjabi (004)</option>
+              <option value="Information Technology (IT)">IT (402)</option>
+            </select>
+          </div>
+          <div style="display:flex;align-items:flex-end;gap:8px;">
+            <button id="micBtn" class="btn btn-secondary" type="button" onclick="startVoiceQuestion()">Speak Question</button>
+            <button class="btn btn-secondary" type="button" onclick="window.speechSynthesis && window.speechSynthesis.cancel()">Stop Voice</button>
+          </div>
+        </div>
+        <textarea id="tutorQuestionInput" rows="3" placeholder="e.g., Explain why root 2 is irrational, or what is Ohm's law?"></textarea>
+        <div class="row-gap">
+          <button id="askTutorBtn" class="btn btn-primary" onclick="askTutor()">Get Answer</button>
+        </div>
+        <div id="tutorAnswerBox" class="guidance-box hidden" style="margin-top:16px;"></div>
+      </div>
+    </section>
+
     <!-- TAB 3: ANALYTICS -->
     <section id="analyticsTab" class="tab-panel">
       <div class="card">
@@ -198,6 +231,8 @@
         </div>
         <div id="guidanceBox" class="guidance-box hidden"></div>
         <div id="subjectStats" class="summary-cards"></div>
+        <h3>Weekly Progress &amp; Syllabus Completion Pace</h3>
+        <div id="weeklyProgressWrap" style="margin-bottom: 18px;"></div>
         <h3>Weak Areas (Auto-Targeted in Future Tests)</h3>
         <div id="weakAreasWrap" style="margin-bottom: 18px;"></div>
         <h3>Completed Exams Log</h3>
