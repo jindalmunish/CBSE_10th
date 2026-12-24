@@ -699,21 +699,21 @@ function renderCoverage() {
       if (qCount > 0) {
         const pct = Math.round((qCorrect / qCount) * 100);
         avgPct = `${pct}% (${qCorrect}/${qCount} Qs)`;
-        if (pct >= 75 && qCount >= 4) {
-          status = 'Strong';
-          effort = 'Good — quick revision before Jan 31';
+        if (pct >= 75 && attempts >= 2) {
+          status = 'Mastered (2x+)';
+          effort = 'Strong — quick revision before Jan 31';
         } else if (pct < 65) {
           status = 'Needs Practice';
-          effort = 'Weak score — do 2 more targeted tests';
+          effort = 'Weak score — repeat 2+ more targeted tests';
         } else {
-          status = 'In Progress';
-          effort = 'Practice more written & mixed questions';
+          status = attempts < 2 ? '1x Done (Do 2x)' : 'In Progress';
+          effort = attempts < 2 ? 'Complete at least 1 more test (2x rule)' : 'Practice more written & mixed questions';
         }
       } else if (attempts > 0 || isFullAttempted) {
         const avgEx = Math.round(matchingExams.reduce((s, e) => s + (e.percentage || 0), 0) / Math.max(1, attempts));
         avgPct = `${avgEx}%`;
-        status = avgEx >= 75 ? 'In Progress' : 'Needs Practice';
-        effort = 'Do chapter-specific drill to lock concepts';
+        status = attempts >= 2 && avgEx >= 75 ? 'Mastered (2x+)' : 'In Progress';
+        effort = attempts < 2 ? 'Do 1 more chapter drill (2x rule)' : 'Good — keep revising';
       }
 
       const timeStr = timeSec > 0 ? `${Math.round(timeSec / 60)}m ${timeSec % 60}s` : '-';
@@ -1208,16 +1208,20 @@ function renderPaceForecast() {
   const projectedPctAtJan31 = Math.min(100, Math.round(((doneCh + currentRatePerDay * daysLeft) / totalCh) * 100));
   const onTrack = projectedPctAtJan31 >= 95;
 
-  const boostMsg = onTrack
-    ? `Awesome momentum! At your current pace (~${(currentRatePerDay * 7).toFixed(1)} chapters/week), you are projected to reach <strong>${projectedPctAtJan31}%</strong> by Jan 31. Keep pushing!`
-    : `Wake-up Push: At your current pace (${doneCh} chapters in ${elapsedDays} day${elapsedDays > 1 ? 's' : ''}), you would only reach <strong>${projectedPctAtJan31}%</strong> by Jan 31! To hit <strong>100%</strong>, step up to <strong>${(requiredRatePerDay * 7).toFixed(1)} chapters/week</strong> (~${Math.max(1, Math.ceil(requiredRatePerDay * 2))} chapters every 2 days). You can easily catch up starting today!`;
+  // Daily hours needed assuming ~2.2 hrs per chapter (including 2x practice + formulas + old papers)
+  const dailyHoursNeeded = Math.min(6.0, Math.max(3.0, (pendingCh * 2.2) / daysLeft)).toFixed(1);
 
-  // Simple responsive SVG chart (Today -> Jan 31)
-  const w = 520, h = 150, pad = 28;
+  const boostMsg = onTrack
+    ? `Awesome momentum! At your current pace (~${(currentRatePerDay * 7).toFixed(1)} chapters/week), you are projected to reach <strong>${projectedPctAtJan31}%</strong> by Jan 31. Keep spending <strong>${dailyHoursNeeded} hrs/day</strong> to lock 2x revision!`
+    : `Wake-up Push: At your current pace (${doneCh} chapters in ${elapsedDays} day${elapsedDays > 1 ? 's' : ''}), you would only reach <strong>${projectedPctAtJan31}%</strong> by Jan 31! Spend <strong>${dailyHoursNeeded} hrs/day</strong> (${(requiredRatePerDay * 7).toFixed(1)} chapters/week) to hit <strong>100%</strong> with 2x practice. You can easily catch up starting today!`;
+
+  const w = 520, h = 180, pad = 32;
   const x0 = pad, x1 = w - pad;
-  const yBottom = h - pad, yTop = 18;
+  const yBottom = h - pad, yTop = 20;
   const yNow = yBottom - ((pctDone / 100) * (yBottom - yTop));
   const yProj = yBottom - ((projectedPctAtJan31 / 100) * (yBottom - yTop));
+  const y50 = yBottom - 0.5 * (yBottom - yTop);
+  const y75 = yBottom - 0.75 * (yBottom - yTop);
 
   let subjBars = '';
   Object.entries(state.syllabus).forEach(([subj, meta]) => {
@@ -1228,28 +1232,45 @@ function renderPaceForecast() {
     subjBars += `
       <div style="margin-top:8px;">
         <div class="row-between" style="font-size:0.82rem;"><span><strong>${subj}</strong></span><span>${chDone}/${chTotal} (${p}%)</span></div>
-        <div class="bar-track"><div class="bar-fill" style="width:${p}%;background:${p >= 75 ? '#16a34a' : p >= 30 ? '#2563eb' : '#d97706'};"></div></div>
+        <div class="bar-track"><div class="bar-fill" style="width:${p}%;background:${p >= 75 ? '#16a34a' : p >= 30 ? '#2563eb' : '#f59e0b'};"></div></div>
       </div>`;
   });
 
   el.innerHTML = `
     <div class="forecast-box ${onTrack ? 'ahead' : 'behind'}">
-      <h3 style="margin:0 0 6px;">Jan 31 Syllabus Completion Forecast</h3>
+      <div class="row-between" style="margin-bottom:8px;">
+        <h3 style="margin:0;">Jan 31 Syllabus Completion Forecast</h3>
+        <span class="badge" style="background:${onTrack ? '#16a34a' : '#dc2626'};font-size:0.85rem;padding:4px 12px;">Recommended: ${dailyHoursNeeded} hrs / day</span>
+      </div>
       <p style="margin:0 0 12px;font-size:0.92rem;">${boostMsg}</p>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;align-items:center;">
         <div>
-          <svg viewBox="0 0 ${w} ${h}" style="width:100%;max-width:520px;background:#fff;border:1px solid #e2e8f0;border-radius:8px;">
-            <line x1="${x0}" y1="${yBottom}" x2="${x1}" y2="${yBottom}" stroke="#cbd5e1" />
-            <line x1="${x0}" y1="${yTop}" x2="${x0}" y2="${yBottom}" stroke="#cbd5e1" />
-            <line x1="${x0}" y1="${yNow}" x2="${x1}" y2="${yTop}" stroke="#16a34a" stroke-width="2.5" stroke-dasharray="6,4" />
-            <line x1="${x0}" y1="${yNow}" x2="${x1}" y2="${yProj}" stroke="${onTrack ? '#2563eb' : '#dc2626'}" stroke-width="3" />
-            <circle cx="${x0}" cy="${yNow}" r="4" fill="#0f172a" />
-            <circle cx="${x1}" cy="${yTop}" r="4" fill="#16a34a" />
-            <circle cx="${x1}" cy="${yProj}" r="4" fill="${onTrack ? '#2563eb' : '#dc2626'}" />
-            <text x="${x0}" y="${h - 8}" font-size="11" fill="#475569">Today (${pctDone}%)</text>
-            <text x="${x1 - 75}" y="${h - 8}" font-size="11" fill="#475569">Jan 31, 2027</text>
-            <text x="${x1 - 95}" y="${yTop - 4}" font-size="11" fill="#16a34a">Target: 100%</text>
-            <text x="${x1 - 125}" y="${Math.min(yBottom - 6, yProj + 14)}" font-size="11" fill="${onTrack ? '#2563eb' : '#dc2626'}">Your Pace: ${projectedPctAtJan31}%</text>
+          <svg viewBox="0 0 ${w} ${h}" style="width:100%;max-width:520px;background:#ffffff;border:1px solid #cbd5e1;border-radius:10px;box-shadow:0 2px 6px rgba(0,0,0,0.04);">
+            <defs>
+              <linearGradient id="targetGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#22c55e" stop-opacity="0.22"/>
+                <stop offset="100%" stop-color="#22c55e" stop-opacity="0.02"/>
+              </linearGradient>
+              <linearGradient id="paceGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="${onTrack ? '#2563eb' : '#ef4444'}" stop-opacity="0.25"/>
+                <stop offset="100%" stop-color="${onTrack ? '#2563eb' : '#ef4444'}" stop-opacity="0.02"/>
+              </linearGradient>
+            </defs>
+            <line x1="${x0}" y1="${y50}" x2="${x1}" y2="${y50}" stroke="#f1f5f9" stroke-width="1" />
+            <line x1="${x0}" y1="${y75}" x2="${x1}" y2="${y75}" stroke="#f1f5f9" stroke-width="1" />
+            <line x1="${x0}" y1="${yBottom}" x2="${x1}" y2="${yBottom}" stroke="#94a3b8" />
+            <line x1="${x0}" y1="${yTop}" x2="${x0}" y2="${yBottom}" stroke="#94a3b8" />
+            <polygon points="${x0},${yNow} ${x1},${yTop} ${x1},${yBottom} ${x0},${yBottom}" fill="url(#targetGrad)" />
+            <polygon points="${x0},${yNow} ${x1},${yProj} ${x1},${yBottom} ${x0},${yBottom}" fill="url(#paceGrad)" />
+            <line x1="${x0}" y1="${yNow}" x2="${x1}" y2="${yTop}" stroke="#16a34a" stroke-width="3" stroke-dasharray="7,4" />
+            <line x1="${x0}" y1="${yNow}" x2="${x1}" y2="${yProj}" stroke="${onTrack ? '#2563eb' : '#dc2626'}" stroke-width="3.5" />
+            <circle cx="${x0}" cy="${yNow}" r="5" fill="#0f172a" />
+            <circle cx="${x1}" cy="${yTop}" r="5" fill="#16a34a" />
+            <circle cx="${x1}" cy="${yProj}" r="5" fill="${onTrack ? '#2563eb' : '#dc2626'}" />
+            <text x="${x0}" y="${h - 10}" font-size="11" font-weight="700" fill="#334155">Today (${pctDone}%)</text>
+            <text x="${x1 - 78}" y="${h - 10}" font-size="11" font-weight="700" fill="#334155">Jan 31, 2027</text>
+            <text x="${x1 - 105}" y="${yTop - 5}" font-size="11" font-weight="700" fill="#15803d">Required: 100%</text>
+            <text x="${x1 - 135}" y="${Math.min(yBottom - 8, yProj + 16)}" font-size="11" font-weight="700" fill="${onTrack ? '#1d4ed8' : '#b91c1c'}">Current Pace: ${projectedPctAtJan31}%</text>
           </svg>
         </div>
         <div>${subjBars}</div>
@@ -1263,8 +1284,21 @@ async function openAudioSummary(subject, chapter) {
   const player = document.getElementById('audioSummaryPlayer');
   player.classList.remove('hidden');
   audioState.open = true;
-  player.innerHTML = `<p>Preparing 10–15 minute spoken summary for <strong>${subject} — ${chapter}</strong> (first time takes ~10–15s, cached thereafter)...</p>`;
+  let elapsed = 0;
+  player.innerHTML = `
+    <p><strong>Preparing Indian Female Teacher Audio Lesson:</strong> ${subject} — ${chapter}</p>
+    <p id="audioGenTimer" class="hint">Generating script &amp; natural voice... 0s elapsed (usually ~15–25s first time, instant thereafter)</p>
+    <div class="bar-track"><div id="audioGenBar" class="bar-fill" style="width:12%;"></div></div>
+  `;
   player.scrollIntoView({ behavior: 'smooth' });
+
+  const genTimer = setInterval(() => {
+    elapsed++;
+    const tEl = document.getElementById('audioGenTimer');
+    const bEl = document.getElementById('audioGenBar');
+    if (tEl) tEl.textContent = `Generating script & natural Indian female voice... ${elapsed}s elapsed`;
+    if (bEl) bEl.style.width = `${Math.min(92, 12 + elapsed * 3)}%`;
+  }, 1000);
 
   try {
     const res = await fetch('/api/chapters/audio-summary', {
@@ -1272,6 +1306,7 @@ async function openAudioSummary(subject, chapter) {
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ subject, chapter }),
     });
+    clearInterval(genTimer);
     const data = await res.json();
     if (!res.ok) throw new Error(data.detail || 'Failed to load summary');
 
@@ -1281,6 +1316,46 @@ async function openAudioSummary(subject, chapter) {
     audioState.paused = false;
 
     const pointersHtml = (data.key_pointers || []).map(p => `<li>${p}</li>`).join('');
+    if (data.audio_url) {
+      player.innerHTML = `
+        <div class="row-between">
+          <div>
+            <strong>Spoken Chapter Summary (Indian Female Teacher): ${subject} — ${data.chapter || chapter}</strong>
+            <div class="hint" style="margin:2px 0 0;">Drag the bar to skip anywhere • Press <strong>Spacebar</strong> to Pause / Resume</div>
+          </div>
+          <div class="row-gap" style="margin-top:0;align-items:center;">
+            <select id="audioRateSelect" onchange="setNativeAudioRate(+this.value)" style="width:auto;padding:5px 8px;">
+              <option value="0.75">0.75x (Slow)</option>
+              <option value="0.9">0.9x</option>
+              <option value="1" selected>1.0x (Normal)</option>
+              <option value="1.15">1.15x</option>
+              <option value="1.25">1.25x (Fast)</option>
+              <option value="1.5">1.5x</option>
+            </select>
+            <button class="btn btn-secondary btn-sm" onclick="seekNativeAudio(-15)">◀ -15s</button>
+            <button id="audioPlayPauseBtn" class="btn btn-primary btn-sm" onclick="toggleAudioPause()">Pause</button>
+            <button class="btn btn-secondary btn-sm" onclick="seekNativeAudio(15)">+15s ▶</button>
+            <button class="btn btn-secondary btn-sm" onclick="closeAudioSummary()">Close</button>
+          </div>
+        </div>
+        <audio id="nativeAudioPlayer" controls autoplay src="${data.audio_url}" style="width:100%;margin-top:10px;"></audio>
+        <details style="margin-top:10px;" open>
+          <summary style="cursor:pointer;font-weight:700;">Important Pointers (${(data.key_pointers || []).length})</summary>
+          <ul style="margin-top:6px;">${pointersHtml}</ul>
+        </details>
+        <details style="margin-top:8px;">
+          <summary style="cursor:pointer;font-weight:700;">Read Full Spoken Script</summary>
+          <div style="margin-top:6px;line-height:1.6;">${audioState.paragraphs.map((p, i) => `<p id="audiop_${i}">${p}</p>`).join('')}</div>
+        </details>
+      `;
+      const aud = document.getElementById('nativeAudioPlayer');
+      if (aud) {
+        aud.onplay = () => { const b = document.getElementById('audioPlayPauseBtn'); if (b) b.textContent = 'Pause'; };
+        aud.onpause = () => { const b = document.getElementById('audioPlayPauseBtn'); if (b) b.textContent = 'Play'; };
+      }
+      return;
+    }
+
     const voices = (window.speechSynthesis && window.speechSynthesis.getVoices()) || [];
     const preferred = getIndianTeacherVoice();
     audioState.voiceURI = preferred ? preferred.voiceURI : '';
@@ -1293,7 +1368,7 @@ async function openAudioSummary(subject, chapter) {
       <div class="row-between">
         <div>
           <strong>Spoken Chapter Summary: ${subject} — ${data.chapter || chapter}</strong>
-          <div class="hint" style="margin:2px 0 0;">~${data.estimated_minutes || 12} min lesson • Press <strong>Spacebar</strong> anytime to Pause / Resume</div>
+          <div class="hint" style="margin:2px 0 0;">Press <strong>Spacebar</strong> anytime to Pause / Resume</div>
         </div>
         <div class="row-gap" style="margin-top:0;align-items:center;">
           <select id="audioVoiceSelect" onchange="changeAudioVoice(this.value)" style="width:auto;max-width:210px;padding:5px 8px;">${voiceOpts || '<option>Default Voice</option>'}</select>
@@ -1314,7 +1389,6 @@ async function openAudioSummary(subject, chapter) {
       </div>
       <div id="audioStatusLine" class="hint" style="margin-top:8px;font-weight:600;">Ready to play (${audioState.paragraphs.length} sections)</div>
       <div class="bar-track" style="margin-top:6px;"><div id="audioProgressBar" class="bar-fill" style="width:0%;"></div></div>
-      <div class="hint" style="font-size:0.78rem;margin-top:4px;">Tip: For a warmer Indian voice on Mac, download <strong>Rishi (Enhanced)</strong> or <strong>Veena (Enhanced)</strong> in System Settings → Accessibility → Spoken Content → System Voice.</div>
       <details style="margin-top:10px;" open>
         <summary style="cursor:pointer;font-weight:700;">Important Pointers (${(data.key_pointers || []).length})</summary>
         <ul style="margin-top:6px;">${pointersHtml}</ul>
@@ -1326,8 +1400,19 @@ async function openAudioSummary(subject, chapter) {
     `;
     toggleAudioPause();
   } catch (err) {
+    clearInterval(genTimer);
     player.innerHTML = `<p style="color:#dc2626;">Error: ${err.message}</p>`;
   }
+}
+
+function setNativeAudioRate(r) {
+  const aud = document.getElementById('nativeAudioPlayer');
+  if (aud) aud.playbackRate = r;
+}
+
+function seekNativeAudio(deltaSec) {
+  const aud = document.getElementById('nativeAudioPlayer');
+  if (aud) aud.currentTime = Math.max(0, Math.min(aud.duration || 9999, aud.currentTime + deltaSec));
 }
 
 function getIndianTeacherVoice() {
@@ -1481,6 +1566,12 @@ async function askTutor() {
 }
 
 function toggleAudioPause() {
+  const aud = document.getElementById('nativeAudioPlayer');
+  if (aud) {
+    if (aud.paused) aud.play();
+    else aud.pause();
+    return;
+  }
   if (!window.speechSynthesis || !audioState.paragraphs.length) return;
   const btn = document.getElementById('audioPlayPauseBtn');
   const st = document.getElementById('audioStatusLine');
@@ -1515,6 +1606,8 @@ function restartAudioSummary() {
 }
 
 function stopAudioSummary() {
+  const aud = document.getElementById('nativeAudioPlayer');
+  if (aud) { aud.pause(); aud.currentTime = 0; }
   if (window.speechSynthesis) window.speechSynthesis.cancel();
   audioState.playing = false;
   audioState.paused = false;

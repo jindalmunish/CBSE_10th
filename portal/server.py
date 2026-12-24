@@ -1,6 +1,8 @@
+import asyncio
 import json
 import os
 import subprocess
+import sys
 import threading
 import uuid
 from datetime import datetime
@@ -588,21 +590,64 @@ def api_chapter_briefing(req: ChapterTopicRequest) -> Dict[str, Any]:
         raise HTTPException(status_code=500, detail=str(exc))
 
 
+async def _synthesize_indian_female_mp3(text: str, out_path: Path) -> bool:
+    """Generate natural Indian female teacher MP3 using edge-tts (auto-installs if missing)."""
+    try:
+        import edge_tts
+    except ImportError:
+        try:
+            subprocess.run(
+                [sys.executable, "-m", "pip", "install", "-q", "edge-tts"],
+                capture_output=True,
+                timeout=60,
+            )
+            import edge_tts
+        except Exception:
+            return False
+    try:
+        out_path.parent.mkdir(parents=True, exist_ok=True)
+        comm = edge_tts.Communicate(text, "en-IN-NeerjaNeural")
+        await comm.save(str(out_path))
+        return out_path.exists() and out_path.stat().st_size > 0
+    except Exception:
+        return False
+
+
 @app.post("/api/chapters/audio-summary")
-def api_chapter_audio_summary(req: ChapterTopicRequest) -> Dict[str, Any]:
+async def api_chapter_audio_summary(req: ChapterTopicRequest) -> Dict[str, Any]:
     syllabus = _read_json(PORTAL_DIR / "syllabus_index.json", {})
     if req.subject not in syllabus:
         raise HTTPException(status_code=400, detail="Unknown subject")
     safe_key = "".join(c if c.isalnum() else "_" for c in f"{req.subject}_{req.chapter}")[:90]
     cache_path = DATA_DIR / "summaries" / f"{safe_key}.json"
+    mp3_path = DATA_DIR / "summaries" / f"{safe_key}.mp3"
+
     if cache_path.exists():
-        return _read_json(cache_path, {})
-    try:
-        data = generate_chapter_audio_summary(req.subject, syllabus[req.subject], req.chapter)
-        _write_json(cache_path, data)
-        return data
-    except Exception as exc:
-        raise HTTPException(status_code=500, detail=str(exc))
+        data = _read_json(cache_path, {})
+    else:
+        try:
+            data = generate_chapter_audio_summary(req.subject, syllabus[req.subject], req.chapter)
+            _write_json(cache_path, data)
+        except Exception as exc:
+            raise HTTPException(status_code=500, detail=str(exc))
+
+    if not mp3_path.exists():
+        full_text = "\n\n".join(data.get("spoken_paragraphs", []))
+        if full_text.strip():
+            await _synthesize_indian_female_mp3(full_text, mp3_path)
+
+    if mp3_path.exists():
+        data["audio_url"] = f"/api/chapters/audio-file/{safe_key}.mp3"
+    return data
+
+
+@app.get("/api/chapters/audio-file/{filename}")
+def api_chapter_audio_file(filename: str) -> FileResponse:
+    safe_name = Path(filename).name
+    mp3_path = DATA_DIR / "summaries" / safe_name
+    if not mp3_path.exists():
+        raise HTTPException(status_code=404, detail="Audio file not found")
+    return FileResponse(str(mp3_path), media_type="audio/mpeg")
 
 
 @app.post("/api/tutor/ask")
@@ -687,6 +732,12 @@ def api_git_sync(req: GitActionRequest) -> Dict[str, Any]:
             run_git(["add", "-A"])
             run_git(["commit", "-m", "Auto-save local student data before pull"])
         res = run_git(["pull", "--rebase", "--autostash"])
+        if res.returncode == 0 and "Already up to date" not in (res.stdout or ""):
+            subprocess.run(
+                [sys.executable, "-m", "pip", "install", "-q", "-r", str(PORTAL_DIR / "requirements.txt")],
+                capture_output=True,
+                timeout=90,
+            )
         return {"ok": res.returncode == 0, "output": res.stdout + res.stderr}
 
     if req.action == "push":

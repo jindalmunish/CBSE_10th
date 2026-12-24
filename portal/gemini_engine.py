@@ -1,5 +1,6 @@
 import json
 import os
+import random
 from pathlib import Path
 from typing import Any, Dict, List, Optional
 
@@ -122,8 +123,11 @@ def gather_subject_context(subject_meta: Dict[str, Any], subject_name: str) -> s
         search_root = sub_folder if sub_folder.exists() else folder
         if not search_root.exists():
             continue
+        candidates = sorted(search_root.rglob("*.pdf"))
+        if folder_name == "old_papers" and len(candidates) > 3:
+            random.shuffle(candidates)
         count = 0
-        for pdf in sorted(search_root.rglob("*.pdf")):
+        for pdf in candidates:
             txt = extract_pdf_snippet(pdf, max_chars=2500)
             if txt and len(txt.strip()) >= 100 and not txt.startswith("[Could not"):
                 parts.append(f"--- {folder_name.upper()}: {pdf.name} ---\n{txt}")
@@ -347,6 +351,7 @@ Analyze the student's exam history strictly based on the work done so far, subje
 - Tracked Weak Areas: {json.dumps((weak_areas or [])[:15])}
 
 Note on Timing Gaps: If a student skips an unanswered question (e.g. visits > 1) and returns later, or forgets to click immediately when switching, per-question seconds may have minor overlap/gaps. Adjust for natural exam-switching behavior rather than taking minor anomalies literally; focus on clear speed patterns relative to question difficulty (Easy/Medium/Hard) and marks.
+Target Mastery Rule: Ensure the student practices every concept & question type at least TWICE (2x+), covers questions from all past papers at least once, and repeats high-weightage important questions multiple times before Jan 31.
 
 Provide actionable, specific guidance in JSON:
 {{
@@ -439,7 +444,7 @@ Speaking Style Rules (VERY IMPORTANT):
 - Speak naturally like an Indian classroom teacher explaining to a Class 10 student ("Hello beta, today let's understand...", "Now pay attention here, this is a favourite CBSE board question...", "Let's take a simple everyday example...").
 - Use short, clear, conversational sentences with natural pauses (commas and periods). Avoid stiff textbook/robotic phrasing.
 - Never include raw LaTeX symbols or backslashes in spoken_paragraphs — say math clearly in spoken words (e.g., "a x squared plus b x plus c equals zero", "root 2", "sine squared theta plus cosine squared theta equals 1").
-- Write ~1400 to 1800 words across 8-12 spoken paragraphs covering every key concept, formula, reaction, or theme, plus common board mistakes.
+- Write ~900 to 1100 words across 6-8 spoken paragraphs covering every key concept, formula, reaction, or theme, plus common board mistakes.
 
 Return ONLY valid JSON:
 {{
