@@ -671,6 +671,12 @@ def api_git_sync(req: GitActionRequest) -> Dict[str, Any]:
             "output": "Git is not initialized yet in this folder. Initialize & link your GitHub repo first.",
         }
 
+    # Ensure git user.name/email exist locally so commits never fail on a fresh Mac
+    if not run_git(["config", "user.name"]).stdout.strip():
+        run_git(["config", "user.name", "CBSE Student"])
+    if not run_git(["config", "user.email"]).stdout.strip():
+        run_git(["config", "user.email", "student@cbse10.local"])
+
     if req.action == "status":
         res = run_git(["status", "-sb"])
         return {"ok": res.returncode == 0, "output": res.stdout + res.stderr}
