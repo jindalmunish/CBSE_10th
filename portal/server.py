@@ -676,7 +676,11 @@ def api_git_sync(req: GitActionRequest) -> Dict[str, Any]:
         return {"ok": res.returncode == 0, "output": res.stdout + res.stderr}
 
     if req.action == "pull":
-        res = run_git(["pull", "--rebase"])
+        st = run_git(["status", "--porcelain"])
+        if st.stdout.strip():
+            run_git(["add", "-A"])
+            run_git(["commit", "-m", "Auto-save local student data before pull"])
+        res = run_git(["pull", "--rebase", "--autostash"])
         return {"ok": res.returncode == 0, "output": res.stdout + res.stderr}
 
     if req.action == "push":
