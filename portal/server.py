@@ -560,6 +560,89 @@ def api_guidance() -> Dict[str, Any]:
         raise HTTPException(status_code=500, detail=str(exc))
 
 
+@app.get("/api/parent/report")
+def api_parent_report() -> Dict[str, Any]:
+    """Build exhaustive parent progress report from all completed exams and weak areas."""
+    history = _read_json(DATA_DIR / "exam_history.json", [])
+    weak_areas = _read_json(DATA_DIR / "weak_areas.json", [])
+    syllabus = _read_json(PORTAL_DIR / "syllabus_index.json", {})
+
+    by_level: Dict[str, Dict[str, Any]] = {}
+    by_marks: Dict[str, Dict[str, Any]] = {}
+    by_subject: Dict[str, Dict[str, Any]] = {}
+    total_q = 0
+    total_right = 0
+    total_sec = 0
+
+    for ex in history:
+        subj = ex.get("subject", "Unknown")
+        s_entry = by_subject.setdefault(
+            subj,
+            {"subject": subj, "tests": 0, "score": 0.0, "max_marks": 0.0, "time_min": 0.0, "questions": 0, "correct": 0},
+        )
+        s_entry["tests"] += 1
+        s_entry["score"] += float(ex.get("score", 0))
+        s_entry["max_marks"] += float(ex.get("max_marks", 0))
+        s_entry["time_min"] += float(ex.get("time_taken_min", 0))
+
+        for qt in ex.get("question_timings", []):
+            total_q += 1
+            s_entry["questions"] += 1
+            sec = int(qt.get("time_sec", 0) or 0)
+            total_sec += sec
+            ok = bool(qt.get("is_correct"))
+            if ok:
+                total_right += 1
+                s_entry["correct"] += 1
+
+            lvl = qt.get("level", "Medium")
+            l_entry = by_level.setdefault(lvl, {"level": lvl, "count": 0, "correct": 0, "total_sec": 0})
+            l_entry["count"] += 1
+            l_entry["total_sec"] += sec
+            if ok:
+                l_entry["correct"] += 1
+
+            mk = f"{int(qt.get('marks', 1))}M"
+            m_entry = by_marks.setdefault(mk, {"type": mk, "count": 0, "correct": 0, "total_sec": 0})
+            m_entry["count"] += 1
+            m_entry["total_sec"] += sec
+            if ok:
+                m_entry["correct"] += 1
+
+    # Count chapters covered 1x vs 2x+
+    total_chapters = sum(len(v.get("chapters", [])) for v in syllabus.values())
+    touched_1x = 0
+    mastered_2x = 0
+    for subj, meta in syllabus.items():
+        subj_hist = [h for h in history if h.get("subject") == subj]
+        for ch in meta.get("chapters", []):
+            ch_name = ch["name"]
+            ch_short = ch_name.split(":")[1].strip() if ":" in ch_name else ch_name
+            matches = [
+                h for h in subj_hist
+                if any(c == ch_name or c == "Full Syllabus" or ch_name in c or c in ch_short for c in h.get("chapters", []))
+            ]
+            if len(matches) >= 1:
+                touched_1x += 1
+            if len(matches) >= 2 and (sum(m.get("percentage", 0) for m in matches) / len(matches)) >= 75:
+                mastered_2x += 1
+
+    return {
+        "total_tests": len(history),
+        "total_questions": total_q,
+        "overall_accuracy": round((total_right / total_q) * 100, 1) if total_q else 0.0,
+        "total_study_min": round(sum(float(h.get("time_taken_min", 0)) for h in history), 1),
+        "chapters_total": total_chapters,
+        "chapters_touched_1x": touched_1x,
+        "chapters_mastered_2x": mastered_2x,
+        "by_subject": list(by_subject.values()),
+        "by_level": list(by_level.values()),
+        "by_question_marks": list(by_marks.values()),
+        "weak_areas": [w for w in weak_areas if w.get("incorrect_count", 0) > 0][:15],
+        "recent_exams": list(reversed(history[-20:])),
+    }
+
+
 @app.post("/api/drill/mcqs")
 def api_drill_mcqs(req: DrillMcqRequest) -> Dict[str, Any]:
     try:

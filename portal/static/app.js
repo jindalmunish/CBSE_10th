@@ -42,6 +42,7 @@ document.querySelectorAll('.tab').forEach(btn => {
     if (tabId === 'targetsTab') renderDailyTargets();
     if (tabId === 'formulasTab') renderFormulas();
     if (tabId === 'coverageTab') renderCoverage();
+    if (tabId === 'parentTab') loadParentReport();
     if (tabId === 'inventoryTab') renderInventory();
     if (tabId === 'analyticsTab') renderAnalytics();
   });
@@ -80,6 +81,7 @@ async function bootstrap() {
   onFormulaSubjectChange();
   renderAnalytics();
   renderCoverage();
+  loadParentReport();
   renderInventory();
   renderUploads();
   renderDateSheet();
@@ -107,6 +109,66 @@ function renderInventory() {
   });
   html += '</table>';
   el.innerHTML = html;
+}
+
+async function loadParentReport() {
+  const el = document.getElementById('parentReportContainer');
+  if (!el) return;
+  try {
+    const res = await fetch('/api/parent/report');
+    const r = await res.json();
+    if (!res.ok) throw new Error(r.detail || 'Failed');
+
+    const subjRows = (r.by_subject || []).map(s => {
+      const pct = s.max_marks ? ((s.score / s.max_marks) * 100).toFixed(1) : '0.0';
+      const pace = s.max_marks ? (s.time_min / s.max_marks).toFixed(2) : '0.00';
+      return `<tr><td><strong>${s.subject}</strong></td><td>${s.tests}</td><td>${s.score}/${s.max_marks} (${pct}%)</td><td>${s.time_min.toFixed(1)} min</td><td>${pace} min/mark</td></tr>`;
+    }).join('') || '<tr><td colspan="5">No tests completed yet.</td></tr>';
+
+    const lvlRows = (r.by_level || []).map(l => {
+      const acc = l.count ? ((l.correct / l.count) * 100).toFixed(1) : '0.0';
+      const avgS = l.count ? Math.round(l.total_sec / l.count) : 0;
+      return `<tr><td><strong>${l.level}</strong></td><td>${l.count}</td><td>${l.correct}/${l.count} (${acc}%)</td><td>${avgS}s / Q</td></tr>`;
+    }).join('') || '<tr><td colspan="4">No question-level data yet.</td></tr>';
+
+    const mkRows = (r.by_question_marks || []).map(m => {
+      const acc = m.count ? ((m.correct / m.count) * 100).toFixed(1) : '0.0';
+      const avgS = m.count ? Math.round(m.total_sec / m.count) : 0;
+      return `<tr><td><strong>${m.type}</strong></td><td>${m.count}</td><td>${m.correct}/${m.count} (${acc}%)</td><td>${avgS}s / Q</td></tr>`;
+    }).join('') || '<tr><td colspan="4">No question-type data yet.</td></tr>';
+
+    const weakRows = (r.weak_areas || []).map(w =>
+      `<tr><td>${w.subject}</td><td>${w.chapter}</td><td>${w.incorrect_count}/${w.attempts}</td><td>${(w.recent_mistakes || [])[0] || '-'}</td></tr>`
+    ).join('') || '<tr><td colspan="4">No weak areas flagged yet.</td></tr>';
+
+    el.innerHTML = `
+      <div class="summary-cards">
+        <div class="stat-card"><div class="stat-val">${r.total_tests}</div><div class="stat-lbl">Total Tests Completed</div></div>
+        <div class="stat-card"><div class="stat-val">${r.overall_accuracy}%</div><div class="stat-lbl">Overall Question Accuracy</div></div>
+        <div class="stat-card"><div class="stat-val">${r.total_study_min} min</div><div class="stat-lbl">Total Exam Time Logged</div></div>
+        <div class="stat-card"><div class="stat-val">${r.chapters_touched_1x} / ${r.chapters_total}</div><div class="stat-lbl">Chapters Touched (${r.chapters_mastered_2x} Mastered 2x+)</div></div>
+      </div>
+
+      <h3>1. Subject-Wise Performance &amp; Speed (Target: ≤ 2.25 min/mark)</h3>
+      <table><tr><th>Subject</th><th>Tests</th><th>Score</th><th>Total Time</th><th>Pace</th></tr>${subjRows}</table>
+
+      <div class="grid-2" style="margin-top:18px;">
+        <div>
+          <h3>2. Difficulty-Level Breakdown</h3>
+          <table><tr><th>Level</th><th>Qs</th><th>Accuracy</th><th>Avg Speed</th></tr>${lvlRows}</table>
+        </div>
+        <div>
+          <h3>3. Question-Type Breakdown</h3>
+          <table><tr><th>Type</th><th>Qs</th><th>Accuracy</th><th>Avg Speed</th></tr>${mkRows}</table>
+        </div>
+      </div>
+
+      <h3 style="margin-top:18px;">4. Weak Chapters &amp; Mistakes to Reinforce</h3>
+      <table><tr><th>Subject</th><th>Chapter</th><th>Incorrect / Attempts</th><th>Recent Mistake</th></tr>${weakRows}</table>
+    `;
+  } catch (err) {
+    el.innerHTML = `<p style="color:#dc2626;">Error loading report: ${err.message}</p>`;
+  }
 }
 
 function getCoverageSummary() {

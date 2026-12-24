@@ -28,6 +28,7 @@
     <button class="tab" data-tab="formulasTab">Formulas &amp; Daily Drill</button>
     <button class="tab" data-tab="tutorTab">Ask Tutor (Voice)</button>
     <button class="tab" data-tab="analyticsTab">Progress &amp; Analytics</button>
+    <button class="tab" data-tab="parentTab">Parent Report</button>
     <button class="tab" data-tab="coverageTab">Chapter Coverage</button>
     <button class="tab" data-tab="inventoryTab">Materials Inventory</button>
     <button class="tab" data-tab="uploadTab">Upload PDF &amp; Remarks</button>
@@ -238,6 +239,23 @@
         <div id="weakAreasWrap" style="margin-bottom: 18px;"></div>
         <h3>Completed Exams Log</h3>
         <div id="historyTableWrap"></div>
+      </div>
+    </section>
+
+    <!-- TAB 3B: EXHAUSTIVE PARENT REPORT -->
+    <section id="parentTab" class="tab-panel">
+      <div class="card">
+        <div class="row-between">
+          <div>
+            <h2>Exhaustive Parent Progress Report</h2>
+            <p class="hint">Click <strong>Pull Updates</strong> first to fetch your son's latest tests, then view full subject, difficulty, question-type, and speed metrics.</p>
+          </div>
+          <div class="row-gap" style="margin-top:0;">
+            <button class="btn btn-secondary" onclick="loadParentReport()">Refresh Report</button>
+            <button class="btn btn-primary" onclick="window.print()">Print / Save PDF</button>
+          </div>
+        </div>
+        <div id="parentReportContainer"></div>
       </div>
     </section>
 
