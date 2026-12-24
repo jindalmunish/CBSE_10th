@@ -566,6 +566,7 @@ function resetToBuilder() {
 }
 
 function renderAnalytics() {
+  renderPaceForecast();
   const stats = {};
   state.history.forEach(h => {
     if (!stats[h.subject]) stats[h.subject] = { tests: 0, score: 0, max: 0, mins: 0 };
@@ -1177,8 +1178,85 @@ let audioState = {
   playing: false,
   paused: false,
   rate: 1.0,
+  voiceURI: '',
   open: false,
 };
+
+function renderPaceForecast() {
+  const el = document.getElementById('paceForecastCard');
+  if (!el) return;
+  const cov = getCoverageSummary();
+  const totalCh = cov.totalChapters || 1;
+  const doneCh = cov.coveredChapters || 0;
+  const pendingCh = Math.max(0, totalCh - doneCh);
+
+  const now = new Date();
+  const jan31 = new Date('2027-01-31T23:59:59');
+  const daysLeft = Math.max(1, Math.ceil((jan31 - now) / 86400000));
+
+  // Estimate current pace from first recorded exam (minimum 1 day elapsed)
+  let firstMs = now.getTime();
+  state.history.forEach(h => {
+    const t = new Date(h.completed_at || now).getTime();
+    if (!isNaN(t) && t < firstMs) firstMs = t;
+  });
+  const elapsedDays = Math.max(1, Math.ceil((now.getTime() - firstMs) / 86400000));
+  const currentRatePerDay = doneCh / elapsedDays;
+  const requiredRatePerDay = pendingCh / daysLeft;
+
+  const pctDone = Math.round((doneCh / totalCh) * 100);
+  const projectedPctAtJan31 = Math.min(100, Math.round(((doneCh + currentRatePerDay * daysLeft) / totalCh) * 100));
+  const onTrack = projectedPctAtJan31 >= 95;
+
+  const boostMsg = onTrack
+    ? `Awesome momentum! At your current pace (~${(currentRatePerDay * 7).toFixed(1)} chapters/week), you are projected to reach <strong>${projectedPctAtJan31}%</strong> by Jan 31. Keep pushing!`
+    : `Wake-up Push: At your current pace (${doneCh} chapters in ${elapsedDays} day${elapsedDays > 1 ? 's' : ''}), you would only reach <strong>${projectedPctAtJan31}%</strong> by Jan 31! To hit <strong>100%</strong>, step up to <strong>${(requiredRatePerDay * 7).toFixed(1)} chapters/week</strong> (~${Math.max(1, Math.ceil(requiredRatePerDay * 2))} chapters every 2 days). You can easily catch up starting today!`;
+
+  // Simple responsive SVG chart (Today -> Jan 31)
+  const w = 520, h = 150, pad = 28;
+  const x0 = pad, x1 = w - pad;
+  const yBottom = h - pad, yTop = 18;
+  const yNow = yBottom - ((pctDone / 100) * (yBottom - yTop));
+  const yProj = yBottom - ((projectedPctAtJan31 / 100) * (yBottom - yTop));
+
+  let subjBars = '';
+  Object.entries(state.syllabus).forEach(([subj, meta]) => {
+    const chTotal = (meta.chapters || []).length || 1;
+    const chPend = (cov.pendingBySubject[subj] || []).length;
+    const chDone = chTotal - chPend;
+    const p = Math.round((chDone / chTotal) * 100);
+    subjBars += `
+      <div style="margin-top:8px;">
+        <div class="row-between" style="font-size:0.82rem;"><span><strong>${subj}</strong></span><span>${chDone}/${chTotal} (${p}%)</span></div>
+        <div class="bar-track"><div class="bar-fill" style="width:${p}%;background:${p >= 75 ? '#16a34a' : p >= 30 ? '#2563eb' : '#d97706'};"></div></div>
+      </div>`;
+  });
+
+  el.innerHTML = `
+    <div class="forecast-box ${onTrack ? 'ahead' : 'behind'}">
+      <h3 style="margin:0 0 6px;">Jan 31 Syllabus Completion Forecast</h3>
+      <p style="margin:0 0 12px;font-size:0.92rem;">${boostMsg}</p>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;align-items:center;">
+        <div>
+          <svg viewBox="0 0 ${w} ${h}" style="width:100%;max-width:520px;background:#fff;border:1px solid #e2e8f0;border-radius:8px;">
+            <line x1="${x0}" y1="${yBottom}" x2="${x1}" y2="${yBottom}" stroke="#cbd5e1" />
+            <line x1="${x0}" y1="${yTop}" x2="${x0}" y2="${yBottom}" stroke="#cbd5e1" />
+            <line x1="${x0}" y1="${yNow}" x2="${x1}" y2="${yTop}" stroke="#16a34a" stroke-width="2.5" stroke-dasharray="6,4" />
+            <line x1="${x0}" y1="${yNow}" x2="${x1}" y2="${yProj}" stroke="${onTrack ? '#2563eb' : '#dc2626'}" stroke-width="3" />
+            <circle cx="${x0}" cy="${yNow}" r="4" fill="#0f172a" />
+            <circle cx="${x1}" cy="${yTop}" r="4" fill="#16a34a" />
+            <circle cx="${x1}" cy="${yProj}" r="4" fill="${onTrack ? '#2563eb' : '#dc2626'}" />
+            <text x="${x0}" y="${h - 8}" font-size="11" fill="#475569">Today (${pctDone}%)</text>
+            <text x="${x1 - 75}" y="${h - 8}" font-size="11" fill="#475569">Jan 31, 2027</text>
+            <text x="${x1 - 95}" y="${yTop - 4}" font-size="11" fill="#16a34a">Target: 100%</text>
+            <text x="${x1 - 125}" y="${Math.min(yBottom - 6, yProj + 14)}" font-size="11" fill="${onTrack ? '#2563eb' : '#dc2626'}">Your Pace: ${projectedPctAtJan31}%</text>
+          </svg>
+        </div>
+        <div>${subjBars}</div>
+      </div>
+    </div>
+  `;
+}
 
 async function openAudioSummary(subject, chapter) {
   stopAudioSummary();
@@ -1203,6 +1281,14 @@ async function openAudioSummary(subject, chapter) {
     audioState.paused = false;
 
     const pointersHtml = (data.key_pointers || []).map(p => `<li>${p}</li>`).join('');
+    const voices = (window.speechSynthesis && window.speechSynthesis.getVoices()) || [];
+    const preferred = getIndianTeacherVoice();
+    audioState.voiceURI = preferred ? preferred.voiceURI : '';
+    const voiceOpts = voices
+      .filter(v => (v.lang || '').startsWith('en'))
+      .map(v => `<option value="${v.voiceURI}" ${v.voiceURI === audioState.voiceURI ? 'selected' : ''}>${v.name} (${v.lang})</option>`)
+      .join('');
+
     player.innerHTML = `
       <div class="row-between">
         <div>
@@ -1210,18 +1296,25 @@ async function openAudioSummary(subject, chapter) {
           <div class="hint" style="margin:2px 0 0;">~${data.estimated_minutes || 12} min lesson • Press <strong>Spacebar</strong> anytime to Pause / Resume</div>
         </div>
         <div class="row-gap" style="margin-top:0;align-items:center;">
-          <select id="audioRateSelect" onchange="audioState.rate=+this.value" style="width:auto;padding:5px 8px;">
+          <select id="audioVoiceSelect" onchange="changeAudioVoice(this.value)" style="width:auto;max-width:210px;padding:5px 8px;">${voiceOpts || '<option>Default Voice</option>'}</select>
+          <select id="audioRateSelect" onchange="changeAudioRate(+this.value)" style="width:auto;padding:5px 8px;">
+            <option value="0.75">0.75x (Slow)</option>
             <option value="0.9">0.9x</option>
-            <option value="1" selected>1.0x</option>
+            <option value="1" selected>1.0x (Normal)</option>
             <option value="1.15">1.15x</option>
-            <option value="1.3">1.3x</option>
+            <option value="1.25">1.25x (Fast)</option>
+            <option value="1.5">1.5x</option>
           </select>
+          <button class="btn btn-secondary btn-sm" onclick="jumpAudioSection(-1)">◀ Back</button>
           <button id="audioPlayPauseBtn" class="btn btn-primary btn-sm" onclick="toggleAudioPause()">Play</button>
+          <button class="btn btn-secondary btn-sm" onclick="jumpAudioSection(1)">Forward ▶</button>
           <button class="btn btn-secondary btn-sm" onclick="restartAudioSummary()">Restart</button>
           <button class="btn btn-secondary btn-sm" onclick="closeAudioSummary()">Close</button>
         </div>
       </div>
       <div id="audioStatusLine" class="hint" style="margin-top:8px;font-weight:600;">Ready to play (${audioState.paragraphs.length} sections)</div>
+      <div class="bar-track" style="margin-top:6px;"><div id="audioProgressBar" class="bar-fill" style="width:0%;"></div></div>
+      <div class="hint" style="font-size:0.78rem;margin-top:4px;">Tip: For a warmer Indian voice on Mac, download <strong>Rishi (Enhanced)</strong> or <strong>Veena (Enhanced)</strong> in System Settings → Accessibility → Spoken Content → System Voice.</div>
       <details style="margin-top:10px;" open>
         <summary style="cursor:pointer;font-weight:700;">Important Pointers (${(data.key_pointers || []).length})</summary>
         <ul style="margin-top:6px;">${pointersHtml}</ul>
@@ -1240,7 +1333,12 @@ async function openAudioSummary(subject, chapter) {
 function getIndianTeacherVoice() {
   if (!window.speechSynthesis) return null;
   const voices = window.speechSynthesis.getVoices() || [];
+  if (audioState.voiceURI) {
+    const chosen = voices.find(v => v.voiceURI === audioState.voiceURI);
+    if (chosen) return chosen;
+  }
   return (
+    voices.find(v => /rishi|veena|lekha|isha|sangeeta/i.test(v.name) && /enhanced|premium|natural/i.test(v.name)) ||
     voices.find(v => /rishi|veena|lekha|isha|sangeeta/i.test(v.name)) ||
     voices.find(v => v.lang === 'en-IN') ||
     voices.find(v => (v.lang || '').startsWith('en-GB')) ||
@@ -1249,25 +1347,56 @@ function getIndianTeacherVoice() {
   );
 }
 
+function changeAudioRate(newRate) {
+  audioState.rate = newRate;
+  if (audioState.playing && !audioState.paused && window.speechSynthesis) {
+    window.speechSynthesis.cancel();
+    speakNextParagraph();
+  }
+}
+
+function changeAudioVoice(uri) {
+  audioState.voiceURI = uri;
+  if (audioState.playing && !audioState.paused && window.speechSynthesis) {
+    window.speechSynthesis.cancel();
+    speakNextParagraph();
+  }
+}
+
+function jumpAudioSection(delta) {
+  if (!audioState.paragraphs.length) return;
+  audioState.idx = Math.max(0, Math.min(audioState.paragraphs.length - 1, audioState.idx + delta));
+  if (window.speechSynthesis) window.speechSynthesis.cancel();
+  audioState.playing = true;
+  audioState.paused = false;
+  const btn = document.getElementById('audioPlayPauseBtn');
+  if (btn) btn.textContent = 'Pause';
+  speakNextParagraph();
+}
+
 function speakNextParagraph() {
   if (!audioState.playing || audioState.paused) return;
-  if (audioState.idx >= audioState.paragraphs.length) {
+  const total = audioState.paragraphs.length;
+  const bar = document.getElementById('audioProgressBar');
+  if (audioState.idx >= total) {
     audioState.playing = false;
     const btn = document.getElementById('audioPlayPauseBtn');
     const st = document.getElementById('audioStatusLine');
     if (btn) btn.textContent = 'Play';
     if (st) st.textContent = 'Finished summary!';
+    if (bar) bar.style.width = '100%';
     return;
   }
   const st = document.getElementById('audioStatusLine');
-  if (st) st.textContent = `Speaking section ${audioState.idx + 1} of ${audioState.paragraphs.length}...`;
+  if (st) st.textContent = `Speaking section ${audioState.idx + 1} of ${total}...`;
+  if (bar) bar.style.width = `${Math.round(((audioState.idx + 1) / total) * 100)}%`;
 
   const utt = new SpeechSynthesisUtterance(audioState.paragraphs[audioState.idx]);
   const voice = getIndianTeacherVoice();
   if (voice) utt.voice = voice;
   utt.lang = (voice && voice.lang) || 'en-IN';
   utt.pitch = 1.0;
-  utt.rate = Math.min(1.3, (audioState.rate || 1.0) * 0.95);
+  utt.rate = audioState.rate || 1.0;
   utt.onend = () => {
     if (audioState.playing && !audioState.paused) {
       audioState.idx++;
