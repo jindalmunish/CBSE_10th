@@ -1,0 +1,335 @@
+{
+  "exam_id": "exam_20261225_132651_8a7ac6",
+  "created_at": "2026-12-25T13:26:51",
+  "subject": "Science",
+  "chapters": [
+    "Ch 1: Chemical Reactions and Equations"
+  ],
+  "difficulty": "CBSE Standard Mix",
+  "duration_min": 24,
+  "total_marks": 12,
+  "title": "Science (086) - Class 10 Board Assessment: Chemical Reactions and Equations",
+  "instructions": [
+    "All questions are compulsory.",
+    "Section A consists of 5 MCQs (1 mark each).",
+    "Section B consists of 2 Very Short Answer questions (2 marks each).",
+    "Section C consists of 1 Short Answer question (3 marks).",
+    "Use LaTeX for all chemical equations and mathematical expressions."
+  ],
+  "questions": [
+    {
+      "q_no": 1,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Easy",
+      "chapter": "Chemical Reactions and Equations",
+      "question_text": "Which of the following is an example of a decomposition reaction?",
+      "options": [
+        "A) $2H_2 + O_2 \\rightarrow 2H_2O$",
+        "B) $CaCO_3 \\rightarrow CaO + CO_2$",
+        "C) $Zn + CuSO_4 \\rightarrow ZnSO_4 + Cu$",
+        "D) $NaOH + HCl \\rightarrow NaCl + H_2O$"
+      ],
+      "correct_option": "B",
+      "explanation": "A decomposition reaction involves a single reactant breaking down into two or more simpler products. Option B shows the thermal decomposition of calcium carbonate.",
+      "marking_scheme_points": [
+        "Correct option identified: B"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 2,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Chemical Reactions and Equations",
+      "question_text": "In the reaction $Fe_2O_3 + 2Al \\rightarrow Al_2O_3 + 2Fe$, which substance is being oxidized?",
+      "options": [
+        "A) $Fe_2O_3$",
+        "B) $Al$",
+        "C) $Al_2O_3$",
+        "D) $Fe$"
+      ],
+      "correct_option": "B",
+      "explanation": "Oxidation is the gain of oxygen. Aluminum ($Al$) gains oxygen to form $Al_2O_3$, therefore $Al$ is oxidized.",
+      "marking_scheme_points": [
+        "Correct option identified: B"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 3,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Chemical Reactions and Equations",
+      "question_text": "What is observed when a piece of iron nail is dipped in copper sulphate solution?",
+      "options": [
+        "A) The solution turns light green and a reddish-brown deposit forms on the nail.",
+        "B) The solution turns colorless and a grey deposit forms on the nail.",
+        "C) The solution remains blue and no reaction occurs.",
+        "D) The solution turns dark blue and bubbles of gas are evolved."
+      ],
+      "correct_option": "A",
+      "explanation": "Iron is more reactive than copper and displaces it from copper sulphate, forming ferrous sulphate (light green) and depositing copper (reddish-brown).",
+      "marking_scheme_points": [
+        "Correct option identified: A"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 4,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Chemical Reactions and Equations",
+      "question_text": "Which of the following statements about the reaction $2PbO + C \\rightarrow 2Pb + CO_2$ is correct?",
+      "options": [
+        "A) Lead is getting reduced.",
+        "B) Carbon dioxide is getting oxidized.",
+        "C) Carbon is getting oxidized.",
+        "D) Lead oxide is getting oxidized."
+      ],
+      "correct_option": "C",
+      "explanation": "Carbon gains oxygen to become $CO_2$, so it is oxidized. Lead oxide ($PbO$) loses oxygen, so it is reduced.",
+      "marking_scheme_points": [
+        "Correct option identified: C"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 5,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Chemical Reactions and Equations",
+      "question_text": "The reaction $BaCl_2(aq) + Na_2SO_4(aq) \\rightarrow BaSO_4(s) + 2NaCl(aq)$ is an example of:",
+      "options": [
+        "A) Combination reaction",
+        "B) Displacement reaction",
+        "C) Double displacement reaction",
+        "D) Decomposition reaction"
+      ],
+      "correct_option": "C",
+      "explanation": "This reaction involves the exchange of ions between two reactants to form a precipitate, which characterizes a double displacement reaction.",
+      "marking_scheme_points": [
+        "Correct option identified: C"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 6,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Medium",
+      "chapter": "Chemical Reactions and Equations",
+      "question_text": "Why should a magnesium ribbon be cleaned before burning in air?",
+      "options": [],
+      "correct_option": "",
+      "explanation": "Magnesium reacts with atmospheric oxygen to form a protective layer of magnesium oxide, which hinders further burning.",
+      "marking_scheme_points": [
+        "Mention of protective layer of magnesium oxide (1 mark)",
+        "Explanation that it prevents smooth burning (1 mark)"
+      ],
+      "model_answer": "Magnesium ribbon is cleaned with sandpaper before burning to remove the protective layer of magnesium oxide ($MgO$) formed on its surface due to reaction with atmospheric oxygen. This layer prevents the magnesium from burning easily.",
+      "word_limit": "30-40 words"
+    },
+    {
+      "q_no": 7,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Medium",
+      "chapter": "Chemical Reactions and Equations",
+      "question_text": "Define a precipitation reaction. Give one example with a balanced chemical equation.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "A precipitation reaction is a reaction where an insoluble solid (precipitate) is formed.",
+      "marking_scheme_points": [
+        "Definition of precipitation reaction (1 mark)",
+        "Correct balanced chemical equation (1 mark)"
+      ],
+      "model_answer": "A reaction in which an insoluble solid (precipitate) is formed when two aqueous solutions are mixed is called a precipitation reaction. Example: $AgNO_3(aq) + NaCl(aq) \\rightarrow AgCl(s) + NaNO_3(aq)$",
+      "word_limit": "40-50 words"
+    },
+    {
+      "q_no": 8,
+      "section": "Section C",
+      "type": "written",
+      "marks": 3,
+      "level": "Hard",
+      "chapter": "Chemical Reactions and Equations",
+      "question_text": "Explain the following terms with one example each: (a) Corrosion, (b) Rancidity.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "Corrosion is the gradual destruction of metals due to chemical reactions with the environment. Rancidity is the oxidation of fats/oils in food leading to bad smell/taste.",
+      "marking_scheme_points": [
+        "Definition of corrosion with example (1.5 marks)",
+        "Definition of rancidity with example (1.5 marks)"
+      ],
+      "model_answer": "(a) Corrosion: The process where metals are eaten up gradually by the action of air, moisture, or chemicals on their surface. Example: Rusting of iron ($Fe_2O_3 \\cdot xH_2O$). (b) Rancidity: The oxidation of fats and oils in food materials, resulting in a change in smell and taste. Example: Chips packets are flushed with nitrogen gas to prevent rancidity.",
+      "word_limit": "60-80 words"
+    }
+  ],
+  "status": "completed",
+  "evaluation": {
+    "completed_at": "2026-12-25T13:42:24",
+    "time_taken_sec": 919,
+    "time_taken_min": 15.32,
+    "mcq_score": 5.0,
+    "mcq_max": 5.0,
+    "written_score": 7.0,
+    "written_max": 7.0,
+    "total_score": 12.0,
+    "max_marks": 12.0,
+    "percentage": 100.0,
+    "uploaded_sheets": [
+      "1_IMG_1902.HEIC"
+    ],
+    "mcq_results": [
+      {
+        "q_no": 1,
+        "chapter": "Chemical Reactions and Equations",
+        "level": "Easy",
+        "question_text": "Which of the following is an example of a decomposition reaction?",
+        "chosen": "B",
+        "chosen_text": "B) $CaCO_3 \\rightarrow CaO + CO_2$",
+        "correct": "B",
+        "correct_text": "B) $CaCO_3 \\rightarrow CaO + CO_2$",
+        "explanation": "A decomposition reaction involves a single reactant breaking down into two or more simpler products. Option B shows the thermal decomposition of calcium carbonate.",
+        "time_spent_sec": 8,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 2,
+        "chapter": "Chemical Reactions and Equations",
+        "level": "Medium",
+        "question_text": "In the reaction $Fe_2O_3 + 2Al \\rightarrow Al_2O_3 + 2Fe$, which substance is being oxidized?",
+        "chosen": "B",
+        "chosen_text": "B) $Al$",
+        "correct": "B",
+        "correct_text": "B) $Al$",
+        "explanation": "Oxidation is the gain of oxygen. Aluminum ($Al$) gains oxygen to form $Al_2O_3$, therefore $Al$ is oxidized.",
+        "time_spent_sec": 18,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 3,
+        "chapter": "Chemical Reactions and Equations",
+        "level": "Medium",
+        "question_text": "What is observed when a piece of iron nail is dipped in copper sulphate solution?",
+        "chosen": "A",
+        "chosen_text": "A) The solution turns light green and a reddish-brown deposit forms on the nail.",
+        "correct": "A",
+        "correct_text": "A) The solution turns light green and a reddish-brown deposit forms on the nail.",
+        "explanation": "Iron is more reactive than copper and displaces it from copper sulphate, forming ferrous sulphate (light green) and depositing copper (reddish-brown).",
+        "time_spent_sec": 20,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 4,
+        "chapter": "Chemical Reactions and Equations",
+        "level": "Hard",
+        "question_text": "Which of the following statements about the reaction $2PbO + C \\rightarrow 2Pb + CO_2$ is correct?",
+        "chosen": "C",
+        "chosen_text": "C) Carbon is getting oxidized.",
+        "correct": "C",
+        "correct_text": "C) Carbon is getting oxidized.",
+        "explanation": "Carbon gains oxygen to become $CO_2$, so it is oxidized. Lead oxide ($PbO$) loses oxygen, so it is reduced.",
+        "time_spent_sec": 26,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 5,
+        "chapter": "Chemical Reactions and Equations",
+        "level": "Medium",
+        "question_text": "The reaction $BaCl_2(aq) + Na_2SO_4(aq) \\rightarrow BaSO_4(s) + 2NaCl(aq)$ is an example of:",
+        "chosen": "C",
+        "chosen_text": "C) Double displacement reaction",
+        "correct": "C",
+        "correct_text": "C) Double displacement reaction",
+        "explanation": "This reaction involves the exchange of ions between two reactants to form a precipitate, which characterizes a double displacement reaction.",
+        "time_spent_sec": 0,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      }
+    ],
+    "written_evaluations": [
+      {
+        "q_no": 6,
+        "marks_awarded": 2.0,
+        "max_marks": 2,
+        "what_was_correct": "The student correctly identified the presence of a magnesium oxide (MgO) layer and explained that it prevents the reaction from occurring.",
+        "what_was_missing_or_wrong": "Nothing significant; the core scientific reasoning is present.",
+        "cbse_improvement_tip": "Use the specific phrase 'protective layer' and mention that it forms due to 'atmospheric oxygen' to sound more technically precise.",
+        "suggested_exact_answer": "Magnesium ribbon is cleaned to remove the protective layer of magnesium oxide (MgO) formed on its surface due to reaction with atmospheric oxygen. This layer prevents the magnesium from burning easily.",
+        "chapter": "Chemical Reactions and Equations",
+        "level": "Medium",
+        "question_text": "Why should a magnesium ribbon be cleaned before burning in air?",
+        "marking_scheme_points": [
+          "Mention of protective layer of magnesium oxide (1 mark)",
+          "Explanation that it prevents smooth burning (1 mark)"
+        ],
+        "model_answer": "Magnesium ribbon is cleaned with sandpaper before burning to remove the protective layer of magnesium oxide ($MgO$) formed on its surface due to reaction with atmospheric oxygen. This layer prevents the magnesium from burning easily.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 7,
+        "marks_awarded": 2.0,
+        "max_marks": 2,
+        "what_was_correct": "The definition correctly identifies the formation of a solid from aqueous solutions. The chemical equation provided is perfectly balanced and includes correct state symbols (aq, s).",
+        "what_was_missing_or_wrong": "Minor spelling error in 'aqueous' (written as 'aqueas'), but the scientific content is accurate.",
+        "cbse_improvement_tip": "To make the precipitate stand out, you can use a downward arrow (↓) next to the insoluble solid, e.g., BaSO4(s)↓.",
+        "suggested_exact_answer": "A reaction in which an insoluble solid (precipitate) is formed when two aqueous solutions are mixed is called a precipitation reaction. Example: BaCl2(aq) + Na2SO4(aq) → BaSO4(s) + 2NaCl(aq).",
+        "chapter": "Chemical Reactions and Equations",
+        "level": "Medium",
+        "question_text": "Define a precipitation reaction. Give one example with a balanced chemical equation.",
+        "marking_scheme_points": [
+          "Definition of precipitation reaction (1 mark)",
+          "Correct balanced chemical equation (1 mark)"
+        ],
+        "model_answer": "A reaction in which an insoluble solid (precipitate) is formed when two aqueous solutions are mixed is called a precipitation reaction. Example: $AgNO_3(aq) + NaCl(aq) \\rightarrow AgCl(s) + NaNO_3(aq)$",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 8,
+        "marks_awarded": 3.0,
+        "max_marks": 3,
+        "what_was_correct": "Both Corrosion and Rancidity are defined accurately with appropriate real-world examples (Rusting of iron and Spoiled butter).",
+        "what_was_missing_or_wrong": "None. The student covered all parts of the question effectively.",
+        "cbse_improvement_tip": "In the definition of corrosion, specifically mention the agents involved, such as 'moisture, air, or acids', to gain full marks in more complex marking schemes.",
+        "suggested_exact_answer": "(a) Corrosion: The gradual destruction of metals by the action of air and moisture on their surface. Example: Rusting of iron. (b) Rancidity: The oxidation of fats and oils in food, leading to an unpleasant smell and taste. Example: Spoiled butter or chips becoming stale.",
+        "chapter": "Chemical Reactions and Equations",
+        "level": "Hard",
+        "question_text": "Explain the following terms with one example each: (a) Corrosion, (b) Rancidity.",
+        "marking_scheme_points": [
+          "Definition of corrosion with example (1.5 marks)",
+          "Definition of rancidity with example (1.5 marks)"
+        ],
+        "model_answer": "(a) Corrosion: The process where metals are eaten up gradually by the action of air, moisture, or chemicals on their surface. Example: Rusting of iron ($Fe_2O_3 \\cdot xH_2O$). (b) Rancidity: The oxidation of fats and oils in food materials, resulting in a change in smell and taste. Example: Chips packets are flushed with nitrogen gas to prevent rancidity.",
+        "time_spent_sec": 0
+      }
+    ],
+    "overall_written_feedback": "Excellent performance! Your handwriting is legible, and you have a strong grasp of chemical concepts and balanced equations. To reach a perfect score, focus on technical vocabulary like 'atmospheric oxygen' and 'protective layer' while ensuring correct spellings of scientific terms."
+  }
+}

@@ -334,5 +334,104 @@
         "is_correct": true
       }
     ]
+  },
+  {
+    "exam_id": "exam_20261225_132651_8a7ac6",
+    "completed_at": "2026-12-25T13:42:24",
+    "title": "Science (086) - Class 10 Board Assessment: Chemical Reactions and Equations",
+    "subject": "Science",
+    "chapters": [
+      "Ch 1: Chemical Reactions and Equations"
+    ],
+    "score": 12.0,
+    "max_marks": 12.0,
+    "percentage": 100.0,
+    "time_taken_min": 15.32,
+    "duration_min": 24,
+    "question_timings": [
+      {
+        "q_no": 1,
+        "marks": 1.0,
+        "level": "Easy",
+        "chapter": "Chemical Reactions and Equations",
+        "time_sec": 8,
+        "visits": 1,
+        "answered_at_sec": 21,
+        "is_correct": true
+      },
+      {
+        "q_no": 2,
+        "marks": 1.0,
+        "level": "Medium",
+        "chapter": "Chemical Reactions and Equations",
+        "time_sec": 18,
+        "visits": 1,
+        "answered_at_sec": 29,
+        "is_correct": true
+      },
+      {
+        "q_no": 3,
+        "marks": 1.0,
+        "level": "Medium",
+        "chapter": "Chemical Reactions and Equations",
+        "time_sec": 20,
+        "visits": 1,
+        "answered_at_sec": 47,
+        "is_correct": true
+      },
+      {
+        "q_no": 4,
+        "marks": 1.0,
+        "level": "Hard",
+        "chapter": "Chemical Reactions and Equations",
+        "time_sec": 26,
+        "visits": 1,
+        "answered_at_sec": 79,
+        "is_correct": true
+      },
+      {
+        "q_no": 5,
+        "marks": 1.0,
+        "level": "Medium",
+        "chapter": "Chemical Reactions and Equations",
+        "time_sec": 0,
+        "visits": 1,
+        "answered_at_sec": 92,
+        "is_correct": true
+      },
+      {
+        "q_no": 6,
+        "marks": 2.0,
+        "level": "Medium",
+        "chapter": "Chemical Reactions and Equations",
+        "time_sec": 0,
+        "visits": 0,
+        "marked_answered": true,
+        "answered_at_sec": 184,
+        "is_correct": true
+      },
+      {
+        "q_no": 7,
+        "marks": 2.0,
+        "level": "Medium",
+        "chapter": "Chemical Reactions and Equations",
+        "time_sec": 0,
+        "visits": 0,
+        "marked_answered": true,
+        "answered_at_sec": 470,
+        "is_correct": true
+      },
+      {
+        "q_no": 8,
+        "marks": 3.0,
+        "level": "Hard",
+        "chapter": "Chemical Reactions and Equations",
+        "time_sec": 0,
+        "visits": 0,
+        "marked_answered": true,
+        "answered_at_sec": 879,
+        "is_correct": true
+      }
+    ]
   }
 ]

@@ -66,5 +66,12 @@
     "attempts": 1,
     "incorrect_count": 0,
     "recent_mistakes": []
+  },
+  {
+    "subject": "Science",
+    "chapter": "Chemical Reactions and Equations",
+    "attempts": 8,
+    "incorrect_count": 0,
+    "recent_mistakes": []
   }
 ]
