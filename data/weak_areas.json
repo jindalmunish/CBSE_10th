@@ -73,5 +73,12 @@
     "attempts": 8,
     "incorrect_count": 0,
     "recent_mistakes": []
+  },
+  {
+    "subject": "Mathematics",
+    "chapter": "Polynomials",
+    "attempts": 8,
+    "incorrect_count": 0,
+    "recent_mistakes": []
   }
 ]

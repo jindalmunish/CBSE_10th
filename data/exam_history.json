@@ -433,5 +433,104 @@
         "is_correct": true
       }
     ]
+  },
+  {
+    "exam_id": "exam_20261225_141115_315be0",
+    "completed_at": "2026-12-25T14:23:34",
+    "title": "Class X Mathematics (Standard) - Unit Test: Polynomials (Session 2026-27)",
+    "subject": "Mathematics",
+    "chapters": [
+      "Ch 2: Polynomials"
+    ],
+    "score": 12.0,
+    "max_marks": 12.0,
+    "percentage": 100.0,
+    "time_taken_min": 11.97,
+    "duration_min": 24,
+    "question_timings": [
+      {
+        "q_no": 1,
+        "marks": 1.0,
+        "level": "Medium",
+        "chapter": "Polynomials",
+        "time_sec": 22,
+        "visits": 1,
+        "answered_at_sec": 29,
+        "is_correct": true
+      },
+      {
+        "q_no": 2,
+        "marks": 1.0,
+        "level": "Easy",
+        "chapter": "Polynomials",
+        "time_sec": 5,
+        "visits": 1,
+        "answered_at_sec": 50,
+        "is_correct": true
+      },
+      {
+        "q_no": 3,
+        "marks": 1.0,
+        "level": "Hard",
+        "chapter": "Polynomials",
+        "time_sec": 0,
+        "visits": 1,
+        "answered_at_sec": 186,
+        "is_correct": true
+      },
+      {
+        "q_no": 4,
+        "marks": 1.0,
+        "level": "Medium",
+        "chapter": "Polynomials",
+        "time_sec": 104,
+        "visits": 1,
+        "answered_at_sec": 55,
+        "is_correct": true
+      },
+      {
+        "q_no": 5,
+        "marks": 1.0,
+        "level": "Hard",
+        "chapter": "Polynomials",
+        "time_sec": 27,
+        "visits": 1,
+        "answered_at_sec": 159,
+        "is_correct": true
+      },
+      {
+        "q_no": 6,
+        "marks": 2.0,
+        "level": "Medium",
+        "chapter": "Polynomials",
+        "time_sec": 0,
+        "visits": 0,
+        "marked_answered": true,
+        "answered_at_sec": 354,
+        "is_correct": true
+      },
+      {
+        "q_no": 7,
+        "marks": 2.0,
+        "level": "Hard",
+        "chapter": "Polynomials",
+        "time_sec": 0,
+        "visits": 0,
+        "marked_answered": true,
+        "answered_at_sec": 503,
+        "is_correct": true
+      },
+      {
+        "q_no": 8,
+        "marks": 3.0,
+        "level": "Hard",
+        "chapter": "Polynomials",
+        "time_sec": 0,
+        "visits": 0,
+        "marked_answered": true,
+        "answered_at_sec": 647,
+        "is_correct": true
+      }
+    ]
   }
 ]

@@ -1,0 +1,345 @@
+{
+  "exam_id": "exam_20261225_141115_315be0",
+  "created_at": "2026-12-25T14:11:15",
+  "subject": "Mathematics",
+  "chapters": [
+    "Ch 2: Polynomials"
+  ],
+  "difficulty": "CBSE Standard Mix",
+  "duration_min": 24,
+  "total_marks": 12,
+  "title": "Class X Mathematics (Standard) - Unit Test: Polynomials (Session 2026-27)",
+  "instructions": [
+    "This paper consists of 8 questions divided into three sections: A, B, and C.",
+    "Section A comprises 5 MCQs (including 1 Assertion-Reason) of 1 mark each.",
+    "Section B comprises 2 Very Short Answer (VSA) questions of 2 marks each.",
+    "Section C comprises 1 Short Answer (SA) question of 3 marks.",
+    "Total marks: 12. Time allowed: 24 minutes.",
+    "Use of calculators is strictly prohibited."
+  ],
+  "questions": [
+    {
+      "q_no": 1,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Polynomials",
+      "question_text": "If $\\alpha$ and $\\beta$ are the zeros of the quadratic polynomial $p(x) = 4x^2 + 3x + 7$, then the value of $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$ is:",
+      "options": [
+        "A) $\\frac{3}{7}$",
+        "B) $-\\frac{3}{7}$",
+        "C) $\\frac{7}{3}$",
+        "D) $-\\frac{7}{3}$"
+      ],
+      "correct_option": "B",
+      "explanation": "Sum of zeros $\\alpha + \\beta = -\\frac{b}{a} = -\\frac{3}{4}$ and product $\\alpha\\beta = \\frac{c}{a} = \\frac{7}{4}$. Thus, $\\frac{1}{\\alpha} + \\frac{1}{\\beta} = \\frac{\\alpha + \\beta}{\\alpha\\beta} = \\frac{-3/4}{7/4} = -\\frac{3}{7}$.",
+      "marking_scheme_points": [
+        "Identifying sum and product of zeros: 1/2 mark",
+        "Simplifying the expression and substituting values: 1/2 mark"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 2,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Easy",
+      "chapter": "Polynomials",
+      "question_text": "If one zero of the quadratic polynomial $x^2 + 3x + k$ is $2$, then the value of $k$ is:",
+      "options": [
+        "A) $10$",
+        "B) $-10$",
+        "C) $5$",
+        "D) $-5$"
+      ],
+      "correct_option": "B",
+      "explanation": "Since $2$ is a zero, $p(2) = 0$. Substituting $x=2$: $(2)^2 + 3(2) + k = 0 \\Rightarrow 4 + 6 + k = 0 \\Rightarrow k = -10$.",
+      "marking_scheme_points": [
+        "Substituting $x=2$ into the polynomial: 1/2 mark",
+        "Solving for $k$: 1/2 mark"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 3,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Polynomials",
+      "question_text": "Direction: In the following question, a statement of Assertion (A) is followed by a statement of Reason (R). \nAssertion (A): The quadratic polynomial $p(x) = x^2 - 4x + 4$ has two equal real zeros. \nReason (R): A quadratic polynomial $ax^2 + bx + c$ has two equal zeros if its discriminant $D = b^2 - 4ac$ is equal to zero.",
+      "options": [
+        "A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A).",
+        "B) Both Assertion (A) and Reason (R) are true but Reason (R) is not the correct explanation of Assertion (A).",
+        "C) Assertion (A) is true but Reason (R) is false.",
+        "D) Assertion (A) is false but Reason (R) is true."
+      ],
+      "correct_option": "A",
+      "explanation": "For $p(x) = x^2 - 4x + 4$, $D = (-4)^2 - 4(1)(4) = 16 - 16 = 0$. Since $D=0$, the zeros are equal (both are $x=2$). The Reason correctly explains the condition for equal zeros.",
+      "marking_scheme_points": [
+        "Verification of Assertion using D=0: 1/2 mark",
+        "Relating Reason to Assertion: 1/2 mark"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 4,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Polynomials",
+      "question_text": "The number of polynomials having zeros as $-2$ and $5$ is:",
+      "options": [
+        "A) Exactly 1",
+        "B) Exactly 2",
+        "C) Exactly 3",
+        "D) More than 3"
+      ],
+      "correct_option": "D",
+      "explanation": "A polynomial with zeros $\\alpha$ and $\\beta$ is given by $k[x^2 - (\\alpha+\\beta)x + \\alpha\\beta]$, where $k$ is any non-zero real number. Since $k$ can take infinite values, there are infinitely many such polynomials.",
+      "marking_scheme_points": [
+        "Understanding the role of the constant $k$ in the polynomial family: 1 mark"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 5,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Polynomials",
+      "question_text": "If the sum of the zeros of the polynomial $p(x) = (k+1)x^2 + (2k+3)x + (3k+4)$ is $-1$, then the product of its zeros is:",
+      "options": [
+        "A) $0$",
+        "B) $1$",
+        "C) $2$",
+        "D) $3$"
+      ],
+      "correct_option": "C",
+      "explanation": "Sum $= -\\frac{2k+3}{k+1} = -1 \\Rightarrow 2k+3 = k+1 \\Rightarrow k = -2$. Product $= \\frac{3k+4}{k+1} = \\frac{3(-2)+4}{-2+1} = \\frac{-2}{-1} = 2$.",
+      "marking_scheme_points": [
+        "Finding the value of $k$ from the sum: 1/2 mark",
+        "Calculating the product using $k$: 1/2 mark"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 6,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Medium",
+      "chapter": "Polynomials",
+      "question_text": "If $\\alpha$ and $\\beta$ are the zeros of the polynomial $p(x) = x^2 - 5x + k$ such that $\\alpha - \\beta = 1$, find the value of $k$.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "Using the relationship between coefficients and the given difference of zeros to solve for the unknown constant.",
+      "marking_scheme_points": [
+        "State $\\alpha + \\beta = 5$: 0.5 mark",
+        "Solve $\\alpha + \\beta = 5$ and $\\alpha - \\beta = 1$ to find $\\alpha = 3, \\beta = 2$: 1 mark",
+        "Use $\\alpha\\beta = k$ to find $k = 6$: 0.5 mark"
+      ],
+      "model_answer": "Given $p(x) = x^2 - 5x + k$. \nFrom the coefficients, Sum of zeros $\\alpha + \\beta = -(-5)/1 = 5$. \nWe are given $\\alpha - \\beta = 1$. \nAdding the two equations: $(\\alpha + \\beta) + (\\alpha - \\beta) = 5 + 1 \\Rightarrow 2\\alpha = 6 \\Rightarrow \\alpha = 3$. \nSubstituting $\\alpha = 3$ in $\\alpha + \\beta = 5$, we get $3 + \\beta = 5 \\Rightarrow \\beta = 2$. \nNow, Product of zeros $\\alpha\\beta = \\frac{c}{a} = \\frac{k}{1} = k$. \nTherefore, $k = 3 \\times 2 = 6$.",
+      "word_limit": "40-50 words"
+    },
+    {
+      "q_no": 7,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Hard",
+      "chapter": "Polynomials",
+      "question_text": "Find the zeros of the quadratic polynomial $4\\sqrt{3}x^2 + 5x - 2\\sqrt{3}$ by factorization.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "Splitting the middle term using the product of $a$ and $c$ ($4\\sqrt{3} \\times -2\\sqrt{3} = -24$).",
+      "marking_scheme_points": [
+        "Splitting the middle term into $8x$ and $-3x$: 1 mark",
+        "Factorizing and finding both zeros: 1 mark"
+      ],
+      "model_answer": "Given $p(x) = 4\\sqrt{3}x^2 + 5x - 2\\sqrt{3}$. \nTo factorize, we need two numbers whose product is $4\\sqrt{3} \\times (-2\\sqrt{3}) = -24$ and sum is $5$. The numbers are $8$ and $-3$. \n$4\\sqrt{3}x^2 + 8x - 3x - 2\\sqrt{3} = 0$ \n$4x(\\sqrt{3}x + 2) - \\sqrt{3}(\\sqrt{3}x + 2) = 0$ \n$(4x - \\sqrt{3})(\\sqrt{3}x + 2) = 0$ \nSo, $4x - \\sqrt{3} = 0 \\Rightarrow x = \\frac{\\sqrt{3}}{4}$ or $\\sqrt{3}x + 2 = 0 \\Rightarrow x = -\\frac{2}{\\sqrt{3}}$. \nThe zeros are $\\frac{\\sqrt{3}}{4}$ and $-\\frac{2\\sqrt{3}}{3}$.",
+      "word_limit": "40-50 words"
+    },
+    {
+      "q_no": 8,
+      "section": "Section C",
+      "type": "written",
+      "marks": 3,
+      "level": "Hard",
+      "chapter": "Polynomials",
+      "question_text": "If $\\alpha$ and $\\beta$ are the zeros of the quadratic polynomial $p(x) = 2x^2 + 5x + k$, find the value of $k$ such that $(\\alpha + \\beta)^2 - \\alpha\\beta = \\frac{21}{4}$.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "Using algebraic identities and the relationship between zeros and coefficients to find the value of $k$.",
+      "marking_scheme_points": [
+        "Writing $\\alpha + \\beta = -5/2$ and $\\alpha\\beta = k/2$: 1 mark",
+        "Substituting values into the given equation $(\\alpha + \\beta)^2 - \\alpha\\beta = 21/4$: 1 mark",
+        "Solving for $k$: 1 mark"
+      ],
+      "model_answer": "For the polynomial $p(x) = 2x^2 + 5x + k$: \nSum of zeros, $\\alpha + \\beta = -\\frac{b}{a} = -\\frac{5}{2}$ \nProduct of zeros, $\\alpha\\beta = \\frac{c}{a} = \\frac{k}{2}$ \nGiven condition: $(\\alpha + \\beta)^2 - \\alpha\\beta = \\frac{21}{4}$ \nSubstituting the values: \n$(-\\frac{5}{2})^2 - \\frac{k}{2} = \\frac{21}{4}$ \n$\\frac{25}{4} - \\frac{k}{2} = \\frac{21}{4}$ \nSubtracting $\\frac{25}{4}$ from both sides: \n$-\\frac{k}{2} = \\frac{21}{4} - \\frac{25}{4}$ \n$-\\frac{k}{2} = -\\frac{4}{4}$ \n$-\\frac{k}{2} = -1$ \n$k = 2$. \nThus, the value of $k$ is $2$.",
+      "word_limit": "60-80 words"
+    }
+  ],
+  "status": "completed",
+  "evaluation": {
+    "completed_at": "2026-12-25T14:23:34",
+    "time_taken_sec": 718,
+    "time_taken_min": 11.97,
+    "mcq_score": 5.0,
+    "mcq_max": 5.0,
+    "written_score": 7.0,
+    "written_max": 7.0,
+    "total_score": 12.0,
+    "max_marks": 12.0,
+    "percentage": 100.0,
+    "uploaded_sheets": [
+      "1_IMG_1903.HEIC",
+      "2_IMG_1904.HEIC"
+    ],
+    "mcq_results": [
+      {
+        "q_no": 1,
+        "chapter": "Polynomials",
+        "level": "Medium",
+        "question_text": "If $\\alpha$ and $\\beta$ are the zeros of the quadratic polynomial $p(x) = 4x^2 + 3x + 7$, then the value of $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$ is:",
+        "chosen": "B",
+        "chosen_text": "B) $-\\frac{3}{7}$",
+        "correct": "B",
+        "correct_text": "B) $-\\frac{3}{7}$",
+        "explanation": "Sum of zeros $\\alpha + \\beta = -\\frac{b}{a} = -\\frac{3}{4}$ and product $\\alpha\\beta = \\frac{c}{a} = \\frac{7}{4}$. Thus, $\\frac{1}{\\alpha} + \\frac{1}{\\beta} = \\frac{\\alpha + \\beta}{\\alpha\\beta} = \\frac{-3/4}{7/4} = -\\frac{3}{7}$.",
+        "time_spent_sec": 22,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 2,
+        "chapter": "Polynomials",
+        "level": "Easy",
+        "question_text": "If one zero of the quadratic polynomial $x^2 + 3x + k$ is $2$, then the value of $k$ is:",
+        "chosen": "B",
+        "chosen_text": "B) $-10$",
+        "correct": "B",
+        "correct_text": "B) $-10$",
+        "explanation": "Since $2$ is a zero, $p(2) = 0$. Substituting $x=2$: $(2)^2 + 3(2) + k = 0 \\Rightarrow 4 + 6 + k = 0 \\Rightarrow k = -10$.",
+        "time_spent_sec": 5,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 3,
+        "chapter": "Polynomials",
+        "level": "Hard",
+        "question_text": "Direction: In the following question, a statement of Assertion (A) is followed by a statement of Reason (R). \nAssertion (A): The quadratic polynomial $p(x) = x^2 - 4x + 4$ has two equal real zeros. \nReason (R): A quadratic polynomial $ax^2 + bx + c$ has two equal zeros if its discriminant $D = b^2 - 4ac$ is equal to zero.",
+        "chosen": "A",
+        "chosen_text": "A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A).",
+        "correct": "A",
+        "correct_text": "A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A).",
+        "explanation": "For $p(x) = x^2 - 4x + 4$, $D = (-4)^2 - 4(1)(4) = 16 - 16 = 0$. Since $D=0$, the zeros are equal (both are $x=2$). The Reason correctly explains the condition for equal zeros.",
+        "time_spent_sec": 0,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 4,
+        "chapter": "Polynomials",
+        "level": "Medium",
+        "question_text": "The number of polynomials having zeros as $-2$ and $5$ is:",
+        "chosen": "D",
+        "chosen_text": "D) More than 3",
+        "correct": "D",
+        "correct_text": "D) More than 3",
+        "explanation": "A polynomial with zeros $\\alpha$ and $\\beta$ is given by $k[x^2 - (\\alpha+\\beta)x + \\alpha\\beta]$, where $k$ is any non-zero real number. Since $k$ can take infinite values, there are infinitely many such polynomials.",
+        "time_spent_sec": 104,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 5,
+        "chapter": "Polynomials",
+        "level": "Hard",
+        "question_text": "If the sum of the zeros of the polynomial $p(x) = (k+1)x^2 + (2k+3)x + (3k+4)$ is $-1$, then the product of its zeros is:",
+        "chosen": "C",
+        "chosen_text": "C) $2$",
+        "correct": "C",
+        "correct_text": "C) $2$",
+        "explanation": "Sum $= -\\frac{2k+3}{k+1} = -1 \\Rightarrow 2k+3 = k+1 \\Rightarrow k = -2$. Product $= \\frac{3k+4}{k+1} = \\frac{3(-2)+4}{-2+1} = \\frac{-2}{-1} = 2$.",
+        "time_spent_sec": 27,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      }
+    ],
+    "written_evaluations": [
+      {
+        "q_no": 6,
+        "marks_awarded": 2.0,
+        "max_marks": 2,
+        "what_was_correct": "The student correctly used the algebraic identity (alpha - beta)^2 = (alpha + beta)^2 - 4*alpha*beta. They accurately identified the sum of zeros as 5 and the product as k, leading to the correct final value of k = 6.",
+        "what_was_missing_or_wrong": "Nothing was missing. Although the student used a different method than the model answer (squaring instead of solving linear equations), it is mathematically sound and earns full marks.",
+        "cbse_improvement_tip": "Explicitly stating the formulas alpha + beta = -b/a and alpha*beta = c/a at the beginning of the solution is a good practice for clarity.",
+        "suggested_exact_answer": "Given p(x) = x^2 - 5x + k, alpha + beta = 5 and alpha*beta = k. Given alpha - beta = 1. Squaring both sides: (alpha - beta)^2 = 1^2 => (alpha + beta)^2 - 4*alpha*beta = 1. Substituting values: (5)^2 - 4k = 1 => 25 - 4k = 1 => 4k = 24 => k = 6.",
+        "chapter": "Polynomials",
+        "level": "Medium",
+        "question_text": "If $\\alpha$ and $\\beta$ are the zeros of the polynomial $p(x) = x^2 - 5x + k$ such that $\\alpha - \\beta = 1$, find the value of $k$.",
+        "marking_scheme_points": [
+          "State $\\alpha + \\beta = 5$: 0.5 mark",
+          "Solve $\\alpha + \\beta = 5$ and $\\alpha - \\beta = 1$ to find $\\alpha = 3, \\beta = 2$: 1 mark",
+          "Use $\\alpha\\beta = k$ to find $k = 6$: 0.5 mark"
+        ],
+        "model_answer": "Given $p(x) = x^2 - 5x + k$. \nFrom the coefficients, Sum of zeros $\\alpha + \\beta = -(-5)/1 = 5$. \nWe are given $\\alpha - \\beta = 1$. \nAdding the two equations: $(\\alpha + \\beta) + (\\alpha - \\beta) = 5 + 1 \\Rightarrow 2\\alpha = 6 \\Rightarrow \\alpha = 3$. \nSubstituting $\\alpha = 3$ in $\\alpha + \\beta = 5$, we get $3 + \\beta = 5 \\Rightarrow \\beta = 2$. \nNow, Product of zeros $\\alpha\\beta = \\frac{c}{a} = \\frac{k}{1} = k$. \nTherefore, $k = 3 \\times 2 = 6$.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 7,
+        "marks_awarded": 2.0,
+        "max_marks": 2,
+        "what_was_correct": "The student correctly split the middle term into 8x and -3x. The factorization steps involving square roots were handled perfectly, and both zeros were calculated correctly.",
+        "what_was_missing_or_wrong": "None. The steps are complete and accurate.",
+        "cbse_improvement_tip": "Ensure you write 'p(x) = 0' or equate the expression to zero when finding zeros to maintain formal mathematical notation.",
+        "suggested_exact_answer": "4√3x² + 8x - 3x - 2√3 = 0 => 4x(√3x + 2) - √3(√3x + 2) = 0 => (4x - √3)(√3x + 2) = 0. Therefore, x = √3/4 or x = -2/√3.",
+        "chapter": "Polynomials",
+        "level": "Hard",
+        "question_text": "Find the zeros of the quadratic polynomial $4\\sqrt{3}x^2 + 5x - 2\\sqrt{3}$ by factorization.",
+        "marking_scheme_points": [
+          "Splitting the middle term into $8x$ and $-3x$: 1 mark",
+          "Factorizing and finding both zeros: 1 mark"
+        ],
+        "model_answer": "Given $p(x) = 4\\sqrt{3}x^2 + 5x - 2\\sqrt{3}$. \nTo factorize, we need two numbers whose product is $4\\sqrt{3} \\times (-2\\sqrt{3}) = -24$ and sum is $5$. The numbers are $8$ and $-3$. \n$4\\sqrt{3}x^2 + 8x - 3x - 2\\sqrt{3} = 0$ \n$4x(\\sqrt{3}x + 2) - \\sqrt{3}(\\sqrt{3}x + 2) = 0$ \n$(4x - \\sqrt{3})(\\sqrt{3}x + 2) = 0$ \nSo, $4x - \\sqrt{3} = 0 \\Rightarrow x = \\frac{\\sqrt{3}}{4}$ or $\\sqrt{3}x + 2 = 0 \\Rightarrow x = -\\frac{2}{\\sqrt{3}}$. \nThe zeros are $\\frac{\\sqrt{3}}{4}$ and $-\\frac{2\\sqrt{3}}{3}$.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 8,
+        "marks_awarded": 3.0,
+        "max_marks": 3,
+        "what_was_correct": "The student correctly identified alpha + beta = -5/2 and alpha*beta = k/2. The substitution into the given equation and the subsequent algebraic simplification to find k = 2 were flawless.",
+        "what_was_missing_or_wrong": "None. The solution is well-structured and follows the marking scheme perfectly.",
+        "cbse_improvement_tip": "Highlighting the final answer 'k = 2' in a box, as you did, is excellent for board exams.",
+        "suggested_exact_answer": "For p(x) = 2x^2 + 5x + k, alpha + beta = -5/2 and alpha*beta = k/2. Given (alpha + beta)^2 - alpha*beta = 21/4. Substituting: (-5/2)^2 - k/2 = 21/4 => 25/4 - k/2 = 21/4 => -k/2 = 21/4 - 25/4 => -k/2 = -1 => k = 2.",
+        "chapter": "Polynomials",
+        "level": "Hard",
+        "question_text": "If $\\alpha$ and $\\beta$ are the zeros of the quadratic polynomial $p(x) = 2x^2 + 5x + k$, find the value of $k$ such that $(\\alpha + \\beta)^2 - \\alpha\\beta = \\frac{21}{4}$.",
+        "marking_scheme_points": [
+          "Writing $\\alpha + \\beta = -5/2$ and $\\alpha\\beta = k/2$: 1 mark",
+          "Substituting values into the given equation $(\\alpha + \\beta)^2 - \\alpha\\beta = 21/4$: 1 mark",
+          "Solving for $k$: 1 mark"
+        ],
+        "model_answer": "For the polynomial $p(x) = 2x^2 + 5x + k$: \nSum of zeros, $\\alpha + \\beta = -\\frac{b}{a} = -\\frac{5}{2}$ \nProduct of zeros, $\\alpha\\beta = \\frac{c}{a} = \\frac{k}{2}$ \nGiven condition: $(\\alpha + \\beta)^2 - \\alpha\\beta = \\frac{21}{4}$ \nSubstituting the values: \n$(-\\frac{5}{2})^2 - \\frac{k}{2} = \\frac{21}{4}$ \n$\\frac{25}{4} - \\frac{k}{2} = \\frac{21}{4}$ \nSubtracting $\\frac{25}{4}$ from both sides: \n$-\\frac{k}{2} = \\frac{21}{4} - \\frac{25}{4}$ \n$-\\frac{k}{2} = -\\frac{4}{4}$ \n$-\\frac{k}{2} = -1$ \n$k = 2$. \nThus, the value of $k$ is $2$.",
+        "time_spent_sec": 0
+      }
+    ],
+    "overall_written_feedback": "Excellent performance. The student demonstrates a strong grasp of polynomial identities and factorization techniques. The handwriting is legible, and the step-wise presentation is very clear, which is ideal for scoring full marks in CBSE boards."
+  }
+}
