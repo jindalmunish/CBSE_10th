@@ -42,6 +42,7 @@ document.querySelectorAll('.tab').forEach(btn => {
     if (tabId === 'targetsTab') renderDailyTargets();
     if (tabId === 'formulasTab') renderFormulas();
     if (tabId === 'coverageTab') renderCoverage();
+    if (tabId === 'momTab') renderMomDashboard();
     if (tabId === 'parentTab') loadParentReport();
     if (tabId === 'inventoryTab') renderInventory();
     if (tabId === 'analyticsTab') renderAnalytics();
@@ -81,6 +82,7 @@ async function bootstrap() {
   onFormulaSubjectChange();
   renderAnalytics();
   renderCoverage();
+  renderMomDashboard();
   loadParentReport();
   renderInventory();
   renderUploads();
@@ -171,6 +173,152 @@ async function loadParentReport() {
   }
 }
 
+function renderMomDashboard() {
+  const el = document.getElementById('momDashboardContainer');
+  if (!el) return;
+  const filterSubj = (document.getElementById('momSubjectFilter') || {}).value || 'ALL';
+
+  const now = new Date();
+  const jan15 = new Date('2027-01-15T23:59:59');
+  const daysToJan15 = Math.max(1, Math.ceil((jan15 - now) / 86400000));
+
+  let totalCh = 0;
+  let completedCh = 0;
+  let totalCorrect = 0;
+  let totalQ = 0;
+  const subjectData = [];
+
+  Object.entries(state.syllabus).forEach(([subj, meta]) => {
+    const subjHistory = state.history.filter(h => h.subject === subj);
+    const chRows = [];
+    let mastered = 0, inProg = 0, weak = 0, pending = 0;
+
+    (meta.chapters || []).forEach(ch => {
+      totalCh++;
+      const chName = ch.name;
+      const chShort = chName.includes(':') ? chName.split(':')[1].trim() : chName;
+      const matching = subjHistory.filter(h =>
+        (h.chapters || []).some(c => c === chName || c === 'Full Syllabus' || chName.includes(c) || c.includes(chShort))
+      );
+
+      let qCount = 0, qRight = 0, secSpent = 0;
+      subjHistory.forEach(h => {
+        (h.question_timings || []).forEach(qt => {
+          const qtCh = (qt.chapter || '').toLowerCase();
+          if (qtCh && (chName.toLowerCase().includes(qtCh) || qtCh.includes(chShort.toLowerCase()))) {
+            qCount++;
+            if (qt.is_correct) qRight++;
+            secSpent += (qt.time_sec || 0);
+          }
+        });
+      });
+
+      const attempts = matching.length;
+      let acc = null;
+      if (qCount > 0) {
+        acc = Math.round((qRight / qCount) * 100);
+        totalQ += qCount;
+        totalCorrect += qRight;
+      } else if (attempts > 0) {
+        acc = Math.round(matching.reduce((s, e) => s + (e.percentage || 0), 0) / attempts);
+      }
+
+      let status = 'pending', statusLabel = 'Pending';
+      if (attempts > 0 || qCount > 0) {
+        completedCh++;
+        if (acc !== null && acc < 65) { status = 'weak'; statusLabel = 'Weak (<65%)'; weak++; }
+        else if (attempts >= 2 && (acc === null || acc >= 75)) { status = 'mastered'; statusLabel = 'Mastered (2x+)'; mastered++; }
+        else { status = 'progress'; statusLabel = attempts === 1 ? '1x Done' : 'In Progress'; inProg++; }
+      } else {
+        pending++;
+      }
+
+      chRows.push({ name: chName, unit: ch.unit, unitMarks: ch.unit_marks, attempts, acc, secSpent, status, statusLabel });
+    });
+
+    subjectData.push({
+      subject: subj,
+      total: chRows.length,
+      mastered, inProg, weak, pending,
+      chapters: chRows,
+      tests: subjHistory.length,
+    });
+  });
+
+  const pendingCh = Math.max(0, totalCh - completedCh);
+  const overallPct = totalCh ? Math.round((completedCh / totalCh) * 100) : 0;
+  const overallAcc = totalQ ? Math.round((totalCorrect / totalQ) * 100) : 0;
+  const dailyHrsJan15 = Math.min(8.0, Math.max(2.0, (pendingCh * 2.2) / daysToJan15)).toFixed(1);
+  const chPerDay = (pendingCh / daysToJan15).toFixed(1);
+
+  // SVG Donut ring
+  const r = 42, circ = 2 * Math.PI * r;
+  const dash = ((overallPct / 100) * circ).toFixed(1);
+
+  let subjCardsHtml = '';
+  subjectData.forEach(s => {
+    const pM = s.total ? (s.mastered / s.total) * 100 : 0;
+    const pP = s.total ? (s.inProg / s.total) * 100 : 0;
+    const pW = s.total ? (s.weak / s.total) * 100 : 0;
+    const doneS = s.total - s.pending;
+    const pctS = s.total ? Math.round((doneS / s.total) * 100) : 0;
+    subjCardsHtml += `
+      <div class="stat-card" style="cursor:pointer;" onclick="document.getElementById('momSubjectFilter').value='${s.subject.replace(/'/g, "\\'")}';renderMomDashboard();">
+        <div class="row-between"><strong>${s.subject}</strong><span>${doneS}/${s.total} (${pctS}%)</span></div>
+        <div class="stacked-bar">
+          <div style="width:${pM}%;background:#16a34a;" title="Mastered"></div>
+          <div style="width:${pP}%;background:#2563eb;" title="In Progress"></div>
+          <div style="width:${pW}%;background:#dc2626;" title="Weak"></div>
+        </div>
+        <div class="hint" style="font-size:0.75rem;margin-top:6px;">Mastered: ${s.mastered} • In Progress: ${s.inProg} • Weak: ${s.weak} • Pending: ${s.pending}</div>
+      </div>`;
+  });
+
+  let drillHtml = '';
+  subjectData.forEach(s => {
+    if (filterSubj !== 'ALL' && s.subject !== filterSubj) return;
+    const rows = s.chapters.map(c => {
+      const accBarW = c.acc !== null ? c.acc : 0;
+      const barColor = c.status === 'mastered' ? '#16a34a' : c.status === 'weak' ? '#dc2626' : c.status === 'progress' ? '#2563eb' : '#cbd5e1';
+      const timeTxt = c.secSpent > 0 ? `${Math.round(c.secSpent / 60)}m ${c.secSpent % 60}s` : '-';
+      return `<tr>
+        <td>${c.name}<br><small style="color:#64748b">${c.unit} (${c.unitMarks}M)</small></td>
+        <td><span class="ch-pill ${c.status}">${c.statusLabel}</span></td>
+        <td>${c.attempts}</td>
+        <td style="min-width:140px;">
+          <div class="row-between" style="font-size:0.8rem;"><span>${c.acc !== null ? c.acc + '%' : 'Not tested'}</span></div>
+          <div class="bar-track" style="height:8px;"><div class="bar-fill" style="width:${accBarW}%;background:${barColor};"></div></div>
+        </td>
+        <td>${timeTxt}</td>
+      </tr>`;
+    }).join('');
+    drillHtml += `
+      <h3 style="margin-top:20px;">${s.subject} — Chapter Drill-Down</h3>
+      <table><tr><th>Chapter</th><th>Status</th><th>Tests</th><th>% Knowledge Correct</th><th>Time</th></tr>${rows}</table>`;
+  });
+
+  el.innerHTML = `
+    <div class="forecast-box ${overallPct >= 50 ? 'ahead' : 'behind'}" style="margin-top:14px;">
+      <div style="display:flex;align-items:center;gap:20px;flex-wrap:wrap;">
+        <svg width="110" height="110" viewBox="0 0 110 110">
+          <circle cx="55" cy="55" r="${r}" fill="none" stroke="#e2e8f0" stroke-width="12" />
+          <circle cx="55" cy="55" r="${r}" fill="none" stroke="#2563eb" stroke-width="12" stroke-dasharray="${dash} ${circ}" stroke-linecap="round" transform="rotate(-90 55 55)" />
+          <text x="55" y="59" text-anchor="middle" font-size="18" font-weight="800" fill="#0f172a">${overallPct}%</text>
+        </svg>
+        <div style="flex:1;min-width:240px;">
+          <h3 style="margin:0 0 6px;">Syllabus Completion Target: 15th January, 2027 (${daysToJan15} days left)</h3>
+          <p style="margin:4px 0;"><strong>Completed:</strong> ${completedCh} of ${totalCh} chapters • <strong>Pending:</strong> ${pendingCh} chapters • <strong>Overall Knowledge Accuracy:</strong> ${overallAcc}%</p>
+          <p style="margin:4px 0;color:#b91c1c;font-weight:700;">Required Daily Effort to Finish by Jan 15: ~${dailyHrsJan15} hours/day (~${chPerDay} chapters/day)</p>
+        </div>
+      </div>
+    </div>
+
+    <h3 style="margin-top:18px;">Subject-Wise Completion Overview <small style="font-weight:400;color:#64748b;">(Green: Mastered • Blue: In Progress • Red: Weak • Gray: Pending — Click a card to drill down)</small></h3>
+    <div class="grid-2">${subjCardsHtml}</div>
+    ${drillHtml}
+  `;
+}
+
 function getCoverageSummary() {
   let totalChapters = 0;
   let coveredChapters = 0;
@@ -230,8 +378,10 @@ function updateCountdown() {
 function populateSubjects() {
   const sel = document.getElementById('subjectSelect');
   const covSel = document.getElementById('coverageSubjectFilter');
+  const momSel = document.getElementById('momSubjectFilter');
   sel.innerHTML = '';
   if (covSel) covSel.innerHTML = '<option value="ALL">All Subjects (Overall)</option>';
+  if (momSel) momSel.innerHTML = '<option value="ALL">All Subjects</option>';
   Object.keys(state.syllabus).forEach(subj => {
     const opt = document.createElement('option');
     opt.value = subj;
@@ -242,6 +392,12 @@ function populateSubjects() {
       opt2.value = subj;
       opt2.textContent = subj;
       covSel.appendChild(opt2);
+    }
+    if (momSel) {
+      const opt3 = document.createElement('option');
+      opt3.value = subj;
+      opt3.textContent = subj;
+      momSel.appendChild(opt3);
     }
   });
   onSubjectChange();

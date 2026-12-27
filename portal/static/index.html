@@ -28,6 +28,7 @@
     <button class="tab" data-tab="formulasTab">Formulas &amp; Daily Drill</button>
     <button class="tab" data-tab="tutorTab">Ask Tutor (Voice)</button>
     <button class="tab" data-tab="analyticsTab">Progress &amp; Analytics</button>
+    <button class="tab" data-tab="momTab">Mom's Dashboard</button>
     <button class="tab" data-tab="parentTab">Parent Report</button>
     <button class="tab" data-tab="coverageTab">Chapter Coverage</button>
     <button class="tab" data-tab="inventoryTab">Materials Inventory</button>
@@ -239,6 +240,25 @@
         <div id="weakAreasWrap" style="margin-bottom: 18px;"></div>
         <h3>Completed Exams Log</h3>
         <div id="historyTableWrap"></div>
+      </div>
+    </section>
+
+    <!-- TAB 3A: MOM'S GRAPHICAL DASHBOARD (JAN 15 TARGET) -->
+    <section id="momTab" class="tab-panel">
+      <div class="card">
+        <div class="row-between">
+          <div>
+            <h2>Mom's Visual Progress &amp; Chapter Drill-Down (Target: Jan 15, 2027)</h2>
+            <p class="hint">Visual overview of overall syllabus completion, % knowledge accuracy, and daily hours needed to finish by <strong>15th January, 2027</strong>.</p>
+          </div>
+          <div style="min-width:210px;">
+            <label>Drill Down Subject</label>
+            <select id="momSubjectFilter" onchange="renderMomDashboard()">
+              <option value="ALL">All Subjects</option>
+            </select>
+          </div>
+        </div>
+        <div id="momDashboardContainer"></div>
       </div>
     </section>
 
