@@ -18,6 +18,18 @@ let state = {
   isSubmitting: false,
 };
 
+const MONTHS_SHORT = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+
+function formatDate(val) {
+  if (!val) return '-';
+  const d = new Date(val);
+  if (isNaN(d.getTime())) return String(val).slice(0, 10);
+  const dd = String(d.getDate()).padStart(2, '0');
+  const mmm = MONTHS_SHORT[d.getMonth()];
+  const yy = String(d.getFullYear()).slice(-2);
+  return `${dd}-${mmm}-${yy}`;
+}
+
 function renderMath(el) {
   if (window.renderMathInElement && el) {
     try {
@@ -306,9 +318,9 @@ function renderMomDashboard() {
           <text x="55" y="59" text-anchor="middle" font-size="18" font-weight="800" fill="#0f172a">${overallPct}%</text>
         </svg>
         <div style="flex:1;min-width:240px;">
-          <h3 style="margin:0 0 6px;">Syllabus Completion Target: 15th January, 2027 (${daysToJan15} days left)</h3>
+          <h3 style="margin:0 0 6px;">Syllabus Completion Target: 15-Jan-27 (${daysToJan15} days left)</h3>
           <p style="margin:4px 0;"><strong>Completed:</strong> ${completedCh} of ${totalCh} chapters • <strong>Pending:</strong> ${pendingCh} chapters • <strong>Overall Knowledge Accuracy:</strong> ${overallAcc}%</p>
-          <p style="margin:4px 0;color:#b91c1c;font-weight:700;">Required Daily Effort to Finish by Jan 15: ~${dailyHrsJan15} hours/day (~${chPerDay} chapters/day)</p>
+          <p style="margin:4px 0;color:#b91c1c;font-weight:700;">Required Daily Effort to Finish by 15-Jan-27: ~${dailyHrsJan15} hours/day (~${chPerDay} chapters/day)</p>
         </div>
       </div>
     </div>
@@ -359,8 +371,8 @@ function renderDailyBriefing() {
   ];
   const dayIdx = Math.floor(now.getTime() / 86400000) % quotes.length;
   el.innerHTML = `
-    <h3>Daily Focus Reminder — ${dJan} Days Left to Jan 31, 2027</h3>
-    <p><strong>Progress:</strong> ${cov.coveredChapters} of ${cov.totalChapters} syllabus chapters/units attempted • <strong>${pendingCount} pending</strong> before Feb 1 full-paper rehearsals.</p>
+    <h3>Daily Focus Reminder — ${dJan} Days Left to 31-Jan-27</h3>
+    <p><strong>Progress:</strong> ${cov.coveredChapters} of ${cov.totalChapters} syllabus chapters/units attempted • <strong>${pendingCount} pending</strong> before 01-Feb-27 full-paper rehearsals.</p>
     <p style="color:#166534;font-weight:600;">${quotes[dayIdx]}</p>
   `;
 }
@@ -372,7 +384,7 @@ function updateCountdown() {
   const dJan = Math.max(0, Math.ceil((jan31 - now) / 86400000));
   const dFeb = Math.max(0, Math.ceil((feb17 - now) / 86400000));
   document.getElementById('countdownText').textContent =
-    `${dJan} days to Jan 31 syllabus target • ${dFeb} days to First Board Exam (Feb 17, 2027)`;
+    `${dJan} days to 31-Jan-27 syllabus target • ${dFeb} days to First Board Exam (17-Feb-27)`;
 }
 
 function populateSubjects() {
@@ -861,7 +873,7 @@ function renderAnalytics() {
         wkKeys.map(k => {
           const w = weeks[k];
           const p = w.max ? ((w.score / w.max) * 100).toFixed(1) : '0.0';
-          return `<tr><td>${k}</td><td>${w.tests}</td><td>${p}%</td><td>${Math.round(w.mins)} min</td></tr>`;
+          return `<tr><td>${formatDate(k)}</td><td>${w.tests}</td><td>${p}%</td><td>${Math.round(w.mins)} min</td></tr>`;
         }).join('') + '</table>';
     }
     weeklyWrap.innerHTML = wkHtml;
@@ -885,7 +897,7 @@ function renderAnalytics() {
   let tbl = '<table><tr><th>Date</th><th>Subject</th><th>Scope</th><th>Score</th><th>Time</th><th>Action</th></tr>';
   [...state.history].reverse().forEach(h => {
     tbl += `<tr>
-      <td>${(h.completed_at || '').slice(0, 10)}</td>
+      <td>${formatDate(h.completed_at)}</td>
       <td>${h.subject}</td>
       <td>${(h.chapters || []).join(', ')}</td>
       <td>${h.score}/${h.max_marks} (${h.percentage}%)</td>
@@ -1308,7 +1320,7 @@ function renderUploads() {
     return;
   }
   el.innerHTML = '<table><tr><th>Date</th><th>Subject</th><th>File</th><th>Remarks</th></tr>' +
-    state.uploads.map(u => `<tr><td>${u.uploaded_at.slice(0,10)}</td><td>${u.subject}</td><td>${u.relative_path}</td><td>${u.remarks || '-'}</td></tr>`).join('') +
+    state.uploads.map(u => `<tr><td>${formatDate(u.uploaded_at)}</td><td>${u.subject}</td><td>${u.relative_path}</td><td>${u.remarks || '-'}</td></tr>`).join('') +
     '</table>';
 }
 
@@ -1316,7 +1328,7 @@ function renderDateSheet() {
   const rows = state.profile.date_sheet || [];
   let html = '<table><tr><th>Date</th><th>Subject</th><th>Code</th><th>Timing</th><th>Max Marks</th><th>Gap</th></tr>';
   rows.forEach(r => {
-    html += `<tr><td>${r.date}</td><td><strong>${r.subject}</strong></td><td>${r.code}</td><td>${r.time}</td><td>${r.max_marks}</td><td>${r.gap_note}</td></tr>`;
+    html += `<tr><td>${formatDate(r.date)}</td><td><strong>${r.subject}</strong></td><td>${r.code}</td><td>${r.time}</td><td>${r.max_marks}</td><td>${r.gap_note}</td></tr>`;
   });
   html += '</table>';
   document.getElementById('dateSheetTable').innerHTML = html;
@@ -1509,7 +1521,7 @@ function renderPaceForecast() {
             <circle cx="${x1}" cy="${yTop}" r="5" fill="#16a34a" />
             <circle cx="${x1}" cy="${yProj}" r="5" fill="${onTrack ? '#2563eb' : '#dc2626'}" />
             <text x="${x0}" y="${h - 10}" font-size="11" font-weight="700" fill="#334155">Today (${pctDone}%)</text>
-            <text x="${x1 - 78}" y="${h - 10}" font-size="11" font-weight="700" fill="#334155">Jan 31, 2027</text>
+            <text x="${x1 - 78}" y="${h - 10}" font-size="11" font-weight="700" fill="#334155">31-Jan-27</text>
             <text x="${x1 - 105}" y="${yTop - 5}" font-size="11" font-weight="700" fill="#15803d">Required: 100%</text>
             <text x="${x1 - 135}" y="${Math.min(yBottom - 8, yProj + 16)}" font-size="11" font-weight="700" fill="${onTrack ? '#1d4ed8' : '#b91c1c'}">Current Pace: ${projectedPctAtJan31}%</text>
           </svg>
