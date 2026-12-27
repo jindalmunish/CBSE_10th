@@ -95,16 +95,17 @@ input[type="text"], input[type="number"], select, textarea {
 }
 
 .chapter-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-  gap: 8px;
-  max-height: 240px;
+  max-height: 280px;
   overflow-y: auto;
   border: 1px solid var(--border);
   padding: 10px;
   border-radius: 8px;
   background: #f8fafc;
 }
+.unit-group { margin-bottom: 10px; padding-bottom: 8px; border-bottom: 1px solid var(--border); }
+.unit-group:last-child { border-bottom: none; margin-bottom: 0; }
+.unit-header { display: flex; justify-content: space-between; align-items: center; font-size: 0.82rem; font-weight: 700; color: #1e3a8a; margin-bottom: 6px; }
+.unit-chapters { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 6px; padding-left: 4px; }
 .chapter-item { display: flex; align-items: flex-start; gap: 8px; font-size: 0.85rem; cursor: pointer; }
 
 .btn {

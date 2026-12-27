@@ -252,13 +252,38 @@ function onSubjectChange() {
   const meta = state.syllabus[subj] || { chapters: [] };
   const list = document.getElementById('chapterList');
   list.innerHTML = '';
+
+  // Group chapters by CBSE Unit so it is immediately clear which chapters form each unit
+  const groups = {};
   (meta.chapters || []).forEach(ch => {
-    const lbl = document.createElement('label');
-    lbl.className = 'chapter-item';
-    lbl.innerHTML = `<input type="checkbox" value="${ch.name}" /> <span>${ch.name} <small style="color:#64748b">(${ch.unit_marks}M unit)</small></span>`;
-    list.appendChild(lbl);
+    const uKey = `${ch.unit || 'General'} (${ch.unit_marks || 0} Marks)`;
+    if (!groups[uKey]) groups[uKey] = [];
+    groups[uKey].push(ch);
+  });
+
+  Object.entries(groups).forEach(([unitLabel, chs], idx) => {
+    const grp = document.createElement('div');
+    grp.className = 'unit-group';
+    grp.innerHTML = `
+      <div class="unit-header">
+        <span>${unitLabel}</span>
+        <button type="button" class="btn-link" style="font-size:0.78rem;" onclick="toggleUnitGroup(${idx})">Select / Clear Unit</button>
+      </div>
+      <div class="unit-chapters" id="unitgrp_${idx}">
+        ${chs.map(ch => `<label class="chapter-item"><input type="checkbox" value="${ch.name}" /> <span>${ch.name}</span></label>`).join('')}
+      </div>
+    `;
+    list.appendChild(grp);
   });
   recalcMarks();
+}
+
+function toggleUnitGroup(idx) {
+  const box = document.getElementById(`unitgrp_${idx}`);
+  if (!box) return;
+  const cbs = Array.from(box.querySelectorAll('input[type="checkbox"]'));
+  const allChecked = cbs.every(c => c.checked);
+  cbs.forEach(c => { c.checked = !allChecked; });
 }
 
 function clearChapterSelection() {
