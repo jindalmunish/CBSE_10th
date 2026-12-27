@@ -532,5 +532,104 @@
         "is_correct": true
       }
     ]
+  },
+  {
+    "exam_id": "exam_20261227_174726_59ab54",
+    "completed_at": "2026-12-27T18:06:40",
+    "title": "Class X Mathematics (Standard) - Unit Test: Pair of Linear Equations in Two Variables (2026-27)",
+    "subject": "Mathematics",
+    "chapters": [
+      "Ch 3: Pair of Linear Equations in Two Variables"
+    ],
+    "score": 9.0,
+    "max_marks": 12.0,
+    "percentage": 75.0,
+    "time_taken_min": 19.0,
+    "duration_min": 24,
+    "question_timings": [
+      {
+        "q_no": 1,
+        "marks": 1.0,
+        "level": "Easy",
+        "chapter": "Pair of Linear Equations in Two Variables",
+        "time_sec": 39,
+        "visits": 1,
+        "answered_at_sec": 9,
+        "is_correct": true
+      },
+      {
+        "q_no": 2,
+        "marks": 1.0,
+        "level": "Medium",
+        "chapter": "Pair of Linear Equations in Two Variables",
+        "time_sec": 71,
+        "visits": 1,
+        "answered_at_sec": 47,
+        "is_correct": true
+      },
+      {
+        "q_no": 3,
+        "marks": 1.0,
+        "level": "Hard",
+        "chapter": "Pair of Linear Equations in Two Variables",
+        "time_sec": 34,
+        "visits": 1,
+        "answered_at_sec": 118,
+        "is_correct": true
+      },
+      {
+        "q_no": 4,
+        "marks": 1.0,
+        "level": "Hard",
+        "chapter": "Pair of Linear Equations in Two Variables",
+        "time_sec": 54,
+        "visits": 1,
+        "answered_at_sec": 152,
+        "is_correct": true
+      },
+      {
+        "q_no": 5,
+        "marks": 1.0,
+        "level": "Medium",
+        "chapter": "Pair of Linear Equations in Two Variables",
+        "time_sec": 0,
+        "visits": 1,
+        "answered_at_sec": 206,
+        "is_correct": true
+      },
+      {
+        "q_no": 6,
+        "marks": 2.0,
+        "level": "Medium",
+        "chapter": "Pair of Linear Equations in Two Variables",
+        "time_sec": 0,
+        "visits": 0,
+        "marked_answered": true,
+        "answered_at_sec": 473,
+        "is_correct": true
+      },
+      {
+        "q_no": 7,
+        "marks": 2.0,
+        "level": "Hard",
+        "chapter": "Pair of Linear Equations in Two Variables",
+        "time_sec": 0,
+        "visits": 0,
+        "marked_answered": true,
+        "answered_at_sec": 719,
+        "is_correct": true
+      },
+      {
+        "q_no": 8,
+        "marks": 3.0,
+        "level": "Medium",
+        "chapter": "Pair of Linear Equations in Two Variables",
+        "time_sec": 370,
+        "visits": 1,
+        "marked_answered": false,
+        "answered_at_sec": null,
+        "is_correct": false
+      }
+    ]
   }
 ]

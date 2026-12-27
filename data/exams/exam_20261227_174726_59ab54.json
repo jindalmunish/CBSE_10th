@@ -1,0 +1,352 @@
+{
+  "exam_id": "exam_20261227_174726_59ab54",
+  "created_at": "2026-12-27T17:47:26",
+  "subject": "Mathematics",
+  "chapters": [
+    "Ch 3: Pair of Linear Equations in Two Variables"
+  ],
+  "difficulty": "CBSE Standard Mix",
+  "duration_min": 24,
+  "total_marks": 12,
+  "title": "Class X Mathematics (Standard) - Unit Test: Pair of Linear Equations in Two Variables (2026-27)",
+  "instructions": [
+    "Total Marks: 12. Time: 24 Minutes.",
+    "Section A: 5 MCQs of 1 mark each.",
+    "Section B: 2 VSA questions of 2 marks each.",
+    "Section C: 1 SA question of 3 marks.",
+    "Use of calculators is strictly prohibited.",
+    "All mathematical expressions are in LaTeX format."
+  ],
+  "questions": [
+    {
+      "q_no": 1,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Easy",
+      "chapter": "Pair of Linear Equations in Two Variables",
+      "question_text": "The pair of equations $x = a$ and $y = b$ graphically represents lines which are:",
+      "options": [
+        "A) Parallel",
+        "B) Intersecting at $(b, a)$",
+        "C) Coincident",
+        "D) Intersecting at $(a, b)$"
+      ],
+      "correct_option": "D",
+      "explanation": "The line $x = a$ is a vertical line passing through $a$ on the x-axis, and $y = b$ is a horizontal line passing through $b$ on the y-axis. They intersect at the point $(a, b)$. ",
+      "marking_scheme_points": [
+        "Correct identification of the intersection point based on coordinate geometry properties."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 2,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Pair of Linear Equations in Two Variables",
+      "question_text": "For what value of $k$, do the equations $3x - y + 8 = 0$ and $6x - ky = -16$ represent coincident lines?",
+      "options": [
+        "A) $\\frac{1}{2}$",
+        "B) $2$",
+        "C) $-2$",
+        "D) $-\\frac{1}{2}$"
+      ],
+      "correct_option": "B",
+      "explanation": "For coincident lines, $\\frac{a_1}{a_2} = \\frac{b_1}{b_2} = \\frac{c_1}{c_2}$. Here, $\\frac{3}{6} = \\frac{-1}{-k} = \\frac{8}{16}$, which gives $\\frac{1}{2} = \\frac{1}{k}$, so $k = 2$.",
+      "marking_scheme_points": [
+        "Applying the condition for coincident lines: $\\frac{a_1}{a_2} = \\frac{b_1}{b_2} = \\frac{c_1}{c_2}$."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 3,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Pair of Linear Equations in Two Variables",
+      "question_text": "If a pair of linear equations is consistent, then the lines will be:",
+      "options": [
+        "A) Always coincident",
+        "B) Always intersecting",
+        "C) Intersecting or coincident",
+        "D) Parallel"
+      ],
+      "correct_option": "C",
+      "explanation": "Consistency means at least one solution exists. This happens when lines intersect (unique solution) or are coincident (infinite solutions).",
+      "marking_scheme_points": [
+        "Understanding the definition of consistency in systems of linear equations."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 4,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Pair of Linear Equations in Two Variables",
+      "question_text": "Direction: In the following question, a statement of Assertion (A) is followed by a statement of Reason (R). \n\nAssertion (A): The system of equations $2x + 3y = 5$ and $4x + 6y = 15$ has no solution. \nReason (R): For a system of equations $a_1x + b_1y + c_1 = 0$ and $a_2x + b_2y + c_2 = 0$, if $\\frac{a_1}{a_2} = \\frac{b_1}{b_2} \\neq \\frac{c_1}{c_2}$, then the lines are parallel and have no solution.",
+      "options": [
+        "A) Both (A) and (R) are true and (R) is the correct explanation of (A).",
+        "B) Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+        "C) (A) is true but (R) is false.",
+        "D) (A) is false but (R) is true."
+      ],
+      "correct_option": "A",
+      "explanation": "In the given equations, $\\frac{2}{4} = \\frac{3}{6} \\neq \\frac{5}{15}$ (i.e., $\\frac{1}{2} = \\frac{1}{2} \\neq \\frac{1}{3}$). This matches the condition for parallel lines provided in the Reason.",
+      "marking_scheme_points": [
+        "Verification of the ratio condition for the given equations.",
+        "Linking the ratio condition to the property of having no solution."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 5,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Pair of Linear Equations in Two Variables",
+      "question_text": "Aruna has only $₹ 1$ and $₹ 2$ coins with her. If the total number of coins that she has is $50$ and the amount of money with her is $₹ 75$, then the number of $₹ 1$ and $₹ 2$ coins are, respectively:",
+      "options": [
+        "A) 35 and 15",
+        "B) 35 and 20",
+        "C) 15 and 35",
+        "D) 25 and 25"
+      ],
+      "correct_option": "D",
+      "explanation": "Let $x$ be $₹ 1$ coins and $y$ be $₹ 2$ coins. $x + y = 50$ and $x + 2y = 75$. Subtracting gives $y = 25$, then $x = 25$.",
+      "marking_scheme_points": [
+        "Formulating the two linear equations based on the problem statement."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 6,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Medium",
+      "chapter": "Pair of Linear Equations in Two Variables",
+      "question_text": "Solve the following pair of linear equations using the substitution method: \n$7x - 15y = 2$ \n$x + 2y = 3$",
+      "options": [],
+      "correct_option": "",
+      "explanation": "This tests the student's ability to perform algebraic manipulation without using the deleted cross-multiplication method.",
+      "marking_scheme_points": [
+        "Expressing one variable in terms of the other from the second equation (e.g., $x = 3 - 2y$): 0.5 mark",
+        "Substituting the expression into the first equation: 0.5 mark",
+        "Solving for $y$ ($y = \\frac{19}{29}$): 0.5 mark",
+        "Solving for $x$ ($x = \\frac{49}{29}$): 0.5 mark"
+      ],
+      "model_answer": "From the second equation, we have $x = 3 - 2y$. \nSubstituting this value of $x$ in the first equation: \n$7(3 - 2y) - 15y = 2$ \n$21 - 14y - 15y = 2$ \n$21 - 29y = 2$ \n$-29y = -19 \\implies y = \\frac{19}{29}$. \nSubstituting $y = \\frac{19}{29}$ in $x = 3 - 2y$: \n$x = 3 - 2(\\frac{19}{29}) = 3 - \\frac{38}{29} = \\frac{87 - 38}{29} = \\frac{49}{29}$. \nThus, $x = \\frac{49}{29}$ and $y = \\frac{19}{29}$.",
+      "word_limit": "50-60 words"
+    },
+    {
+      "q_no": 7,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Hard",
+      "chapter": "Pair of Linear Equations in Two Variables",
+      "question_text": "Find the values of $a$ and $b$ for which the following pair of linear equations has infinite number of solutions: \n$2x + 3y = 7$ \n$(a - b)x + (a + b)y = 3a + b - 2$",
+      "options": [],
+      "correct_option": "",
+      "explanation": "Requires application of the ratio condition for infinite solutions in a complex algebraic context.",
+      "marking_scheme_points": [
+        "Setting up the ratio $\\frac{2}{a-b} = \\frac{3}{a+b} = \\frac{7}{3a+b-2}$: 0.5 mark",
+        "Forming two equations in $a$ and $b$ (e.g., $a = 5b$): 0.5 mark",
+        "Solving the resulting linear equations: 0.5 mark",
+        "Final values $a = 5, b = 1$: 0.5 mark"
+      ],
+      "model_answer": "For infinite solutions: $\\frac{a_1}{a_2} = \\frac{b_1}{b_2} = \\frac{c_1}{c_2}$ \n$\\frac{2}{a-b} = \\frac{3}{a+b} = \\frac{7}{3a+b-2}$ \nFrom $\\frac{2}{a-b} = \\frac{3}{a+b} \\implies 2a + 2b = 3a - 3b \\implies a = 5b$ ...(i) \nFrom $\\frac{3}{a+b} = \\frac{7}{3a+b-2} \\implies 3(3a + b - 2) = 7(a + b)$ \n$9a + 3b - 6 = 7a + 7b \\implies 2a - 4b = 6 \\implies a - 2b = 3$ ...(ii) \nSubstitute (i) in (ii): $5b - 2b = 3 \\implies 3b = 3 \\implies b = 1$. \nThen $a = 5(1) = 5$. \nAnswer: $a = 5, b = 1$.",
+      "word_limit": "60-70 words"
+    },
+    {
+      "q_no": 8,
+      "section": "Section C",
+      "type": "written",
+      "marks": 3,
+      "level": "Medium",
+      "chapter": "Pair of Linear Equations in Two Variables",
+      "question_text": "A part of monthly hostel charges is fixed and the remaining depends on the number of days one has taken food in the mess. When a student A takes food for $20$ days she has to pay $₹ 1000$ as hostel charges whereas a student B, who takes food for $26$ days, pays $₹ 1180$ as hostel charges. Find the fixed charges and the cost of food per day.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "A standard competency-based situational problem requiring the formation and solution of linear equations.",
+      "marking_scheme_points": [
+        "Letting fixed charge be $x$ and daily food cost be $y$: 0.5 mark",
+        "Forming equation 1: $x + 20y = 1000$: 0.5 mark",
+        "Forming equation 2: $x + 26y = 1180$: 0.5 mark",
+        "Solving for $y$ (subtracting equations): 0.5 mark",
+        "Finding $y = 30$ and $x = 400$: 1 mark"
+      ],
+      "model_answer": "Let the fixed charge be $₹ x$ and the cost of food per day be $₹ y$. \nAccording to the question: \n$x + 20y = 1000$ ...(i) \n$x + 26y = 1180$ ...(ii) \nSubtracting equation (i) from (ii): \n$(x + 26y) - (x + 20y) = 1180 - 1000$ \n$6y = 180 \\implies y = 30$. \nSubstitute $y = 30$ in equation (i): \n$x + 20(30) = 1000$ \n$x + 600 = 1000 \\implies x = 400$. \nTherefore, the fixed charge is $₹ 400$ and the cost of food per day is $₹ 30$.",
+      "word_limit": "70-80 words"
+    }
+  ],
+  "status": "completed",
+  "evaluation": {
+    "completed_at": "2026-12-27T18:06:40",
+    "time_taken_sec": 1140,
+    "time_taken_min": 19.0,
+    "mcq_score": 5.0,
+    "mcq_max": 5.0,
+    "written_score": 4.0,
+    "written_max": 7.0,
+    "total_score": 9.0,
+    "max_marks": 12.0,
+    "percentage": 75.0,
+    "uploaded_sheets": [
+      "1_IMG_1909.HEIC",
+      "2_IMG_1910.HEIC"
+    ],
+    "mcq_results": [
+      {
+        "q_no": 1,
+        "chapter": "Pair of Linear Equations in Two Variables",
+        "level": "Easy",
+        "question_text": "The pair of equations $x = a$ and $y = b$ graphically represents lines which are:",
+        "chosen": "D",
+        "chosen_text": "D) Intersecting at $(a, b)$",
+        "correct": "D",
+        "correct_text": "D) Intersecting at $(a, b)$",
+        "explanation": "The line $x = a$ is a vertical line passing through $a$ on the x-axis, and $y = b$ is a horizontal line passing through $b$ on the y-axis. They intersect at the point $(a, b)$. ",
+        "time_spent_sec": 39,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 2,
+        "chapter": "Pair of Linear Equations in Two Variables",
+        "level": "Medium",
+        "question_text": "For what value of $k$, do the equations $3x - y + 8 = 0$ and $6x - ky = -16$ represent coincident lines?",
+        "chosen": "B",
+        "chosen_text": "B) $2$",
+        "correct": "B",
+        "correct_text": "B) $2$",
+        "explanation": "For coincident lines, $\\frac{a_1}{a_2} = \\frac{b_1}{b_2} = \\frac{c_1}{c_2}$. Here, $\\frac{3}{6} = \\frac{-1}{-k} = \\frac{8}{16}$, which gives $\\frac{1}{2} = \\frac{1}{k}$, so $k = 2$.",
+        "time_spent_sec": 71,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 3,
+        "chapter": "Pair of Linear Equations in Two Variables",
+        "level": "Hard",
+        "question_text": "If a pair of linear equations is consistent, then the lines will be:",
+        "chosen": "C",
+        "chosen_text": "C) Intersecting or coincident",
+        "correct": "C",
+        "correct_text": "C) Intersecting or coincident",
+        "explanation": "Consistency means at least one solution exists. This happens when lines intersect (unique solution) or are coincident (infinite solutions).",
+        "time_spent_sec": 34,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 4,
+        "chapter": "Pair of Linear Equations in Two Variables",
+        "level": "Hard",
+        "question_text": "Direction: In the following question, a statement of Assertion (A) is followed by a statement of Reason (R). \n\nAssertion (A): The system of equations $2x + 3y = 5$ and $4x + 6y = 15$ has no solution. \nReason (R): For a system of equations $a_1x + b_1y + c_1 = 0$ and $a_2x + b_2y + c_2 = 0$, if $\\frac{a_1}{a_2} = \\frac{b_1}{b_2} \\neq \\frac{c_1}{c_2}$, then the lines are parallel and have no solution.",
+        "chosen": "A",
+        "chosen_text": "A) Both (A) and (R) are true and (R) is the correct explanation of (A).",
+        "correct": "A",
+        "correct_text": "A) Both (A) and (R) are true and (R) is the correct explanation of (A).",
+        "explanation": "In the given equations, $\\frac{2}{4} = \\frac{3}{6} \\neq \\frac{5}{15}$ (i.e., $\\frac{1}{2} = \\frac{1}{2} \\neq \\frac{1}{3}$). This matches the condition for parallel lines provided in the Reason.",
+        "time_spent_sec": 54,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 5,
+        "chapter": "Pair of Linear Equations in Two Variables",
+        "level": "Medium",
+        "question_text": "Aruna has only $₹ 1$ and $₹ 2$ coins with her. If the total number of coins that she has is $50$ and the amount of money with her is $₹ 75$, then the number of $₹ 1$ and $₹ 2$ coins are, respectively:",
+        "chosen": "D",
+        "chosen_text": "D) 25 and 25",
+        "correct": "D",
+        "correct_text": "D) 25 and 25",
+        "explanation": "Let $x$ be $₹ 1$ coins and $y$ be $₹ 2$ coins. $x + y = 50$ and $x + 2y = 75$. Subtracting gives $y = 25$, then $x = 25$.",
+        "time_spent_sec": 0,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      }
+    ],
+    "written_evaluations": [
+      {
+        "q_no": 6,
+        "marks_awarded": 2.0,
+        "max_marks": 2,
+        "what_was_correct": "The student correctly expressed x in terms of y from the first equation, substituted it into the second, and accurately solved for both variables y = 19/29 and x = 49/29.",
+        "what_was_missing_or_wrong": "Nothing was wrong with the calculation, though the initial scribbled-out section makes the presentation slightly untidy.",
+        "cbse_improvement_tip": "To improve presentation, clearly label which equation you are using (e.g., 'From eq (i)...') and avoid overwriting; if a mistake occurs, a single clean strike-through is preferred.",
+        "suggested_exact_answer": "From the second equation, we have $x = 3 - 2y$. Substituting this value of $x$ in the first equation: $7(3 - 2y) - 15y = 2 \\implies 21 - 14y - 15y = 2 \\implies 21 - 29y = 2 \\implies -29y = -19 \\implies y = 19/29$. Substituting $y$ in $x = 3 - 2y$: $x = 3 - 2(19/29) = (87 - 38)/29 = 49/29$. Thus, $x = 49/29$ and $y = 19/29$.",
+        "chapter": "Pair of Linear Equations in Two Variables",
+        "level": "Medium",
+        "question_text": "Solve the following pair of linear equations using the substitution method: \n$7x - 15y = 2$ \n$x + 2y = 3$",
+        "marking_scheme_points": [
+          "Expressing one variable in terms of the other from the second equation (e.g., $x = 3 - 2y$): 0.5 mark",
+          "Substituting the expression into the first equation: 0.5 mark",
+          "Solving for $y$ ($y = \\frac{19}{29}$): 0.5 mark",
+          "Solving for $x$ ($x = \\frac{49}{29}$): 0.5 mark"
+        ],
+        "model_answer": "From the second equation, we have $x = 3 - 2y$. \nSubstituting this value of $x$ in the first equation: \n$7(3 - 2y) - 15y = 2$ \n$21 - 14y - 15y = 2$ \n$21 - 29y = 2$ \n$-29y = -19 \\implies y = \\frac{19}{29}$. \nSubstituting $y = \\frac{19}{29}$ in $x = 3 - 2y$: \n$x = 3 - 2(\\frac{19}{29}) = 3 - \\frac{38}{29} = \\frac{87 - 38}{29} = \\frac{49}{29}$. \nThus, $x = \\frac{49}{29}$ and $y = \\frac{19}{29}$.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 7,
+        "marks_awarded": 2.0,
+        "max_marks": 2,
+        "what_was_correct": "The student correctly set up the ratio condition for infinite solutions, formed two accurate linear equations in 'a' and 'b', and solved them perfectly to find a = 5 and b = 1.",
+        "what_was_missing_or_wrong": "The solution is mathematically sound and complete.",
+        "cbse_improvement_tip": "Always explicitly state the condition for infinite solutions (a1/a2 = b1/b2 = c1/c2) before substituting the values to ensure the examiner knows the conceptual basis of your work.",
+        "suggested_exact_answer": "For infinite solutions: $a_1/a_2 = b_1/b_2 = c_1/c_2$. So, $2/(a-b) = 3/(a+b) = 7/(3a+b-2)$. From $2/(a-b) = 3/(a+b) \\implies 2a + 2b = 3a - 3b \\implies a = 5b$. From $3/(a+b) = 7/(3a+b-2) \\implies 9a + 3b - 6 = 7a + 7b \\implies 2a - 4b = 6 \\implies a - 2b = 3$. Substituting $a=5b$ into $a-2b=3$ gives $3b=3 \\implies b=1$. Then $a=5(1)=5$. Answer: $a=5, b=1$.",
+        "chapter": "Pair of Linear Equations in Two Variables",
+        "level": "Hard",
+        "question_text": "Find the values of $a$ and $b$ for which the following pair of linear equations has infinite number of solutions: \n$2x + 3y = 7$ \n$(a - b)x + (a + b)y = 3a + b - 2$",
+        "marking_scheme_points": [
+          "Setting up the ratio $\\frac{2}{a-b} = \\frac{3}{a+b} = \\frac{7}{3a+b-2}$: 0.5 mark",
+          "Forming two equations in $a$ and $b$ (e.g., $a = 5b$): 0.5 mark",
+          "Solving the resulting linear equations: 0.5 mark",
+          "Final values $a = 5, b = 1$: 0.5 mark"
+        ],
+        "model_answer": "For infinite solutions: $\\frac{a_1}{a_2} = \\frac{b_1}{b_2} = \\frac{c_1}{c_2}$ \n$\\frac{2}{a-b} = \\frac{3}{a+b} = \\frac{7}{3a+b-2}$ \nFrom $\\frac{2}{a-b} = \\frac{3}{a+b} \\implies 2a + 2b = 3a - 3b \\implies a = 5b$ ...(i) \nFrom $\\frac{3}{a+b} = \\frac{7}{3a+b-2} \\implies 3(3a + b - 2) = 7(a + b)$ \n$9a + 3b - 6 = 7a + 7b \\implies 2a - 4b = 6 \\implies a - 2b = 3$ ...(ii) \nSubstitute (i) in (ii): $5b - 2b = 3 \\implies 3b = 3 \\implies b = 1$. \nThen $a = 5(1) = 5$. \nAnswer: $a = 5, b = 1$.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 8,
+        "marks_awarded": 0.0,
+        "max_marks": 3,
+        "what_was_correct": "Not attempted.",
+        "what_was_missing_or_wrong": "The entire solution for the hostel charges problem is missing from the provided sheets.",
+        "cbse_improvement_tip": "In the actual board exam, never leave a competency-based question blank. Even defining the variables (x and y) and attempting to form equations can earn you 1 to 1.5 marks.",
+        "suggested_exact_answer": "Let fixed charge be ₹x and food cost per day be ₹y. Equations: $x + 20y = 1000$ and $x + 26y = 1180$. Subtracting gives $6y = 180 \\implies y = 30$. Substituting $y=30$ in first eq: $x + 20(30) = 1000 \\implies x + 600 = 1000 \\implies x = 400$. Fixed charge = ₹400, Cost per day = ₹30.",
+        "chapter": "Pair of Linear Equations in Two Variables",
+        "level": "Medium",
+        "question_text": "A part of monthly hostel charges is fixed and the remaining depends on the number of days one has taken food in the mess. When a student A takes food for $20$ days she has to pay $₹ 1000$ as hostel charges whereas a student B, who takes food for $26$ days, pays $₹ 1180$ as hostel charges. Find the fixed charges and the cost of food per day.",
+        "marking_scheme_points": [
+          "Letting fixed charge be $x$ and daily food cost be $y$: 0.5 mark",
+          "Forming equation 1: $x + 20y = 1000$: 0.5 mark",
+          "Forming equation 2: $x + 26y = 1180$: 0.5 mark",
+          "Solving for $y$ (subtracting equations): 0.5 mark",
+          "Finding $y = 30$ and $x = 400$: 1 mark"
+        ],
+        "model_answer": "Let the fixed charge be $₹ x$ and the cost of food per day be $₹ y$. \nAccording to the question: \n$x + 20y = 1000$ ...(i) \n$x + 26y = 1180$ ...(ii) \nSubtracting equation (i) from (ii): \n$(x + 26y) - (x + 20y) = 1180 - 1000$ \n$6y = 180 \\implies y = 30$. \nSubstitute $y = 30$ in equation (i): \n$x + 20(30) = 1000$ \n$x + 600 = 1000 \\implies x = 400$. \nTherefore, the fixed charge is $₹ 400$ and the cost of food per day is $₹ 30$.",
+        "time_spent_sec": 370
+      }
+    ],
+    "overall_written_feedback": "The student demonstrates a very high level of algebraic proficiency and logical reasoning in the attempted questions. The step-wise derivation in the 'infinite solutions' problem was particularly well-executed. To achieve a perfect score, the student must ensure all questions are attempted and maintain a cleaner workspace by avoiding heavy overwriting."
+  }
+}
