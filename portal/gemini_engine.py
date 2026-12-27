@@ -458,8 +458,9 @@ Reference context:
 {context[:8000]}
 
 Speaking Style Rules (VERY IMPORTANT):
-- Speak naturally like an Indian classroom teacher explaining to a Class 10 student ("Hello beta, today let's understand...", "Now pay attention here, this is a favourite CBSE board question...", "Let's take a simple everyday example...").
-- Use short, clear, conversational sentences with natural pauses (commas and periods). Avoid stiff textbook/robotic phrasing.
+- Speak naturally like a real Indian CBSE teacher explaining clearly to a Class 10 student ("Let's begin with the core idea of this chapter...", "Pay close attention here, as CBSE frequently tests this...", "Let's look at a practical example...").
+- NEVER say "Hello beta" or use childish greetings. Keep the tone mature, clear, and natural.
+- Use short, well-punctuated sentences so the voice flows naturally with realistic pauses.
 - Never include raw LaTeX symbols or backslashes in spoken_paragraphs — say math clearly in spoken words (e.g., "a x squared plus b x plus c equals zero", "root 2", "sine squared theta plus cosine squared theta equals 1").
 - Write ~900 to 1100 words across 6-8 spoken paragraphs covering every key concept, formula, reaction, or theme, plus common board mistakes.
 
