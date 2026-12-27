@@ -170,7 +170,7 @@ ADAPTIVE WEAK-AREA FOCUS (Student previously got questions wrong or spent excess
 """
 
     difficulty_rule = (
-        "Set the paper at authentic CBSE Board standard: predominantly Medium to High difficulty (~70% Medium/Hard competency & application questions, ~30% Easy fundamentals)."
+        "Set the paper at an authentic, practical CBSE Class 10 Board Exam level — slightly above medium difficulty (~55% Medium-Hard application & competency questions, ~25% Hard/tricky board-level questions, ~20% Easy fundamentals), matching real CBSE board papers."
         if difficulty == "CBSE Standard Mix"
         else f"Follow this exact requested difficulty / focus: {difficulty}."
     )
