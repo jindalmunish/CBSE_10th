@@ -1382,18 +1382,14 @@ async function openAudioSummary(subject, chapter) {
       player.innerHTML = `
         <div class="row-between">
           <div>
-            <strong>Spoken Chapter Summary (Indian Female Teacher): ${subject} — ${data.chapter || chapter}</strong>
+            <strong>Spoken Chapter Summary (Indian Teacher — Prabhat): ${subject} — ${data.chapter || chapter}</strong>
             <div class="hint" style="margin:2px 0 0;">Drag the bar to skip anywhere • Press <strong>Spacebar</strong> to Pause / Resume</div>
           </div>
           <div class="row-gap" style="margin-top:0;align-items:center;">
-            <select id="audioRateSelect" onchange="setNativeAudioRate(+this.value)" style="width:auto;padding:5px 8px;">
-              <option value="0.75">0.75x (Slow)</option>
-              <option value="0.9">0.9x</option>
-              <option value="1" selected>1.0x (Normal)</option>
-              <option value="1.15">1.15x</option>
-              <option value="1.25">1.25x (Fast)</option>
-              <option value="1.5">1.5x</option>
-            </select>
+            <label style="display:flex;align-items:center;gap:6px;margin:0;font-size:0.82rem;">
+              Speed: <span id="audioSpeedLbl">1.0x</span>
+              <input id="audioRateSlider" type="range" min="0.75" max="1.6" step="0.05" value="1.0" oninput="setNativeAudioRate(+this.value)" style="width:95px;" />
+            </label>
             <button class="btn btn-secondary btn-sm" onclick="seekNativeAudio(-15)">◀ -15s</button>
             <button id="audioPlayPauseBtn" class="btn btn-primary btn-sm" onclick="toggleAudioPause()">Pause</button>
             <button class="btn btn-secondary btn-sm" onclick="seekNativeAudio(15)">+15s ▶</button>
@@ -1470,6 +1466,8 @@ async function openAudioSummary(subject, chapter) {
 function setNativeAudioRate(r) {
   const aud = document.getElementById('nativeAudioPlayer');
   if (aud) aud.playbackRate = r;
+  const lbl = document.getElementById('audioSpeedLbl');
+  if (lbl) lbl.textContent = `${r.toFixed(2).replace(/\.00$/, '.0')}x`;
 }
 
 function seekNativeAudio(deltaSec) {

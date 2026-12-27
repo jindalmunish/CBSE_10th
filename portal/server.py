@@ -700,7 +700,7 @@ async def _synthesize_indian_female_mp3(text: str, out_path: Path) -> bool:
             return False
     try:
         out_path.parent.mkdir(parents=True, exist_ok=True)
-        comm = edge_tts.Communicate(text, "en-IN-NeerjaExpressiveNeural", rate="-3%")
+        comm = edge_tts.Communicate(text, "en-IN-PrabhatNeural", rate="+8%")
         await comm.save(str(out_path))
         return out_path.exists() and out_path.stat().st_size > 0
     except Exception:
