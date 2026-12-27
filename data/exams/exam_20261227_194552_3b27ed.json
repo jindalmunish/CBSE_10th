@@ -1,0 +1,188 @@
+{
+  "exam_id": "exam_20261227_194552_3b27ed",
+  "created_at": "2026-12-27T19:45:52",
+  "subject": "Science",
+  "chapters": [
+    "Ch 2: Acids, Bases and Salts"
+  ],
+  "difficulty": "CBSE Standard Mix",
+  "duration_min": 24,
+  "total_marks": 12,
+  "title": "Class X Science Periodic Test 2026-27: Acids, Bases and Salts",
+  "instructions": [
+    "Total Marks: 12",
+    "Time Allowed: 24 minutes",
+    "Section A: 1-mark MCQs (Q1-Q5)",
+    "Section B: 2-mark VSA (Q6-Q7)",
+    "Section C: 3-mark SA (Q8)",
+    "All questions are compulsory. Use LaTeX for chemical formulas."
+  ],
+  "questions": [
+    {
+      "q_no": 1,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Acids, Bases and Salts",
+      "question_text": "A student tested the pH of four solutions P, Q, R, and S using universal indicator. The pH values obtained were 2, 7, 10, and 13 respectively. Which solution has the highest concentration of hydrogen ions ($H^+$)?",
+      "options": [
+        "A) Solution P",
+        "B) Solution Q",
+        "C) Solution R",
+        "D) Solution S"
+      ],
+      "correct_option": "A",
+      "explanation": "The pH scale is inversely proportional to the concentration of $H^+$ ions; therefore, the lower the pH value, the higher the acidity and $H^+$ ion concentration.",
+      "marking_scheme_points": [
+        "Correct identification of Solution P (pH 2) as the most acidic."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 2,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Acids, Bases and Salts",
+      "question_text": "When a small amount of acid is added to water, the phenomenon of dilution occurs. Which of the following statements are correct regarding this process?\n(i) It results in a decrease in the concentration of $H_3O^+$ per unit volume.\n(ii) It results in an increase in the concentration of $H_3O^+$ per unit volume.\n(iii) It is an exothermic process.\n(iv) It is an endothermic process.",
+      "options": [
+        "A) (i) and (iii)",
+        "B) (ii) and (iv)",
+        "C) (i) and (iv)",
+        "D) (ii) and (iii)"
+      ],
+      "correct_option": "A",
+      "explanation": "Dilution reduces the number of ions per unit volume and always releases heat, making it an exothermic process.",
+      "marking_scheme_points": [
+        "Identification of decrease in ion concentration and exothermic nature."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 3,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Easy",
+      "chapter": "Acids, Bases and Salts",
+      "question_text": "Which of the following indicators will turn pink when added to a solution of Sodium Hydroxide ($NaOH$)?",
+      "options": [
+        "A) Methyl Orange",
+        "B) Litmus Paper",
+        "C) Phenolphthalein",
+        "D) Turmeric"
+      ],
+      "correct_option": "C",
+      "explanation": "Phenolphthalein is a synthetic indicator that remains colorless in acidic or neutral solutions but turns deep pink in basic solutions like $NaOH$.",
+      "marking_scheme_points": [
+        "Correct choice of Phenolphthalein."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 4,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Acids, Bases and Salts",
+      "question_text": "Assertion (A): Dry $HCl$ gas does not change the color of dry blue litmus paper.\nReason (R): $H^+$ ions in $HCl$ are produced only in the presence of water.",
+      "options": [
+        "A) Both A and R are true and R is the correct explanation of A.",
+        "B) Both A and R are true but R is not the correct explanation of A.",
+        "C) A is true but R is false.",
+        "D) A is false but R is true."
+      ],
+      "correct_option": "A",
+      "explanation": "Acids only exhibit acidic behavior by dissociating into ions in aqueous solutions; without water, $HCl$ cannot release $H^+$ ions to change the litmus color.",
+      "marking_scheme_points": [
+        "Understanding that ionization requires an aqueous medium."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 5,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Acids, Bases and Salts",
+      "question_text": "A substance 'X' is prepared by the action of chlorine on dry slaked lime. 'X' is used for disinfecting drinking water. Identify the chemical formula of 'X'.",
+      "options": [
+        "A) $CaCl_2$",
+        "B) $CaOCl_2$",
+        "C) $Ca(OH)_2$",
+        "D) $CaCO_3$"
+      ],
+      "correct_option": "B",
+      "explanation": "Bleaching powder ($CaOCl_2$) is produced by the reaction of chlorine gas with dry slaked lime ($Ca(OH)_2$).",
+      "marking_scheme_points": [
+        "Correct identification of Bleaching Powder formula."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 6,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Medium",
+      "chapter": "Acids, Bases and Salts",
+      "question_text": "Why does distilled water not conduct electricity, whereas rain water does?",
+      "options": [],
+      "correct_option": "",
+      "explanation": "Distilled water is pure and lacks ions, while rain water contains dissolved gases like $CO_2$ that form acids and provide ions for conduction.",
+      "marking_scheme_points": [
+        "Distilled water is a pure compound and does not contain any dissolved salts or ions (1 mark).",
+        "Rain water contains dissolved gases like $CO_2$ which form carbonic acid ($H_2CO_3$), dissociating into ions that conduct electricity (1 mark)."
+      ],
+      "model_answer": "Distilled water is a pure form of water and does not contain any ionic compounds or dissolved salts; hence, it does not conduct electricity. In contrast, rain water dissolves atmospheric gases like Carbon Dioxide ($CO_2$) to form weak acids like Carbonic Acid ($H_2CO_3$). These acids dissociate into ions, which act as charge carriers to conduct electricity.",
+      "word_limit": "30-40 words"
+    },
+    {
+      "q_no": 7,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Hard",
+      "chapter": "Acids, Bases and Salts",
+      "question_text": "Write a balanced chemical equation to show the reaction between Plaster of Paris and water. Why should it be stored in a moisture-proof container?",
+      "options": [],
+      "correct_option": "",
+      "explanation": "Plaster of Paris reacts with water to form Gypsum, a hard solid, which makes it useless for its intended purpose.",
+      "marking_scheme_points": [
+        "Correct balanced equation: $CaSO_4 \\cdot \\frac{1}{2}H_2O + 1\\frac{1}{2}H_2O \\rightarrow CaSO_4 \\cdot 2H_2O$ (1 mark).",
+        "Explanation that moisture turns it into a hard mass (Gypsum), rendering it useless (1 mark)."
+      ],
+      "model_answer": "The reaction is: $CaSO_4 \\cdot \\frac{1}{2}H_2O + 1\\frac{1}{2}H_2O \\rightarrow CaSO_4 \\cdot 2H_2O$. Plaster of Paris must be stored in moisture-proof containers because it absorbs moisture from the air and sets into a hard solid mass called Gypsum, making it unusable for medical or decorative purposes.",
+      "word_limit": "40-50 words"
+    },
+    {
+      "q_no": 8,
+      "section": "Section C",
+      "type": "written",
+      "marks": 3,
+      "level": "Hard",
+      "chapter": "Acids, Bases and Salts",
+      "question_text": "A white powder 'A' is used by bakers to make cakes soft and spongy. \n(i) Identify 'A' and its main chemical constituent.\n(ii) What happens when 'A' is heated during baking? Write the chemical equation.\n(iii) Why is tartaric acid added to 'A' to make baking powder?",
+      "options": [],
+      "correct_option": "",
+      "explanation": "Baking soda ($NaHCO_3$) releases $CO_2$ on heating, and tartaric acid neutralizes the bitter sodium carbonate formed.",
+      "marking_scheme_points": [
+        "Identification of 'A' as Baking Powder/Baking Soda (Sodium Hydrogen Carbonate) (1 mark).",
+        "Balanced equation: $2NaHCO_3 \\xrightarrow{\\Delta} Na_2CO_3 + H_2O + CO_2$ (1 mark).",
+        "Explanation: Tartaric acid neutralizes the bitter-tasting Sodium Carbonate formed during heating (1 mark)."
+      ],
+      "model_answer": "(i) 'A' is Baking Powder. Its main chemical constituent is Sodium Hydrogen Carbonate ($NaHCO_3$).\n(ii) When heated, it decomposes to release Carbon Dioxide gas, which makes the cake rise: $2NaHCO_3 \\xrightarrow{\\Delta} Na_2CO_3 + H_2O + CO_2$.\n(iii) Tartaric acid is added to react with the Sodium Carbonate ($Na_2CO_3$) produced during heating. This neutralization prevents the cake from having a bitter taste.",
+      "word_limit": "60-80 words"
+    }
+  ],
+  "status": "in_progress"
+}
