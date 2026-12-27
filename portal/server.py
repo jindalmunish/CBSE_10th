@@ -208,11 +208,9 @@ def api_generate_exam(req: GenerateExamRequest) -> Dict[str, Any]:
     )
     board_marks = int(subj_meta.get("max_marks", 80)) or 80
     board_mins = int(subj_meta.get("duration_min", 180)) or 180
-    if total_marks >= board_marks:
-        auto_duration_min = board_mins
-    else:
-        pace_base = 160 if board_mins == 180 else round(board_mins * (160 / 180))
-        auto_duration_min = max(4, round(total_marks * (pace_base / board_marks)))
+    pace_base = 150 if board_mins == 180 else round(board_mins * (150 / 180))
+    diff_factor = 0.9 if "Easy" in req.difficulty else (1.05 if any(k in req.difficulty for k in ("Hard", "Competency")) else 1.0)
+    auto_duration_min = max(4, round(total_marks * (pace_base / board_marks) * diff_factor))
 
     all_weak = _read_json(DATA_DIR / "weak_areas.json", [])
     subj_weak = [w for w in all_weak if w.get("subject") == req.subject]

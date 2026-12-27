@@ -320,17 +320,15 @@ function recalcMarks() {
   const qCount = m1 + m2 + m3 + m4 + m5;
 
   const subj = document.getElementById('subjectSelect').value;
+  const diff = (document.getElementById('difficultySelect') || {}).value || 'CBSE Standard Mix';
   const meta = state.syllabus[subj] || { max_marks: 80, duration_min: 180 };
   const boardMarks = meta.max_marks || 80;
   const boardMins = meta.duration_min || 180;
   let autoMin = 0;
   if (total > 0) {
-    if (total >= boardMarks) {
-      autoMin = boardMins;
-    } else {
-      const paceBase = boardMins === 180 ? 160 : Math.round(boardMins * (160 / 180));
-      autoMin = Math.max(4, Math.round(total * (paceBase / boardMarks)));
-    }
+    const paceBase = boardMins === 180 ? 150 : Math.round(boardMins * (150 / 180));
+    const diffFactor = diff.includes('Easy') ? 0.9 : ((diff.includes('Hard') || diff.includes('Competency')) ? 1.05 : 1.0);
+    autoMin = Math.max(4, Math.round(total * (paceBase / boardMarks) * diffFactor));
   }
   document.getElementById('examDuration').value = autoMin;
 
