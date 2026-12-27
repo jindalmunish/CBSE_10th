@@ -1,0 +1,619 @@
+{
+  "exam_id": "exam_20261227_224610_8c6588",
+  "created_at": "2026-12-27T22:46:10",
+  "subject": "Science",
+  "chapters": [
+    "Ch 12: Magnetic Effects of Electric Current"
+  ],
+  "difficulty": "CBSE Standard Mix",
+  "duration_min": 120,
+  "total_marks": 60,
+  "title": "CBSE Class 10 Science (086) - Magnetic Effects of Electric Current",
+  "instructions": [
+    "This paper consists of 29 questions in total.",
+    "Section A: 15 MCQs (1 mark each).",
+    "Section B: 4 Very Short Answer questions (2 marks each).",
+    "Section C: 5 Short Answer questions (3 marks each).",
+    "Section D: 3 Case-Based questions (4 marks each).",
+    "Section E: 2 Long Answer questions (5 marks each).",
+    "All questions are compulsory."
+  ],
+  "questions": [
+    {
+      "q_no": 1,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Easy",
+      "chapter": "Magnetic Effects of Electric Current",
+      "question_text": "The magnetic field lines inside a long straight solenoid-carrying current are in the form of:",
+      "options": [
+        "A) Loops",
+        "B) Parallel straight lines",
+        "C) Concentric circles",
+        "D) Radial lines"
+      ],
+      "correct_option": "B",
+      "explanation": "Inside a solenoid, the magnetic field is uniform and represented by parallel straight lines.",
+      "marking_scheme_points": [
+        "Correct option B"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 2,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Magnetic Effects of Electric Current",
+      "question_text": "A positively charged particle (alpha-particle) projected towards west is deflected towards north by a magnetic field. The direction of the magnetic field is:",
+      "options": [
+        "A) Towards south",
+        "B) Towards east",
+        "C) Downward",
+        "D) Upward"
+      ],
+      "correct_option": "D",
+      "explanation": "Using Fleming's Left-Hand Rule, if current is West and force is North, the magnetic field must be Upward.",
+      "marking_scheme_points": [
+        "Correct option D"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 3,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Magnetic Effects of Electric Current",
+      "question_text": "Which of the following correctly describes the magnetic field near a long straight wire?",
+      "options": [
+        "A) The field consists of straight lines perpendicular to the wire.",
+        "B) The field consists of radial lines originating from the wire.",
+        "C) The field consists of concentric circles centred on the wire.",
+        "D) The field consists of parallel lines parallel to the wire."
+      ],
+      "correct_option": "C",
+      "explanation": "The magnetic field lines around a straight current-carrying conductor are concentric circles.",
+      "marking_scheme_points": [
+        "Correct option C"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 4,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Easy",
+      "chapter": "Magnetic Effects of Electric Current",
+      "question_text": "The strength of the magnetic field inside a long current-carrying solenoid is:",
+      "options": [
+        "A) More at the ends than at the centre.",
+        "B) Minimum in the middle.",
+        "C) Same at all points.",
+        "D) Found to increase from one end to the other."
+      ],
+      "correct_option": "C",
+      "explanation": "The magnetic field inside a solenoid is uniform, meaning it is the same at all points.",
+      "marking_scheme_points": [
+        "Correct option C"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 5,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Magnetic Effects of Electric Current",
+      "question_text": "If the current in a circular loop is doubled and the radius is halved, the magnetic field at the centre becomes:",
+      "options": [
+        "A) 2 times",
+        "B) 4 times",
+        "C) 1/4 times",
+        "D) 8 times"
+      ],
+      "correct_option": "B",
+      "explanation": "Field $B \\propto I/R$. If $I$ becomes $2I$ and $R$ becomes $R/2$, $B$ becomes $2/(1/2) = 4$ times.",
+      "marking_scheme_points": [
+        "Correct option B"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 6,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Magnetic Effects of Electric Current",
+      "question_text": "Which device is used to detect the presence of current in a circuit?",
+      "options": [
+        "A) Voltmeter",
+        "B) Galvanometer",
+        "C) Electric motor",
+        "D) Rheostat"
+      ],
+      "correct_option": "B",
+      "explanation": "A galvanometer is a sensitive instrument used to detect small electric currents.",
+      "marking_scheme_points": [
+        "Correct option B"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 7,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Easy",
+      "chapter": "Magnetic Effects of Electric Current",
+      "question_text": "The phenomenon of electromagnetic induction is:",
+      "options": [
+        "A) The process of charging a body.",
+        "B) The process of generating magnetic field due to a current passing through a coil.",
+        "C) Producing induced current in a coil due to relative motion between a magnet and the coil.",
+        "D) The process of rotating a coil of an electric motor."
+      ],
+      "correct_option": "C",
+      "explanation": "Electromagnetic induction is the production of an induced current by changing the magnetic flux.",
+      "marking_scheme_points": [
+        "Correct option C"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 8,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Magnetic Effects of Electric Current",
+      "question_text": "A student holds a compass near a current-carrying wire. What happens to the needle if the current is increased?",
+      "options": [
+        "A) The needle deflects more.",
+        "B) The needle deflects less.",
+        "C) The needle remains stationary.",
+        "D) The needle reverses direction."
+      ],
+      "correct_option": "A",
+      "explanation": "Magnetic field strength is directly proportional to the current; higher current leads to a stronger field and more deflection.",
+      "marking_scheme_points": [
+        "Correct option A"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 9,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Magnetic Effects of Electric Current",
+      "question_text": "Which of the following is not true regarding magnetic field lines?",
+      "options": [
+        "A) They emerge from the North pole and enter the South pole.",
+        "B) They are closer together near the poles.",
+        "C) They can intersect each other.",
+        "D) They represent the direction of the magnetic field."
+      ],
+      "correct_option": "C",
+      "explanation": "Magnetic field lines never intersect because at the point of intersection, there would be two directions for the magnetic field, which is impossible.",
+      "marking_scheme_points": [
+        "Correct option C"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 10,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Magnetic Effects of Electric Current",
+      "question_text": "The direction of force on a current-carrying conductor in a magnetic field is given by:",
+      "options": [
+        "A) Fleming's Right-Hand Rule",
+        "B) Fleming's Left-Hand Rule",
+        "C) Right-Hand Thumb Rule",
+        "D) Maxwell's Corkscrew Rule"
+      ],
+      "correct_option": "B",
+      "explanation": "Fleming's Left-Hand Rule determines the direction of the force acting on a current-carrying conductor placed in a magnetic field.",
+      "marking_scheme_points": [
+        "Correct option B"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 11,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Magnetic Effects of Electric Current",
+      "question_text": "A soft iron bar is introduced inside a current-carrying solenoid. The magnetic field inside the solenoid:",
+      "options": [
+        "A) Decreases",
+        "B) Increases",
+        "C) Remains the same",
+        "D) Becomes zero"
+      ],
+      "correct_option": "B",
+      "explanation": "Soft iron acts as a magnetic core, which increases the magnetic field strength significantly.",
+      "marking_scheme_points": [
+        "Correct option B"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 12,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Easy",
+      "chapter": "Magnetic Effects of Electric Current",
+      "question_text": "The SI unit of magnetic field is:",
+      "options": [
+        "A) Weber",
+        "B) Tesla",
+        "C) Ampere",
+        "D) Joule"
+      ],
+      "correct_option": "B",
+      "explanation": "The SI unit of magnetic field strength is Tesla (T).",
+      "marking_scheme_points": [
+        "Correct option B"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 13,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Magnetic Effects of Electric Current",
+      "question_text": "Assertion (A): The magnetic field lines of a bar magnet do not intersect. Reason (R): The tangent at any point on a magnetic field line gives the direction of the magnetic field at that point.",
+      "options": [
+        "A) Both A and R are true and R is the correct explanation of A.",
+        "B) Both A and R are true but R is not the correct explanation of A.",
+        "C) A is true but R is false.",
+        "D) A is false but R is true."
+      ],
+      "correct_option": "A",
+      "explanation": "If they intersected, there would be two directions at one point, which is impossible due to the definition of the field direction.",
+      "marking_scheme_points": [
+        "Correct option A"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 14,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Magnetic Effects of Electric Current",
+      "question_text": "Which of the following is used to determine the direction of the magnetic field around a straight wire?",
+      "options": [
+        "A) Right-Hand Thumb Rule",
+        "B) Fleming's Left-Hand Rule",
+        "C) Fleming's Right-Hand Rule",
+        "D) Lenz's Law"
+      ],
+      "correct_option": "A",
+      "explanation": "The Right-Hand Thumb Rule is used to find the direction of the magnetic field due to a current-carrying straight conductor.",
+      "marking_scheme_points": [
+        "Correct option A"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 15,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Magnetic Effects of Electric Current",
+      "question_text": "What is the shape of the magnetic field lines around a current-carrying circular loop?",
+      "options": [
+        "A) Straight lines",
+        "B) Concentric circles",
+        "C) Elliptical",
+        "D) Parallel",
+        "Correct Option: B"
+      ],
+      "correct_option": "B",
+      "explanation": "Near the wire, the field lines are concentric circles, becoming straighter at the centre.",
+      "marking_scheme_points": [
+        "Correct option B"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 16,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Medium",
+      "chapter": "Magnetic Effects of Electric Current",
+      "question_text": "State the Right-Hand Thumb Rule. How is it used to find the direction of the magnetic field around a straight current-carrying wire?",
+      "options": [],
+      "correct_option": "",
+      "explanation": "The rule states that if you hold a current-carrying conductor in your right hand such that the thumb points in the direction of current, the fingers wrap around in the direction of the magnetic field.",
+      "marking_scheme_points": [
+        "Statement of the rule (1 mark)",
+        "Application to straight wire (1 mark)"
+      ],
+      "model_answer": "Right-Hand Thumb Rule: If you hold a current-carrying straight conductor in your right hand such that your thumb points in the direction of the current, then your fingers will wrap around the conductor in the direction of the magnetic field lines. For a straight wire, this means the magnetic field lines are concentric circles centred on the wire.",
+      "word_limit": "40-50 words"
+    },
+    {
+      "q_no": 17,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Medium",
+      "chapter": "Magnetic Effects of Electric Current",
+      "question_text": "Why do two magnetic field lines never intersect each other?",
+      "options": [],
+      "correct_option": "",
+      "explanation": "Intersection would imply two directions of the magnetic field at a single point, which is physically impossible.",
+      "marking_scheme_points": [
+        "Reasoning regarding two directions (1 mark)",
+        "Impossibility of two directions at one point (1 mark)"
+      ],
+      "model_answer": "Two magnetic field lines never intersect each other because if they did, it would mean that at the point of intersection, the magnetic field has two different directions simultaneously, which is not possible.",
+      "word_limit": "30-40 words"
+    },
+    {
+      "q_no": 18,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Medium",
+      "chapter": "Magnetic Effects of Electric Current",
+      "question_text": "List two factors on which the strength of the magnetic field produced by a current-carrying solenoid depends.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "The strength depends on the magnitude of current and the number of turns in the solenoid.",
+      "marking_scheme_points": [
+        "Mentioning magnitude of current (1 mark)",
+        "Mentioning number of turns (1 mark)"
+      ],
+      "model_answer": "The strength of the magnetic field produced by a current-carrying solenoid depends on: 1. The magnitude of the current flowing through it. 2. The number of turns of the coil in the solenoid.",
+      "word_limit": "30-40 words"
+    },
+    {
+      "q_no": 19,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Medium",
+      "chapter": "Magnetic Effects of Electric Current",
+      "question_text": "What is a solenoid? Draw a sketch to show the magnetic field pattern produced by a current-carrying solenoid.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "A solenoid is a coil of many circular turns of insulated copper wire wrapped closely in the shape of a cylinder.",
+      "marking_scheme_points": [
+        "Definition of solenoid (1 mark)",
+        "Correct sketch of field lines (1 mark)"
+      ],
+      "model_answer": "A solenoid is a long coil containing a large number of close turns of insulated copper wire. The magnetic field lines inside the solenoid are parallel straight lines, indicating a uniform magnetic field.",
+      "word_limit": "40-50 words"
+    },
+    {
+      "q_no": 20,
+      "section": "Section C",
+      "type": "written",
+      "marks": 3,
+      "level": "Hard",
+      "chapter": "Magnetic Effects of Electric Current",
+      "question_text": "An electron enters a magnetic field at right angles to it. Explain the direction of the force acting on it using Fleming's Left-Hand Rule.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "The force is perpendicular to both the velocity of the electron and the magnetic field. Since electron current is opposite to electron motion, the force direction is reversed.",
+      "marking_scheme_points": [
+        "Explanation of Fleming's Left-Hand Rule (1 mark)",
+        "Application to electron current (1 mark)",
+        "Direction of force (1 mark)"
+      ],
+      "model_answer": "According to Fleming's Left-Hand Rule, if the forefinger points in the direction of the magnetic field and the middle finger points in the direction of the current, the thumb indicates the direction of the force. Since the current is the flow of positive charges, the direction of conventional current is opposite to the motion of the electron. Therefore, the force on the electron will be perpendicular to both the magnetic field and the direction of its motion.",
+      "word_limit": "80-100 words"
+    },
+    {
+      "q_no": 21,
+      "section": "Section C",
+      "type": "written",
+      "marks": 3,
+      "level": "Medium",
+      "chapter": "Magnetic Effects of Electric Current",
+      "question_text": "How can you show that a magnetic field is produced around a current-carrying conductor? Describe the Oersted experiment briefly.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "Oersted observed that a magnetic compass needle placed near a wire deflects when current flows through the wire.",
+      "marking_scheme_points": [
+        "Setup description (1 mark)",
+        "Observation of deflection (1 mark)",
+        "Conclusion that current produces magnetic field (1 mark)"
+      ],
+      "model_answer": "Oersted's experiment: Place a magnetic compass needle under a copper wire held parallel to the north-south direction. When current flows through the wire, the needle deflects. This proves that a current-carrying conductor produces a magnetic field around it.",
+      "word_limit": "60-80 words"
+    },
+    {
+      "q_no": 22,
+      "section": "Section C",
+      "type": "written",
+      "marks": 3,
+      "level": "Medium",
+      "chapter": "Magnetic Effects of Electric Current",
+      "question_text": "What are the factors that affect the strength of the magnetic field at the centre of a circular coil carrying current?",
+      "options": [],
+      "correct_option": "",
+      "explanation": "The factors are current, number of turns, and radius of the coil.",
+      "marking_scheme_points": [
+        "Current (1 mark)",
+        "Number of turns (1 mark)",
+        "Radius (1 mark)"
+      ],
+      "model_answer": "The strength of the magnetic field at the centre of a circular coil depends on: 1. Current: $B \\propto I$ (directly proportional). 2. Number of turns: $B \\propto n$ (directly proportional). 3. Radius: $B \\propto 1/r$ (inversely proportional).",
+      "word_limit": "60-80 words"
+    },
+    {
+      "q_no": 23,
+      "section": "Section C",
+      "type": "written",
+      "marks": 3,
+      "level": "Hard",
+      "chapter": "Magnetic Effects of Electric Current",
+      "question_text": "Explain why the magnetic field inside a solenoid is uniform. How does it compare to a bar magnet?",
+      "options": [],
+      "correct_option": "",
+      "explanation": "The field lines inside are parallel and equidistant, indicating uniformity. It behaves like a bar magnet with North and South poles.",
+      "marking_scheme_points": [
+        "Uniformity explanation (1 mark)",
+        "Comparison to bar magnet (1 mark)",
+        "Field lines nature (1 mark)"
+      ],
+      "model_answer": "The magnetic field inside a solenoid is uniform because the field lines are parallel and equidistant. A current-carrying solenoid behaves exactly like a bar magnet, with one end acting as the North pole and the other as the South pole, and field lines emerging from the North and entering the South.",
+      "word_limit": "70-90 words"
+    },
+    {
+      "q_no": 24,
+      "section": "Section C",
+      "type": "written",
+      "marks": 3,
+      "level": "Medium",
+      "chapter": "Magnetic Effects of Electric Current",
+      "question_text": "Describe the pattern of magnetic field lines around a straight current-carrying wire. How does the pattern change if the current is increased?",
+      "options": [],
+      "correct_option": "",
+      "explanation": "Field lines are concentric circles. Increasing current increases the field strength, making circles closer together.",
+      "marking_scheme_points": [
+        "Description of concentric circles (1 mark)",
+        "Effect of increasing current (1 mark)",
+        "Relationship between field and current (1 mark)"
+      ],
+      "model_answer": "The magnetic field lines around a straight current-carrying wire are in the form of concentric circles centred on the wire. If the current is increased, the strength of the magnetic field increases, which is represented by the field lines becoming more densely packed.",
+      "word_limit": "60-80 words"
+    },
+    {
+      "q_no": 25,
+      "section": "Section D",
+      "type": "written",
+      "marks": 4,
+      "level": "Medium",
+      "chapter": "Magnetic Effects of Electric Current",
+      "question_text": "Case Study: A student sets up an experiment to study the magnetic effect of electric current using a straight wire and a compass. (i) What happens to the compass needle when the current is switched on? (ii) What happens if the direction of current is reversed? (iii) What happens if the wire is moved further away from the needle?",
+      "options": [],
+      "correct_option": "",
+      "explanation": "The needle deflects due to the magnetic field. Reversing current reverses deflection. Moving away decreases field strength, reducing deflection.",
+      "marking_scheme_points": [
+        "Deflection (1 mark)",
+        "Reversal of deflection (1 mark)",
+        "Decrease in field strength (1 mark)",
+        "Explanation of distance (1 mark)"
+      ],
+      "model_answer": "(i) The compass needle shows a deflection. (ii) The direction of deflection of the compass needle reverses. (iii) The deflection decreases because the strength of the magnetic field decreases as the distance from the wire increases.",
+      "word_limit": "100-120 words"
+    },
+    {
+      "q_no": 26,
+      "section": "Section D",
+      "type": "written",
+      "marks": 4,
+      "level": "Hard",
+      "chapter": "Magnetic Effects of Electric Current",
+      "question_text": "Case Study: A current-carrying coil is placed in a magnetic field. (i) What is the force experienced by the coil? (ii) On what factors does the magnitude of this force depend? (iii) How can the direction of this force be determined?",
+      "options": [],
+      "correct_option": "",
+      "explanation": "The force is the magnetic Lorentz force. It depends on current, length, field strength, and angle. Direction is via Fleming's Left-Hand Rule.",
+      "marking_scheme_points": [
+        "Magnetic force description (1 mark)",
+        "Factors: Current, length, field (2 marks)",
+        "Fleming's rule (1 mark)"
+      ],
+      "model_answer": "(i) The coil experiences a magnetic force. (ii) The magnitude depends on the strength of the magnetic field, the amount of current, and the length of the conductor. (iii) The direction is determined using Fleming's Left-Hand Rule.",
+      "word_limit": "100-120 words"
+    },
+    {
+      "q_no": 27,
+      "section": "Section D",
+      "type": "written",
+      "marks": 4,
+      "level": "Medium",
+      "chapter": "Magnetic Effects of Electric Current",
+      "question_text": "Case Study: Electromagnetic induction is the basis of many modern devices. (i) Who discovered this phenomenon? (ii) Define electromagnetic induction. (iii) How can we induce a current in a coil?",
+      "options": [],
+      "correct_option": "",
+      "explanation": "Michael Faraday discovered it. It is the production of current due to changing magnetic flux. Induced by relative motion between magnet and coil.",
+      "marking_scheme_points": [
+        "Michael Faraday (1 mark)",
+        "Definition (1 mark)",
+        "Relative motion (1 mark)",
+        "Changing magnetic flux (1 mark)"
+      ],
+      "model_answer": "(i) Michael Faraday. (ii) Electromagnetic induction is the process by which a changing magnetic field induces an electric current in a conductor. (iii) It can be induced by moving a magnet towards or away from a coil, or by moving the coil relative to a fixed magnet.",
+      "word_limit": "100-120 words"
+    },
+    {
+      "q_no": 28,
+      "section": "Section E",
+      "type": "written",
+      "marks": 5,
+      "level": "Hard",
+      "chapter": "Magnetic Effects of Electric Current",
+      "question_text": "Describe an activity to demonstrate the pattern of magnetic field lines around a bar magnet. Draw the diagram and list the properties of these field lines.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "Use iron filings or a compass. Field lines emerge from North, enter South, and form closed loops.",
+      "marking_scheme_points": [
+        "Activity description (2 marks)",
+        "Diagram (1 mark)",
+        "Properties (2 marks)"
+      ],
+      "model_answer": "Activity: Place a bar magnet on a sheet of paper. Sprinkle iron filings around it and tap gently. The filings align themselves along the magnetic field lines. Properties: 1. They emerge from the North pole and enter the South pole. 2. They are closed continuous curves. 3. They never intersect. 4. They are denser near the poles.",
+      "word_limit": "150-200 words"
+    },
+    {
+      "q_no": 29,
+      "section": "Section E",
+      "type": "written",
+      "marks": 5,
+      "level": "Hard",
+      "chapter": "Magnetic Effects of Electric Current",
+      "question_text": "Explain the working principle of a solenoid. How does it act as an electromagnet? List three advantages of electromagnets over permanent magnets.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "A solenoid with a soft iron core becomes an electromagnet. Advantages: Strength can be varied, polarity can be reversed, and it can be switched on/off.",
+      "marking_scheme_points": [
+        "Solenoid working (2 marks)",
+        "Electromagnet formation (1 mark)",
+        "Three advantages (2 marks)"
+      ],
+      "model_answer": "A solenoid is a coil of wire that produces a magnetic field when current flows through it. By placing a soft iron core inside, the magnetic field is greatly strengthened, forming an electromagnet. Advantages: 1. The strength of the magnetic field can be varied by changing the current. 2. The polarity can be reversed by changing the direction of the current. 3. It can be switched on and off as needed.",
+      "word_limit": "150-200 words"
+    }
+  ],
+  "status": "in_progress"
+}
