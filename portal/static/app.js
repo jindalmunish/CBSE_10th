@@ -1227,9 +1227,9 @@ async function launchTargetExam(subject, chapter) {
   });
   document.getElementById('qMcq').value = 5;
   document.getElementById('qVsa').value = 2;
-  document.getElementById('qSa').value = 1;
-  document.getElementById('qCase').value = 0;
-  document.getElementById('qLa').value = 0;
+  document.getElementById('qSa').value = 2;
+  document.getElementById('qCase').value = 1;
+  document.getElementById('qLa').value = 1;
   recalcMarks();
   await generateExam();
 }

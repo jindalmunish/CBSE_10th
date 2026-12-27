@@ -147,6 +147,7 @@ def generate_exam_paper(
     maths_level: str,
     duration_min: int,
     weak_areas: Optional[List[Dict[str, Any]]] = None,
+    recent_questions: Optional[List[str]] = None,
 ) -> Dict[str, Any]:
     """Generate a CBSE 2026-27 aligned exam paper as structured JSON."""
     client = _get_client()
@@ -180,6 +181,17 @@ ADAPTIVE WEAK-AREA FOCUS (Student previously got questions wrong or spent excess
         else "Student is English Medium: write ALL questions, options, and explanations strictly in clear English."
     )
 
+    ch_weights = [
+        c for c in subject_meta.get("chapters", [])
+        if not chapters or c.get("name") in chapters
+    ]
+    avoid_block = ""
+    if recent_questions:
+        avoid_block = f"""
+DO NOT REPEAT PREVIOUSLY ASKED QUESTIONS (Create fresh variations with different numbers/wording):
+{json.dumps(recent_questions[:25], indent=2)}
+"""
+
     prompt = f"""
 You are a senior CBSE Class 10 board paper setter for Academic Session 2026-27.
 Create a strictly syllabus-compliant test paper with these exact specifications:
@@ -188,6 +200,7 @@ Create a strictly syllabus-compliant test paper with these exact specifications:
 - {medium_note}
 - Maths Level (if Maths): {maths_level}
 - Selected Chapters / Scope: {', '.join(chapters) if chapters else 'Full Syllabus'}
+- Official CBSE Unit/Chapter Weightages: {json.dumps(ch_weights)}
 - Difficulty / Focus: {difficulty} ({difficulty_rule})
 - Total Duration: {duration_min} minutes
 - Exact Question Counts Required:
@@ -198,6 +211,10 @@ Create a strictly syllabus-compliant test paper with these exact specifications:
   * 5-mark LA (written): {question_plan.get('la_5m', 0)}
 - Total Marks: {total_marks}
 {weak_block}
+{avoid_block}
+ORIGINALITY & WEIGHTAGE RULES:
+1. NEVER copy questions verbatim from old/sample papers or previous tests. Use earlier papers ONLY as a pattern guide and generate FRESH, similar-pattern questions with changed numbers, scenarios, and wording.
+2. PROPORTIONAL WEIGHTAGE: Chapters/units with higher CBSE `unit_marks` MUST receive proportionally more questions and higher-mark (4M/5M) questions than lower-weightage units.
 CRITICAL FORMATTING RULE FOR MATH & SCIENCE:
 - Write all mathematical expressions cleanly using LaTeX `$...$` (e.g. `$x^2 + 5x + 6 = 0$`, `$\\frac{3}{4}$`, `$\\sqrt{2}$`, `$\\angle ABC = 90^\\circ$`) with proper spacing between English words and math expressions. Never mash numbers, variables, or symbols directly into English words.
 

@@ -217,6 +217,16 @@ def api_generate_exam(req: GenerateExamRequest) -> Dict[str, Any]:
     all_weak = _read_json(DATA_DIR / "weak_areas.json", [])
     subj_weak = [w for w in all_weak if w.get("subject") == req.subject]
 
+    recent_qs: List[str] = []
+    if EXAMS_DIR.exists():
+        for ep in sorted(EXAMS_DIR.glob("*.json"), reverse=True)[:10]:
+            ex_data = _read_json(ep, {})
+            if ex_data.get("subject") == req.subject and ex_data.get("status") == "completed":
+                for q in ex_data.get("questions", []):
+                    qt = (q.get("question_text") or "").strip()
+                    if qt:
+                        recent_qs.append(qt[:140])
+
     try:
         paper = generate_exam_paper(
             subject=req.subject,
@@ -227,6 +237,7 @@ def api_generate_exam(req: GenerateExamRequest) -> Dict[str, Any]:
             maths_level=profile.get("maths_level", "Standard (041)"),
             duration_min=auto_duration_min,
             weak_areas=subj_weak,
+            recent_questions=recent_qs[:25],
         )
     except Exception as exc:
         raise HTTPException(status_code=500, detail=str(exc))
