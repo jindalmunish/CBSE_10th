@@ -1,5 +1,17 @@
 [
   {
+    "subject": "Science",
+    "chapter": "Acids, Bases and Salts",
+    "attempts": 11,
+    "incorrect_count": 4,
+    "recent_mistakes": [
+      "Read the following and answer the questions:\nThe pH of our body works within the range of 7.0 to 7.8. Living organisms c",
+      "A baker found that the cake he prepared was hard and small in size. He forgot to add one ingredient which makes the cake",
+      "How is the concentration of hydronium ions ($H_3O^+$) affected when a solution of an acid is diluted?",
+      "Sodium carbonate is a basic salt because it is a salt of a:"
+    ]
+  },
+  {
     "subject": "Mathematics",
     "chapter": "Quadratic Equations",
     "attempts": 10,

@@ -631,5 +631,137 @@
         "is_correct": false
       }
     ]
+  },
+  {
+    "exam_id": "exam_20261227_201105_b08abe",
+    "completed_at": "2026-12-27T20:40:33",
+    "title": "Class X Science Periodic Test 2026-27: Acids, Bases and Salts",
+    "subject": "Science",
+    "chapters": [
+      "Ch 2: Acids, Bases and Salts"
+    ],
+    "score": 18.0,
+    "max_marks": 24.0,
+    "percentage": 75.0,
+    "time_taken_min": 29.18,
+    "duration_min": 48,
+    "question_timings": [
+      {
+        "q_no": 1,
+        "marks": 1.0,
+        "level": "Easy",
+        "chapter": "Acids, Bases and Salts",
+        "time_sec": 20,
+        "visits": 1,
+        "answered_at_sec": 43,
+        "is_correct": true
+      },
+      {
+        "q_no": 2,
+        "marks": 1.0,
+        "level": "Medium",
+        "chapter": "Acids, Bases and Salts",
+        "time_sec": 5,
+        "visits": 1,
+        "answered_at_sec": 63,
+        "is_correct": true
+      },
+      {
+        "q_no": 3,
+        "marks": 1.0,
+        "level": "Medium",
+        "chapter": "Acids, Bases and Salts",
+        "time_sec": 77,
+        "visits": 2,
+        "answered_at_sec": 105,
+        "is_correct": false
+      },
+      {
+        "q_no": 4,
+        "marks": 1.0,
+        "level": "Hard",
+        "chapter": "Acids, Bases and Salts",
+        "time_sec": 6,
+        "visits": 1,
+        "answered_at_sec": 180,
+        "is_correct": true
+      },
+      {
+        "q_no": 5,
+        "marks": 1.0,
+        "level": "Hard",
+        "chapter": "Acids, Bases and Salts",
+        "time_sec": 0,
+        "visits": 1,
+        "answered_at_sec": 226,
+        "is_correct": true
+      },
+      {
+        "q_no": 6,
+        "marks": 2.0,
+        "level": "Medium",
+        "chapter": "Acids, Bases and Salts",
+        "time_sec": 34,
+        "visits": 1,
+        "marked_answered": true,
+        "answered_at_sec": 358,
+        "is_correct": true
+      },
+      {
+        "q_no": 7,
+        "marks": 2.0,
+        "level": "Hard",
+        "chapter": "Acids, Bases and Salts",
+        "time_sec": 0,
+        "visits": 0,
+        "marked_answered": true,
+        "answered_at_sec": 504,
+        "is_correct": false
+      },
+      {
+        "q_no": 8,
+        "marks": 3.0,
+        "level": "Medium",
+        "chapter": "Acids, Bases and Salts",
+        "time_sec": 0,
+        "visits": 0,
+        "marked_answered": true,
+        "answered_at_sec": 692,
+        "is_correct": false
+      },
+      {
+        "q_no": 9,
+        "marks": 3.0,
+        "level": "Hard",
+        "chapter": "Acids, Bases and Salts",
+        "time_sec": 0,
+        "visits": 1,
+        "marked_answered": true,
+        "answered_at_sec": 863,
+        "is_correct": true
+      },
+      {
+        "q_no": 10,
+        "marks": 4.0,
+        "level": "Medium",
+        "chapter": "Acids, Bases and Salts",
+        "time_sec": 2,
+        "visits": 2,
+        "marked_answered": true,
+        "answered_at_sec": 1364,
+        "is_correct": false
+      },
+      {
+        "q_no": 11,
+        "marks": 5.0,
+        "level": "Hard",
+        "chapter": "Acids, Bases and Salts",
+        "time_sec": 2,
+        "visits": 1,
+        "marked_answered": true,
+        "answered_at_sec": 1741,
+        "is_correct": true
+      }
+    ]
   }
 ]

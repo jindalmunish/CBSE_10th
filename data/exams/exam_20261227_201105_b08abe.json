@@ -1,0 +1,456 @@
+{
+  "exam_id": "exam_20261227_201105_b08abe",
+  "created_at": "2026-12-27T20:11:05",
+  "subject": "Science",
+  "chapters": [
+    "Ch 2: Acids, Bases and Salts"
+  ],
+  "difficulty": "CBSE Standard Mix",
+  "duration_min": 48,
+  "total_marks": 24,
+  "title": "Class X Science Periodic Test 2026-27: Acids, Bases and Salts",
+  "instructions": [
+    "Total Marks: 24. Duration: 48 minutes.",
+    "Section A: 5 MCQs (1 mark each).",
+    "Section B: 2 VSA (2 marks each).",
+    "Section C: 2 SA (3 marks each).",
+    "Section D: 1 Case-Based Question (4 marks).",
+    "Section E: 1 LA (5 marks).",
+    "Use of LaTeX for chemical formulas is mandatory in answers."
+  ],
+  "questions": [
+    {
+      "q_no": 1,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Easy",
+      "chapter": "Acids, Bases and Salts",
+      "question_text": "A solution reacts with crushed egg-shells to give a gas that turns lime-water milky. The solution contains:",
+      "options": [
+        "A) $NaCl$",
+        "B) $HCl$",
+        "C) $LiCl$",
+        "D) $KCl$"
+      ],
+      "correct_option": "B",
+      "explanation": "Egg shells are made of $CaCO_3$. When it reacts with an acid like $HCl$, it produces $CO_2$ gas, which turns lime water milky.",
+      "marking_scheme_points": [
+        "Identification of $HCl$ as the correct reagent."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 2,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Acids, Bases and Salts",
+      "question_text": "Which of the following salts does not contain water of crystallisation?",
+      "options": [
+        "A) Blue vitriol",
+        "B) Baking soda",
+        "C) Washing soda",
+        "D) Gypsum"
+      ],
+      "correct_option": "B",
+      "explanation": "Baking soda is $NaHCO_3$ and does not have water of crystallisation, whereas Blue vitriol ($CuSO_4 \\cdot 5H_2O$), Washing soda ($Na_2CO_3 \\cdot 10H_2O$), and Gypsum ($CaSO_4 \\cdot 2H_2O$) do.",
+      "marking_scheme_points": [
+        "Correct identification of Baking Soda."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 3,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Acids, Bases and Salts",
+      "question_text": "Sodium carbonate is a basic salt because it is a salt of a:",
+      "options": [
+        "A) strong acid and strong base",
+        "B) weak acid and weak base",
+        "C) strong acid and weak base",
+        "D) weak acid and strong base"
+      ],
+      "correct_option": "D",
+      "explanation": "Sodium carbonate ($Na_2CO_3$) is formed from $NaOH$ (strong base) and $H_2CO_3$ (weak acid), resulting in a basic salt.",
+      "marking_scheme_points": [
+        "Correct classification of the acid and base components."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 4,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Acids, Bases and Salts",
+      "question_text": "Assertion (A): $HCl$ gas does not change the colour of dry blue litmus paper.\nReason (R): $H^+$ ions in $HCl$ are produced only in the presence of water.",
+      "options": [
+        "A) Both A and R are true and R is the correct explanation of A.",
+        "B) Both A and R are true but R is not the correct explanation of A.",
+        "C) A is true but R is false.",
+        "D) A is false but R is true."
+      ],
+      "correct_option": "A",
+      "explanation": "Acids show acidic behavior only when they dissociate into ions, which requires an aqueous medium. Dry $HCl$ gas lacks moisture to produce $H^+$ ions.",
+      "marking_scheme_points": [
+        "Correct selection of Option A based on the concept of ionization."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 5,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Acids, Bases and Salts",
+      "question_text": "A sample of soil is mixed with water and allowed to settle. The clear supernatant solution turns the pH paper yellowish-orange. Which of the following would change the colour of this pH paper to greenish-blue?",
+      "options": [
+        "A) Lemon juice",
+        "B) Vinegar",
+        "C) Common salt",
+        "D) An antacid"
+      ],
+      "correct_option": "D",
+      "explanation": "Yellowish-orange indicates acidic soil (pH < 7). To turn it greenish-blue (basic, pH > 7), an antacid (base) must be added.",
+      "marking_scheme_points": [
+        "Identification of the need for a basic substance to neutralize acidity."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 6,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Medium",
+      "chapter": "Acids, Bases and Salts",
+      "question_text": "Why does distilled water not conduct electricity, whereas rain water does?",
+      "options": [],
+      "correct_option": "",
+      "explanation": "Distilled water is pure and lacks ions, while rain water contains dissolved gases like $CO_2$ that form acids/ions.",
+      "marking_scheme_points": [
+        "Distilled water is a pure compound and does not contain ions (1 mark).",
+        "Rain water contains dissolved gases like $CO_2$ which form carbonic acid, providing ions for conduction (1 mark)."
+      ],
+      "model_answer": "Distilled water is a pure form of water and does not contain any dissolved ionic compounds or impurities; hence, it does not dissociate into ions to conduct electricity. Rain water, while falling through the atmosphere, dissolves gases like carbon dioxide ($CO_2$), which reacts with water to form carbonic acid ($H_2CO_3$). This acid dissociates into ions, allowing rain water to conduct electricity.",
+      "word_limit": "30-50 words"
+    },
+    {
+      "q_no": 7,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Hard",
+      "chapter": "Acids, Bases and Salts",
+      "question_text": "How is the concentration of hydronium ions ($H_3O^+$) affected when a solution of an acid is diluted?",
+      "options": [],
+      "correct_option": "",
+      "explanation": "Dilution increases volume while keeping the amount of solute same, decreasing concentration per unit volume.",
+      "marking_scheme_points": [
+        "Definition of dilution as adding water (0.5 mark).",
+        "Statement that concentration of $H_3O^+$ ions decreases (1 mark).",
+        "Mention of 'per unit volume' (0.5 mark)."
+      ],
+      "model_answer": "When a solution of an acid is diluted by adding water, the total volume of the solution increases. Consequently, the number of hydronium ions ($H_3O^+$) per unit volume decreases, leading to a decrease in the concentration of the hydronium ions.",
+      "word_limit": "30-40 words"
+    },
+    {
+      "q_no": 8,
+      "section": "Section C",
+      "type": "written",
+      "marks": 3,
+      "level": "Medium",
+      "chapter": "Acids, Bases and Salts",
+      "question_text": "A baker found that the cake he prepared was hard and small in size. He forgot to add one ingredient which makes the cake fluffy. \ni) Identify the ingredient. \nii) Write the chemical equation for the reaction that takes place when this ingredient is heated during baking. \niii) Why does this ingredient make the cake fluffy?",
+      "options": [],
+      "correct_option": "",
+      "explanation": "Baking powder/soda releases $CO_2$ which causes rising.",
+      "marking_scheme_points": [
+        "Identification of Baking powder/Baking soda ($NaHCO_3$) (1 mark).",
+        "Correct balanced equation: $2NaHCO_3 \\xrightarrow{\\Delta} Na_2CO_3 + H_2O + CO_2$ (1 mark).",
+        "Explanation that $CO_2$ gas bubbles cause the cake to rise (1 mark)."
+      ],
+      "model_answer": "i) The ingredient is Baking powder (which contains Baking soda, $NaHCO_3$, and a mild edible acid like tartaric acid).\nii) The reaction when baking soda is heated: $2NaHCO_3(s) \\xrightarrow{\\Delta} Na_2CO_3(s) + H_2O(l) + CO_2(g)$.\niii) The carbon dioxide ($CO_2$) gas produced during the reaction forms bubbles in the dough, causing it to rise and making the cake soft and fluffy.",
+      "word_limit": "50-70 words"
+    },
+    {
+      "q_no": 9,
+      "section": "Section C",
+      "type": "written",
+      "marks": 3,
+      "level": "Hard",
+      "chapter": "Acids, Bases and Salts",
+      "question_text": "Equal lengths of magnesium ribbons are taken in test tubes A and B. Hydrochloric acid ($HCl$) is added to test tube A, while acetic acid ($CH_3COOH$) is added to test tube B. \ni) In which test tube will the fizzing occur more vigorously and why? \nii) Write the chemical equation for the reaction occurring in test tube A.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "Strength of acid determines the rate of $H_2$ evolution.",
+      "marking_scheme_points": [
+        "Test tube A shows more vigorous fizzing (1 mark).",
+        "Explanation: $HCl$ is a strong acid and dissociates completely, while $CH_3COOH$ is a weak acid (1 mark).",
+        "Equation: $Mg + 2HCl \\rightarrow MgCl_2 + H_2$ (1 mark)."
+      ],
+      "model_answer": "i) Fizzing will occur more vigorously in test tube A. This is because Hydrochloric acid ($HCl$) is a strong acid that dissociates completely into ions, providing a high concentration of $H^+$ ions. Acetic acid ($CH_3COOH$) is a weak acid and dissociates only partially, leading to a slower reaction rate.\nii) The chemical equation for test tube A is: $Mg(s) + 2HCl(aq) \\rightarrow MgCl_2(aq) + H_2(g)$.",
+      "word_limit": "50-70 words"
+    },
+    {
+      "q_no": 10,
+      "section": "Section D",
+      "type": "written",
+      "marks": 4,
+      "level": "Medium",
+      "chapter": "Acids, Bases and Salts",
+      "question_text": "Read the following and answer the questions:\nThe pH of our body works within the range of 7.0 to 7.8. Living organisms can survive only in a narrow range of pH change. In our digestive system, the stomach produces hydrochloric acid which helps in the digestion of food without harming the stomach. During indigestion, the stomach produces too much acid and this causes pain and irritation. To get rid of this pain, people use bases called antacids. Another aspect of pH is tooth decay. Tooth decay starts when the pH of the mouth is lower than 5.5. \n\ni) What is the chemical composition of tooth enamel? (1 mark)\nii) Why does the pH of our mouth decrease after eating sugary food? (1 mark)\niii) How do antacids like Magnesium Hydroxide work to provide relief? (2 marks)",
+      "options": [],
+      "correct_option": "",
+      "explanation": "Application of pH in daily life (digestion and dental health).",
+      "marking_scheme_points": [
+        "i) Calcium hydroxyapatite (a crystalline form of calcium phosphate) (1 mark).",
+        "ii) Bacteria in the mouth produce acids by degradation of sugar and food particles (1 mark).",
+        "iii) Antacids are basic in nature (1 mark); they neutralize the excess acid in the stomach to form salt and water (1 mark)."
+      ],
+      "model_answer": "i) Tooth enamel is made up of Calcium hydroxyapatite (a crystalline form of calcium phosphate).\nii) The pH of the mouth decreases because bacteria present in the mouth produce acids by the degradation of sugar and food particles remaining in the mouth after eating.\niii) Antacids like Magnesium Hydroxide (Milk of Magnesia) are mild bases. They react with the excess Hydrochloric acid produced in the stomach during indigestion, neutralizing it and forming salt and water, thereby providing relief from pain and irritation.",
+      "word_limit": "80-100 words"
+    },
+    {
+      "q_no": 11,
+      "section": "Section E",
+      "type": "written",
+      "marks": 5,
+      "level": "Hard",
+      "chapter": "Acids, Bases and Salts",
+      "question_text": "i) What is the Chlor-alkali process? Why is it called so? \nii) Write the balanced chemical equation for this process. \niii) Name the three products formed in this process and give one important use of each.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "Comprehensive understanding of the industrial production of Sodium Hydroxide.",
+      "marking_scheme_points": [
+        "i) Definition: Electrolysis of aqueous sodium chloride (1 mark). Name reason: 'Chlor' for Chlorine and 'alkali' for Sodium Hydroxide (1 mark).",
+        "ii) Balanced equation: $2NaCl(aq) + 2H_2O(l) \\rightarrow 2NaOH(aq) + Cl_2(g) + H_2(g)$ (1 mark).",
+        "iii) Products and uses: $H_2$ (fuels/margarine), $Cl_2$ (water treatment/PVC), $NaOH$ (degreasing metals/soaps) (2 marks)."
+      ],
+      "model_answer": "i) The Chlor-alkali process is the electrolysis of an aqueous solution of sodium chloride (called brine). It is called so because of the products formed: 'Chlor' for chlorine and 'alkali' for sodium hydroxide.\nii) Chemical Equation: \n$2NaCl(aq) + 2H_2O(l) \\xrightarrow{\\text{electricity}} 2NaOH(aq) + Cl_2(g) + H_2(g)$\niii) The three products and their uses are:\n1. Sodium Hydroxide ($NaOH$): Used for degreasing metals, manufacturing soaps, detergents, and paper.\n2. Chlorine ($Cl_2$): Used for water treatment, in swimming pools, and in the manufacture of PVC and disinfectants.\n3. Hydrogen ($H_2$): Used as a fuel, for making ammonia for fertilizers, and in the hydrogenation of oils (margarine).",
+      "word_limit": "120-150 words"
+    }
+  ],
+  "status": "completed",
+  "evaluation": {
+    "completed_at": "2026-12-27T20:40:33",
+    "time_taken_sec": 1751,
+    "time_taken_min": 29.18,
+    "mcq_score": 4.0,
+    "mcq_max": 5.0,
+    "written_score": 14.0,
+    "written_max": 19.0,
+    "total_score": 18.0,
+    "max_marks": 24.0,
+    "percentage": 75.0,
+    "uploaded_sheets": [
+      "1_IMG_1911.HEIC",
+      "2_IMG_1912.HEIC"
+    ],
+    "mcq_results": [
+      {
+        "q_no": 1,
+        "chapter": "Acids, Bases and Salts",
+        "level": "Easy",
+        "question_text": "A solution reacts with crushed egg-shells to give a gas that turns lime-water milky. The solution contains:",
+        "chosen": "B",
+        "chosen_text": "B) $HCl$",
+        "correct": "B",
+        "correct_text": "B) $HCl$",
+        "explanation": "Egg shells are made of $CaCO_3$. When it reacts with an acid like $HCl$, it produces $CO_2$ gas, which turns lime water milky.",
+        "time_spent_sec": 20,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 2,
+        "chapter": "Acids, Bases and Salts",
+        "level": "Medium",
+        "question_text": "Which of the following salts does not contain water of crystallisation?",
+        "chosen": "B",
+        "chosen_text": "B) Baking soda",
+        "correct": "B",
+        "correct_text": "B) Baking soda",
+        "explanation": "Baking soda is $NaHCO_3$ and does not have water of crystallisation, whereas Blue vitriol ($CuSO_4 \\cdot 5H_2O$), Washing soda ($Na_2CO_3 \\cdot 10H_2O$), and Gypsum ($CaSO_4 \\cdot 2H_2O$) do.",
+        "time_spent_sec": 5,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 3,
+        "chapter": "Acids, Bases and Salts",
+        "level": "Medium",
+        "question_text": "Sodium carbonate is a basic salt because it is a salt of a:",
+        "chosen": "A",
+        "chosen_text": "A) strong acid and strong base",
+        "correct": "D",
+        "correct_text": "D) weak acid and strong base",
+        "explanation": "Sodium carbonate ($Na_2CO_3$) is formed from $NaOH$ (strong base) and $H_2CO_3$ (weak acid), resulting in a basic salt.",
+        "time_spent_sec": 77,
+        "marks_awarded": 0.0,
+        "max_marks": 1.0,
+        "is_correct": false
+      },
+      {
+        "q_no": 4,
+        "chapter": "Acids, Bases and Salts",
+        "level": "Hard",
+        "question_text": "Assertion (A): $HCl$ gas does not change the colour of dry blue litmus paper.\nReason (R): $H^+$ ions in $HCl$ are produced only in the presence of water.",
+        "chosen": "A",
+        "chosen_text": "A) Both A and R are true and R is the correct explanation of A.",
+        "correct": "A",
+        "correct_text": "A) Both A and R are true and R is the correct explanation of A.",
+        "explanation": "Acids show acidic behavior only when they dissociate into ions, which requires an aqueous medium. Dry $HCl$ gas lacks moisture to produce $H^+$ ions.",
+        "time_spent_sec": 6,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 5,
+        "chapter": "Acids, Bases and Salts",
+        "level": "Hard",
+        "question_text": "A sample of soil is mixed with water and allowed to settle. The clear supernatant solution turns the pH paper yellowish-orange. Which of the following would change the colour of this pH paper to greenish-blue?",
+        "chosen": "D",
+        "chosen_text": "D) An antacid",
+        "correct": "D",
+        "correct_text": "D) An antacid",
+        "explanation": "Yellowish-orange indicates acidic soil (pH < 7). To turn it greenish-blue (basic, pH > 7), an antacid (base) must be added.",
+        "time_spent_sec": 0,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      }
+    ],
+    "written_evaluations": [
+      {
+        "q_no": 6,
+        "marks_awarded": 2.0,
+        "max_marks": 2,
+        "what_was_correct": "The student correctly identified that distilled water lacks ions and that rain water is acidic, containing H+ ions which allow for conductivity.",
+        "what_was_missing_or_wrong": "None. The core conceptual requirements were met.",
+        "cbse_improvement_tip": "To make the answer more robust, mention that rain water becomes acidic specifically due to dissolved CO2 forming carbonic acid.",
+        "suggested_exact_answer": "Distilled water is a pure compound and does not contain ions. Rain water contains dissolved gases like CO2 which form carbonic acid, providing ions for the conduction of electricity.",
+        "chapter": "Acids, Bases and Salts",
+        "level": "Medium",
+        "question_text": "Why does distilled water not conduct electricity, whereas rain water does?",
+        "marking_scheme_points": [
+          "Distilled water is a pure compound and does not contain ions (1 mark).",
+          "Rain water contains dissolved gases like $CO_2$ which form carbonic acid, providing ions for conduction (1 mark)."
+        ],
+        "model_answer": "Distilled water is a pure form of water and does not contain any dissolved ionic compounds or impurities; hence, it does not dissociate into ions to conduct electricity. Rain water, while falling through the atmosphere, dissolves gases like carbon dioxide ($CO_2$), which reacts with water to form carbonic acid ($H_2CO_3$). This acid dissociates into ions, allowing rain water to conduct electricity.",
+        "time_spent_sec": 34
+      },
+      {
+        "q_no": 7,
+        "marks_awarded": 1.0,
+        "max_marks": 2,
+        "what_was_correct": "The student correctly stated that the concentration of hydronium ions decreases upon dilution.",
+        "what_was_missing_or_wrong": "The student failed to mention the crucial phrase 'per unit volume'. Additionally, the explanation 'because water decreases H3O+ ions' is technically inaccurate; water increases the volume, thereby reducing the concentration.",
+        "cbse_improvement_tip": "Always use the phrase 'per unit volume' when discussing concentration changes in dilution questions.",
+        "suggested_exact_answer": "When an acid is diluted, the concentration of hydronium ions (H3O+) decreases per unit volume because the total volume of the solution increases while the number of ions remains the same.",
+        "chapter": "Acids, Bases and Salts",
+        "level": "Hard",
+        "question_text": "How is the concentration of hydronium ions ($H_3O^+$) affected when a solution of an acid is diluted?",
+        "marking_scheme_points": [
+          "Definition of dilution as adding water (0.5 mark).",
+          "Statement that concentration of $H_3O^+$ ions decreases (1 mark).",
+          "Mention of 'per unit volume' (0.5 mark)."
+        ],
+        "model_answer": "When a solution of an acid is diluted by adding water, the total volume of the solution increases. Consequently, the number of hydronium ions ($H_3O^+$) per unit volume decreases, leading to a decrease in the concentration of the hydronium ions.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 8,
+        "marks_awarded": 1.5,
+        "max_marks": 3,
+        "what_was_correct": "Correct identification of the ingredient as Baking Soda (NaHCO3). Mentioned that CO2 gas is produced.",
+        "what_was_missing_or_wrong": "The chemical equation is incorrect (showed NaOH as a product instead of Na2CO3). The explanation for fluffiness was vague ('no where to go') instead of explaining that gas bubbles cause the dough to rise.",
+        "cbse_improvement_tip": "Practice the thermal decomposition of metal hydrogen carbonates. Ensure you explain that CO2 bubbles cause the cake to 'rise' and become 'soft'.",
+        "suggested_exact_answer": "i) Baking soda (NaHCO3). ii) 2NaHCO3 -> Na2CO3 + H2O + CO2. iii) The CO2 gas produced forms bubbles in the dough, causing it to rise and making the cake soft and fluffy.",
+        "chapter": "Acids, Bases and Salts",
+        "level": "Medium",
+        "question_text": "A baker found that the cake he prepared was hard and small in size. He forgot to add one ingredient which makes the cake fluffy. \ni) Identify the ingredient. \nii) Write the chemical equation for the reaction that takes place when this ingredient is heated during baking. \niii) Why does this ingredient make the cake fluffy?",
+        "marking_scheme_points": [
+          "Identification of Baking powder/Baking soda ($NaHCO_3$) (1 mark).",
+          "Correct balanced equation: $2NaHCO_3 \\xrightarrow{\\Delta} Na_2CO_3 + H_2O + CO_2$ (1 mark).",
+          "Explanation that $CO_2$ gas bubbles cause the cake to rise (1 mark)."
+        ],
+        "model_answer": "i) The ingredient is Baking powder (which contains Baking soda, $NaHCO_3$, and a mild edible acid like tartaric acid).\nii) The reaction when baking soda is heated: $2NaHCO_3(s) \\xrightarrow{\\Delta} Na_2CO_3(s) + H_2O(l) + CO_2(g)$.\niii) The carbon dioxide ($CO_2$) gas produced during the reaction forms bubbles in the dough, causing it to rise and making the cake soft and fluffy.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 9,
+        "marks_awarded": 2.5,
+        "max_marks": 3,
+        "what_was_correct": "Correct identification of Test tube A (HCl) and the correct reason (HCl is a strong acid).",
+        "what_was_missing_or_wrong": "The chemical equation provided is correct in terms of reactants and products but is not balanced (missing '2' before HCl).",
+        "cbse_improvement_tip": "Always check the stoichiometry of your equations. A simple '2' before HCl would have secured full marks.",
+        "suggested_exact_answer": "i) Test tube A. HCl is a strong acid and dissociates completely, providing a higher concentration of H+ ions than the weak acetic acid. ii) Mg + 2HCl -> MgCl2 + H2.",
+        "chapter": "Acids, Bases and Salts",
+        "level": "Hard",
+        "question_text": "Equal lengths of magnesium ribbons are taken in test tubes A and B. Hydrochloric acid ($HCl$) is added to test tube A, while acetic acid ($CH_3COOH$) is added to test tube B. \ni) In which test tube will the fizzing occur more vigorously and why? \nii) Write the chemical equation for the reaction occurring in test tube A.",
+        "marking_scheme_points": [
+          "Test tube A shows more vigorous fizzing (1 mark).",
+          "Explanation: $HCl$ is a strong acid and dissociates completely, while $CH_3COOH$ is a weak acid (1 mark).",
+          "Equation: $Mg + 2HCl \\rightarrow MgCl_2 + H_2$ (1 mark)."
+        ],
+        "model_answer": "i) Fizzing will occur more vigorously in test tube A. This is because Hydrochloric acid ($HCl$) is a strong acid that dissociates completely into ions, providing a high concentration of $H^+$ ions. Acetic acid ($CH_3COOH$) is a weak acid and dissociates only partially, leading to a slower reaction rate.\nii) The chemical equation for test tube A is: $Mg(s) + 2HCl(aq) \\rightarrow MgCl_2(aq) + H_2(g)$.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 10,
+        "marks_awarded": 2.5,
+        "max_marks": 4,
+        "what_was_correct": "Correct explanation for the decrease in pH (bacterial degradation of sugar) and the general function of antacids (neutralization).",
+        "what_was_missing_or_wrong": "The chemical composition of enamel was wrong (wrote CaHCO3 instead of Calcium Phosphate/Hydroxyapatite). For the antacid part, the student didn't explicitly state that antacids are 'bases'.",
+        "cbse_improvement_tip": "Memorize specific chemical names like 'Calcium Hydroxyapatite'. When explaining antacids, always mention they are 'mild bases'.",
+        "suggested_exact_answer": "i) Calcium hydroxyapatite (calcium phosphate). ii) Bacteria in the mouth produce acids by the degradation of sugar and food particles. iii) Antacids are basic in nature; they neutralize the excess HCl in the stomach to form salt and water, providing relief.",
+        "chapter": "Acids, Bases and Salts",
+        "level": "Medium",
+        "question_text": "Read the following and answer the questions:\nThe pH of our body works within the range of 7.0 to 7.8. Living organisms can survive only in a narrow range of pH change. In our digestive system, the stomach produces hydrochloric acid which helps in the digestion of food without harming the stomach. During indigestion, the stomach produces too much acid and this causes pain and irritation. To get rid of this pain, people use bases called antacids. Another aspect of pH is tooth decay. Tooth decay starts when the pH of the mouth is lower than 5.5. \n\ni) What is the chemical composition of tooth enamel? (1 mark)\nii) Why does the pH of our mouth decrease after eating sugary food? (1 mark)\niii) How do antacids like Magnesium Hydroxide work to provide relief? (2 marks)",
+        "marking_scheme_points": [
+          "i) Calcium hydroxyapatite (a crystalline form of calcium phosphate) (1 mark).",
+          "ii) Bacteria in the mouth produce acids by degradation of sugar and food particles (1 mark).",
+          "iii) Antacids are basic in nature (1 mark); they neutralize the excess acid in the stomach to form salt and water (1 mark)."
+        ],
+        "model_answer": "i) Tooth enamel is made up of Calcium hydroxyapatite (a crystalline form of calcium phosphate).\nii) The pH of the mouth decreases because bacteria present in the mouth produce acids by the degradation of sugar and food particles remaining in the mouth after eating.\niii) Antacids like Magnesium Hydroxide (Milk of Magnesia) are mild bases. They react with the excess Hydrochloric acid produced in the stomach during indigestion, neutralizing it and forming salt and water, thereby providing relief from pain and irritation.",
+        "time_spent_sec": 2
+      },
+      {
+        "q_no": 11,
+        "marks_awarded": 4.5,
+        "max_marks": 5,
+        "what_was_correct": "Excellent definition of the Chlor-alkali process and its name. The chemical equation is perfectly balanced. Uses for Hydrogen and Chlorine are correct.",
+        "what_was_missing_or_wrong": "The use for NaOH ('for experiments') is too generic for a board exam and lacks industrial relevance.",
+        "cbse_improvement_tip": "For uses of chemicals, always provide industrial or domestic applications like 'soap making' or 'degreasing metals' rather than 'lab experiments'.",
+        "suggested_exact_answer": "i) Electrolysis of brine. 'Chlor' for chlorine and 'alkali' for NaOH. ii) 2NaCl + 2H2O -> 2NaOH + Cl2 + H2. iii) H2: Fuel; Cl2: Water treatment; NaOH: Soap and detergent manufacturing.",
+        "chapter": "Acids, Bases and Salts",
+        "level": "Hard",
+        "question_text": "i) What is the Chlor-alkali process? Why is it called so? \nii) Write the balanced chemical equation for this process. \niii) Name the three products formed in this process and give one important use of each.",
+        "marking_scheme_points": [
+          "i) Definition: Electrolysis of aqueous sodium chloride (1 mark). Name reason: 'Chlor' for Chlorine and 'alkali' for Sodium Hydroxide (1 mark).",
+          "ii) Balanced equation: $2NaCl(aq) + 2H_2O(l) \\rightarrow 2NaOH(aq) + Cl_2(g) + H_2(g)$ (1 mark).",
+          "iii) Products and uses: $H_2$ (fuels/margarine), $Cl_2$ (water treatment/PVC), $NaOH$ (degreasing metals/soaps) (2 marks)."
+        ],
+        "model_answer": "i) The Chlor-alkali process is the electrolysis of an aqueous solution of sodium chloride (called brine). It is called so because of the products formed: 'Chlor' for chlorine and 'alkali' for sodium hydroxide.\nii) Chemical Equation: \n$2NaCl(aq) + 2H_2O(l) \\xrightarrow{\\text{electricity}} 2NaOH(aq) + Cl_2(g) + H_2(g)$\niii) The three products and their uses are:\n1. Sodium Hydroxide ($NaOH$): Used for degreasing metals, manufacturing soaps, detergents, and paper.\n2. Chlorine ($Cl_2$): Used for water treatment, in swimming pools, and in the manufacture of PVC and disinfectants.\n3. Hydrogen ($H_2$): Used as a fuel, for making ammonia for fertilizers, and in the hydrogenation of oils (margarine).",
+        "time_spent_sec": 2
+      }
+    ],
+    "overall_written_feedback": "The student demonstrates a good conceptual grasp of the 'Acids, Bases and Salts' chapter. Handwriting is clear and legible. To reach the highest marks, the student needs to focus on balancing chemical equations and using precise scientific terminology like 'per unit volume' and 'Calcium Hydroxyapatite'."
+  }
+}
