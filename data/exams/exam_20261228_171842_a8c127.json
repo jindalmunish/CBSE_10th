@@ -1,0 +1,1092 @@
+{
+  "exam_id": "exam_20261228_171842_a8c127",
+  "created_at": "2026-12-28T17:18:42",
+  "subject": "Science",
+  "chapters": [
+    "Ch 11: Electricity"
+  ],
+  "difficulty": "CBSE Standard Mix",
+  "duration_min": 107,
+  "total_marks": 57,
+  "title": "CBSE Class 10 Science Board Practice Paper (2026-27) - Electricity",
+  "instructions": [
+    "This paper contains 28 questions divided into five sections.",
+    "Section A: 15 MCQs/Assertion-Reason (1 mark each).",
+    "Section B: 4 Very Short Answer questions (2 marks each).",
+    "Section C: 4 Short Answer questions (3 marks each).",
+    "Section D: 3 Case-Based questions (4 marks each).",
+    "Section E: 2 Long Answer questions (5 marks each).",
+    "Use of calculators is not permitted. Use $\\pi = \\frac{22}{7}$ where required.",
+    "All mathematical expressions and units are provided in LaTeX format."
+  ],
+  "questions": [
+    {
+      "q_no": 1,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Easy",
+      "chapter": "Electricity",
+      "question_text": "A cylindrical conductor of length $l$ and uniform area of cross-section $A$ has resistance $R$. Another conductor of length $2l$ and resistance $R$ of the same material has area of cross-section:",
+      "options": [
+        "A) $A/2$",
+        "B) $3A/2$",
+        "C) $2A$",
+        "D) $3A$"
+      ],
+      "correct_option": "C",
+      "explanation": "Since $R = \\rho \\frac{l}{A}$, for the second wire $R = \\rho \\frac{2l}{A'}$. Equating both, $\\frac{l}{A} = \\frac{2l}{A'}$, which gives $A' = 2A$.",
+      "marking_scheme_points": [
+        "Identification of formula $R = \\rho \\frac{l}{A}$",
+        "Substitution and calculation of new area"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 2,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Electricity",
+      "question_text": "The maximum resistance which can be made using four resistors each of resistance $\\frac{1}{2} \\Omega$ is:",
+      "options": [
+        "A) $2 \\Omega$",
+        "B) $1 \\Omega$",
+        "C) $2.5 \\Omega$",
+        "D) $8 \\Omega$"
+      ],
+      "correct_option": "A",
+      "explanation": "Maximum resistance is obtained in series. $R_s = \\frac{1}{2} + \\frac{1}{2} + \\frac{1}{2} + \\frac{1}{2} = 2 \\Omega$.",
+      "marking_scheme_points": [
+        "Concept of series connection for maximum resistance",
+        "Correct summation"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 3,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Electricity",
+      "question_text": "Two bulbs of $100 W$ and $40 W$ are connected in series. The current through the $100 W$ bulb is $1 A$. The current through the $40 W$ bulb will be:",
+      "options": [
+        "A) $0.4 A$",
+        "B) $0.6 A$",
+        "C) $1 A$",
+        "D) $2.5 A$"
+      ],
+      "correct_option": "C",
+      "explanation": "In a series circuit, the current remains the same through all components regardless of their power ratings.",
+      "marking_scheme_points": [
+        "Property of series circuits regarding current"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 4,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Electricity",
+      "question_text": "A wire of resistance $R$ is cut into five equal pieces. These pieces are then connected in parallel. If the equivalent resistance of this combination is $R'$, then the ratio $R/R'$ is:",
+      "options": [
+        "A) $1/25$",
+        "B) $1/5$",
+        "C) $5$",
+        "D) $25$"
+      ],
+      "correct_option": "D",
+      "explanation": "Each piece has resistance $R/5$. In parallel, $1/R' = 1/(R/5) \\times 5 = 25/R$. Thus $R/R' = 25$.",
+      "marking_scheme_points": [
+        "Resistance of each piece is $R/5$",
+        "Parallel formula application",
+        "Ratio calculation"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 5,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Electricity",
+      "question_text": "Which of the following represents voltage?",
+      "options": [
+        "A) $\\frac{Work Done}{Current \\times Time}$",
+        "B) $Work Done \\times Charge$",
+        "C) $\\frac{Work Done \\times Time}{Current}$",
+        "D) $Work Done \\times Charge \\times Time$"
+      ],
+      "correct_option": "A",
+      "explanation": "$V = W/Q$ and $Q = I \\times t$. Therefore, $V = W / (I \\times t)$.",
+      "marking_scheme_points": [
+        "Definition of Potential Difference",
+        "Relation between Charge, Current, and Time"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 6,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Electricity",
+      "question_text": "Two wires $A$ and $B$ are of the same metal and of the same length, but their diameters are in the ratio $2:1$. If the same potential difference is applied across them, the ratio of current $I_A / I_B$ will be:",
+      "options": [
+        "A) $4:1$",
+        "B) $1:4$",
+        "C) $2:1$",
+        "D) $1:2$"
+      ],
+      "correct_option": "A",
+      "explanation": "$R \\propto 1/d^2$. Since $d_A/d_B = 2/1$, $R_A/R_B = 1/4$. Since $V$ is same, $I = V/R$, so $I_A/I_B = R_B/R_A = 4/1$.",
+      "marking_scheme_points": [
+        "Relation between Resistance and diameter",
+        "Ohm's law application for current ratio"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 7,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Easy",
+      "chapter": "Electricity",
+      "question_text": "The unit of e.m.f. (electromotive force) of a cell is:",
+      "options": [
+        "A) $Ohm$",
+        "B) $Volt$",
+        "C) $Ampere$",
+        "D) $Joule$"
+      ],
+      "correct_option": "B",
+      "explanation": "e.m.f. is essentially the potential difference across the terminals of a cell when no current is drawn, hence measured in Volts.",
+      "marking_scheme_points": [
+        "Correct unit identification"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 8,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Electricity",
+      "question_text": "If the current $I$ through a resistor is increased by $100\\%$ (assume temperature remains unchanged), the increase in power dissipated will be:",
+      "options": [
+        "A) $100\\%$",
+        "B) $200\\%$",
+        "C) $300\\%$",
+        "D) $400\\%$"
+      ],
+      "correct_option": "C",
+      "explanation": "$P = I^2 R$. If $I$ becomes $2I$, $P'$ becomes $(2I)^2 R = 4I^2 R = 4P$. Increase is $4P - P = 3P$, which is $300\\%$.",
+      "marking_scheme_points": [
+        "Power formula $P = I^2 R$",
+        "Calculation of new power",
+        "Percentage increase calculation"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 9,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Electricity",
+      "question_text": "At the time of short circuit, the current in the circuit:",
+      "options": [
+        "A) reduces substantially",
+        "B) does not change",
+        "C) increases heavily",
+        "D) vary continuously"
+      ],
+      "correct_option": "C",
+      "explanation": "Short circuit occurs when live and neutral wires touch, making resistance near zero, causing current to spike.",
+      "marking_scheme_points": [
+        "Definition of short circuit effect"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 10,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Easy",
+      "chapter": "Electricity",
+      "question_text": "The resistivity does not change if:",
+      "options": [
+        "A) the material is changed",
+        "B) the temperature is changed",
+        "C) the shape of the resistor is changed",
+        "D) both material and temperature are changed"
+      ],
+      "correct_option": "C",
+      "explanation": "Resistivity is an intrinsic property of the material and depends only on the nature of the material and temperature, not on dimensions.",
+      "marking_scheme_points": [
+        "Factors affecting resistivity"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 11,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Electricity",
+      "question_text": "Assertion (A): A fuse wire is always connected in parallel with the mainline.\nReason (R): If a current larger than the specified value flows through the circuit, the fuse wire melts.",
+      "options": [
+        "A) Both A and R are true and R is the correct explanation of A.",
+        "B) Both A and R are true but R is not the correct explanation of A.",
+        "C) A is true but R is false.",
+        "D) A is false but R is true."
+      ],
+      "correct_option": "D",
+      "explanation": "Assertion is false because a fuse is always connected in series. Reason is true as it describes the safety mechanism of a fuse.",
+      "marking_scheme_points": [
+        "Knowledge of fuse connection",
+        "Knowledge of fuse function"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 12,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Electricity",
+      "question_text": "Assertion (A): The commercial unit of electrical energy is $kWh$.\nReason (R): $1 kWh = 3.6 \\times 10^6 J$.",
+      "options": [
+        "A) Both A and R are true and R is the correct explanation of A.",
+        "B) Both A and R are true but R is not the correct explanation of A.",
+        "C) A is true but R is false.",
+        "D) A is false but R is true."
+      ],
+      "correct_option": "B",
+      "explanation": "Both statements are factually correct, but the conversion value is not the reason *why* it is used as a commercial unit (it is used because Joules are too small for billing).",
+      "marking_scheme_points": [
+        "Verification of commercial unit",
+        "Verification of conversion factor"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 13,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Electricity",
+      "question_text": "Assertion (A): In a series circuit, if one bulb fuse, the others continue to glow.\nReason (R): There is only one path for the flow of current in a series circuit.",
+      "options": [
+        "A) Both A and R are true and R is the correct explanation of A.",
+        "B) Both A and R are true but R is not the correct explanation of A.",
+        "C) A is true but R is false.",
+        "D) A is false but R is true."
+      ],
+      "correct_option": "D",
+      "explanation": "Assertion is false; in series, if one component fails, the circuit breaks. Reason is true and explains why the assertion is false.",
+      "marking_scheme_points": [
+        "Series circuit continuity logic"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 14,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Electricity",
+      "question_text": "Assertion (A): Alloys are commonly used in electrical heating devices like toasters.\nReason (R): Alloys have higher resistivity than their constituent metals and do not oxidize readily at high temperatures.",
+      "options": [
+        "A) Both A and R are true and R is the correct explanation of A.",
+        "B) Both A and R are true but R is not the correct explanation of A.",
+        "C) A is true but R is false.",
+        "D) A is false but R is true."
+      ],
+      "correct_option": "A",
+      "explanation": "Alloys are preferred because of high resistivity and high melting points/oxidation resistance.",
+      "marking_scheme_points": [
+        "Properties of alloys in heating elements"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 15,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Electricity",
+      "question_text": "Assertion (A): Bending a wire does not affect its electrical resistance.\nReason (R): Resistance depends on the length and area of cross-section, which do not change significantly on bending.",
+      "options": [
+        "A) Both A and R are true and R is the correct explanation of A.",
+        "B) Both A and R are true but R is not the correct explanation of A.",
+        "C) A is true but R is false.",
+        "D) A is false but R is true."
+      ],
+      "correct_option": "A",
+      "explanation": "Resistance is a function of geometry ($l, A$) and material, not the shape/path of the wire.",
+      "marking_scheme_points": [
+        "Factors affecting resistance"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 16,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Easy",
+      "chapter": "Electricity",
+      "question_text": "Define the term 'Resistivity' of a material. How does it vary with temperature for a metallic conductor?",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Definition: Resistance of a conductor of unit length and unit area of cross-section (1 mark)",
+        "Variation: Resistivity of metals increases with an increase in temperature (1 mark)"
+      ],
+      "model_answer": "Resistivity is defined as the resistance offered by a conductor of unit length and unit area of cross-section. Its SI unit is $\\Omega m$. For metallic conductors, resistivity increases with an increase in temperature because the frequency of collisions between electrons and ions increases.",
+      "word_limit": "30-40 words"
+    },
+    {
+      "q_no": 17,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Medium",
+      "chapter": "Electricity",
+      "question_text": "An electric lamp is marked $100 W, 220 V$. Calculate its resistance and the current flowing through it when it is connected to a $220 V$ source.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Calculation of current using $I = P/V$ (1 mark)",
+        "Calculation of resistance using $R = V/I$ or $R = V^2/P$ (1 mark)"
+      ],
+      "model_answer": "Given: $P = 100 W$, $V = 220 V$.\nCurrent $I = P/V = 100/220 = 5/11 A \\approx 0.45 A$.\nResistance $R = V^2/P = (220 \\times 220)/100 = 484 \\Omega$.",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 18,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Medium",
+      "chapter": "Electricity",
+      "question_text": "Why is an ammeter always connected in series and a voltmeter in parallel in a circuit?",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Ammeter: Low resistance to not change circuit current (1 mark)",
+        "Voltmeter: High resistance to not draw significant current from the branch (1 mark)"
+      ],
+      "model_answer": "An ammeter has very low resistance, so it is connected in series to measure the total current without significantly altering it. A voltmeter has very high resistance, so it is connected in parallel to measure potential difference without drawing any significant current from the circuit.",
+      "word_limit": "40-50 words"
+    },
+    {
+      "q_no": 19,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Hard",
+      "chapter": "Electricity",
+      "question_text": "A wire of resistance $10 \\Omega$ is bent in the form of a closed circle. What is the effective resistance between the two points at the ends of any diameter of the circle?",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Identification that the circle splits into two semi-circles of $5 \\Omega$ each (1 mark)",
+        "Calculation of parallel combination: $1/R_p = 1/5 + 1/5$ (1 mark)"
+      ],
+      "model_answer": "When the wire is bent into a circle, the two halves (semi-circles) between the ends of a diameter act as two resistors in parallel. Each half has a resistance of $10/2 = 5 \\Omega$. \nEquivalent resistance $R_p$: \n$\\frac{1}{R_p} = \\frac{1}{5} + \\frac{1}{5} = \\frac{2}{5} \\Omega^{-1}$\n$R_p = 2.5 \\Omega$.",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 20,
+      "section": "Section C",
+      "type": "written",
+      "marks": 3,
+      "level": "Medium",
+      "chapter": "Electricity",
+      "question_text": "State Joule's Law of Heating. Derive the mathematical expression for the heat produced in a conductor of resistance $R$ when a current $I$ flows through it for time $t$.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Statement: Heat is proportional to $I^2$, $R$, and $t$ (1 mark)",
+        "Derivation: $W = VQ$ and $Q = It$ (1 mark)",
+        "Final formula: $H = I^2 Rt$ using $V = IR$ (1 mark)"
+      ],
+      "model_answer": "Joule's Law states that the heat produced in a resistor is directly proportional to (i) square of current, (ii) resistance, and (iii) time for which current flows.\nDerivation: Work done $W = V \\times Q$. \nSince $Q = I \\times t$, $W = V \\times I \\times t$. \nFrom Ohm's Law, $V = I \\times R$. \nSubstituting $V$, $W = (IR) \\times I \\times t = I^2 Rt$. \nThis work done is dissipated as heat, so $H = I^2 Rt$.",
+      "word_limit": "50-60 words"
+    },
+    {
+      "q_no": 21,
+      "section": "Section C",
+      "type": "written",
+      "marks": 3,
+      "level": "Hard",
+      "chapter": "Electricity",
+      "question_text": "Three resistors of $2 \\Omega, 3 \\Omega$, and $6 \\Omega$ are given. How can they be connected to obtain a total resistance of (a) $4 \\Omega$ and (b) $1 \\Omega$? Show the calculation for both cases.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Case (a): $3 \\Omega$ and $6 \\Omega$ in parallel, then in series with $2 \\Omega$ (1.5 marks)",
+        "Case (b): All three in parallel (1.5 marks)"
+      ],
+      "model_answer": "(a) To get $4 \\Omega$: Connect $3 \\Omega$ and $6 \\Omega$ in parallel. $R_p = (3 \\times 6)/(3+6) = 18/9 = 2 \\Omega$. Now connect this in series with the $2 \\Omega$ resistor. $R_{total} = 2 + 2 = 4 \\Omega$.\n(b) To get $1 \\Omega$: Connect all in parallel. $\\frac{1}{R_p} = \\frac{1}{2} + \\frac{1}{3} + \\frac{1}{6} = \\frac{3+2+1}{6} = \\frac{6}{6} = 1 \\Omega$. Thus $R_p = 1 \\Omega$.",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 22,
+      "section": "Section C",
+      "type": "written",
+      "marks": 3,
+      "level": "Medium",
+      "chapter": "Electricity",
+      "question_text": "Draw a schematic diagram of a circuit consisting of a battery of three cells of $2 V$ each, a $5 \\Omega$ resistor, an $8 \\Omega$ resistor, and a $12 \\Omega$ resistor, and a plug key, all connected in series. Calculate the total current in the circuit when the key is closed.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Correct circuit diagram with symbols (1.5 marks)",
+        "Calculation of total resistance $R = 25 \\Omega$ (0.5 mark)",
+        "Calculation of current $I = 6/25 = 0.24 A$ (1 mark)"
+      ],
+      "model_answer": "Total Voltage $V = 3 \\times 2 V = 6 V$.\nTotal Resistance in series $R_s = 5 + 8 + 12 = 25 \\Omega$.\nAccording to Ohm's Law, $I = V/R_s = 6/25 = 0.24 A$. \n[Diagram: A series loop with 3 cells, 3 resistors, and a key].",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 23,
+      "section": "Section C",
+      "type": "written",
+      "marks": 3,
+      "level": "Hard",
+      "chapter": "Electricity",
+      "question_text": "Compare the power used in the $2 \\Omega$ resistor in each of the following circuits: (i) a $6 V$ battery in series with $1 \\Omega$ and $2 \\Omega$ resistors, and (ii) a $4 V$ battery in parallel with $12 \\Omega$ and $2 \\Omega$ resistors.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Circuit (i): $I = 2 A$, $P = I^2 R = 8 W$ (1.5 marks)",
+        "Circuit (ii): $V = 4 V$, $P = V^2/R = 8 W$ (1.5 marks)"
+      ],
+      "model_answer": "(i) Series: $R_{total} = 1 + 2 = 3 \\Omega$. $I = V/R = 6/3 = 2 A$. Power in $2 \\Omega$ resistor $P_1 = I^2 R = (2)^2 \\times 2 = 8 W$.\n(ii) Parallel: Voltage across $2 \\Omega$ resistor is $4 V$. Power $P_2 = V^2/R = (4)^2 / 2 = 16/2 = 8 W$.\nIn both cases, the power used in the $2 \\Omega$ resistor is $8 W$.",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 24,
+      "section": "Section D",
+      "type": "written",
+      "marks": 4,
+      "level": "Medium",
+      "chapter": "Electricity",
+      "question_text": "Read the following and answer the questions:\nIn a household circuit, appliances are connected in parallel. This ensures that if one appliance stops working, others continue to function. It also ensures that each appliance gets the same voltage. A fuse is used as a safety device to prevent damage from excessive current.\n\ni) Why is parallel connection preferred over series for domestic wiring? (2m)\nii) A bulb is rated $220 V, 100 W$. What is the current drawn by it? (1m)\niii) If another $60 W$ bulb is added in parallel to the first one, does the current from the source increase or decrease? (1m)",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "i) Independent operation and same voltage (2 marks)",
+        "ii) $I = 100/220 = 0.45 A$ (1 mark)",
+        "iii) Increase (1 mark)"
+      ],
+      "model_answer": "i) Parallel connection is preferred because: (a) Each appliance can be operated independently with its own switch. (b) Every appliance receives the full line voltage ($220 V$ in India).\nii) $I = P/V = 100/220 = 0.45 A$.\niii) The current from the source increases because the total resistance of the circuit decreases when more appliances are added in parallel.",
+      "word_limit": "60-80 words"
+    },
+    {
+      "q_no": 25,
+      "section": "Section D",
+      "type": "written",
+      "marks": 4,
+      "level": "Hard",
+      "chapter": "Electricity",
+      "question_text": "Case Study: Resistance and Resistivity\nAn experiment was conducted to study the factors affecting the resistance of a wire. The following observations were recorded for wires made of the same material:\n- Wire A: Length $L$, Diameter $d$, Resistance $R_1$\n- Wire B: Length $2L$, Diameter $d$, Resistance $R_2$\n- Wire C: Length $L$, Diameter $2d$, Resistance $R_3$\n\ni) What is the ratio $R_1 : R_2$? (1m)\nii) What is the ratio $R_1 : R_3$? (1m)\niii) If the resistivity of the material is $\\rho$, write the expression for $R_3$ in terms of $\\rho, L$ and $d$. (2m)",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "i) $1:2$ (1 mark)",
+        "ii) $4:1$ (1 mark)",
+        "iii) $R_3 = \\rho \\frac{L}{\\pi(d/2)^2} = \\frac{4\\rho L}{\\pi d^2}$ (2 marks)"
+      ],
+      "model_answer": "i) $R \\propto L$, so $R_1/R_2 = L/2L = 1:2$.\nii) $R \\propto 1/d^2$. Since diameter of C is $2d$, its area is $4$ times that of A. So $R_3 = R_1/4$. Ratio $R_1:R_3 = 4:1$.\niii) Area $A = \\pi (d/2)^2 = \\frac{\\pi d^2}{4}$. Resistance $R_3 = \\rho \\frac{L}{A} = \\rho \\frac{L}{\\pi d^2 / 4} = \\frac{4\\rho L}{\\pi d^2}$.",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 26,
+      "section": "Section D",
+      "type": "written",
+      "marks": 4,
+      "level": "Medium",
+      "chapter": "Electricity",
+      "question_text": "Case Study: Electrical Energy and Costing\nIn a house, 5 LED bulbs of $10 W$ each are used for 8 hours daily. An electric iron of $1500 W$ is used for 1 hour daily.\n\ni) Calculate the total energy consumed in $kWh$ in a day. (2m)\nii) Calculate the cost of electricity for a month of 30 days if the rate is $Rs. 5$ per unit. (2m)",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "i) Energy for bulbs = $0.4 kWh$, Iron = $1.5 kWh$, Total = $1.9 kWh$ (2 marks)",
+        "ii) Total units = $57$, Cost = $Rs. 285$ (2 marks)"
+      ],
+      "model_answer": "i) Energy for bulbs = $5 \\times 10 W \\times 8 h = 400 Wh = 0.4 kWh$.\nEnergy for iron = $1500 W \\times 1 h = 1500 Wh = 1.5 kWh$.\nTotal daily energy = $0.4 + 1.5 = 1.9 kWh$.\nii) Total energy for 30 days = $1.9 \\times 30 = 57 kWh$ (units).\nTotal cost = $57 \\times 5 = Rs. 285$.",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 27,
+      "section": "Section E",
+      "type": "written",
+      "marks": 5,
+      "level": "Hard",
+      "chapter": "Electricity",
+      "question_text": "a) Derive the expression for the equivalent resistance of three resistors $R_1, R_2$ and $R_3$ connected in parallel. (3m)\nb) In a circuit, two resistors of $5 \\Omega$ and $10 \\Omega$ are connected in parallel to a $6 V$ battery. Calculate the total current and the current through each resistor. (2m)",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "a) $I = I_1 + I_2 + I_3$, $V/R_p = V/R_1 + V/R_2 + V/R_3$, final formula (3 marks)",
+        "b) $I_1 = 1.2 A$, $I_2 = 0.6 A$, $I_{total} = 1.8 A$ (2 marks)"
+      ],
+      "model_answer": "a) In parallel, potential difference $V$ is same across all. Total current $I = I_1 + I_2 + I_3$. \nBy Ohm's Law, $I_1 = V/R_1, I_2 = V/R_2, I_3 = V/R_3$. \nLet $R_p$ be equivalent resistance, then $I = V/R_p$. \nSubstituting: $V/R_p = V/R_1 + V/R_2 + V/R_3$. \nDividing by $V$: $1/R_p = 1/R_1 + 1/R_2 + 1/R_3$.\nb) $I_1 = V/R_1 = 6/5 = 1.2 A$. \n$I_2 = V/R_2 = 6/10 = 0.6 A$. \nTotal current $I = 1.2 + 0.6 = 1.8 A$.",
+      "word_limit": "100-120 words"
+    },
+    {
+      "q_no": 28,
+      "section": "Section E",
+      "type": "written",
+      "marks": 5,
+      "level": "Hard",
+      "chapter": "Electricity",
+      "question_text": "a) What is an electric circuit? Distinguish between an open and a closed circuit. (2m)\nb) A copper wire has diameter $0.5 mm$ and resistivity of $1.6 \\times 10^{-8} \\Omega m$. What will be the length of this wire to make its resistance $10 \\Omega$? How much does the resistance change if the diameter is doubled? (3m)",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "a) Definition and difference (2 marks)",
+        "b) Area calculation, length calculation $L \\approx 122.7 m$ (2 marks)",
+        "c) Resistance becomes one-fourth (1 mark)"
+      ],
+      "model_answer": "a) An electric circuit is a continuous and closed path of an electric current. In an open circuit, the switch is OFF and no current flows. In a closed circuit, the switch is ON and current flows.\nb) Radius $r = 0.25 mm = 2.5 \\times 10^{-4} m$. \nArea $A = \\pi r^2 = 3.14 \\times (2.5 \\times 10^{-4})^2 \\approx 1.96 \\times 10^{-7} m^2$. \n$L = RA/\\rho = (10 \\times 1.96 \\times 10^{-7}) / (1.6 \\times 10^{-8}) = 122.72 m$. \nIf diameter is doubled, Area becomes 4 times. Since $R \\propto 1/A$, the new resistance will be $1/4$ of the original resistance, i.e., $10/4 = 2.5 \\Omega$.",
+      "word_limit": "100-120 words"
+    }
+  ],
+  "status": "completed",
+  "evaluation": {
+    "completed_at": "2026-12-28T18:59:29",
+    "time_taken_sec": 6022,
+    "time_taken_min": 100.37,
+    "mcq_score": 11.0,
+    "mcq_max": 15.0,
+    "written_score": 37.0,
+    "written_max": 42.0,
+    "total_score": 48.0,
+    "max_marks": 57.0,
+    "percentage": 84.2,
+    "uploaded_sheets": [
+      "1_IMG_1923.HEIC",
+      "2_IMG_1924.HEIC",
+      "3_IMG_1925.HEIC",
+      "4_IMG_1926.HEIC",
+      "5_IMG_1927.HEIC"
+    ],
+    "mcq_results": [
+      {
+        "q_no": 1,
+        "chapter": "Electricity",
+        "level": "Easy",
+        "question_text": "A cylindrical conductor of length $l$ and uniform area of cross-section $A$ has resistance $R$. Another conductor of length $2l$ and resistance $R$ of the same material has area of cross-section:",
+        "chosen": "C",
+        "chosen_text": "C) $2A$",
+        "correct": "C",
+        "correct_text": "C) $2A$",
+        "explanation": "Since $R = \\rho \\frac{l}{A}$, for the second wire $R = \\rho \\frac{2l}{A'}$. Equating both, $\\frac{l}{A} = \\frac{2l}{A'}$, which gives $A' = 2A$.",
+        "time_spent_sec": 21,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 2,
+        "chapter": "Electricity",
+        "level": "Medium",
+        "question_text": "The maximum resistance which can be made using four resistors each of resistance $\\frac{1}{2} \\Omega$ is:",
+        "chosen": "A",
+        "chosen_text": "A) $2 \\Omega$",
+        "correct": "A",
+        "correct_text": "A) $2 \\Omega$",
+        "explanation": "Maximum resistance is obtained in series. $R_s = \\frac{1}{2} + \\frac{1}{2} + \\frac{1}{2} + \\frac{1}{2} = 2 \\Omega$.",
+        "time_spent_sec": 25,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 3,
+        "chapter": "Electricity",
+        "level": "Medium",
+        "question_text": "Two bulbs of $100 W$ and $40 W$ are connected in series. The current through the $100 W$ bulb is $1 A$. The current through the $40 W$ bulb will be:",
+        "chosen": "C",
+        "chosen_text": "C) $1 A$",
+        "correct": "C",
+        "correct_text": "C) $1 A$",
+        "explanation": "In a series circuit, the current remains the same through all components regardless of their power ratings.",
+        "time_spent_sec": 17,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 4,
+        "chapter": "Electricity",
+        "level": "Hard",
+        "question_text": "A wire of resistance $R$ is cut into five equal pieces. These pieces are then connected in parallel. If the equivalent resistance of this combination is $R'$, then the ratio $R/R'$ is:",
+        "chosen": "D",
+        "chosen_text": "D) $25$",
+        "correct": "D",
+        "correct_text": "D) $25$",
+        "explanation": "Each piece has resistance $R/5$. In parallel, $1/R' = 1/(R/5) \\times 5 = 25/R$. Thus $R/R' = 25$.",
+        "time_spent_sec": 244,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 5,
+        "chapter": "Electricity",
+        "level": "Medium",
+        "question_text": "Which of the following represents voltage?",
+        "chosen": "A",
+        "chosen_text": "A) $\\frac{Work Done}{Current \\times Time}$",
+        "correct": "A",
+        "correct_text": "A) $\\frac{Work Done}{Current \\times Time}$",
+        "explanation": "$V = W/Q$ and $Q = I \\times t$. Therefore, $V = W / (I \\times t)$.",
+        "time_spent_sec": 98,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 6,
+        "chapter": "Electricity",
+        "level": "Hard",
+        "question_text": "Two wires $A$ and $B$ are of the same metal and of the same length, but their diameters are in the ratio $2:1$. If the same potential difference is applied across them, the ratio of current $I_A / I_B$ will be:",
+        "chosen": "D",
+        "chosen_text": "D) $1:2$",
+        "correct": "A",
+        "correct_text": "A) $4:1$",
+        "explanation": "$R \\propto 1/d^2$. Since $d_A/d_B = 2/1$, $R_A/R_B = 1/4$. Since $V$ is same, $I = V/R$, so $I_A/I_B = R_B/R_A = 4/1$.",
+        "time_spent_sec": 8,
+        "marks_awarded": 0.0,
+        "max_marks": 1.0,
+        "is_correct": false
+      },
+      {
+        "q_no": 7,
+        "chapter": "Electricity",
+        "level": "Easy",
+        "question_text": "The unit of e.m.f. (electromotive force) of a cell is:",
+        "chosen": "B",
+        "chosen_text": "B) $Volt$",
+        "correct": "B",
+        "correct_text": "B) $Volt$",
+        "explanation": "e.m.f. is essentially the potential difference across the terminals of a cell when no current is drawn, hence measured in Volts.",
+        "time_spent_sec": 194,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 8,
+        "chapter": "Electricity",
+        "level": "Medium",
+        "question_text": "If the current $I$ through a resistor is increased by $100\\%$ (assume temperature remains unchanged), the increase in power dissipated will be:",
+        "chosen": "A",
+        "chosen_text": "A) $100\\%$",
+        "correct": "C",
+        "correct_text": "C) $300\\%$",
+        "explanation": "$P = I^2 R$. If $I$ becomes $2I$, $P'$ becomes $(2I)^2 R = 4I^2 R = 4P$. Increase is $4P - P = 3P$, which is $300\\%$.",
+        "time_spent_sec": 57,
+        "marks_awarded": 0.0,
+        "max_marks": 1.0,
+        "is_correct": false
+      },
+      {
+        "q_no": 9,
+        "chapter": "Electricity",
+        "level": "Medium",
+        "question_text": "At the time of short circuit, the current in the circuit:",
+        "chosen": "C",
+        "chosen_text": "C) increases heavily",
+        "correct": "C",
+        "correct_text": "C) increases heavily",
+        "explanation": "Short circuit occurs when live and neutral wires touch, making resistance near zero, causing current to spike.",
+        "time_spent_sec": 40,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 10,
+        "chapter": "Electricity",
+        "level": "Easy",
+        "question_text": "The resistivity does not change if:",
+        "chosen": "C",
+        "chosen_text": "C) the shape of the resistor is changed",
+        "correct": "C",
+        "correct_text": "C) the shape of the resistor is changed",
+        "explanation": "Resistivity is an intrinsic property of the material and depends only on the nature of the material and temperature, not on dimensions.",
+        "time_spent_sec": 9,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 11,
+        "chapter": "Electricity",
+        "level": "Medium",
+        "question_text": "Assertion (A): A fuse wire is always connected in parallel with the mainline.\nReason (R): If a current larger than the specified value flows through the circuit, the fuse wire melts.",
+        "chosen": "A",
+        "chosen_text": "A) Both A and R are true and R is the correct explanation of A.",
+        "correct": "D",
+        "correct_text": "D) A is false but R is true.",
+        "explanation": "Assertion is false because a fuse is always connected in series. Reason is true as it describes the safety mechanism of a fuse.",
+        "time_spent_sec": 144,
+        "marks_awarded": 0.0,
+        "max_marks": 1.0,
+        "is_correct": false
+      },
+      {
+        "q_no": 12,
+        "chapter": "Electricity",
+        "level": "Medium",
+        "question_text": "Assertion (A): The commercial unit of electrical energy is $kWh$.\nReason (R): $1 kWh = 3.6 \\times 10^6 J$.",
+        "chosen": "A",
+        "chosen_text": "A) Both A and R are true and R is the correct explanation of A.",
+        "correct": "B",
+        "correct_text": "B) Both A and R are true but R is not the correct explanation of A.",
+        "explanation": "Both statements are factually correct, but the conversion value is not the reason *why* it is used as a commercial unit (it is used because Joules are too small for billing).",
+        "time_spent_sec": 34,
+        "marks_awarded": 0.0,
+        "max_marks": 1.0,
+        "is_correct": false
+      },
+      {
+        "q_no": 13,
+        "chapter": "Electricity",
+        "level": "Hard",
+        "question_text": "Assertion (A): In a series circuit, if one bulb fuse, the others continue to glow.\nReason (R): There is only one path for the flow of current in a series circuit.",
+        "chosen": "D",
+        "chosen_text": "D) A is false but R is true.",
+        "correct": "D",
+        "correct_text": "D) A is false but R is true.",
+        "explanation": "Assertion is false; in series, if one component fails, the circuit breaks. Reason is true and explains why the assertion is false.",
+        "time_spent_sec": 56,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 14,
+        "chapter": "Electricity",
+        "level": "Medium",
+        "question_text": "Assertion (A): Alloys are commonly used in electrical heating devices like toasters.\nReason (R): Alloys have higher resistivity than their constituent metals and do not oxidize readily at high temperatures.",
+        "chosen": "A",
+        "chosen_text": "A) Both A and R are true and R is the correct explanation of A.",
+        "correct": "A",
+        "correct_text": "A) Both A and R are true and R is the correct explanation of A.",
+        "explanation": "Alloys are preferred because of high resistivity and high melting points/oxidation resistance.",
+        "time_spent_sec": 8,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 15,
+        "chapter": "Electricity",
+        "level": "Medium",
+        "question_text": "Assertion (A): Bending a wire does not affect its electrical resistance.\nReason (R): Resistance depends on the length and area of cross-section, which do not change significantly on bending.",
+        "chosen": "A",
+        "chosen_text": "A) Both A and R are true and R is the correct explanation of A.",
+        "correct": "A",
+        "correct_text": "A) Both A and R are true and R is the correct explanation of A.",
+        "explanation": "Resistance is a function of geometry ($l, A$) and material, not the shape/path of the wire.",
+        "time_spent_sec": 0,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      }
+    ],
+    "written_evaluations": [
+      {
+        "q_no": 16,
+        "marks_awarded": 0.0,
+        "max_marks": 2,
+        "what_was_correct": "The student attempted to define resistivity as a property that resists electricity.",
+        "what_was_missing_or_wrong": "The definition is incomplete as it lacks the mention of 'unit length' and 'unit area of cross-section'. Furthermore, the statement that temperature is inversely proportional to resistivity is factually incorrect for metallic conductors; it is directly proportional.",
+        "cbse_improvement_tip": "Always define resistivity in terms of the dimensions of the conductor (unit length and area) and remember that for metals, resistance increases with heat.",
+        "suggested_exact_answer": "Resistivity is the resistance of a conductor of unit length and unit area of cross-section. For metallic conductors, resistivity increases with an increase in temperature.",
+        "chapter": "Electricity",
+        "level": "Easy",
+        "question_text": "Define the term 'Resistivity' of a material. How does it vary with temperature for a metallic conductor?",
+        "marking_scheme_points": [
+          "Definition: Resistance of a conductor of unit length and unit area of cross-section (1 mark)",
+          "Variation: Resistivity of metals increases with an increase in temperature (1 mark)"
+        ],
+        "model_answer": "Resistivity is defined as the resistance offered by a conductor of unit length and unit area of cross-section. Its SI unit is $\\Omega m$. For metallic conductors, resistivity increases with an increase in temperature because the frequency of collisions between electrons and ions increases.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 17,
+        "marks_awarded": 2.0,
+        "max_marks": 2,
+        "what_was_correct": "Correct application of Power formulas (P=VI and P=V²/R) and accurate calculation of both current and resistance.",
+        "what_was_missing_or_wrong": "Nothing. The calculations are precise.",
+        "cbse_improvement_tip": "Good job on showing the step-by-step substitution. Keep using SI units in final answers.",
+        "suggested_exact_answer": "Current I = P/V = 100/220 = 0.45 A. Resistance R = V²/P = (220 × 220)/100 = 484 Ω.",
+        "chapter": "Electricity",
+        "level": "Medium",
+        "question_text": "An electric lamp is marked $100 W, 220 V$. Calculate its resistance and the current flowing through it when it is connected to a $220 V$ source.",
+        "marking_scheme_points": [
+          "Calculation of current using $I = P/V$ (1 mark)",
+          "Calculation of resistance using $R = V/I$ or $R = V^2/P$ (1 mark)"
+        ],
+        "model_answer": "Given: $P = 100 W$, $V = 220 V$.\nCurrent $I = P/V = 100/220 = 5/11 A \\approx 0.45 A$.\nResistance $R = V^2/P = (220 \\times 220)/100 = 484 \\Omega$.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 18,
+        "marks_awarded": 1.0,
+        "max_marks": 2,
+        "what_was_correct": "The student correctly identifies that current is same in series and voltage is same in parallel.",
+        "what_was_missing_or_wrong": "The answer fails to mention the 'resistance' of the instruments (low resistance for ammeter and high resistance for voltmeter), which is the primary reason for their specific connection types.",
+        "cbse_improvement_tip": "Focus on the internal resistance of the measuring devices to explain why they are connected in series or parallel.",
+        "suggested_exact_answer": "An ammeter has low resistance to ensure it doesn't change the circuit current when in series. A voltmeter has high resistance so it doesn't draw significant current when connected in parallel.",
+        "chapter": "Electricity",
+        "level": "Medium",
+        "question_text": "Why is an ammeter always connected in series and a voltmeter in parallel in a circuit?",
+        "marking_scheme_points": [
+          "Ammeter: Low resistance to not change circuit current (1 mark)",
+          "Voltmeter: High resistance to not draw significant current from the branch (1 mark)"
+        ],
+        "model_answer": "An ammeter has very low resistance, so it is connected in series to measure the total current without significantly altering it. A voltmeter has very high resistance, so it is connected in parallel to measure potential difference without drawing any significant current from the circuit.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 19,
+        "marks_awarded": 2.0,
+        "max_marks": 2,
+        "what_was_correct": "Correct identification that the wire splits into two 5-ohm resistors in parallel and correct calculation of the equivalent resistance.",
+        "what_was_missing_or_wrong": "Nothing. The diagram and calculation are clear.",
+        "cbse_improvement_tip": "Excellent use of a diagram to visualize the parallel paths.",
+        "suggested_exact_answer": "The wire splits into two semi-circles of 5 Ω each in parallel. 1/Rp = 1/5 + 1/5 = 2/5, so Rp = 2.5 Ω.",
+        "chapter": "Electricity",
+        "level": "Hard",
+        "question_text": "A wire of resistance $10 \\Omega$ is bent in the form of a closed circle. What is the effective resistance between the two points at the ends of any diameter of the circle?",
+        "marking_scheme_points": [
+          "Identification that the circle splits into two semi-circles of $5 \\Omega$ each (1 mark)",
+          "Calculation of parallel combination: $1/R_p = 1/5 + 1/5$ (1 mark)"
+        ],
+        "model_answer": "When the wire is bent into a circle, the two halves (semi-circles) between the ends of a diameter act as two resistors in parallel. Each half has a resistance of $10/2 = 5 \\Omega$. \nEquivalent resistance $R_p$: \n$\\frac{1}{R_p} = \\frac{1}{5} + \\frac{1}{5} = \\frac{2}{5} \\Omega^{-1}$\n$R_p = 2.5 \\Omega$.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 20,
+        "marks_awarded": 1.0,
+        "max_marks": 3,
+        "what_was_correct": "The student correctly identified the proportionalities (square of current, resistance, and time).",
+        "what_was_missing_or_wrong": "The student used 'T' (Temperature) instead of 'H' (Heat) in the statement and formula. Most importantly, the derivation required by the question is completely missing.",
+        "cbse_improvement_tip": "Be careful with symbols; 'T' usually denotes temperature or time, while 'H' is for heat. Always provide the derivation when asked.",
+        "suggested_exact_answer": "Joule's Law: H ∝ I²Rt. Derivation: W = VQ. Since Q = It and V = IR, W = (IR)(It) = I²Rt. This work is dissipated as heat (H).",
+        "chapter": "Electricity",
+        "level": "Medium",
+        "question_text": "State Joule's Law of Heating. Derive the mathematical expression for the heat produced in a conductor of resistance $R$ when a current $I$ flows through it for time $t$.",
+        "marking_scheme_points": [
+          "Statement: Heat is proportional to $I^2$, $R$, and $t$ (1 mark)",
+          "Derivation: $W = VQ$ and $Q = It$ (1 mark)",
+          "Final formula: $H = I^2 Rt$ using $V = IR$ (1 mark)"
+        ],
+        "model_answer": "Joule's Law states that the heat produced in a resistor is directly proportional to (i) square of current, (ii) resistance, and (iii) time for which current flows.\nDerivation: Work done $W = V \\times Q$. \nSince $Q = I \\times t$, $W = V \\times I \\times t$. \nFrom Ohm's Law, $V = I \\times R$. \nSubstituting $V$, $W = (IR) \\times I \\times t = I^2 Rt$. \nThis work done is dissipated as heat, so $H = I^2 Rt$.",
+        "time_spent_sec": 238
+      },
+      {
+        "q_no": 21,
+        "marks_awarded": 3.0,
+        "max_marks": 3,
+        "what_was_correct": "Both cases (a) and (b) are solved correctly with appropriate circuit logic and calculations.",
+        "what_was_missing_or_wrong": "Nothing.",
+        "cbse_improvement_tip": "Clear and concise. Drawing a small circuit diagram for such questions is always a plus.",
+        "suggested_exact_answer": "(a) 3 Ω and 6 Ω in parallel (2 Ω) in series with 2 Ω = 4 Ω. (b) All three in parallel: 1/Rp = 1/2 + 1/3 + 1/6 = 1 Ω.",
+        "chapter": "Electricity",
+        "level": "Hard",
+        "question_text": "Three resistors of $2 \\Omega, 3 \\Omega$, and $6 \\Omega$ are given. How can they be connected to obtain a total resistance of (a) $4 \\Omega$ and (b) $1 \\Omega$? Show the calculation for both cases.",
+        "marking_scheme_points": [
+          "Case (a): $3 \\Omega$ and $6 \\Omega$ in parallel, then in series with $2 \\Omega$ (1.5 marks)",
+          "Case (b): All three in parallel (1.5 marks)"
+        ],
+        "model_answer": "(a) To get $4 \\Omega$: Connect $3 \\Omega$ and $6 \\Omega$ in parallel. $R_p = (3 \\times 6)/(3+6) = 18/9 = 2 \\Omega$. Now connect this in series with the $2 \\Omega$ resistor. $R_{total} = 2 + 2 = 4 \\Omega$.\n(b) To get $1 \\Omega$: Connect all in parallel. $\\frac{1}{R_p} = \\frac{1}{2} + \\frac{1}{3} + \\frac{1}{6} = \\frac{3+2+1}{6} = \\frac{6}{6} = 1 \\Omega$. Thus $R_p = 1 \\Omega$.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 22,
+        "marks_awarded": 3.0,
+        "max_marks": 3,
+        "what_was_correct": "The circuit diagram is correct, total resistance calculation is accurate, and the final current calculation is correct.",
+        "what_was_missing_or_wrong": "Nothing.",
+        "cbse_improvement_tip": "Ensure the long line of the battery symbol represents the positive terminal and is labeled.",
+        "suggested_exact_answer": "Total V = 6V. Total R = 5 + 8 + 12 = 25 Ω. I = V/R = 6/25 = 0.24 A.",
+        "chapter": "Electricity",
+        "level": "Medium",
+        "question_text": "Draw a schematic diagram of a circuit consisting of a battery of three cells of $2 V$ each, a $5 \\Omega$ resistor, an $8 \\Omega$ resistor, and a $12 \\Omega$ resistor, and a plug key, all connected in series. Calculate the total current in the circuit when the key is closed.",
+        "marking_scheme_points": [
+          "Correct circuit diagram with symbols (1.5 marks)",
+          "Calculation of total resistance $R = 25 \\Omega$ (0.5 mark)",
+          "Calculation of current $I = 6/25 = 0.24 A$ (1 mark)"
+        ],
+        "model_answer": "Total Voltage $V = 3 \\times 2 V = 6 V$.\nTotal Resistance in series $R_s = 5 + 8 + 12 = 25 \\Omega$.\nAccording to Ohm's Law, $I = V/R_s = 6/25 = 0.24 A$. \n[Diagram: A series loop with 3 cells, 3 resistors, and a key].",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 23,
+        "marks_awarded": 3.0,
+        "max_marks": 3,
+        "what_was_correct": "Both parts of the comparison are calculated correctly using appropriate power formulas for series and parallel circuits.",
+        "what_was_missing_or_wrong": "Nothing.",
+        "cbse_improvement_tip": "Good use of P = I²R for series and P = V²/R for parallel.",
+        "suggested_exact_answer": "(i) I = 6/3 = 2A, P = 2² × 2 = 8W. (ii) V = 4V, P = 4²/2 = 8W. Power is same in both.",
+        "chapter": "Electricity",
+        "level": "Hard",
+        "question_text": "Compare the power used in the $2 \\Omega$ resistor in each of the following circuits: (i) a $6 V$ battery in series with $1 \\Omega$ and $2 \\Omega$ resistors, and (ii) a $4 V$ battery in parallel with $12 \\Omega$ and $2 \\Omega$ resistors.",
+        "marking_scheme_points": [
+          "Circuit (i): $I = 2 A$, $P = I^2 R = 8 W$ (1.5 marks)",
+          "Circuit (ii): $V = 4 V$, $P = V^2/R = 8 W$ (1.5 marks)"
+        ],
+        "model_answer": "(i) Series: $R_{total} = 1 + 2 = 3 \\Omega$. $I = V/R = 6/3 = 2 A$. Power in $2 \\Omega$ resistor $P_1 = I^2 R = (2)^2 \\times 2 = 8 W$.\n(ii) Parallel: Voltage across $2 \\Omega$ resistor is $4 V$. Power $P_2 = V^2/R = (4)^2 / 2 = 16/2 = 8 W$.\nIn both cases, the power used in the $2 \\Omega$ resistor is $8 W$.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 24,
+        "marks_awarded": 4.0,
+        "max_marks": 4,
+        "what_was_correct": "All three sub-questions are answered correctly, including the conceptual explanation for parallel wiring.",
+        "what_was_missing_or_wrong": "Nothing.",
+        "cbse_improvement_tip": "In part (iii), mentioning that total resistance decreases would make the answer even stronger.",
+        "suggested_exact_answer": "i) Parallel allows independent operation and same voltage. ii) I = 100/220 = 0.45 A. iii) Current increases.",
+        "chapter": "Electricity",
+        "level": "Medium",
+        "question_text": "Read the following and answer the questions:\nIn a household circuit, appliances are connected in parallel. This ensures that if one appliance stops working, others continue to function. It also ensures that each appliance gets the same voltage. A fuse is used as a safety device to prevent damage from excessive current.\n\ni) Why is parallel connection preferred over series for domestic wiring? (2m)\nii) A bulb is rated $220 V, 100 W$. What is the current drawn by it? (1m)\niii) If another $60 W$ bulb is added in parallel to the first one, does the current from the source increase or decrease? (1m)",
+        "marking_scheme_points": [
+          "i) Independent operation and same voltage (2 marks)",
+          "ii) $I = 100/220 = 0.45 A$ (1 mark)",
+          "iii) Increase (1 mark)"
+        ],
+        "model_answer": "i) Parallel connection is preferred because: (a) Each appliance can be operated independently with its own switch. (b) Every appliance receives the full line voltage ($220 V$ in India).\nii) $I = P/V = 100/220 = 0.45 A$.\niii) The current from the source increases because the total resistance of the circuit decreases when more appliances are added in parallel.",
+        "time_spent_sec": 366
+      },
+      {
+        "q_no": 25,
+        "marks_awarded": 4.0,
+        "max_marks": 4,
+        "what_was_correct": "Ratios are calculated correctly and the expression for R3 is derived accurately using the area of a circle.",
+        "what_was_missing_or_wrong": "Nothing.",
+        "cbse_improvement_tip": "Excellent mathematical handling of the diameter-to-area relationship.",
+        "suggested_exact_answer": "i) 1:2. ii) 4:1. iii) R3 = ρL / [π(d/2)²] = 4ρL / πd².",
+        "chapter": "Electricity",
+        "level": "Hard",
+        "question_text": "Case Study: Resistance and Resistivity\nAn experiment was conducted to study the factors affecting the resistance of a wire. The following observations were recorded for wires made of the same material:\n- Wire A: Length $L$, Diameter $d$, Resistance $R_1$\n- Wire B: Length $2L$, Diameter $d$, Resistance $R_2$\n- Wire C: Length $L$, Diameter $2d$, Resistance $R_3$\n\ni) What is the ratio $R_1 : R_2$? (1m)\nii) What is the ratio $R_1 : R_3$? (1m)\niii) If the resistivity of the material is $\\rho$, write the expression for $R_3$ in terms of $\\rho, L$ and $d$. (2m)",
+        "marking_scheme_points": [
+          "i) $1:2$ (1 mark)",
+          "ii) $4:1$ (1 mark)",
+          "iii) $R_3 = \\rho \\frac{L}{\\pi(d/2)^2} = \\frac{4\\rho L}{\\pi d^2}$ (2 marks)"
+        ],
+        "model_answer": "i) $R \\propto L$, so $R_1/R_2 = L/2L = 1:2$.\nii) $R \\propto 1/d^2$. Since diameter of C is $2d$, its area is $4$ times that of A. So $R_3 = R_1/4$. Ratio $R_1:R_3 = 4:1$.\niii) Area $A = \\pi (d/2)^2 = \\frac{\\pi d^2}{4}$. Resistance $R_3 = \\rho \\frac{L}{A} = \\rho \\frac{L}{\\pi d^2 / 4} = \\frac{4\\rho L}{\\pi d^2}$.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 26,
+        "marks_awarded": 4.0,
+        "max_marks": 4,
+        "what_was_correct": "Energy calculations for both appliances and the final cost calculation are perfectly executed.",
+        "what_was_missing_or_wrong": "Nothing.",
+        "cbse_improvement_tip": "Always mention 'units' or 'kWh' in the final energy step.",
+        "suggested_exact_answer": "i) Total energy = 0.4 + 1.5 = 1.9 kWh. ii) Monthly cost = 1.9 × 30 × 5 = Rs. 285.",
+        "chapter": "Electricity",
+        "level": "Medium",
+        "question_text": "Case Study: Electrical Energy and Costing\nIn a house, 5 LED bulbs of $10 W$ each are used for 8 hours daily. An electric iron of $1500 W$ is used for 1 hour daily.\n\ni) Calculate the total energy consumed in $kWh$ in a day. (2m)\nii) Calculate the cost of electricity for a month of 30 days if the rate is $Rs. 5$ per unit. (2m)",
+        "marking_scheme_points": [
+          "i) Energy for bulbs = $0.4 kWh$, Iron = $1.5 kWh$, Total = $1.9 kWh$ (2 marks)",
+          "ii) Total units = $57$, Cost = $Rs. 285$ (2 marks)"
+        ],
+        "model_answer": "i) Energy for bulbs = $5 \\times 10 W \\times 8 h = 400 Wh = 0.4 kWh$.\nEnergy for iron = $1500 W \\times 1 h = 1500 Wh = 1.5 kWh$.\nTotal daily energy = $0.4 + 1.5 = 1.9 kWh$.\nii) Total energy for 30 days = $1.9 \\times 30 = 57 kWh$ (units).\nTotal cost = $57 \\times 5 = Rs. 285$.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 27,
+        "marks_awarded": 5.0,
+        "max_marks": 5,
+        "what_was_correct": "The derivation for parallel resistance is logically sound, and the numerical part is solved correctly.",
+        "what_was_missing_or_wrong": "Nothing.",
+        "cbse_improvement_tip": "For the derivation, explicitly stating 'V is constant' helps the examiner follow your logic faster.",
+        "suggested_exact_answer": "a) I = I1 + I2 + I3 => V/Rp = V/R1 + V/R2 + V/R3 => 1/Rp = 1/R1 + 1/R2 + 1/R3. b) I1 = 1.2A, I2 = 0.6A, Total I = 1.8A.",
+        "chapter": "Electricity",
+        "level": "Hard",
+        "question_text": "a) Derive the expression for the equivalent resistance of three resistors $R_1, R_2$ and $R_3$ connected in parallel. (3m)\nb) In a circuit, two resistors of $5 \\Omega$ and $10 \\Omega$ are connected in parallel to a $6 V$ battery. Calculate the total current and the current through each resistor. (2m)",
+        "marking_scheme_points": [
+          "a) $I = I_1 + I_2 + I_3$, $V/R_p = V/R_1 + V/R_2 + V/R_3$, final formula (3 marks)",
+          "b) $I_1 = 1.2 A$, $I_2 = 0.6 A$, $I_{total} = 1.8 A$ (2 marks)"
+        ],
+        "model_answer": "a) In parallel, potential difference $V$ is same across all. Total current $I = I_1 + I_2 + I_3$. \nBy Ohm's Law, $I_1 = V/R_1, I_2 = V/R_2, I_3 = V/R_3$. \nLet $R_p$ be equivalent resistance, then $I = V/R_p$. \nSubstituting: $V/R_p = V/R_1 + V/R_2 + V/R_3$. \nDividing by $V$: $1/R_p = 1/R_1 + 1/R_2 + 1/R_3$.\nb) $I_1 = V/R_1 = 6/5 = 1.2 A$. \n$I_2 = V/R_2 = 6/10 = 0.6 A$. \nTotal current $I = 1.2 + 0.6 = 1.8 A$.",
+        "time_spent_sec": 236
+      },
+      {
+        "q_no": 28,
+        "marks_awarded": 5.0,
+        "max_marks": 5,
+        "what_was_correct": "Clear distinction between open/closed circuits and very accurate calculation of wire length despite complex numbers.",
+        "what_was_missing_or_wrong": "Nothing.",
+        "cbse_improvement_tip": "Your calculation for length is very precise. Keep maintaining this level of detail in numericals.",
+        "suggested_exact_answer": "a) Open: switch off, no current. Closed: switch on, current flows. b) L = 122.7m. c) Resistance becomes 1/4th (2.5 Ω).",
+        "chapter": "Electricity",
+        "level": "Hard",
+        "question_text": "a) What is an electric circuit? Distinguish between an open and a closed circuit. (2m)\nb) A copper wire has diameter $0.5 mm$ and resistivity of $1.6 \\times 10^{-8} \\Omega m$. What will be the length of this wire to make its resistance $10 \\Omega$? How much does the resistance change if the diameter is doubled? (3m)",
+        "marking_scheme_points": [
+          "a) Definition and difference (2 marks)",
+          "b) Area calculation, length calculation $L \\approx 122.7 m$ (2 marks)",
+          "c) Resistance becomes one-fourth (1 mark)"
+        ],
+        "model_answer": "a) An electric circuit is a continuous and closed path of an electric current. In an open circuit, the switch is OFF and no current flows. In a closed circuit, the switch is ON and current flows.\nb) Radius $r = 0.25 mm = 2.5 \\times 10^{-4} m$. \nArea $A = \\pi r^2 = 3.14 \\times (2.5 \\times 10^{-4})^2 \\approx 1.96 \\times 10^{-7} m^2$. \n$L = RA/\\rho = (10 \\times 1.96 \\times 10^{-7}) / (1.6 \\times 10^{-8}) = 122.72 m$. \nIf diameter is doubled, Area becomes 4 times. Since $R \\propto 1/A$, the new resistance will be $1/4$ of the original resistance, i.e., $10/4 = 2.5 \\Omega$.",
+        "time_spent_sec": 0
+      }
+    ],
+    "overall_written_feedback": "The student demonstrates a very strong grasp of numerical problems and circuit logic, scoring full marks in almost all calculation-based questions. However, there is a slight weakness in theoretical definitions and derivations (specifically Q16 and Q20). Improving the precision of scientific definitions and ensuring all parts of a question (like derivations) are addressed will lead to a perfect score."
+  }
+}

@@ -763,5 +763,314 @@
         "is_correct": true
       }
     ]
+  },
+  {
+    "exam_id": "exam_20261228_171842_a8c127",
+    "completed_at": "2026-12-28T18:59:29",
+    "title": "CBSE Class 10 Science Board Practice Paper (2026-27) - Electricity",
+    "subject": "Science",
+    "chapters": [
+      "Ch 11: Electricity"
+    ],
+    "score": 48.0,
+    "max_marks": 57.0,
+    "percentage": 84.2,
+    "time_taken_min": 100.37,
+    "duration_min": 107,
+    "question_timings": [
+      {
+        "q_no": 1,
+        "marks": 1.0,
+        "level": "Easy",
+        "chapter": "Electricity",
+        "time_sec": 21,
+        "visits": 1,
+        "answered_at_sec": 52,
+        "is_correct": true
+      },
+      {
+        "q_no": 2,
+        "marks": 1.0,
+        "level": "Medium",
+        "chapter": "Electricity",
+        "time_sec": 25,
+        "visits": 1,
+        "answered_at_sec": 73,
+        "is_correct": true
+      },
+      {
+        "q_no": 3,
+        "marks": 1.0,
+        "level": "Medium",
+        "chapter": "Electricity",
+        "time_sec": 17,
+        "visits": 1,
+        "answered_at_sec": 98,
+        "is_correct": true
+      },
+      {
+        "q_no": 4,
+        "marks": 1.0,
+        "level": "Hard",
+        "chapter": "Electricity",
+        "time_sec": 244,
+        "visits": 1,
+        "answered_at_sec": 237,
+        "is_correct": true
+      },
+      {
+        "q_no": 5,
+        "marks": 1.0,
+        "level": "Medium",
+        "chapter": "Electricity",
+        "time_sec": 98,
+        "visits": 1,
+        "answered_at_sec": 358,
+        "is_correct": true
+      },
+      {
+        "q_no": 6,
+        "marks": 1.0,
+        "level": "Hard",
+        "chapter": "Electricity",
+        "time_sec": 8,
+        "visits": 1,
+        "answered_at_sec": 457,
+        "is_correct": false
+      },
+      {
+        "q_no": 7,
+        "marks": 1.0,
+        "level": "Easy",
+        "chapter": "Electricity",
+        "time_sec": 194,
+        "visits": 1,
+        "answered_at_sec": 513,
+        "is_correct": true
+      },
+      {
+        "q_no": 8,
+        "marks": 1.0,
+        "level": "Medium",
+        "chapter": "Electricity",
+        "time_sec": 57,
+        "visits": 1,
+        "answered_at_sec": 672,
+        "is_correct": false
+      },
+      {
+        "q_no": 9,
+        "marks": 1.0,
+        "level": "Medium",
+        "chapter": "Electricity",
+        "time_sec": 40,
+        "visits": 1,
+        "answered_at_sec": 716,
+        "is_correct": true
+      },
+      {
+        "q_no": 10,
+        "marks": 1.0,
+        "level": "Easy",
+        "chapter": "Electricity",
+        "time_sec": 9,
+        "visits": 2,
+        "answered_at_sec": 1139,
+        "is_correct": true
+      },
+      {
+        "q_no": 11,
+        "marks": 1.0,
+        "level": "Medium",
+        "chapter": "Electricity",
+        "time_sec": 144,
+        "visits": 1,
+        "answered_at_sec": 799,
+        "is_correct": false
+      },
+      {
+        "q_no": 12,
+        "marks": 1.0,
+        "level": "Medium",
+        "chapter": "Electricity",
+        "time_sec": 34,
+        "visits": 1,
+        "answered_at_sec": 764,
+        "is_correct": false
+      },
+      {
+        "q_no": 13,
+        "marks": 1.0,
+        "level": "Hard",
+        "chapter": "Electricity",
+        "time_sec": 56,
+        "visits": 1,
+        "answered_at_sec": 943,
+        "is_correct": true
+      },
+      {
+        "q_no": 14,
+        "marks": 1.0,
+        "level": "Medium",
+        "chapter": "Electricity",
+        "time_sec": 8,
+        "visits": 1,
+        "answered_at_sec": 998,
+        "is_correct": true
+      },
+      {
+        "q_no": 15,
+        "marks": 1.0,
+        "level": "Medium",
+        "chapter": "Electricity",
+        "time_sec": 0,
+        "visits": 1,
+        "answered_at_sec": 1013,
+        "is_correct": true
+      },
+      {
+        "q_no": 16,
+        "marks": 2.0,
+        "level": "Easy",
+        "chapter": "Electricity",
+        "time_sec": 0,
+        "visits": 0,
+        "marked_answered": true,
+        "answered_at_sec": 1262,
+        "is_correct": false
+      },
+      {
+        "q_no": 17,
+        "marks": 2.0,
+        "level": "Medium",
+        "chapter": "Electricity",
+        "time_sec": 0,
+        "visits": 0,
+        "marked_answered": true,
+        "answered_at_sec": 1427,
+        "is_correct": true
+      },
+      {
+        "q_no": 18,
+        "marks": 2.0,
+        "level": "Medium",
+        "chapter": "Electricity",
+        "time_sec": 0,
+        "visits": 0,
+        "marked_answered": true,
+        "answered_at_sec": 1698,
+        "is_correct": false
+      },
+      {
+        "q_no": 19,
+        "marks": 2.0,
+        "level": "Hard",
+        "chapter": "Electricity",
+        "time_sec": 0,
+        "visits": 0,
+        "marked_answered": true,
+        "answered_at_sec": 1808,
+        "is_correct": true
+      },
+      {
+        "q_no": 20,
+        "marks": 3.0,
+        "level": "Medium",
+        "chapter": "Electricity",
+        "time_sec": 238,
+        "visits": 1,
+        "marked_answered": true,
+        "answered_at_sec": 2139,
+        "is_correct": false
+      },
+      {
+        "q_no": 21,
+        "marks": 3.0,
+        "level": "Hard",
+        "chapter": "Electricity",
+        "time_sec": 0,
+        "visits": 0,
+        "marked_answered": true,
+        "answered_at_sec": 2414,
+        "is_correct": true
+      },
+      {
+        "q_no": 22,
+        "marks": 3.0,
+        "level": "Medium",
+        "chapter": "Electricity",
+        "time_sec": 0,
+        "visits": 0,
+        "marked_answered": true,
+        "answered_at_sec": 2649,
+        "is_correct": true
+      },
+      {
+        "q_no": 23,
+        "marks": 3.0,
+        "level": "Hard",
+        "chapter": "Electricity",
+        "time_sec": 0,
+        "visits": 0,
+        "marked_answered": true,
+        "answered_at_sec": 3080,
+        "is_correct": true
+      },
+      {
+        "q_no": 24,
+        "marks": 4.0,
+        "level": "Medium",
+        "chapter": "Electricity",
+        "time_sec": 366,
+        "visits": 1,
+        "marked_answered": true,
+        "answered_at_sec": 3592,
+        "is_correct": true
+      },
+      {
+        "q_no": 25,
+        "marks": 4.0,
+        "level": "Hard",
+        "chapter": "Electricity",
+        "time_sec": 0,
+        "visits": 1,
+        "marked_answered": true,
+        "answered_at_sec": 3958,
+        "is_correct": true
+      },
+      {
+        "q_no": 26,
+        "marks": 4.0,
+        "level": "Medium",
+        "chapter": "Electricity",
+        "time_sec": 0,
+        "visits": 0,
+        "marked_answered": true,
+        "answered_at_sec": 4474,
+        "is_correct": true
+      },
+      {
+        "q_no": 27,
+        "marks": 5.0,
+        "level": "Hard",
+        "chapter": "Electricity",
+        "time_sec": 236,
+        "visits": 1,
+        "marked_answered": true,
+        "answered_at_sec": 5733,
+        "is_correct": true
+      },
+      {
+        "q_no": 28,
+        "marks": 5.0,
+        "level": "Hard",
+        "chapter": "Electricity",
+        "time_sec": 0,
+        "visits": 0,
+        "marked_answered": true,
+        "answered_at_sec": 5938,
+        "is_correct": true
+      }
+    ]
   }
 ]

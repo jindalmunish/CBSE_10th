@@ -1,6 +1,19 @@
 [
   {
     "subject": "Science",
+    "chapter": "Electricity",
+    "attempts": 28,
+    "incorrect_count": 7,
+    "recent_mistakes": [
+      "State Joule's Law of Heating. Derive the mathematical expression for the heat produced in a conductor of resistance $R$ ",
+      "Why is an ammeter always connected in series and a voltmeter in parallel in a circuit?",
+      "Define the term 'Resistivity' of a material. How does it vary with temperature for a metallic conductor?",
+      "Assertion (A): The commercial unit of electrical energy is $kWh$.\nReason (R): $1 kWh = 3.6 \\times 10^6 J$.",
+      "Assertion (A): A fuse wire is always connected in parallel with the mainline.\nReason (R): If a current larger than the s"
+    ]
+  },
+  {
+    "subject": "Science",
     "chapter": "Acids, Bases and Salts",
     "attempts": 11,
     "incorrect_count": 4,
