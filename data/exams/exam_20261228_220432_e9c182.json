@@ -1,0 +1,652 @@
+{
+  "exam_id": "exam_20261228_220432_e9c182",
+  "created_at": "2026-12-28T22:04:32",
+  "subject": "Mathematics",
+  "chapters": [
+    "Ch 6: Triangles",
+    "Ch 10: Circles"
+  ],
+  "difficulty": "CBSE Standard Mix",
+  "duration_min": 112,
+  "total_marks": 60,
+  "title": "CBSE Class 10 Mathematics (Standard) - Geometry Unit Test (2026-27)",
+  "instructions": [
+    "This paper contains 29 questions divided into five sections.",
+    "Section A: 15 MCQs/Assertion-Reason (1 mark each).",
+    "Section B: 4 Very Short Answer questions (2 marks each).",
+    "Section C: 5 Short Answer questions (3 marks each).",
+    "Section D: 2 Long Answer questions (5 marks each).",
+    "Section E: 3 Case-Based questions (4 marks each).",
+    "Use of calculators is not permitted. Use $\\pi = \\frac{22}{7}$ unless specified otherwise."
+  ],
+  "questions": [
+    {
+      "q_no": 1,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Easy",
+      "chapter": "Circles",
+      "question_text": "If the angle between two tangents drawn from an external point $P$ to a circle of radius $r$ and centre $O$ is $60^\\circ$, then the length of $OP$ is:",
+      "options": [
+        "A) $r\\sqrt{3}$",
+        "B) $\\frac{r}{2}$",
+        "C) $2r$",
+        "D) $r$"
+      ],
+      "correct_option": "C",
+      "explanation": "In $\\triangle OPA$, $\\angle OPA = 30^\\circ$ (half of $60^\\circ$). $\\sin 30^\\circ = \\frac{OA}{OP} = \\frac{r}{OP}$. Thus, $\\frac{1}{2} = \\frac{r}{OP} \\implies OP = 2r$.",
+      "marking_scheme_points": [
+        "Identification of right triangle OPA",
+        "Use of trigonometric ratio sin 30 = r/OP",
+        "Calculation of OP = 2r"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 2,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Triangles",
+      "question_text": "In $\\triangle ABC$, $DE \\parallel BC$. If $AD = x$, $DB = x-2$, $AE = x+2$ and $EC = x-1$, then the value of $x$ is:",
+      "options": [
+        "A) 3",
+        "B) 4",
+        "C) 5",
+        "D) 2"
+      ],
+      "correct_option": "B",
+      "explanation": "By BPT, $\\frac{AD}{DB} = \\frac{AE}{EC} \\implies \\frac{x}{x-2} = \\frac{x+2}{x-1}$. Cross-multiplying: $x^2 - x = x^2 - 4 \\implies x = 4$.",
+      "marking_scheme_points": [
+        "Application of Basic Proportionality Theorem",
+        "Setting up the equation x/(x-2) = (x+2)/(x-1)",
+        "Solving for x = 4"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 3,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Circles",
+      "question_text": "A quadrilateral $PQRS$ is drawn to circumscribe a circle. If $PQ = 12$ cm, $QR = 15$ cm and $RS = 14$ cm, then the length of $SP$ is:",
+      "options": [
+        "A) 11 cm",
+        "B) 12 cm",
+        "C) 13 cm",
+        "D) 14 cm"
+      ],
+      "correct_option": "A",
+      "explanation": "For a circumscribing quadrilateral, the sum of opposite sides is equal: $PQ + RS = QR + SP$. $12 + 14 = 15 + SP \\implies 26 = 15 + SP \\implies SP = 11$.",
+      "marking_scheme_points": [
+        "Property: PQ + RS = QR + SP",
+        "Substitution of values",
+        "Calculation of SP = 11 cm"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 4,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Triangles",
+      "question_text": "If $\\triangle ABC \\sim \\triangle DEF$ such that $AB = 9.1$ cm and $DE = 6.5$ cm. If the perimeter of $\\triangle DEF$ is $25$ cm, then the perimeter of $\\triangle ABC$ is:",
+      "options": [
+        "A) 36 cm",
+        "B) 30 cm",
+        "C) 34 cm",
+        "D) 35 cm"
+      ],
+      "correct_option": "D",
+      "explanation": "The ratio of perimeters is equal to the ratio of corresponding sides. $\\frac{P(ABC)}{P(DEF)} = \\frac{AB}{DE} \\implies \\frac{P(ABC)}{25} = \\frac{9.1}{6.5} = \\frac{7}{5} \\implies P(ABC) = 35$.",
+      "marking_scheme_points": [
+        "Ratio of perimeters equals ratio of sides",
+        "Calculation of ratio 9.1/6.5 = 1.4",
+        "Final perimeter = 35 cm"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 5,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Easy",
+      "chapter": "Circles",
+      "question_text": "The length of a tangent from a point $A$ at distance $5$ cm from the centre of the circle is $4$ cm. The radius of the circle is:",
+      "options": [
+        "A) 9 cm",
+        "B) 3 cm",
+        "C) $\\sqrt{41}$ cm",
+        "D) 1 cm"
+      ],
+      "correct_option": "B",
+      "explanation": "Radius is perpendicular to tangent. By Pythagoras: $r^2 + 4^2 = 5^2 \\implies r^2 = 25 - 16 = 9 \\implies r = 3$.",
+      "marking_scheme_points": [
+        "Use of Pythagoras theorem",
+        "r^2 = 5^2 - 4^2",
+        "r = 3 cm"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 6,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Triangles",
+      "question_text": "In $\\triangle ABC$, $D$ and $E$ are points on sides $AB$ and $AC$ such that $DE \\parallel BC$. If $AD = 2.4$ cm, $AE = 3.2$ cm and $EC = 4.8$ cm, then $AB$ is:",
+      "options": [
+        "A) 3.6 cm",
+        "B) 6.0 cm",
+        "C) 6.4 cm",
+        "D) 7.2 cm"
+      ],
+      "correct_option": "B",
+      "explanation": "By BPT, $\\frac{AD}{DB} = \\frac{AE}{EC} \\implies \\frac{2.4}{DB} = \\frac{3.2}{4.8} = \\frac{2}{3} \\implies DB = 3.6$. $AB = AD + DB = 2.4 + 3.6 = 6.0$.",
+      "marking_scheme_points": [
+        "BPT application to find DB",
+        "Calculation of DB = 3.6 cm",
+        "Summing AD + DB = 6.0 cm"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 7,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Circles",
+      "question_text": "Two concentric circles are of radii $13$ cm and $5$ cm. The length of the chord of the larger circle which touches the smaller circle is:",
+      "options": [
+        "A) 12 cm",
+        "B) 20 cm",
+        "C) 24 cm",
+        "D) 26 cm"
+      ],
+      "correct_option": "C",
+      "explanation": "The radius of the smaller circle is perpendicular to the chord (tangent). Half-chord length $x = \\sqrt{13^2 - 5^2} = \\sqrt{169 - 25} = 12$. Total chord $= 2 \\times 12 = 24$.",
+      "marking_scheme_points": [
+        "Radius perpendicular to tangent property",
+        "Pythagoras theorem application",
+        "Doubling the result for full chord length"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 8,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Triangles",
+      "question_text": "In $\\triangle ABC$, $\\angle ABC = 90^\\circ$ and $BD \\perp AC$. If $AD = 4$ cm and $CD = 5$ cm, then $BD$ is equal to:",
+      "options": [
+        "A) $2\\sqrt{5}$ cm",
+        "B) $4.5$ cm",
+        "C) $9$ cm",
+        "D) $20$ cm"
+      ],
+      "correct_option": "A",
+      "explanation": "In a right triangle, the altitude to the hypotenuse divides it into two similar triangles. $BD^2 = AD \\times CD \\implies BD^2 = 4 \\times 5 = 20 \\implies BD = 2\\sqrt{5}$.",
+      "marking_scheme_points": [
+        "Similarity of triangles ABD and BCD",
+        "Geometric mean property: BD^2 = AD * CD",
+        "Calculation of BD = 2*sqrt(5)"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 9,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Circles",
+      "question_text": "If two tangents inclined at an angle of $120^\\circ$ are drawn to a circle of radius $3$ cm, then the length of each tangent is:",
+      "options": [
+        "A) $3\\sqrt{3}$ cm",
+        "B) $\\sqrt{3}$ cm",
+        "C) $6$ cm",
+        "D) $3$ cm"
+      ],
+      "correct_option": "B",
+      "explanation": "In $\\triangle OPA$, $\\angle OPA = 60^\\circ$. $\\tan 60^\\circ = \\frac{OA}{AP} \\implies \\sqrt{3} = \\frac{3}{AP} \\implies AP = \\frac{3}{\\sqrt{3}} = \\sqrt{3}$.",
+      "marking_scheme_points": [
+        "Angle bisector property of tangents",
+        "Use of tan 60 = radius/tangent",
+        "Rationalization to find sqrt(3)"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 10,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Easy",
+      "chapter": "Triangles",
+      "question_text": "The areas of two similar triangles are $81$ cm$^2$ and $49$ cm$^2$ respectively. If the altitude of the bigger triangle is $4.5$ cm, then the corresponding altitude of the smaller triangle is:",
+      "options": [
+        "A) $3.5$ cm",
+        "B) $2.7$ cm",
+        "C) $3.0$ cm",
+        "D) $4.0$ cm"
+      ],
+      "correct_option": "A",
+      "explanation": "Ratio of areas = square of ratio of corresponding altitudes. $\\frac{81}{49} = (\\frac{4.5}{h})^2 \\implies \\frac{9}{7} = \\frac{4.5}{h} \\implies h = 3.5$.",
+      "marking_scheme_points": [
+        "Area ratio property",
+        "Taking square root of area ratio",
+        "Solving for altitude h = 3.5 cm"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 11,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Easy",
+      "chapter": "Circles",
+      "question_text": "The distance between two parallel tangents of a circle of radius $4.5$ cm is:",
+      "options": [
+        "A) $4.5$ cm",
+        "B) $9$ cm",
+        "C) $13.5$ cm",
+        "D) $18$ cm"
+      ],
+      "correct_option": "B",
+      "explanation": "Parallel tangents occur at the ends of a diameter. Distance = diameter $= 2 \\times 4.5 = 9$ cm.",
+      "marking_scheme_points": [
+        "Conceptual understanding of parallel tangents",
+        "Distance = Diameter",
+        "Calculation 2 * 4.5 = 9 cm"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 12,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Triangles",
+      "question_text": "In $\\triangle ABC$, $DE \\parallel BC$. If $AD = x$, $DB = x+3$, $AE = x-2$ and $EC = x-1$, the value of $x$ that satisfies this geometry is a root of which quadratic equation?",
+      "options": [
+        "A) $x^2 - 4x - 6 = 0$",
+        "B) $2x - 6 = 0$",
+        "C) $x^2 + 2x - 6 = 0$",
+        "D) $x^2 - 2x + 6 = 0$"
+      ],
+      "correct_option": "B",
+      "explanation": "$\\frac{x}{x+3} = \\frac{x-2}{x-1} \\implies x(x-1) = (x+3)(x-2) \\implies x^2 - x = x^2 + x - 6 \\implies 2x - 6 = 0$. Note: This results in a linear equation, but tests the setup of the ratio.",
+      "marking_scheme_points": [
+        "Setting up BPT ratio",
+        "Expansion of algebraic terms",
+        "Simplification to 2x - 6 = 0"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 13,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Circles",
+      "question_text": "If a point $P$ is $13$ cm from the centre of a circle of radius $5$ cm, then the length of the tangent $PQ$ to the circle is:",
+      "options": [
+        "A) 10 cm",
+        "B) 11 cm",
+        "C) 12 cm",
+        "D) 13 cm"
+      ],
+      "correct_option": "C",
+      "explanation": "Using Pythagoras theorem: $PQ = \\sqrt{13^2 - 5^2} = \\sqrt{169 - 25} = 12$ cm.",
+      "marking_scheme_points": [
+        "Pythagorean triplet (5, 12, 13)",
+        "Calculation of 169 - 25",
+        "Result 12 cm"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 14,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Triangles",
+      "question_text": "Assertion (A): If the areas of two similar triangles are in the ratio $25:64$, then their corresponding sides are in the ratio $5:8$.\nReason (R): The ratio of the areas of two similar triangles is equal to the square of the ratio of their corresponding sides.",
+      "options": [
+        "A) Both A and R are true and R is the correct explanation of A.",
+        "B) Both A and R are true but R is not the correct explanation of A.",
+        "C) A is true but R is false.",
+        "D) A is false but R is true."
+      ],
+      "correct_option": "A",
+      "explanation": "The ratio of sides is the square root of the ratio of areas: $\\sqrt{25/64} = 5/8$. The reason correctly states the theorem.",
+      "marking_scheme_points": [
+        "Verification of Assertion using area theorem",
+        "Verification of Reason as a standard theorem",
+        "Linking Reason to Assertion"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 15,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Circles",
+      "question_text": "Assertion (A): The length of the tangent from an external point to a circle is always greater than the radius of the circle.\nReason (R): The tangent at any point of a circle is perpendicular to the radius through the point of contact.",
+      "options": [
+        "A) Both A and R are true and R is the correct explanation of A.",
+        "B) Both A and R are true but R is not the correct explanation of A.",
+        "C) A is false but R is true.",
+        "D) A is true but R is false."
+      ],
+      "correct_option": "C",
+      "explanation": "Assertion is false because the tangent length can be smaller than the radius (e.g., if the point is very close to the circle). Reason is a true standard property.",
+      "marking_scheme_points": [
+        "Evaluation of Assertion (False - counterexample exists)",
+        "Evaluation of Reason (True - standard property)",
+        "Selection of Option C"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 16,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Medium",
+      "chapter": "Circles",
+      "question_text": "Prove that the tangents drawn at the ends of a diameter of a circle are parallel.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Drawing circle with diameter and two tangents (0.5 mark)",
+        "Stating radius is perpendicular to tangent (0.5 mark)",
+        "Showing alternate interior angles are 90 degrees (0.5 mark)",
+        "Concluding lines are parallel (0.5 mark)"
+      ],
+      "model_answer": "Let $AB$ be the diameter of a circle with centre $O$. Let $PQ$ and $RS$ be tangents at $A$ and $B$ respectively. \nSince radius is perpendicular to the tangent at the point of contact, $\\angle OAP = 90^\\circ$ and $\\angle OBS = 90^\\circ$. \nThese are alternate interior angles for lines $PQ$ and $RS$ with transversal $AB$. \nSince alternate interior angles are equal ($90^\\circ$), $PQ \\parallel RS$.",
+      "word_limit": "40-50 words"
+    },
+    {
+      "q_no": 17,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Easy",
+      "chapter": "Triangles",
+      "question_text": "In the given figure (assume $\\triangle ABC$), $DE \\parallel BC$. If $AD = 1.5$ cm, $DB = 3$ cm, and $AE = 1$ cm, find $EC$.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Stating Basic Proportionality Theorem (1 mark)",
+        "Substituting values and calculating EC = 2 cm (1 mark)"
+      ],
+      "model_answer": "By Basic Proportionality Theorem (BPT), since $DE \\parallel BC$, we have:\n$\\frac{AD}{DB} = \\frac{AE}{EC}$\n$\\frac{1.5}{3} = \\frac{1}{EC}$\n$\\frac{1}{2} = \\frac{1}{EC}$\n$EC = 2$ cm.",
+      "word_limit": "30 words"
+    },
+    {
+      "q_no": 18,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Medium",
+      "chapter": "Circles",
+      "question_text": "A circle touches all the four sides of a quadrilateral $ABCD$. Prove that $AB + CD = BC + DA$.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Stating lengths of tangents from external point are equal (1 mark)",
+        "Adding the four equations to get the result (1 mark)"
+      ],
+      "model_answer": "Let the circle touch sides $AB, BC, CD, DA$ at $P, Q, R, S$. \n$AP = AS$, $BP = BQ$, $CR = CQ$, $DR = DS$ (tangents from external points). \nAdding these: $(AP + BP) + (CR + DR) = (AS + DS) + (BQ + CQ)$ \n$AB + CD = AD + BC$. Hence proved.",
+      "word_limit": "40 words"
+    },
+    {
+      "q_no": 19,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Medium",
+      "chapter": "Triangles",
+      "question_text": "In $\\triangle ABC$, $\\angle A = 90^\\circ$. $AD$ is perpendicular to $BC$. Prove that $\\triangle ABD \\sim \\triangle CAD$.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Identifying common angles or using the theorem of altitude to hypotenuse (1 mark)",
+        "Applying AA similarity criterion (1 mark)"
+      ],
+      "model_answer": "In $\\triangle ABD$ and $\\triangle CAD$:\n$\\angle ADB = \\angle CDA = 90^\\circ$ (Given $AD \\perp BC$).\nLet $\\angle B = x$. Then $\\angle BAD = 90 - x$. \nIn $\\triangle ABC$, $\\angle C = 180 - 90 - x = 90 - x$. \nSo, $\\angle BAD = \\angle ACD$. \nBy AA similarity, $\\triangle ABD \\sim \\triangle CAD$.",
+      "word_limit": "50 words"
+    },
+    {
+      "q_no": 20,
+      "section": "Section C",
+      "type": "written",
+      "marks": 3,
+      "level": "Medium",
+      "chapter": "Circles",
+      "question_text": "Prove that the angle between the two tangents drawn from an external point to a circle is supplementary to the angle subtended by the line-segment joining the points of contact at the centre.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Drawing figure with tangents PA, PB and centre O (0.5 mark)",
+        "Stating angle OAP = angle OBP = 90 degrees (1 mark)",
+        "Using angle sum property of quadrilateral OAPB (1 mark)",
+        "Concluding sum is 180 degrees (0.5 mark)"
+      ],
+      "model_answer": "Let $PA$ and $PB$ be tangents from point $P$ to circle with centre $O$. \nRadius $OA \\perp PA$ and $OB \\perp PB$, so $\\angle OAP = 90^\\circ$ and $\\angle OBP = 90^\\circ$. \nIn quadrilateral $OAPB$, the sum of angles is $360^\\circ$. \n$\\angle APB + \\angle OAP + \\angle AOB + \\angle OBP = 360^\\circ$ \n$\\angle APB + 90^\\circ + \\angle AOB + 90^\\circ = 360^\\circ$ \n$\\angle APB + \\angle AOB = 180^\\circ$. \nThus, the angles are supplementary.",
+      "word_limit": "60 words"
+    },
+    {
+      "q_no": 21,
+      "section": "Section C",
+      "type": "written",
+      "marks": 3,
+      "level": "Hard",
+      "chapter": "Triangles",
+      "question_text": "State and prove the Basic Proportionality Theorem (Thales Theorem).",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Statement of theorem (0.5 mark)",
+        "Given and To Prove (0.5 mark)",
+        "Construction (0.5 mark)",
+        "Proof using area of triangles (1.5 marks)"
+      ],
+      "model_answer": "Statement: If a line is drawn parallel to one side of a triangle to intersect the other two sides in distinct points, the other two sides are divided in the same ratio. \nProof: In $\\triangle ABC$, $DE \\parallel BC$. Join $BE, CD$. Draw $DM \\perp AC, EN \\perp AB$. \n$Area(\\triangle ADE) = \\frac{1}{2} \\times AD \\times EN$. \n$Area(\\triangle BDE) = \\frac{1}{2} \\times DB \\times EN$. \n$\\frac{Area(ADE)}{Area(BDE)} = \\frac{AD}{DB}$. \nSimilarly, $\\frac{Area(ADE)}{Area(CDE)} = \\frac{AE}{EC}$. \nSince $\\triangle BDE$ and $\\triangle CDE$ are on the same base $DE$ and between same parallels $DE, BC$, $Area(BDE) = Area(CDE)$. \nTherefore, $\\frac{AD}{DB} = \\frac{AE}{EC}$.",
+      "word_limit": "100 words"
+    },
+    {
+      "q_no": 22,
+      "section": "Section C",
+      "type": "written",
+      "marks": 3,
+      "level": "Medium",
+      "chapter": "Circles",
+      "question_text": "In a circle of radius $5$ cm, $AB$ is a chord of length $8$ cm. The tangents at $A$ and $B$ intersect at a point $P$. Find the length of tangent $PA$.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Finding distance of chord from centre = 3 cm (1 mark)",
+        "Using similarity of triangles or Pythagoras in multiple steps (1 mark)",
+        "Calculating PA = 20/3 cm (1 mark)"
+      ],
+      "model_answer": "Let $O$ be the centre. Let $OP$ intersect $AB$ at $M$. $AM = MB = 4$ cm. \nIn $\\triangle OMA$, $OM = \\sqrt{5^2 - 4^2} = 3$ cm. \nLet $\\angle PAM = \\theta$. In $\\triangle OMA$, $\\tan(\\angle AOM) = 4/3$. \n$\\triangle OMA \\sim \\triangle AMP$ is not directly useful, use $\\triangle OAP$ where $OA \\perp AP$. \nIn $\\triangle OAP$, $OA^2 = OM \\times OP \\implies 5^2 = 3 \\times OP \\implies OP = 25/3$. \n$AP = \\sqrt{OP^2 - OA^2} = \\sqrt{(25/3)^2 - 5^2} = \\sqrt{625/9 - 225/9} = \\sqrt{400/9} = 20/3$ cm.",
+      "word_limit": "70 words"
+    },
+    {
+      "q_no": 23,
+      "section": "Section C",
+      "type": "written",
+      "marks": 3,
+      "level": "Medium",
+      "chapter": "Triangles",
+      "question_text": "A girl of height $90$ cm is walking away from the base of a lamp-post at a speed of $1.2$ m/s. If the lamp is $3.6$ m above the ground, find the length of her shadow after $4$ seconds.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Calculating distance walked = 4.8 m (1 mark)",
+        "Setting up similarity ratio (1 mark)",
+        "Solving for shadow length = 1.6 m (1 mark)"
+      ],
+      "model_answer": "Distance walked in 4s $= 1.2 \\times 4 = 4.8$ m. \nLet $AB$ be lamp-post ($3.6$m), $CD$ be girl ($0.9$m), $DE$ be shadow ($x$). \n$\\triangle ABE \\sim \\triangle CDE$ (AA similarity). \n$\\frac{AB}{CD} = \\frac{BE}{DE} \\implies \\frac{3.6}{0.9} = \\frac{4.8 + x}{x}$ \n$4 = \\frac{4.8 + x}{x} \\implies 4x = 4.8 + x \\implies 3x = 4.8 \\implies x = 1.6$ m. \nShadow length is $1.6$ m.",
+      "word_limit": "60 words"
+    },
+    {
+      "q_no": 24,
+      "section": "Section C",
+      "type": "written",
+      "marks": 3,
+      "level": "Hard",
+      "chapter": "Circles",
+      "question_text": "Two tangents $TP$ and $TQ$ are drawn to a circle with centre $O$ from an external point $T$. Prove that $\\angle PTQ = 2\\angle OPQ$.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Let angle PTQ = theta (0.5 mark)",
+        "Finding angle TPQ in terms of theta (1 mark)",
+        "Using angle OPT = 90 degrees (1 mark)",
+        "Establishing the relation (0.5 mark)"
+      ],
+      "model_answer": "Let $\\angle PTQ = \\theta$. Since $TP = TQ$, $\\triangle TPQ$ is isosceles. \n$\\angle TPQ = \\angle TQP = \\frac{1}{2}(180 - \\theta) = 90 - \\frac{\\theta}{2}$. \nWe know $\\angle OPT = 90^\\circ$ (radius $\\perp$ tangent). \n$\\angle OPQ = \\angle OPT - \\angle TPQ = 90 - (90 - \\frac{\\theta}{2}) = \\frac{\\theta}{2}$. \nTherefore, $\\angle PTQ = \\theta = 2\\angle OPQ$.",
+      "word_limit": "60 words"
+    },
+    {
+      "q_no": 25,
+      "section": "Section D",
+      "type": "written",
+      "marks": 5,
+      "level": "Hard",
+      "chapter": "Triangles",
+      "question_text": "In $\\triangle ABC$, if $AD$ is the median, prove that $AB^2 + AC^2 = 2(AD^2 + BD^2)$. Also, if $AB = 5$ cm, $AC = 7$ cm and $AD = 4$ cm, find the length of $BC$.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Construction of altitude (1 mark)",
+        "Applying Pythagoras in triangles (2 marks)",
+        "Algebraic simplification to prove the identity (1 mark)",
+        "Substitution to find BC = 6 cm (1 mark)"
+      ],
+      "model_answer": "Proof: Draw $AE \\perp BC$. In $\\triangle ABE$, $AB^2 = AE^2 + BE^2$. In $\\triangle ACE$, $AC^2 = AE^2 + CE^2$. \n$AB^2 + AC^2 = 2AE^2 + (BD-ED)^2 + (CD+ED)^2$. \nSince $BD=CD$, $AB^2 + AC^2 = 2AE^2 + BD^2 + ED^2 - 2BD.ED + BD^2 + ED^2 + 2BD.ED$ \n$= 2(AE^2 + ED^2) + 2BD^2 = 2AD^2 + 2BD^2$. \nCalculation: $5^2 + 7^2 = 2(4^2 + BD^2) \\implies 25 + 49 = 2(16 + BD^2) \\implies 74 = 32 + 2BD^2 \\implies 42 = 2BD^2 \\implies BD^2 = 21 \\implies BD = \\sqrt{21}$. \n$BC = 2\\sqrt{21}$ cm. (Note: Using Apollonius Theorem).",
+      "word_limit": "120 words"
+    },
+    {
+      "q_no": 26,
+      "section": "Section D",
+      "type": "written",
+      "marks": 5,
+      "level": "Hard",
+      "chapter": "Circles",
+      "question_text": "A triangle $ABC$ is drawn to circumscribe a circle of radius $4$ cm such that the segments $BD$ and $DC$ into which $BC$ is divided by the point of contact $D$ are of lengths $8$ cm and $6$ cm respectively. Find the sides $AB$ and $AC$.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Letting unknown segments be x (1 mark)",
+        "Calculating semi-perimeter s = 14 + x (1 mark)",
+        "Using Heron's formula for area (1 mark)",
+        "Using Area = 1/2 * perimeter * radius (1 mark)",
+        "Solving quadratic equation for x = 7 and finding sides 15cm, 13cm (1 mark)"
+      ],
+      "model_answer": "Let $AF = AE = x$. Then $AB = x+8$, $AC = x+6$, $BC = 14$. \nSemi-perimeter $s = (x+8 + x+6 + 14)/2 = x + 14$. \nArea $= \\sqrt{s(s-a)(s-b)(s-c)} = \\sqrt{(x+14)(x)(6)(8)} = \\sqrt{48x(x+14)}$. \nAlso, Area $= \\frac{1}{2} \\times r \\times (Perimeter) = \\frac{1}{2} \\times 4 \\times (2x + 28) = 4(x+14)$. \nEquating: $16(x+14)^2 = 48x(x+14) \\implies x+14 = 3x \\implies 2x = 14 \\implies x = 7$. \n$AB = 7 + 8 = 15$ cm, $AC = 7 + 6 = 13$ cm.",
+      "word_limit": "120 words"
+    },
+    {
+      "q_no": 27,
+      "section": "Section E",
+      "type": "written",
+      "marks": 4,
+      "level": "Medium",
+      "chapter": "Triangles",
+      "question_text": "Case Study 1: An architect is designing a triangular park $ABC$ with a walking path $DE$ parallel to the base $BC$. The path divides the park such that $AD = 20$ m and $DB = 30$ m. \n(i) If the length of the base $BC$ is $100$ m, find the length of the path $DE$. (2 marks)\n(ii) Find the ratio of the Area($\\triangle ADE$) to Area($\\triangle ABC$). (2 marks)",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "(i) Using similarity ratio 20/50 = DE/100 to get DE = 40m (2 marks)",
+        "(ii) Using square of side ratio (20/50)^2 = 4/25 (2 marks)"
+      ],
+      "model_answer": "(i) $\\triangle ADE \\sim \\triangle ABC$ by AA similarity. \n$\\frac{AD}{AB} = \\frac{DE}{BC} \\implies \\frac{20}{20+30} = \\frac{DE}{100} \\implies \\frac{2}{5} = \\frac{DE}{100} \\implies DE = 40$ m.\n(ii) Ratio of areas $= (AD/AB)^2 = (20/50)^2 = (2/5)^2 = 4/25$.",
+      "word_limit": "60 words"
+    },
+    {
+      "q_no": 28,
+      "section": "Section E",
+      "type": "written",
+      "marks": 4,
+      "level": "Medium",
+      "chapter": "Circles",
+      "question_text": "Case Study 2: A circular clock has a radius of $15$ cm. Two decorative strings are attached as tangents from a point $P$ outside the clock to points $A$ and $B$ on the rim. The distance of $P$ from the centre $O$ is $25$ cm.\n(i) Find the length of each string $PA$ and $PB$. (2 marks)\n(ii) If the angle $\\angle APB$ is $\\theta$, find the value of $\\sin(\\theta/2)$. (2 marks)",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "(i) PA = sqrt(25^2 - 15^2) = 20 cm (2 marks)",
+        "(ii) sin(theta/2) = OA/OP = 15/25 = 3/5 (2 marks)"
+      ],
+      "model_answer": "(i) $PA = \\sqrt{OP^2 - OA^2} = \\sqrt{25^2 - 15^2} = \\sqrt{625 - 225} = 20$ cm. $PB = PA = 20$ cm.\n(ii) In $\\triangle OPA$, $\\angle OPA = \\theta/2$. $\\sin(\\theta/2) = \\frac{OA}{OP} = \\frac{15}{25} = \\frac{3}{5}$.",
+      "word_limit": "60 words"
+    },
+    {
+      "q_no": 29,
+      "section": "Section E",
+      "type": "written",
+      "marks": 4,
+      "level": "Hard",
+      "chapter": "Circles",
+      "question_text": "Case Study 3: A satellite is orbiting the earth. The point $S$ is the satellite, and the horizon points are $A$ and $B$ where tangents from $S$ touch the earth's surface. The radius of earth is $R$ and the height of satellite from surface is $h$.\n(i) Express the distance to the horizon $SA$ in terms of $R$ and $h$. (2 marks)\n(ii) If $h = R$, find the angle $\\angle ASB$ between the two horizon lines. (2 marks)",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "(i) SA = sqrt((R+h)^2 - R^2) = sqrt(h^2 + 2Rh) (2 marks)",
+        "(ii) sin(theta/2) = R/2R = 1/2, so theta = 60 degrees (2 marks)"
+      ],
+      "model_answer": "(i) $OS = R + h$. In right $\\triangle OAS$, $SA^2 = OS^2 - OA^2 = (R+h)^2 - R^2 = R^2 + h^2 + 2Rh - R^2 = h^2 + 2Rh$. $SA = \\sqrt{h^2 + 2Rh}$.\n(ii) If $h = R$, $OS = 2R$. $\\sin(\\angle OSA) = OA/OS = R/2R = 1/2$. \n$\\angle OSA = 30^\\circ$. $\\angle ASB = 2 \\times 30^\\circ = 60^\\circ$.",
+      "word_limit": "70 words"
+    }
+  ],
+  "status": "not_attempted"
+}

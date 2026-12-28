@@ -1,5 +1,18 @@
 [
   {
+    "subject": "Mathematics",
+    "chapter": "Introduction to Trigonometry",
+    "attempts": 19,
+    "incorrect_count": 8,
+    "recent_mistakes": [
+      "Case Study 3: An architect is designing a triangular window. The sides of the window are such that the ratios of the sid",
+      "If $\\text{cosec } \\theta - \\sin \\theta = a^3$ and $\\sec \\theta - \\cos \\theta = b^3$, prove that $a^2 b^2 (a^2 + b^2) = 1",
+      "Prove that: $\\frac{\\tan \\theta}{1 - \\cot \\theta} + \\frac{\\cot \\theta}{1 - \\tan \\theta} = 1 + \\sec \\theta \\text{ cosec } ",
+      "Direction: In the following question, a statement of Assertion (A) is followed by a statement of Reason (R). \nAssertion ",
+      "If $a \\cos \\theta + b \\sin \\theta = m$ and $a \\sin \\theta - b \\cos \\theta = n$, then $a^2 + b^2$ is equal to:"
+    ]
+  },
+  {
     "subject": "Science",
     "chapter": "Electricity",
     "attempts": 28,
@@ -22,6 +35,17 @@
       "A baker found that the cake he prepared was hard and small in size. He forgot to add one ingredient which makes the cake",
       "How is the concentration of hydronium ions ($H_3O^+$) affected when a solution of an acid is diluted?",
       "Sodium carbonate is a basic salt because it is a salt of a:"
+    ]
+  },
+  {
+    "subject": "Mathematics",
+    "chapter": "Some Applications of Trigonometry",
+    "attempts": 10,
+    "incorrect_count": 3,
+    "recent_mistakes": [
+      "Case Study 2: A statue, 1.6 m tall, stands on the top of a pedestal. From a point on the ground, the angle of elevation ",
+      "Case Study 1: A group of students of class X visited India Gate on an educational trip. The teacher asked them to measur",
+      "Direction: In the following question, a statement of Assertion (A) is followed by a statement of Reason (R). \nAssertion "
     ]
   },
   {

@@ -1,0 +1,1126 @@
+{
+  "exam_id": "exam_20261228_232032_7062c9",
+  "created_at": "2026-12-28T23:20:32",
+  "subject": "Mathematics",
+  "chapters": [
+    "Ch 8: Introduction to Trigonometry",
+    "Ch 9: Some Applications of Trigonometry"
+  ],
+  "difficulty": "CBSE Standard Mix",
+  "duration_min": 112,
+  "total_marks": 60,
+  "title": "Class 10 Mathematics Standard (041) - Unit Test: Trigonometry (2026-27)",
+  "instructions": [
+    "This question paper contains 29 questions divided into five sections.",
+    "Section A: 15 MCQs (1 mark each).",
+    "Section B: 4 Very Short Answer questions (2 marks each).",
+    "Section C: 5 Short Answer questions (3 marks each).",
+    "Section D: 2 Long Answer questions (5 marks each).",
+    "Section E: 3 Case-Based questions (4 marks each).",
+    "Use of calculators is not permitted. All mathematical expressions are in LaTeX.",
+    "Time allowed: 112 minutes. Total Marks: 60."
+  ],
+  "questions": [
+    {
+      "q_no": 1,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Easy",
+      "chapter": "Introduction to Trigonometry",
+      "question_text": "If $\\sin \\theta = \\frac{a}{b}$, then $\\cos \\theta$ is equal to:",
+      "options": [
+        "A) $\\frac{b}{\\sqrt{b^2 - a^2}}$",
+        "B) $\\frac{\\sqrt{b^2 - a^2}}{b}$",
+        "C) $\\frac{\\sqrt{b^2 - a^2}}{a}$",
+        "D) $\\frac{a}{\\sqrt{b^2 - a^2}}$"
+      ],
+      "correct_option": "B",
+      "explanation": "Using the identity $\\sin^2 \\theta + \\cos^2 \\theta = 1$, we get $\\cos \\theta = \\sqrt{1 - (a/b)^2} = \\sqrt{(b^2 - a^2)/b^2} = \\frac{\\sqrt{b^2 - a^2}}{b}$.",
+      "marking_scheme_points": [
+        "Correct identification of the identity or triangle ratio."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 2,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Introduction to Trigonometry",
+      "question_text": "The value of the expression $(\\sec A + \\tan A)(1 - \\sin A)$ is:",
+      "options": [
+        "A) $\\sin A$",
+        "B) $\\cos A$",
+        "C) $\\sec A$",
+        "D) $\\text{cosec } A$"
+      ],
+      "correct_option": "B",
+      "explanation": "Converting to sine and cosine: $(\\frac{1}{\\cos A} + \\frac{\\sin A}{\\cos A})(1 - \\sin A) = \\frac{1 + \\sin A}{\\cos A} \\cdot (1 - \\sin A) = \\frac{1 - \\sin^2 A}{\\cos A} = \\frac{\\cos^2 A}{\\cos A} = \\cos A$.",
+      "marking_scheme_points": [
+        "Simplification using basic ratios."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 3,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Introduction to Trigonometry",
+      "question_text": "If $x = 3 \\sin \\theta$ and $y = 3 \\cos \\theta$, then the value of $x^2 + y^2$ is:",
+      "options": [
+        "A) 3",
+        "B) 6",
+        "C) 9",
+        "D) 1"
+      ],
+      "correct_option": "C",
+      "explanation": "$x^2 + y^2 = (3 \\sin \\theta)^2 + (3 \\cos \\theta)^2 = 9(\\sin^2 \\theta + \\cos^2 \\theta) = 9(1) = 9$.",
+      "marking_scheme_points": [
+        "Application of the Pythagorean identity."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 4,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Introduction to Trigonometry",
+      "question_text": "If $\\sin \\theta + \\sin^2 \\theta = 1$, then the value of $(\\cos^2 \\theta + \\cos^4 \\theta)$ is:",
+      "options": [
+        "A) 0",
+        "B) 1",
+        "C) 2",
+        "D) $\\frac{1}{2}$"
+      ],
+      "correct_option": "B",
+      "explanation": "Given $\\sin \\theta = 1 - \\sin^2 \\theta = \\cos^2 \\theta$. Squaring both sides, $\\sin^2 \\theta = \\cos^4 \\theta$. Therefore, $\\cos^2 \\theta + \\cos^4 \\theta = \\cos^2 \\theta + \\sin^2 \\theta = 1$.",
+      "marking_scheme_points": [
+        "Substitution of $\\sin \\theta = \\cos^2 \\theta$ into the target expression."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 5,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Some Applications of Trigonometry",
+      "question_text": "If the length of the shadow of a tower is $\\sqrt{3}$ times its height, then the angle of elevation of the sun is:",
+      "options": [
+        "A) $45^\\circ$",
+        "B) $30^\\circ$",
+        "C) $60^\\circ$",
+        "D) $90^\\circ$"
+      ],
+      "correct_option": "B",
+      "explanation": "Let height be $h$, shadow length is $h\\sqrt{3}$. $\\tan \\theta = \\frac{h}{h\\sqrt{3}} = \\frac{1}{\\sqrt{3}}$. Thus, $\\theta = 30^\\circ$.",
+      "marking_scheme_points": [
+        "Correct use of the tangent ratio."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 6,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Easy",
+      "chapter": "Introduction to Trigonometry",
+      "question_text": "The value of $9 \\sec^2 A - 9 \\tan^2 A$ is:",
+      "options": [
+        "A) 1",
+        "B) 9",
+        "C) 8",
+        "D) 0"
+      ],
+      "correct_option": "B",
+      "explanation": "$9(\\sec^2 A - \\tan^2 A) = 9(1) = 9$.",
+      "marking_scheme_points": [
+        "Direct application of identity."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 7,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Introduction to Trigonometry",
+      "question_text": "If $4 \\tan \\theta = 3$, then $\\frac{4 \\sin \\theta - \\cos \\theta}{4 \\sin \\theta + \\cos \\theta}$ is equal to:",
+      "options": [
+        "A) $\\frac{2}{3}$",
+        "B) $\\frac{1}{3}$",
+        "C) $\\frac{1}{2}$",
+        "D) $\\frac{3}{4}$"
+      ],
+      "correct_option": "C",
+      "explanation": "Divide numerator and denominator by $\\cos \\theta$: $\\frac{4 \\tan \\theta - 1}{4 \\tan \\theta + 1} = \\frac{3 - 1}{3 + 1} = \\frac{2}{4} = \\frac{1}{2}$.",
+      "marking_scheme_points": [
+        "Simplification by dividing by $\\cos \\theta$."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 8,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Some Applications of Trigonometry",
+      "question_text": "A ladder 15 m long just reaches the top of a vertical wall. If the ladder makes an angle of $60^\\circ$ with the wall, then the height of the wall is:",
+      "options": [
+        "A) $15\\sqrt{3}$ m",
+        "B) $15/2$ m",
+        "C) $15/\\sqrt{2}$ m",
+        "D) $15$ m"
+      ],
+      "correct_option": "B",
+      "explanation": "The angle with the wall is $60^\\circ$, so the angle with the ground is $30^\\circ$. $\\sin 30^\\circ = \\frac{h}{15} \\implies h = 15 \\times \\frac{1}{2} = 7.5$ m.",
+      "marking_scheme_points": [
+        "Correct identification of the angle relative to the ground."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 9,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Introduction to Trigonometry",
+      "question_text": "If $\\sec \\theta + \\tan \\theta = p$, then the value of $\\sec \\theta$ is:",
+      "options": [
+        "A) $\\frac{p^2 + 1}{2p}$",
+        "B) $\\frac{p^2 - 1}{2p}$",
+        "C) $\\frac{p^2 + 1}{p}$",
+        "D) $\\frac{p^2 - 1}{p}$"
+      ],
+      "correct_option": "A",
+      "explanation": "We know $\\sec^2 \\theta - \\tan^2 \\theta = 1$, so $\\sec \\theta - \\tan \\theta = 1/p$. Adding the two equations: $2 \\sec \\theta = p + 1/p \\implies \\sec \\theta = \\frac{p^2 + 1}{2p}$.",
+      "marking_scheme_points": [
+        "Use of the reciprocal identity for $\\sec \\theta - \\tan \\theta$."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 10,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Easy",
+      "chapter": "Introduction to Trigonometry",
+      "question_text": "The value of $\\sin 30^\\circ \\cos 60^\\circ + \\cos 30^\\circ \\sin 60^\\circ$ is:",
+      "options": [
+        "A) 0",
+        "B) 1",
+        "C) $\\frac{1}{2}$",
+        "D) $\\frac{\\sqrt{3}}{2}$"
+      ],
+      "correct_option": "B",
+      "explanation": "Using values: $(\\frac{1}{2})(\\frac{1}{2}) + (\\frac{\\sqrt{3}}{2})(\\frac{\\sqrt{3}}{2}) = \\frac{1}{4} + \\frac{3}{4} = 1$.",
+      "marking_scheme_points": [
+        "Substitution of standard trigonometric values."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 11,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Some Applications of Trigonometry",
+      "question_text": "The angle of elevation of the top of a tower from a point on the ground, which is 30 m away from the foot of the tower, is $30^\\circ$. The height of the tower is:",
+      "options": [
+        "A) $10\\sqrt{3}$ m",
+        "B) $30\\sqrt{3}$ m",
+        "C) $10$ m",
+        "D) $30$ m"
+      ],
+      "correct_option": "A",
+      "explanation": "$\\tan 30^\\circ = \\frac{h}{30} \\implies \\frac{1}{\\sqrt{3}} = \\frac{h}{30} \\implies h = \\frac{30}{\\sqrt{3}} = 10\\sqrt{3}$ m.",
+      "marking_scheme_points": [
+        "Correct calculation using tangent ratio."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 12,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Introduction to Trigonometry",
+      "question_text": "If $a \\cos \\theta + b \\sin \\theta = m$ and $a \\sin \\theta - b \\cos \\theta = n$, then $a^2 + b^2$ is equal to:",
+      "options": [
+        "A) $m^2 - n^2$",
+        "B) $m^2 + n^2$",
+        "C) $n^2 - m^2$",
+        "D) $m^2 n^2$"
+      ],
+      "correct_option": "B",
+      "explanation": "Squaring and adding both equations: $(a^2 \\cos^2 \\theta + b^2 \\sin^2 \\theta + 2ab \\sin \\theta \\cos \\theta) + (a^2 \\sin^2 \\theta + b^2 \\cos^2 \\theta - 2ab \\sin \\theta \\cos \\theta) = m^2 + n^2$. This simplifies to $a^2(1) + b^2(1) = m^2 + n^2$.",
+      "marking_scheme_points": [
+        "Squaring and adding terms correctly."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 13,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Introduction to Trigonometry",
+      "question_text": "Direction: In the following question, a statement of Assertion (A) is followed by a statement of Reason (R). \nAssertion (A): The value of $k$ for which the equation $k \\sin^2 \\theta - 4 \\sin \\theta + 2 = 0$ has equal roots for $\\sin \\theta$ is $k = 2$. \nReason (R): A quadratic equation $ax^2 + bx + c = 0$ has equal roots if its discriminant $D = b^2 - 4ac = 0$.",
+      "options": [
+        "A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A).",
+        "B) Both Assertion (A) and Reason (R) are true but Reason (R) is not the correct explanation of Assertion (A).",
+        "C) Assertion (A) is true but Reason (R) is false.",
+        "D) Assertion (A) is false but Reason (R) is true."
+      ],
+      "correct_option": "A",
+      "explanation": "Treating $\\sin \\theta$ as $x$, the discriminant is $(-4)^2 - 4(k)(2) = 16 - 8k$. For equal roots, $16 - 8k = 0 \\implies k = 2$. The logic matches the reason provided.",
+      "marking_scheme_points": [
+        "Correct calculation of discriminant for the trig-quadratic."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 14,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Some Applications of Trigonometry",
+      "question_text": "Direction: In the following question, a statement of Assertion (A) is followed by a statement of Reason (R). \nAssertion (A): If the height of a tower and the distance of the point of observation from its foot are both doubled, then the angle of elevation of its top remains unchanged. \nReason (R): The trigonometric ratios of an angle do not change if the sides of the triangle are increased in the same proportion.",
+      "options": [
+        "A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A).",
+        "B) Both Assertion (A) and Reason (R) are true but Reason (R) is not the correct explanation of Assertion (A).",
+        "C) Assertion (A) is true but Reason (R) is false.",
+        "D) Assertion (A) is false but Reason (R) is true."
+      ],
+      "correct_option": "A",
+      "explanation": "If $h$ and $d$ are doubled, $\\tan \\theta = \\frac{2h}{2d} = \\frac{h}{d}$. The ratio remains the same, so the angle remains the same.",
+      "marking_scheme_points": [
+        "Conceptual understanding of trigonometric ratios and similarity."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 15,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Introduction to Trigonometry",
+      "question_text": "If $\\sin (A - B) = \\frac{1}{2}$ and $\\cos (A + B) = \\frac{1}{2}$, where $0^\\circ < A + B \\leq 90^\\circ$ and $A > B$, then the values of $A$ and $B$ are:",
+      "options": [
+        "A) $A = 45^\\circ, B = 15^\\circ$",
+        "B) $A = 60^\\circ, B = 30^\\circ$",
+        "C) $A = 30^\\circ, B = 30^\\circ$",
+        "D) $A = 45^\\circ, B = 30^\\circ$"
+      ],
+      "correct_option": "A",
+      "explanation": "$A - B = 30^\\circ$ and $A + B = 60^\\circ$. Solving these linear equations gives $2A = 90^\\circ \\implies A = 45^\\circ$ and $B = 15^\\circ$.",
+      "marking_scheme_points": [
+        "Solving the system of linear equations derived from trig values."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 16,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Medium",
+      "chapter": "Introduction to Trigonometry",
+      "question_text": "Prove that: $\\frac{\\cos A}{1 + \\sin A} + \\frac{1 + \\sin A}{\\cos A} = 2 \\sec A$.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "LHS = $\\frac{\\cos^2 A + (1 + \\sin A)^2}{\\cos A(1 + \\sin A)}$ (0.5 mark)",
+        "$= \\frac{\\cos^2 A + 1 + \\sin^2 A + 2 \\sin A}{\\cos A(1 + \\sin A)}$ (0.5 mark)",
+        "$= \\frac{2 + 2 \\sin A}{\\cos A(1 + \\sin A)} = \\frac{2(1 + \\sin A)}{\\cos A(1 + \\sin A)}$ (0.5 mark)",
+        "$= 2/\\cos A = 2 \\sec A$ (0.5 mark)"
+      ],
+      "model_answer": "LHS = $\\frac{\\cos A}{1 + \\sin A} + \\frac{1 + \\sin A}{\\cos A}$ \nTaking LCM: $\\frac{\\cos^2 A + (1 + \\sin A)^2}{\\cos A(1 + \\sin A)}$ \n$= \\frac{\\cos^2 A + 1 + \\sin^2 A + 2 \\sin A}{\\cos A(1 + \\sin A)}$ \nSince $\\cos^2 A + \\sin^2 A = 1$, \n$= \\frac{1 + 1 + 2 \\sin A}{\\cos A(1 + \\sin A)} = \\frac{2 + 2 \\sin A}{\\cos A(1 + \\sin A)}$ \n$= \\frac{2(1 + \\sin A)}{\\cos A(1 + \\sin A)} = \\frac{2}{\\cos A} = 2 \\sec A = RHS$. Hence Proved.",
+      "word_limit": "50-60 words"
+    },
+    {
+      "q_no": 17,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Easy",
+      "chapter": "Introduction to Trigonometry",
+      "question_text": "If $2 \\sin 2\\theta = \\sqrt{3}$, find the value of $\\theta$ for $0^\\circ < 2\\theta < 90^\\circ$.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "$\\sin 2\\theta = \\sqrt{3}/2$ (1 mark)",
+        "$2\\theta = 60^\\circ \\implies \\theta = 30^\\circ$ (1 mark)"
+      ],
+      "model_answer": "Given: $2 \\sin 2\\theta = \\sqrt{3}$ \n$\\sin 2\\theta = \\frac{\\sqrt{3}}{2}$ \nWe know that $\\sin 60^\\circ = \\frac{\\sqrt{3}}{2}$ \nTherefore, $2\\theta = 60^\\circ$ \n$\\theta = \\frac{60^\\circ}{2} = 30^\\circ$.",
+      "word_limit": "30-40 words"
+    },
+    {
+      "q_no": 18,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Medium",
+      "chapter": "Some Applications of Trigonometry",
+      "question_text": "A vertical pole stands on the level ground. From a point on the ground, 25 m away from the foot of the pole, the angle of elevation of its top is found to be $60^\\circ$. Find the height of the pole. (Take $\\sqrt{3} = 1.732$)",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Correct formula $\\tan 60^\\circ = h/25$ (1 mark)",
+        "Calculation: $h = 25 \\times 1.732 = 43.3$ m (1 mark)"
+      ],
+      "model_answer": "Let $h$ be the height of the pole. \nDistance from foot = 25 m, Angle of elevation = $60^\\circ$. \nIn the right triangle, $\\tan 60^\\circ = \\frac{\\text{Height}}{\\text{Base}}$ \n$\\sqrt{3} = \\frac{h}{25}$ \n$h = 25\\sqrt{3} = 25 \\times 1.732 = 43.3$ m. \nThe height of the pole is 43.3 m.",
+      "word_limit": "40-50 words"
+    },
+    {
+      "q_no": 19,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Medium",
+      "chapter": "Introduction to Trigonometry",
+      "question_text": "Evaluate: $\\frac{5 \\cos^2 60^\\circ + 4 \\sec^2 30^\\circ - \\tan^2 45^\\circ}{\\sin^2 30^\\circ + \\cos^2 30^\\circ}$.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Substitution of values in numerator (1 mark)",
+        "Denominator is 1 and final calculation $67/12$ (1 mark)"
+      ],
+      "model_answer": "Numerator: $5(1/2)^2 + 4(2/\\sqrt{3})^2 - (1)^2 = 5/4 + 16/3 - 1 = (15 + 64 - 12)/12 = 67/12$. \nDenominator: $\\sin^2 30^\\circ + \\cos^2 30^\\circ = 1$. \nResult = $67/12$.",
+      "word_limit": "40-50 words"
+    },
+    {
+      "q_no": 20,
+      "section": "Section C",
+      "type": "written",
+      "marks": 3,
+      "level": "Hard",
+      "chapter": "Introduction to Trigonometry",
+      "question_text": "Prove that: $\\frac{\\tan \\theta}{1 - \\cot \\theta} + \\frac{\\cot \\theta}{1 - \\tan \\theta} = 1 + \\sec \\theta \\text{ cosec } \\theta$.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Converting to $\\sin$ and $\\cos$ (1 mark)",
+        "Simplifying fractions and using $a^3-b^3$ formula (1 mark)",
+        "Final simplification to $1 + \\sec \\theta \\text{ cosec } \\theta$ (1 mark)"
+      ],
+      "model_answer": "LHS = $\\frac{\\sin \\theta/\\cos \\theta}{1 - \\cos \\theta/\\sin \\theta} + \\frac{\\cos \\theta/\\sin \\theta}{1 - \\sin \\theta/\\cos \\theta}$ \n$= \\frac{\\sin^2 \\theta}{\\cos \\theta(\\sin \\theta - \\cos \\theta)} + \\frac{\\cos^2 \\theta}{\\sin \\theta(\\cos \\theta - \\sin \\theta)}$ \n$= \\frac{\\sin^3 \\theta - \\cos^3 \\theta}{\\sin \\theta \\cos \\theta (\\sin \\theta - \\cos \\theta)}$ \n$= \\frac{(\\sin \\theta - \\cos \\theta)(\\sin^2 \\theta + \\cos^2 \\theta + \\sin \\theta \\cos \\theta)}{\\sin \\theta \\cos \\theta (\\sin \\theta - \\cos \\theta)}$ \n$= \\frac{1 + \\sin \\theta \\cos \\theta}{\\sin \\theta \\cos \\theta} = \\frac{1}{\\sin \\theta \\cos \\theta} + 1 = \\sec \\theta \\text{ cosec } \\theta + 1 = RHS$.",
+      "word_limit": "80-100 words"
+    },
+    {
+      "q_no": 21,
+      "section": "Section C",
+      "type": "written",
+      "marks": 3,
+      "level": "Medium",
+      "chapter": "Some Applications of Trigonometry",
+      "question_text": "From a point on the ground, the angles of elevation of the bottom and the top of a transmission tower fixed at the top of a 20 m high building are $45^\\circ$ and $60^\\circ$ respectively. Find the height of the tower.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Finding distance from building using $\\tan 45^\\circ$ (1 mark)",
+        "Setting up equation for total height using $\\tan 60^\\circ$ (1 mark)",
+        "Calculating tower height $20(\\sqrt{3} - 1)$ m (1 mark)"
+      ],
+      "model_answer": "Let building height $BC = 20$ m and tower height $AB = h$. Let point on ground be $D$ at distance $x$ from building. \nIn $\\triangle BCD$, $\\tan 45^\\circ = 20/x \\implies 1 = 20/x \\implies x = 20$ m. \nIn $\\triangle ACD$, $\\tan 60^\\circ = (20+h)/x$ \n$\\sqrt{3} = (20+h)/20 \\implies 20\\sqrt{3} = 20 + h$ \n$h = 20\\sqrt{3} - 20 = 20(\\sqrt{3} - 1)$ m. \nHeight of tower is $20(\\sqrt{3} - 1)$ m.",
+      "word_limit": "70-80 words"
+    },
+    {
+      "q_no": 22,
+      "section": "Section C",
+      "type": "written",
+      "marks": 3,
+      "level": "Hard",
+      "chapter": "Introduction to Trigonometry",
+      "question_text": "If $\\tan \\theta + \\sin \\theta = m$ and $\\tan \\theta - \\sin \\theta = n$, show that $m^2 - n^2 = 4\\sqrt{mn}$.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Calculating $m^2 - n^2 = 4 \\tan \\theta \\sin \\theta$ (1 mark)",
+        "Calculating $4\\sqrt{mn} = 4\\sqrt{\\tan^2 \\theta - \\sin^2 \\theta}$ (1 mark)",
+        "Simplifying $\\sqrt{\\tan^2 \\theta \\sin^2 \\theta}$ to match LHS (1 mark)"
+      ],
+      "model_answer": "LHS: $m^2 - n^2 = (m+n)(m-n) = (2 \\tan \\theta)(2 \\sin \\theta) = 4 \\tan \\theta \\sin \\theta$. \nRHS: $4\\sqrt{mn} = 4\\sqrt{(\\tan \\theta + \\sin \\theta)(\\tan \\theta - \\sin \\theta)} = 4\\sqrt{\\tan^2 \\theta - \\sin^2 \\theta}$ \n$= 4\\sqrt{\\frac{\\sin^2 \\theta}{\\cos^2 \\theta} - \\sin^2 \\theta} = 4\\sqrt{\\sin^2 \\theta (\\frac{1 - \\cos^2 \\theta}{\\cos^2 \\theta})} = 4\\sqrt{\\sin^2 \\theta \\cdot \\frac{\\sin^2 \\theta}{\\cos^2 \\theta}}$ \n$= 4\\sqrt{\\sin^2 \\theta \\tan^2 \\theta} = 4 \\sin \\theta \\tan \\theta = LHS$.",
+      "word_limit": "80-100 words"
+    },
+    {
+      "q_no": 23,
+      "section": "Section C",
+      "type": "written",
+      "marks": 3,
+      "level": "Medium",
+      "chapter": "Some Applications of Trigonometry",
+      "question_text": "As observed from the top of a 75 m high lighthouse from the sea-level, the angles of depression of two ships are $30^\\circ$ and $45^\\circ$. If one ship is exactly behind the other on the same side of the lighthouse, find the distance between the two ships.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Distance of first ship = 75 m (1 mark)",
+        "Distance of second ship = $75\\sqrt{3}$ m (1 mark)",
+        "Difference = $75(\\sqrt{3} - 1)$ m (1 mark)"
+      ],
+      "model_answer": "Let lighthouse be $AB = 75$ m. Let ships be at $C$ and $D$. \nIn $\\triangle ABC$, $\\tan 45^\\circ = 75/BC \\implies BC = 75$ m. \nIn $\\triangle ABD$, $\\tan 30^\\circ = 75/BD \\implies 1/\\sqrt{3} = 75/BD \\implies BD = 75\\sqrt{3}$ m. \nDistance between ships $CD = BD - BC = 75\\sqrt{3} - 75 = 75(\\sqrt{3} - 1)$ m.",
+      "word_limit": "60-70 words"
+    },
+    {
+      "q_no": 24,
+      "section": "Section C",
+      "type": "written",
+      "marks": 3,
+      "level": "Medium",
+      "chapter": "Introduction to Trigonometry",
+      "question_text": "If $\\sin \\theta + \\cos \\theta = \\sqrt{3}$, then prove that $\\tan \\theta + \\cot \\theta = 1$.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Squaring given equation to find $\\sin \\theta \\cos \\theta = 1$ (1.5 marks)",
+        "Expanding $\\tan \\theta + \\cot \\theta$ and substituting value (1.5 marks)"
+      ],
+      "model_answer": "Given $\\sin \\theta + \\cos \\theta = \\sqrt{3}$. Squaring both sides: \n$\\sin^2 \\theta + \\cos^2 \\theta + 2 \\sin \\theta \\cos \\theta = 3$ \n$1 + 2 \\sin \\theta \\cos \\theta = 3 \\implies 2 \\sin \\theta \\cos \\theta = 2 \\implies \\sin \\theta \\cos \\theta = 1$. \nNow, $\\tan \\theta + \\cot \\theta = \\frac{\\sin \\theta}{\\cos \\theta} + \\frac{\\cos \\theta}{\\sin \\theta} = \\frac{\\sin^2 \\theta + \\cos^2 \\theta}{\\sin \\theta \\cos \\theta} = \\frac{1}{\\sin \\theta \\cos \\theta}$. \nSubstituting $\\sin \\theta \\cos \\theta = 1$, we get $1/1 = 1$. Hence Proved.",
+      "word_limit": "70-80 words"
+    },
+    {
+      "q_no": 25,
+      "section": "Section D",
+      "type": "written",
+      "marks": 5,
+      "level": "Hard",
+      "chapter": "Some Applications of Trigonometry",
+      "question_text": "A 1.2 m tall girl spots a balloon moving with the wind in a horizontal line at a height of 88.2 m from the ground. The angle of elevation of the balloon from the eyes of the girl at any instant is $60^\\circ$. After some time, the angle of elevation reduces to $30^\\circ$. Find the distance travelled by the balloon during the interval.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Correct height calculation $88.2 - 1.2 = 87$ m (1 mark)",
+        "Distance at $60^\\circ$: $x = 87/\\sqrt{3} = 29\\sqrt{3}$ m (1.5 marks)",
+        "Distance at $30^\\circ$: $y = 87\\sqrt{3}$ m (1.5 marks)",
+        "Distance travelled: $87\\sqrt{3} - 29\\sqrt{3} = 58\\sqrt{3}$ m (1 mark)"
+      ],
+      "model_answer": "Height of balloon from girl's eye level = $88.2 - 1.2 = 87$ m. \nLet $x$ be horizontal distance at $60^\\circ$ and $y$ be horizontal distance at $30^\\circ$. \nCase 1: $\\tan 60^\\circ = 87/x \\implies \\sqrt{3} = 87/x \\implies x = 87/\\sqrt{3} = 29\\sqrt{3}$ m. \nCase 2: $\\tan 30^\\circ = 87/y \\implies 1/\\sqrt{3} = 87/y \\implies y = 87\\sqrt{3}$ m. \nDistance travelled = $y - x = 87\\sqrt{3} - 29\\sqrt{3} = 58\\sqrt{3}$ m. \nDistance travelled is $58\\sqrt{3}$ m.",
+      "word_limit": "100-120 words"
+    },
+    {
+      "q_no": 26,
+      "section": "Section D",
+      "type": "written",
+      "marks": 5,
+      "level": "Hard",
+      "chapter": "Introduction to Trigonometry",
+      "question_text": "If $\\text{cosec } \\theta - \\sin \\theta = a^3$ and $\\sec \\theta - \\cos \\theta = b^3$, prove that $a^2 b^2 (a^2 + b^2) = 1$.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Expressing $a^3 = \\cos^2 \\theta / \\sin \\theta$ and $b^3 = \\sin^2 \\theta / \\cos \\theta$ (2 marks)",
+        "Finding $a^2$ and $b^2$ (1 mark)",
+        "Substituting into the expression and simplifying to 1 (2 marks)"
+      ],
+      "model_answer": "$a^3 = 1/\\sin \\theta - \\sin \\theta = (1 - \\sin^2 \\theta)/\\sin \\theta = \\cos^2 \\theta/\\sin \\theta \\implies a = (\\cos^2 \\theta/\\sin \\theta)^{1/3}$. \n$b^3 = 1/\\cos \\theta - \\cos \\theta = (1 - \\cos^2 \\theta)/\\cos \\theta = \\sin^2 \\theta/\\cos \\theta \\implies b = (\\sin^2 \\theta/\\cos \\theta)^{1/3}$. \n$a^2 b^2 = (\\cos^4 \\theta/\\sin^2 \\theta)^{1/3} (\\sin^4 \\theta/\\cos^2 \\theta)^{1/3} = (\\sin^2 \\theta \\cos^2 \\theta)^{1/3}$. \n$a^2 + b^2 = (\\cos^4 \\theta/\\sin^2 \\theta)^{1/3} + (\\sin^4 \\theta/\\cos^2 \\theta)^{1/3} = \\frac{\\cos^2 \\theta + \\sin^2 \\theta}{(\\sin^2 \\theta \\cos^2 \\theta)^{1/3}} = \\frac{1}{(\\sin^2 \\theta \\cos^2 \\theta)^{1/3}}$. \n$a^2 b^2 (a^2 + b^2) = (\\sin^2 \\theta \\cos^2 \\theta)^{1/3} \\times \\frac{1}{(\\sin^2 \\theta \\cos^2 \\theta)^{1/3}} = 1$.",
+      "word_limit": "120-150 words"
+    },
+    {
+      "q_no": 27,
+      "section": "Section E",
+      "type": "written",
+      "marks": 4,
+      "level": "Medium",
+      "chapter": "Some Applications of Trigonometry",
+      "question_text": "Case Study 1: A group of students of class X visited India Gate on an educational trip. The teacher asked them to measure the height of India Gate using trigonometry. A student, Rahul, stands at a point $P$ on the ground and finds the angle of elevation of the top of the India Gate to be $60^\\circ$. He then walks 40 m away from the gate to a point $Q$ and finds the angle of elevation to be $30^\\circ$. \n\n(i) Find the height of the India Gate. (2 marks) \n(ii) Find the distance of point $P$ from the foot of the gate. (2 marks)",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "(i) Setting up equations $h = x\\sqrt{3}$ and $h = (x+40)/\\sqrt{3}$, solving for $h = 20\\sqrt{3}$ m (2 marks)",
+        "(ii) Solving for $x = 20$ m (2 marks)"
+      ],
+      "model_answer": "Let height be $h$ and distance of $P$ from foot be $x$. \nIn $\\triangle 1$, $\\tan 60^\\circ = h/x \\implies h = x\\sqrt{3}$. \nIn $\\triangle 2$, $\\tan 30^\\circ = h/(x+40) \\implies 1/\\sqrt{3} = x\\sqrt{3}/(x+40)$. \n$x+40 = 3x \\implies 2x = 40 \\implies x = 20$ m. \n$h = 20\\sqrt{3}$ m. \n(i) Height = $20\\sqrt{3}$ m. \n(ii) Distance $P$ = 20 m.",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 28,
+      "section": "Section E",
+      "type": "written",
+      "marks": 4,
+      "level": "Medium",
+      "chapter": "Some Applications of Trigonometry",
+      "question_text": "Case Study 2: A statue, 1.6 m tall, stands on the top of a pedestal. From a point on the ground, the angle of elevation of the top of the statue is $60^\\circ$ and from the same point, the angle of elevation of the top of the pedestal is $45^\\circ$. \n\n(i) Find the height of the pedestal. (2 marks) \n(ii) Find the distance of the point from the foot of the pedestal. (2 marks)",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "(i) $h = x$ from $\\tan 45^\\circ$. $\\tan 60^\\circ = (h+1.6)/h$. $h = 0.8(\\sqrt{3}+1)$ m (2 marks)",
+        "(ii) Distance $x = h = 0.8(\\sqrt{3}+1)$ m (2 marks)"
+      ],
+      "model_answer": "Let pedestal height be $h$ and distance be $x$. \n$\\tan 45^\\circ = h/x \\implies h = x$. \n$\\tan 60^\\circ = (h+1.6)/x = (h+1.6)/h$. \n$\\sqrt{3}h = h + 1.6 \\implies h(\\sqrt{3}-1) = 1.6$. \n$h = 1.6/(\\sqrt{3}-1) = 0.8(\\sqrt{3}+1)$ m. \n(i) Height = $0.8(\\sqrt{3}+1)$ m. \n(ii) Distance = $0.8(\\sqrt{3}+1)$ m.",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 29,
+      "section": "Section E",
+      "type": "written",
+      "marks": 4,
+      "level": "Hard",
+      "chapter": "Introduction to Trigonometry",
+      "question_text": "Case Study 3: An architect is designing a triangular window. The sides of the window are such that the ratios of the sides are defined by trigonometric functions. For a specific angle $\\alpha$, the architect finds that $3 \\sin \\alpha + 4 \\cos \\alpha = 5$. \n\n(i) Find the value of $\\tan \\alpha$. (2 marks) \n(ii) If the architect changes the design such that the angle is $\\beta$ where $\\beta = 90^\\circ - \\alpha$, find the value of $4 \\sin \\beta + 3 \\cos \\beta$. (2 marks)",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "(i) Dividing by 5 gives $\\sin \\alpha = 3/5, \\cos \\alpha = 4/5 \\implies \\tan \\alpha = 3/4$ (2 marks)",
+        "(ii) $4 \\cos \\alpha + 3 \\sin \\alpha = 4(4/5) + 3(3/5) = 25/5 = 5$ (2 marks)"
+      ],
+      "model_answer": "(i) $3 \\sin \\alpha + 4 \\cos \\alpha = 5$. Since $3^2 + 4^2 = 5^2$, this is a Pythagorean triple. Dividing by 5: $(3/5)\\sin \\alpha + (4/5)\\cos \\alpha = 1$. This implies $\\sin \\alpha = 3/5$ and $\\cos \\alpha = 4/5$. So, $\\tan \\alpha = (3/5)/(4/5) = 3/4$. \n(ii) $\\beta = 90^\\circ - \\alpha$. So $\\sin \\beta = \\cos \\alpha = 4/5$ and $\\cos \\beta = \\sin \\alpha = 3/5$. \nValue = $4(4/5) + 3(3/5) = 16/5 + 9/5 = 25/5 = 5$.",
+      "word_limit": "N/A"
+    }
+  ],
+  "status": "completed",
+  "evaluation": {
+    "completed_at": "2026-12-29T01:02:13",
+    "time_taken_sec": 6077,
+    "time_taken_min": 101.28,
+    "mcq_score": 9.0,
+    "mcq_max": 15.0,
+    "written_score": 26.5,
+    "written_max": 45.0,
+    "total_score": 35.5,
+    "max_marks": 60.0,
+    "percentage": 59.2,
+    "uploaded_sheets": [
+      "1_IMG_8616.JPG",
+      "2_IMG_8617.JPG",
+      "3_IMG_8618.JPG",
+      "4_IMG_8619.JPG"
+    ],
+    "mcq_results": [
+      {
+        "q_no": 1,
+        "chapter": "Introduction to Trigonometry",
+        "level": "Easy",
+        "question_text": "If $\\sin \\theta = \\frac{a}{b}$, then $\\cos \\theta$ is equal to:",
+        "chosen": "B",
+        "chosen_text": "B) $\\frac{\\sqrt{b^2 - a^2}}{b}$",
+        "correct": "B",
+        "correct_text": "B) $\\frac{\\sqrt{b^2 - a^2}}{b}$",
+        "explanation": "Using the identity $\\sin^2 \\theta + \\cos^2 \\theta = 1$, we get $\\cos \\theta = \\sqrt{1 - (a/b)^2} = \\sqrt{(b^2 - a^2)/b^2} = \\frac{\\sqrt{b^2 - a^2}}{b}$.",
+        "time_spent_sec": 255,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 2,
+        "chapter": "Introduction to Trigonometry",
+        "level": "Medium",
+        "question_text": "The value of the expression $(\\sec A + \\tan A)(1 - \\sin A)$ is:",
+        "chosen": "B",
+        "chosen_text": "B) $\\cos A$",
+        "correct": "B",
+        "correct_text": "B) $\\cos A$",
+        "explanation": "Converting to sine and cosine: $(\\frac{1}{\\cos A} + \\frac{\\sin A}{\\cos A})(1 - \\sin A) = \\frac{1 + \\sin A}{\\cos A} \\cdot (1 - \\sin A) = \\frac{1 - \\sin^2 A}{\\cos A} = \\frac{\\cos^2 A}{\\cos A} = \\cos A$.",
+        "time_spent_sec": 64,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 3,
+        "chapter": "Introduction to Trigonometry",
+        "level": "Medium",
+        "question_text": "If $x = 3 \\sin \\theta$ and $y = 3 \\cos \\theta$, then the value of $x^2 + y^2$ is:",
+        "chosen": "C",
+        "chosen_text": "C) 9",
+        "correct": "C",
+        "correct_text": "C) 9",
+        "explanation": "$x^2 + y^2 = (3 \\sin \\theta)^2 + (3 \\cos \\theta)^2 = 9(\\sin^2 \\theta + \\cos^2 \\theta) = 9(1) = 9$.",
+        "time_spent_sec": 4,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 4,
+        "chapter": "Introduction to Trigonometry",
+        "level": "Hard",
+        "question_text": "If $\\sin \\theta + \\sin^2 \\theta = 1$, then the value of $(\\cos^2 \\theta + \\cos^4 \\theta)$ is:",
+        "chosen": "Not answered",
+        "chosen_text": "Not answered",
+        "correct": "B",
+        "correct_text": "B) 1",
+        "explanation": "Given $\\sin \\theta = 1 - \\sin^2 \\theta = \\cos^2 \\theta$. Squaring both sides, $\\sin^2 \\theta = \\cos^4 \\theta$. Therefore, $\\cos^2 \\theta + \\cos^4 \\theta = \\cos^2 \\theta + \\sin^2 \\theta = 1$.",
+        "time_spent_sec": 342,
+        "marks_awarded": 0.0,
+        "max_marks": 1.0,
+        "is_correct": false
+      },
+      {
+        "q_no": 5,
+        "chapter": "Some Applications of Trigonometry",
+        "level": "Medium",
+        "question_text": "If the length of the shadow of a tower is $\\sqrt{3}$ times its height, then the angle of elevation of the sun is:",
+        "chosen": "B",
+        "chosen_text": "B) $30^\\circ$",
+        "correct": "B",
+        "correct_text": "B) $30^\\circ$",
+        "explanation": "Let height be $h$, shadow length is $h\\sqrt{3}$. $\\tan \\theta = \\frac{h}{h\\sqrt{3}} = \\frac{1}{\\sqrt{3}}$. Thus, $\\theta = 30^\\circ$.",
+        "time_spent_sec": 152,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 6,
+        "chapter": "Introduction to Trigonometry",
+        "level": "Easy",
+        "question_text": "The value of $9 \\sec^2 A - 9 \\tan^2 A$ is:",
+        "chosen": "B",
+        "chosen_text": "B) 9",
+        "correct": "B",
+        "correct_text": "B) 9",
+        "explanation": "$9(\\sec^2 A - \\tan^2 A) = 9(1) = 9$.",
+        "time_spent_sec": 131,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 7,
+        "chapter": "Introduction to Trigonometry",
+        "level": "Medium",
+        "question_text": "If $4 \\tan \\theta = 3$, then $\\frac{4 \\sin \\theta - \\cos \\theta}{4 \\sin \\theta + \\cos \\theta}$ is equal to:",
+        "chosen": "Not answered",
+        "chosen_text": "Not answered",
+        "correct": "C",
+        "correct_text": "C) $\\frac{1}{2}$",
+        "explanation": "Divide numerator and denominator by $\\cos \\theta$: $\\frac{4 \\tan \\theta - 1}{4 \\tan \\theta + 1} = \\frac{3 - 1}{3 + 1} = \\frac{2}{4} = \\frac{1}{2}$.",
+        "time_spent_sec": 0,
+        "marks_awarded": 0.0,
+        "max_marks": 1.0,
+        "is_correct": false
+      },
+      {
+        "q_no": 8,
+        "chapter": "Some Applications of Trigonometry",
+        "level": "Medium",
+        "question_text": "A ladder 15 m long just reaches the top of a vertical wall. If the ladder makes an angle of $60^\\circ$ with the wall, then the height of the wall is:",
+        "chosen": "B",
+        "chosen_text": "B) $15/2$ m",
+        "correct": "B",
+        "correct_text": "B) $15/2$ m",
+        "explanation": "The angle with the wall is $60^\\circ$, so the angle with the ground is $30^\\circ$. $\\sin 30^\\circ = \\frac{h}{15} \\implies h = 15 \\times \\frac{1}{2} = 7.5$ m.",
+        "time_spent_sec": 347,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 9,
+        "chapter": "Introduction to Trigonometry",
+        "level": "Hard",
+        "question_text": "If $\\sec \\theta + \\tan \\theta = p$, then the value of $\\sec \\theta$ is:",
+        "chosen": "Not answered",
+        "chosen_text": "Not answered",
+        "correct": "A",
+        "correct_text": "A) $\\frac{p^2 + 1}{2p}$",
+        "explanation": "We know $\\sec^2 \\theta - \\tan^2 \\theta = 1$, so $\\sec \\theta - \\tan \\theta = 1/p$. Adding the two equations: $2 \\sec \\theta = p + 1/p \\implies \\sec \\theta = \\frac{p^2 + 1}{2p}$.",
+        "time_spent_sec": 0,
+        "marks_awarded": 0.0,
+        "max_marks": 1.0,
+        "is_correct": false
+      },
+      {
+        "q_no": 10,
+        "chapter": "Introduction to Trigonometry",
+        "level": "Easy",
+        "question_text": "The value of $\\sin 30^\\circ \\cos 60^\\circ + \\cos 30^\\circ \\sin 60^\\circ$ is:",
+        "chosen": "B",
+        "chosen_text": "B) 1",
+        "correct": "B",
+        "correct_text": "B) 1",
+        "explanation": "Using values: $(\\frac{1}{2})(\\frac{1}{2}) + (\\frac{\\sqrt{3}}{2})(\\frac{\\sqrt{3}}{2}) = \\frac{1}{4} + \\frac{3}{4} = 1$.",
+        "time_spent_sec": 159,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 11,
+        "chapter": "Some Applications of Trigonometry",
+        "level": "Medium",
+        "question_text": "The angle of elevation of the top of a tower from a point on the ground, which is 30 m away from the foot of the tower, is $30^\\circ$. The height of the tower is:",
+        "chosen": "A",
+        "chosen_text": "A) $10\\sqrt{3}$ m",
+        "correct": "A",
+        "correct_text": "A) $10\\sqrt{3}$ m",
+        "explanation": "$\\tan 30^\\circ = \\frac{h}{30} \\implies \\frac{1}{\\sqrt{3}} = \\frac{h}{30} \\implies h = \\frac{30}{\\sqrt{3}} = 10\\sqrt{3}$ m.",
+        "time_spent_sec": 249,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 12,
+        "chapter": "Introduction to Trigonometry",
+        "level": "Hard",
+        "question_text": "If $a \\cos \\theta + b \\sin \\theta = m$ and $a \\sin \\theta - b \\cos \\theta = n$, then $a^2 + b^2$ is equal to:",
+        "chosen": "Not answered",
+        "chosen_text": "Not answered",
+        "correct": "B",
+        "correct_text": "B) $m^2 + n^2$",
+        "explanation": "Squaring and adding both equations: $(a^2 \\cos^2 \\theta + b^2 \\sin^2 \\theta + 2ab \\sin \\theta \\cos \\theta) + (a^2 \\sin^2 \\theta + b^2 \\cos^2 \\theta - 2ab \\sin \\theta \\cos \\theta) = m^2 + n^2$. This simplifies to $a^2(1) + b^2(1) = m^2 + n^2$.",
+        "time_spent_sec": 0,
+        "marks_awarded": 0.0,
+        "max_marks": 1.0,
+        "is_correct": false
+      },
+      {
+        "q_no": 13,
+        "chapter": "Introduction to Trigonometry",
+        "level": "Hard",
+        "question_text": "Direction: In the following question, a statement of Assertion (A) is followed by a statement of Reason (R). \nAssertion (A): The value of $k$ for which the equation $k \\sin^2 \\theta - 4 \\sin \\theta + 2 = 0$ has equal roots for $\\sin \\theta$ is $k = 2$. \nReason (R): A quadratic equation $ax^2 + bx + c = 0$ has equal roots if its discriminant $D = b^2 - 4ac = 0$.",
+        "chosen": "Not answered",
+        "chosen_text": "Not answered",
+        "correct": "A",
+        "correct_text": "A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A).",
+        "explanation": "Treating $\\sin \\theta$ as $x$, the discriminant is $(-4)^2 - 4(k)(2) = 16 - 8k$. For equal roots, $16 - 8k = 0 \\implies k = 2$. The logic matches the reason provided.",
+        "time_spent_sec": 0,
+        "marks_awarded": 0.0,
+        "max_marks": 1.0,
+        "is_correct": false
+      },
+      {
+        "q_no": 14,
+        "chapter": "Some Applications of Trigonometry",
+        "level": "Medium",
+        "question_text": "Direction: In the following question, a statement of Assertion (A) is followed by a statement of Reason (R). \nAssertion (A): If the height of a tower and the distance of the point of observation from its foot are both doubled, then the angle of elevation of its top remains unchanged. \nReason (R): The trigonometric ratios of an angle do not change if the sides of the triangle are increased in the same proportion.",
+        "chosen": "Not answered",
+        "chosen_text": "Not answered",
+        "correct": "A",
+        "correct_text": "A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A).",
+        "explanation": "If $h$ and $d$ are doubled, $\\tan \\theta = \\frac{2h}{2d} = \\frac{h}{d}$. The ratio remains the same, so the angle remains the same.",
+        "time_spent_sec": 0,
+        "marks_awarded": 0.0,
+        "max_marks": 1.0,
+        "is_correct": false
+      },
+      {
+        "q_no": 15,
+        "chapter": "Introduction to Trigonometry",
+        "level": "Medium",
+        "question_text": "If $\\sin (A - B) = \\frac{1}{2}$ and $\\cos (A + B) = \\frac{1}{2}$, where $0^\\circ < A + B \\leq 90^\\circ$ and $A > B$, then the values of $A$ and $B$ are:",
+        "chosen": "A",
+        "chosen_text": "A) $A = 45^\\circ, B = 15^\\circ$",
+        "correct": "A",
+        "correct_text": "A) $A = 45^\\circ, B = 15^\\circ$",
+        "explanation": "$A - B = 30^\\circ$ and $A + B = 60^\\circ$. Solving these linear equations gives $2A = 90^\\circ \\implies A = 45^\\circ$ and $B = 15^\\circ$.",
+        "time_spent_sec": 0,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      }
+    ],
+    "written_evaluations": [
+      {
+        "q_no": 16,
+        "marks_awarded": 2.0,
+        "max_marks": 2,
+        "what_was_correct": "The student correctly took the LCM, expanded the numerator using the (a+b)² identity, and applied the Pythagorean identity sin²A + cos²A = 1 perfectly.",
+        "what_was_missing_or_wrong": "Nothing. The proof is logically sound and follows the marking scheme exactly.",
+        "cbse_improvement_tip": "Mentioning the identity 'sin²A + cos²A = 1' in brackets next to the step where it is used adds more clarity for the examiner.",
+        "suggested_exact_answer": "LHS = [cos²A + (1 + sin A)²] / [cos A(1 + sin A)] = [cos² A + 1 + sin² A + 2 sin A] / [cos A(1 + sin A)] = [2 + 2 sin A] / [cos A(1 + sin A)] = 2(1 + sin A) / [cos A(1 + sin A)] = 2/cos A = 2 sec A = RHS.",
+        "chapter": "Introduction to Trigonometry",
+        "level": "Medium",
+        "question_text": "Prove that: $\\frac{\\cos A}{1 + \\sin A} + \\frac{1 + \\sin A}{\\cos A} = 2 \\sec A$.",
+        "marking_scheme_points": [
+          "LHS = $\\frac{\\cos^2 A + (1 + \\sin A)^2}{\\cos A(1 + \\sin A)}$ (0.5 mark)",
+          "$= \\frac{\\cos^2 A + 1 + \\sin^2 A + 2 \\sin A}{\\cos A(1 + \\sin A)}$ (0.5 mark)",
+          "$= \\frac{2 + 2 \\sin A}{\\cos A(1 + \\sin A)} = \\frac{2(1 + \\sin A)}{\\cos A(1 + \\sin A)}$ (0.5 mark)",
+          "$= 2/\\cos A = 2 \\sec A$ (0.5 mark)"
+        ],
+        "model_answer": "LHS = $\\frac{\\cos A}{1 + \\sin A} + \\frac{1 + \\sin A}{\\cos A}$ \nTaking LCM: $\\frac{\\cos^2 A + (1 + \\sin A)^2}{\\cos A(1 + \\sin A)}$ \n$= \\frac{\\cos^2 A + 1 + \\sin^2 A + 2 \\sin A}{\\cos A(1 + \\sin A)}$ \nSince $\\cos^2 A + \\sin^2 A = 1$, \n$= \\frac{1 + 1 + 2 \\sin A}{\\cos A(1 + \\sin A)} = \\frac{2 + 2 \\sin A}{\\cos A(1 + \\sin A)}$ \n$= \\frac{2(1 + \\sin A)}{\\cos A(1 + \\sin A)} = \\frac{2}{\\cos A} = 2 \\sec A = RHS$. Hence Proved.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 17,
+        "marks_awarded": 2.0,
+        "max_marks": 2,
+        "what_was_correct": "Correct isolation of sin 2θ and accurate identification of the angle 60° for the given ratio.",
+        "what_was_missing_or_wrong": "None.",
+        "cbse_improvement_tip": "Always write the unit (degrees) for the final value of θ to ensure complete technical accuracy.",
+        "suggested_exact_answer": "2 sin 2θ = √3 ⇒ sin 2θ = √3/2. Since sin 60° = √3/2, 2θ = 60°. Therefore, θ = 30°.",
+        "chapter": "Introduction to Trigonometry",
+        "level": "Easy",
+        "question_text": "If $2 \\sin 2\\theta = \\sqrt{3}$, find the value of $\\theta$ for $0^\\circ < 2\\theta < 90^\\circ$.",
+        "marking_scheme_points": [
+          "$\\sin 2\\theta = \\sqrt{3}/2$ (1 mark)",
+          "$2\\theta = 60^\\circ \\implies \\theta = 30^\\circ$ (1 mark)"
+        ],
+        "model_answer": "Given: $2 \\sin 2\\theta = \\sqrt{3}$ \n$\\sin 2\\theta = \\frac{\\sqrt{3}}{2}$ \nWe know that $\\sin 60^\\circ = \\frac{\\sqrt{3}}{2}$ \nTherefore, $2\\theta = 60^\\circ$ \n$\\theta = \\frac{60^\\circ}{2} = 30^\\circ$.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 18,
+        "marks_awarded": 2.0,
+        "max_marks": 2,
+        "what_was_correct": "Correct use of the tan 60° ratio and accurate multiplication with the given value of √3 (1.732).",
+        "what_was_missing_or_wrong": "None.",
+        "cbse_improvement_tip": "Drawing a small labeled right-angled triangle helps in visualizing the problem and securing marks for the 'Diagram' component in longer questions.",
+        "suggested_exact_answer": "tan 60° = h/25 ⇒ √3 = h/25 ⇒ h = 25 × 1.732 = 43.3 m. The height of the pole is 43.3 m.",
+        "chapter": "Some Applications of Trigonometry",
+        "level": "Medium",
+        "question_text": "A vertical pole stands on the level ground. From a point on the ground, 25 m away from the foot of the pole, the angle of elevation of its top is found to be $60^\\circ$. Find the height of the pole. (Take $\\sqrt{3} = 1.732$)",
+        "marking_scheme_points": [
+          "Correct formula $\\tan 60^\\circ = h/25$ (1 mark)",
+          "Calculation: $h = 25 \\times 1.732 = 43.3$ m (1 mark)"
+        ],
+        "model_answer": "Let $h$ be the height of the pole. \nDistance from foot = 25 m, Angle of elevation = $60^\\circ$. \nIn the right triangle, $\\tan 60^\\circ = \\frac{\\text{Height}}{\\text{Base}}$ \n$\\sqrt{3} = \\frac{h}{25}$ \n$h = 25\\sqrt{3} = 25 \\times 1.732 = 43.3$ m. \nThe height of the pole is 43.3 m.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 19,
+        "marks_awarded": 2.0,
+        "max_marks": 2,
+        "what_was_correct": "Accurate substitution of all trigonometric values and correct simplification of the resulting fraction.",
+        "what_was_missing_or_wrong": "None.",
+        "cbse_improvement_tip": "Explicitly stating that the denominator sin² 30° + cos² 30° = 1 using the identity sin²θ + cos²θ = 1 is a good practice.",
+        "suggested_exact_answer": "Numerator: 5(1/2)² + 4(2/√3)² - (1)² = 5/4 + 16/3 - 1 = (15 + 64 - 12)/12 = 67/12. Denominator: 1. Final Answer = 67/12.",
+        "chapter": "Introduction to Trigonometry",
+        "level": "Medium",
+        "question_text": "Evaluate: $\\frac{5 \\cos^2 60^\\circ + 4 \\sec^2 30^\\circ - \\tan^2 45^\\circ}{\\sin^2 30^\\circ + \\cos^2 30^\\circ}$.",
+        "marking_scheme_points": [
+          "Substitution of values in numerator (1 mark)",
+          "Denominator is 1 and final calculation $67/12$ (1 mark)"
+        ],
+        "model_answer": "Numerator: $5(1/2)^2 + 4(2/\\sqrt{3})^2 - (1)^2 = 5/4 + 16/3 - 1 = (15 + 64 - 12)/12 = 67/12$. \nDenominator: $\\sin^2 30^\\circ + \\cos^2 30^\\circ = 1$. \nResult = $67/12$.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 20,
+        "marks_awarded": 1.5,
+        "max_marks": 3,
+        "what_was_correct": "The student correctly converted the terms into sine and cosine and attempted to find a common denominator.",
+        "what_was_missing_or_wrong": "The simplification of the cubic expression (sin³θ - cos³θ) was messy and not clearly completed using the a³-b³ identity.",
+        "cbse_improvement_tip": "When using complex identities like a³ - b³ = (a-b)(a² + ab + b²), write the identity clearly on the side to ensure you don't lose track of terms.",
+        "suggested_exact_answer": "LHS = [sin²θ / cosθ(sinθ - cosθ)] - [cos²θ / sinθ(sinθ - cosθ)] = [sin³θ - cos³θ] / [sinθ cosθ(sinθ - cosθ)]. Using a³-b³: [(sinθ - cosθ)(sin²θ + cos²θ + sinθ cosθ)] / [sinθ cosθ(sinθ - cosθ)] = (1 + sinθ cosθ) / (sinθ cosθ) = 1/sinθ cosθ + 1 = cosecθ secθ + 1.",
+        "chapter": "Introduction to Trigonometry",
+        "level": "Hard",
+        "question_text": "Prove that: $\\frac{\\tan \\theta}{1 - \\cot \\theta} + \\frac{\\cot \\theta}{1 - \\tan \\theta} = 1 + \\sec \\theta \\text{ cosec } \\theta$.",
+        "marking_scheme_points": [
+          "Converting to $\\sin$ and $\\cos$ (1 mark)",
+          "Simplifying fractions and using $a^3-b^3$ formula (1 mark)",
+          "Final simplification to $1 + \\sec \\theta \\text{ cosec } \\theta$ (1 mark)"
+        ],
+        "model_answer": "LHS = $\\frac{\\sin \\theta/\\cos \\theta}{1 - \\cos \\theta/\\sin \\theta} + \\frac{\\cos \\theta/\\sin \\theta}{1 - \\sin \\theta/\\cos \\theta}$ \n$= \\frac{\\sin^2 \\theta}{\\cos \\theta(\\sin \\theta - \\cos \\theta)} + \\frac{\\cos^2 \\theta}{\\sin \\theta(\\cos \\theta - \\sin \\theta)}$ \n$= \\frac{\\sin^3 \\theta - \\cos^3 \\theta}{\\sin \\theta \\cos \\theta (\\sin \\theta - \\cos \\theta)}$ \n$= \\frac{(\\sin \\theta - \\cos \\theta)(\\sin^2 \\theta + \\cos^2 \\theta + \\sin \\theta \\cos \\theta)}{\\sin \\theta \\cos \\theta (\\sin \\theta - \\cos \\theta)}$ \n$= \\frac{1 + \\sin \\theta \\cos \\theta}{\\sin \\theta \\cos \\theta} = \\frac{1}{\\sin \\theta \\cos \\theta} + 1 = \\sec \\theta \\text{ cosec } \\theta + 1 = RHS$.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 21,
+        "marks_awarded": 3.0,
+        "max_marks": 3,
+        "what_was_correct": "Correct setup of two equations for the two different angles of elevation and successful calculation of the tower height.",
+        "what_was_missing_or_wrong": "None.",
+        "cbse_improvement_tip": "Always conclude with a final statement like 'The height of the tower is 20(√3 - 1) m'.",
+        "suggested_exact_answer": "In ΔBCD, tan 45° = 20/x ⇒ x = 20 m. In ΔACD, tan 60° = (20+h)/20 ⇒ √3 = (20+h)/20 ⇒ 20√3 = 20 + h ⇒ h = 20(√3 - 1) m.",
+        "chapter": "Some Applications of Trigonometry",
+        "level": "Medium",
+        "question_text": "From a point on the ground, the angles of elevation of the bottom and the top of a transmission tower fixed at the top of a 20 m high building are $45^\\circ$ and $60^\\circ$ respectively. Find the height of the tower.",
+        "marking_scheme_points": [
+          "Finding distance from building using $\\tan 45^\\circ$ (1 mark)",
+          "Setting up equation for total height using $\\tan 60^\\circ$ (1 mark)",
+          "Calculating tower height $20(\\sqrt{3} - 1)$ m (1 mark)"
+        ],
+        "model_answer": "Let building height $BC = 20$ m and tower height $AB = h$. Let point on ground be $D$ at distance $x$ from building. \nIn $\\triangle BCD$, $\\tan 45^\\circ = 20/x \\implies 1 = 20/x \\implies x = 20$ m. \nIn $\\triangle ACD$, $\\tan 60^\\circ = (20+h)/x$ \n$\\sqrt{3} = (20+h)/20 \\implies 20\\sqrt{3} = 20 + h$ \n$h = 20\\sqrt{3} - 20 = 20(\\sqrt{3} - 1)$ m. \nHeight of tower is $20(\\sqrt{3} - 1)$ m.",
+        "time_spent_sec": 133
+      },
+      {
+        "q_no": 22,
+        "marks_awarded": 3.0,
+        "max_marks": 3,
+        "what_was_correct": "Excellent algebraic manipulation. The student correctly used (m+n)(m-n) for LHS and simplified the square root for RHS.",
+        "what_was_missing_or_wrong": "None.",
+        "cbse_improvement_tip": "Your derivation of tan²θ - sin²θ = tan²θ sin²θ is very neat; keep this level of clarity in all proofs.",
+        "suggested_exact_answer": "LHS: m² - n² = (m+n)(m-n) = (2 tanθ)(2 sinθ) = 4 tanθ sinθ. RHS: 4√(tan²θ - sin²θ) = 4√(sin²θ/cos²θ - sin²θ) = 4√[sin²θ(1-cos²θ)/cos²θ] = 4√(sin²θ · sin²θ/cos²θ) = 4 sinθ tanθ. LHS = RHS.",
+        "chapter": "Introduction to Trigonometry",
+        "level": "Hard",
+        "question_text": "If $\\tan \\theta + \\sin \\theta = m$ and $\\tan \\theta - \\sin \\theta = n$, show that $m^2 - n^2 = 4\\sqrt{mn}$.",
+        "marking_scheme_points": [
+          "Calculating $m^2 - n^2 = 4 \\tan \\theta \\sin \\theta$ (1 mark)",
+          "Calculating $4\\sqrt{mn} = 4\\sqrt{\\tan^2 \\theta - \\sin^2 \\theta}$ (1 mark)",
+          "Simplifying $\\sqrt{\\tan^2 \\theta \\sin^2 \\theta}$ to match LHS (1 mark)"
+        ],
+        "model_answer": "LHS: $m^2 - n^2 = (m+n)(m-n) = (2 \\tan \\theta)(2 \\sin \\theta) = 4 \\tan \\theta \\sin \\theta$. \nRHS: $4\\sqrt{mn} = 4\\sqrt{(\\tan \\theta + \\sin \\theta)(\\tan \\theta - \\sin \\theta)} = 4\\sqrt{\\tan^2 \\theta - \\sin^2 \\theta}$ \n$= 4\\sqrt{\\frac{\\sin^2 \\theta}{\\cos^2 \\theta} - \\sin^2 \\theta} = 4\\sqrt{\\sin^2 \\theta (\\frac{1 - \\cos^2 \\theta}{\\cos^2 \\theta})} = 4\\sqrt{\\sin^2 \\theta \\cdot \\frac{\\sin^2 \\theta}{\\cos^2 \\theta}}$ \n$= 4\\sqrt{\\sin^2 \\theta \\tan^2 \\theta} = 4 \\sin \\theta \\tan \\theta = LHS$.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 23,
+        "marks_awarded": 3.0,
+        "max_marks": 3,
+        "what_was_correct": "Correct application of trigonometry to find the distances of both ships and subtracting them to find the distance between them.",
+        "what_was_missing_or_wrong": "None.",
+        "cbse_improvement_tip": "If the question doesn't provide the value of √3, leaving the answer as 75(√3 - 1) is perfectly acceptable.",
+        "suggested_exact_answer": "Distance of ship 1 (BC) = 75/tan 45° = 75 m. Distance of ship 2 (BD) = 75/tan 30° = 75√3 m. Distance between ships = 75√3 - 75 = 75(√3 - 1) m.",
+        "chapter": "Some Applications of Trigonometry",
+        "level": "Medium",
+        "question_text": "As observed from the top of a 75 m high lighthouse from the sea-level, the angles of depression of two ships are $30^\\circ$ and $45^\\circ$. If one ship is exactly behind the other on the same side of the lighthouse, find the distance between the two ships.",
+        "marking_scheme_points": [
+          "Distance of first ship = 75 m (1 mark)",
+          "Distance of second ship = $75\\sqrt{3}$ m (1 mark)",
+          "Difference = $75(\\sqrt{3} - 1)$ m (1 mark)"
+        ],
+        "model_answer": "Let lighthouse be $AB = 75$ m. Let ships be at $C$ and $D$. \nIn $\\triangle ABC$, $\\tan 45^\\circ = 75/BC \\implies BC = 75$ m. \nIn $\\triangle ABD$, $\\tan 30^\\circ = 75/BD \\implies 1/\\sqrt{3} = 75/BD \\implies BD = 75\\sqrt{3}$ m. \nDistance between ships $CD = BD - BC = 75\\sqrt{3} - 75 = 75(\\sqrt{3} - 1)$ m.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 24,
+        "marks_awarded": 3.0,
+        "max_marks": 3,
+        "what_was_correct": "The student correctly squared the given equation to find the value of sinθ cosθ and then expanded tanθ + cotθ to prove the result.",
+        "what_was_missing_or_wrong": "None.",
+        "cbse_improvement_tip": "This was a very efficient method. Well done!",
+        "suggested_exact_answer": "(sinθ + cosθ)² = (√3)² ⇒ 1 + 2sinθ cosθ = 3 ⇒ sinθ cosθ = 1. Now, tanθ + cotθ = sinθ/cosθ + cosθ/sinθ = (sin²θ + cos²θ)/(sinθ cosθ) = 1/(sinθ cosθ) = 1/1 = 1.",
+        "chapter": "Introduction to Trigonometry",
+        "level": "Medium",
+        "question_text": "If $\\sin \\theta + \\cos \\theta = \\sqrt{3}$, then prove that $\\tan \\theta + \\cot \\theta = 1$.",
+        "marking_scheme_points": [
+          "Squaring given equation to find $\\sin \\theta \\cos \\theta = 1$ (1.5 marks)",
+          "Expanding $\\tan \\theta + \\cot \\theta$ and substituting value (1.5 marks)"
+        ],
+        "model_answer": "Given $\\sin \\theta + \\cos \\theta = \\sqrt{3}$. Squaring both sides: \n$\\sin^2 \\theta + \\cos^2 \\theta + 2 \\sin \\theta \\cos \\theta = 3$ \n$1 + 2 \\sin \\theta \\cos \\theta = 3 \\implies 2 \\sin \\theta \\cos \\theta = 2 \\implies \\sin \\theta \\cos \\theta = 1$. \nNow, $\\tan \\theta + \\cot \\theta = \\frac{\\sin \\theta}{\\cos \\theta} + \\frac{\\cos \\theta}{\\sin \\theta} = \\frac{\\sin^2 \\theta + \\cos^2 \\theta}{\\sin \\theta \\cos \\theta} = \\frac{1}{\\sin \\theta \\cos \\theta}$. \nSubstituting $\\sin \\theta \\cos \\theta = 1$, we get $1/1 = 1$. Hence Proved.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 25,
+        "marks_awarded": 5.0,
+        "max_marks": 5,
+        "what_was_correct": "Correct subtraction of the girl's height from the balloon's height and accurate calculation of horizontal distances at both angles.",
+        "what_was_missing_or_wrong": "None.",
+        "cbse_improvement_tip": "In 5-mark questions, a brief description of what 'x' and 'y' represent (e.g., 'Let x be the initial distance...') is expected.",
+        "suggested_exact_answer": "Height = 88.2 - 1.2 = 87 m. x = 87/tan 60° = 29√3 m. y = 87/tan 30° = 87√3 m. Distance = 87√3 - 29√3 = 58√3 m.",
+        "chapter": "Some Applications of Trigonometry",
+        "level": "Hard",
+        "question_text": "A 1.2 m tall girl spots a balloon moving with the wind in a horizontal line at a height of 88.2 m from the ground. The angle of elevation of the balloon from the eyes of the girl at any instant is $60^\\circ$. After some time, the angle of elevation reduces to $30^\\circ$. Find the distance travelled by the balloon during the interval.",
+        "marking_scheme_points": [
+          "Correct height calculation $88.2 - 1.2 = 87$ m (1 mark)",
+          "Distance at $60^\\circ$: $x = 87/\\sqrt{3} = 29\\sqrt{3}$ m (1.5 marks)",
+          "Distance at $30^\\circ$: $y = 87\\sqrt{3}$ m (1.5 marks)",
+          "Distance travelled: $87\\sqrt{3} - 29\\sqrt{3} = 58\\sqrt{3}$ m (1 mark)"
+        ],
+        "model_answer": "Height of balloon from girl's eye level = $88.2 - 1.2 = 87$ m. \nLet $x$ be horizontal distance at $60^\\circ$ and $y$ be horizontal distance at $30^\\circ$. \nCase 1: $\\tan 60^\\circ = 87/x \\implies \\sqrt{3} = 87/x \\implies x = 87/\\sqrt{3} = 29\\sqrt{3}$ m. \nCase 2: $\\tan 30^\\circ = 87/y \\implies 1/\\sqrt{3} = 87/y \\implies y = 87\\sqrt{3}$ m. \nDistance travelled = $y - x = 87\\sqrt{3} - 29\\sqrt{3} = 58\\sqrt{3}$ m. \nDistance travelled is $58\\sqrt{3}$ m.",
+        "time_spent_sec": 35
+      },
+      {
+        "q_no": 26,
+        "marks_awarded": 0.0,
+        "max_marks": 5,
+        "what_was_correct": "Not attempted",
+        "what_was_missing_or_wrong": "Question not attempted in the provided sheets.",
+        "cbse_improvement_tip": "Never leave high-weightage questions blank; even writing the given values and basic formulas can earn step marks.",
+        "suggested_exact_answer": "Express a³ = cos²θ/sinθ and b³ = sin²θ/cosθ. Then a² = (cos⁴θ/sin²θ)^(1/3) and b² = (sin⁴θ/cos²θ)^(1/3). Substitute these into a²b²(a²+b²) to simplify to 1.",
+        "chapter": "Introduction to Trigonometry",
+        "level": "Hard",
+        "question_text": "If $\\text{cosec } \\theta - \\sin \\theta = a^3$ and $\\sec \\theta - \\cos \\theta = b^3$, prove that $a^2 b^2 (a^2 + b^2) = 1$.",
+        "marking_scheme_points": [
+          "Expressing $a^3 = \\cos^2 \\theta / \\sin \\theta$ and $b^3 = \\sin^2 \\theta / \\cos \\theta$ (2 marks)",
+          "Finding $a^2$ and $b^2$ (1 mark)",
+          "Substituting into the expression and simplifying to 1 (2 marks)"
+        ],
+        "model_answer": "$a^3 = 1/\\sin \\theta - \\sin \\theta = (1 - \\sin^2 \\theta)/\\sin \\theta = \\cos^2 \\theta/\\sin \\theta \\implies a = (\\cos^2 \\theta/\\sin \\theta)^{1/3}$. \n$b^3 = 1/\\cos \\theta - \\cos \\theta = (1 - \\cos^2 \\theta)/\\cos \\theta = \\sin^2 \\theta/\\cos \\theta \\implies b = (\\sin^2 \\theta/\\cos \\theta)^{1/3}$. \n$a^2 b^2 = (\\cos^4 \\theta/\\sin^2 \\theta)^{1/3} (\\sin^4 \\theta/\\cos^2 \\theta)^{1/3} = (\\sin^2 \\theta \\cos^2 \\theta)^{1/3}$. \n$a^2 + b^2 = (\\cos^4 \\theta/\\sin^2 \\theta)^{1/3} + (\\sin^4 \\theta/\\cos^2 \\theta)^{1/3} = \\frac{\\cos^2 \\theta + \\sin^2 \\theta}{(\\sin^2 \\theta \\cos^2 \\theta)^{1/3}} = \\frac{1}{(\\sin^2 \\theta \\cos^2 \\theta)^{1/3}}$. \n$a^2 b^2 (a^2 + b^2) = (\\sin^2 \\theta \\cos^2 \\theta)^{1/3} \\times \\frac{1}{(\\sin^2 \\theta \\cos^2 \\theta)^{1/3}} = 1$.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 27,
+        "marks_awarded": 0.0,
+        "max_marks": 4,
+        "what_was_correct": "Not attempted",
+        "what_was_missing_or_wrong": "Question not attempted.",
+        "cbse_improvement_tip": "Case studies are usually scoring; try to attempt them by breaking them into smaller parts.",
+        "suggested_exact_answer": "(i) h = 20√3 m, (ii) x = 20 m.",
+        "chapter": "Some Applications of Trigonometry",
+        "level": "Medium",
+        "question_text": "Case Study 1: A group of students of class X visited India Gate on an educational trip. The teacher asked them to measure the height of India Gate using trigonometry. A student, Rahul, stands at a point $P$ on the ground and finds the angle of elevation of the top of the India Gate to be $60^\\circ$. He then walks 40 m away from the gate to a point $Q$ and finds the angle of elevation to be $30^\\circ$. \n\n(i) Find the height of the India Gate. (2 marks) \n(ii) Find the distance of point $P$ from the foot of the gate. (2 marks)",
+        "marking_scheme_points": [
+          "(i) Setting up equations $h = x\\sqrt{3}$ and $h = (x+40)/\\sqrt{3}$, solving for $h = 20\\sqrt{3}$ m (2 marks)",
+          "(ii) Solving for $x = 20$ m (2 marks)"
+        ],
+        "model_answer": "Let height be $h$ and distance of $P$ from foot be $x$. \nIn $\\triangle 1$, $\\tan 60^\\circ = h/x \\implies h = x\\sqrt{3}$. \nIn $\\triangle 2$, $\\tan 30^\\circ = h/(x+40) \\implies 1/\\sqrt{3} = x\\sqrt{3}/(x+40)$. \n$x+40 = 3x \\implies 2x = 40 \\implies x = 20$ m. \n$h = 20\\sqrt{3}$ m. \n(i) Height = $20\\sqrt{3}$ m. \n(ii) Distance $P$ = 20 m.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 28,
+        "marks_awarded": 0.0,
+        "max_marks": 4,
+        "what_was_correct": "Not attempted",
+        "what_was_missing_or_wrong": "Question not attempted.",
+        "cbse_improvement_tip": "Practice similar pedestal/statue problems as they are frequent in exams.",
+        "suggested_exact_answer": "(i) 0.8(√3+1) m, (ii) 0.8(√3+1) m.",
+        "chapter": "Some Applications of Trigonometry",
+        "level": "Medium",
+        "question_text": "Case Study 2: A statue, 1.6 m tall, stands on the top of a pedestal. From a point on the ground, the angle of elevation of the top of the statue is $60^\\circ$ and from the same point, the angle of elevation of the top of the pedestal is $45^\\circ$. \n\n(i) Find the height of the pedestal. (2 marks) \n(ii) Find the distance of the point from the foot of the pedestal. (2 marks)",
+        "marking_scheme_points": [
+          "(i) $h = x$ from $\\tan 45^\\circ$. $\\tan 60^\\circ = (h+1.6)/h$. $h = 0.8(\\sqrt{3}+1)$ m (2 marks)",
+          "(ii) Distance $x = h = 0.8(\\sqrt{3}+1)$ m (2 marks)"
+        ],
+        "model_answer": "Let pedestal height be $h$ and distance be $x$. \n$\\tan 45^\\circ = h/x \\implies h = x$. \n$\\tan 60^\\circ = (h+1.6)/x = (h+1.6)/h$. \n$\\sqrt{3}h = h + 1.6 \\implies h(\\sqrt{3}-1) = 1.6$. \n$h = 1.6/(\\sqrt{3}-1) = 0.8(\\sqrt{3}+1)$ m. \n(i) Height = $0.8(\\sqrt{3}+1)$ m. \n(ii) Distance = $0.8(\\sqrt{3}+1)$ m.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 29,
+        "marks_awarded": 0.0,
+        "max_marks": 4,
+        "what_was_correct": "Not attempted",
+        "what_was_missing_or_wrong": "Question not attempted.",
+        "cbse_improvement_tip": "Recognizing Pythagorean triples (3, 4, 5) can solve such trigonometric equations instantly.",
+        "suggested_exact_answer": "(i) tan α = 3/4, (ii) Value = 5.",
+        "chapter": "Introduction to Trigonometry",
+        "level": "Hard",
+        "question_text": "Case Study 3: An architect is designing a triangular window. The sides of the window are such that the ratios of the sides are defined by trigonometric functions. For a specific angle $\\alpha$, the architect finds that $3 \\sin \\alpha + 4 \\cos \\alpha = 5$. \n\n(i) Find the value of $\\tan \\alpha$. (2 marks) \n(ii) If the architect changes the design such that the angle is $\\beta$ where $\\beta = 90^\\circ - \\alpha$, find the value of $4 \\sin \\beta + 3 \\cos \\beta$. (2 marks)",
+        "marking_scheme_points": [
+          "(i) Dividing by 5 gives $\\sin \\alpha = 3/5, \\cos \\alpha = 4/5 \\implies \\tan \\alpha = 3/4$ (2 marks)",
+          "(ii) $4 \\cos \\alpha + 3 \\sin \\alpha = 4(4/5) + 3(3/5) = 25/5 = 5$ (2 marks)"
+        ],
+        "model_answer": "(i) $3 \\sin \\alpha + 4 \\cos \\alpha = 5$. Since $3^2 + 4^2 = 5^2$, this is a Pythagorean triple. Dividing by 5: $(3/5)\\sin \\alpha + (4/5)\\cos \\alpha = 1$. This implies $\\sin \\alpha = 3/5$ and $\\cos \\alpha = 4/5$. So, $\\tan \\alpha = (3/5)/(4/5) = 3/4$. \n(ii) $\\beta = 90^\\circ - \\alpha$. So $\\sin \\beta = \\cos \\alpha = 4/5$ and $\\cos \\beta = \\sin \\alpha = 3/5$. \nValue = $4(4/5) + 3(3/5) = 16/5 + 9/5 = 25/5 = 5$.",
+        "time_spent_sec": 0
+      }
+    ],
+    "overall_written_feedback": "The student shows a very strong grasp of trigonometric identities and applications. Handwriting is legible, and the step-wise approach in Section B and C is commendable. To improve, the student should focus on completing the paper, as several high-weightage Section D and E questions were left unattempted."
+  }
+}
