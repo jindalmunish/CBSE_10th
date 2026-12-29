@@ -1,5 +1,18 @@
 [
   {
+    "subject": "Science",
+    "chapter": "Ch 11: Electricity",
+    "attempts": 17,
+    "incorrect_count": 8,
+    "recent_mistakes": [
+      "Three resistors of $2 \\Omega, 4 \\Omega$, and $6 \\Omega$ are connected in parallel. Calculate the equivalent resistance o",
+      "State Joule's Law of Heating. Derive the mathematical expression for the heat produced in a conductor of resistance $R$ ",
+      "Calculate the resistance of a bulb rated $60 W, 220 V$.",
+      "Why is an ammeter always connected in series and a voltmeter in parallel in a circuit?",
+      "Define resistivity. How does the resistivity of a metallic conductor change with an increase in temperature?"
+    ]
+  },
+  {
     "subject": "Mathematics",
     "chapter": "Introduction to Trigonometry",
     "attempts": 19,
@@ -23,6 +36,19 @@
       "Define the term 'Resistivity' of a material. How does it vary with temperature for a metallic conductor?",
       "Assertion (A): The commercial unit of electrical energy is $kWh$.\nReason (R): $1 kWh = 3.6 \\times 10^6 J$.",
       "Assertion (A): A fuse wire is always connected in parallel with the mainline.\nReason (R): If a current larger than the s"
+    ]
+  },
+  {
+    "subject": "Science",
+    "chapter": "Ch 12: Magnetic Effects of Electric Current",
+    "attempts": 10,
+    "incorrect_count": 6,
+    "recent_mistakes": [
+      "Explain the Right-Hand Thumb Rule with a diagram description. How is it used to find the direction of the magnetic field",
+      "List two factors on which the strength of the magnetic field produced by a current-carrying solenoid depends.",
+      "The device used to detect the presence of current in a circuit is:",
+      "A current flows through a straight wire from South to North. The direction of the magnetic field at a point directly abo",
+      "Which of the following is not affected by a magnetic field?"
     ]
   },
   {

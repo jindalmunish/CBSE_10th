@@ -1,0 +1,1033 @@
+{
+  "exam_id": "exam_20261229_124137_c5fa6c",
+  "created_at": "2026-12-29T12:41:37",
+  "subject": "Science",
+  "chapters": [
+    "Ch 11: Electricity",
+    "Ch 12: Magnetic Effects of Electric Current"
+  ],
+  "difficulty": "CBSE Standard Mix",
+  "duration_min": 69,
+  "total_marks": 37,
+  "title": "Science (086) - Electricity and Magnetic Effects of Electric Current - Class 10 Board Practice",
+  "instructions": [
+    "Time Allowed: 69 minutes",
+    "Total Marks: 37",
+    "Section A: 20 MCQs (1 mark each)",
+    "Section B: 4 Very Short Answer questions (2 marks each)",
+    "Section C: 3 Short Answer questions (3 marks each)",
+    "All questions are compulsory."
+  ],
+  "questions": [
+    {
+      "q_no": 1,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Easy",
+      "chapter": "Ch 11: Electricity",
+      "question_text": "Which of the following units is equivalent to the Joule?",
+      "options": [
+        "A) Watt × second",
+        "B) Watt / second",
+        "C) Ampere × volt",
+        "D) Volt / ampere"
+      ],
+      "correct_option": "A",
+      "explanation": "Since Power = Work/Time, Work (Energy) = Power × Time. Therefore, Joule = Watt × second.",
+      "marking_scheme_points": [
+        "1 mark for correct option A"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 2,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Ch 11: Electricity",
+      "question_text": "If the length of a metallic wire is doubled and its area of cross-section is halved, its resistance becomes:",
+      "options": [
+        "A) Half",
+        "B) Double",
+        "C) Four times",
+        "D) Remains same"
+      ],
+      "correct_option": "C",
+      "explanation": "Resistance R = ρ(L/A). If L becomes 2L and A becomes A/2, R' = ρ(2L / (A/2)) = 4 × (ρL/A) = 4R.",
+      "marking_scheme_points": [
+        "1 mark for correct option C"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 3,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Ch 11: Electricity",
+      "question_text": "A student connects three resistors of $3 \\Omega$, $6 \\Omega$, and $9 \\Omega$ in series. The equivalent resistance is:",
+      "options": [
+        "A) $1.63 \\Omega$",
+        "B) $18 \\Omega$",
+        "C) $0.54 \\Omega$",
+        "D) $9 \\Omega$"
+      ],
+      "correct_option": "B",
+      "explanation": "In series, $R_{eq} = R_1 + R_2 + R_3 = 3 + 6 + 9 = 18 \\Omega$.",
+      "marking_scheme_points": [
+        "1 mark for correct option B"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 4,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Easy",
+      "chapter": "Ch 12: Magnetic Effects of Electric Current",
+      "question_text": "The magnetic field lines inside a current-carrying solenoid are:",
+      "options": [
+        "A) Circular",
+        "B) Parabolic",
+        "C) Parallel straight lines",
+        "D) Converging at the center"
+      ],
+      "correct_option": "C",
+      "explanation": "Inside a solenoid, the magnetic field is uniform and represented by parallel straight lines.",
+      "marking_scheme_points": [
+        "1 mark for correct option C"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 5,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Ch 12: Magnetic Effects of Electric Current",
+      "question_text": "According to Fleming's Left-Hand Rule, the thumb points towards:",
+      "options": [
+        "A) Direction of current",
+        "B) Direction of magnetic field",
+        "C) Direction of force on the conductor",
+        "D) Direction of motion of charges"
+      ],
+      "correct_option": "C",
+      "explanation": "Fleming's Left-Hand Rule: Thumb indicates the direction of force/motion on the conductor.",
+      "marking_scheme_points": [
+        "1 mark for correct option C"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 6,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Ch 11: Electricity",
+      "question_text": "Two resistors $R_1$ and $R_2$ are connected in parallel. If $R_1 > R_2$, the equivalent resistance $R_p$ is:",
+      "options": [
+        "A) Greater than $R_1$",
+        "B) Less than $R_2$",
+        "C) Equal to $R_1 + R_2$",
+        "D) Between $R_1$ and $R_2$"
+      ],
+      "correct_option": "B",
+      "explanation": "In parallel, the equivalent resistance is always smaller than the smallest individual resistance in the combination.",
+      "marking_scheme_points": [
+        "1 mark for correct option B"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 7,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Ch 11: Electricity",
+      "question_text": "The potential difference required to pass a current of $0.5 A$ through a resistor of $20 \\Omega$ is:",
+      "options": [
+        "A) $5 V$",
+        "B) $10 V$",
+        "C) $40 V$",
+        "D) $2 V$"
+      ],
+      "correct_option": "B",
+      "explanation": "Using Ohm's Law: $V = IR = 0.5 A × 20 \\Omega = 10 V$.",
+      "marking_scheme_points": [
+        "1 mark for correct option B"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 8,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Easy",
+      "chapter": "Ch 12: Magnetic Effects of Electric Current",
+      "question_text": "Which of the following is not affected by a magnetic field?",
+      "options": [
+        "A) A stationary charge",
+        "B) A moving charge",
+        "C) A current-carrying wire",
+        "D) A magnet"
+      ],
+      "correct_option": "A",
+      "explanation": "A stationary charge does not experience a force in a magnetic field.",
+      "marking_scheme_points": [
+        "1 mark for correct option A"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 9,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Ch 11: Electricity",
+      "question_text": "Which of the following is the correct expression for electrical power?",
+      "options": [
+        "A) $P = I^2R$",
+        "B) $P = V/R$",
+        "C) $P = V^2I$",
+        "D) $P = IR^2$"
+      ],
+      "correct_option": "A",
+      "explanation": "Power $P = VI$. Since $V = IR$, $P = (IR)I = I^2R$.",
+      "marking_scheme_points": [
+        "1 mark for correct option A"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 10,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Ch 12: Magnetic Effects of Electric Current",
+      "question_text": "A current flows through a straight wire from South to North. The direction of the magnetic field at a point directly above the wire is:",
+      "options": [
+        "A) East",
+        "B) West",
+        "C) North",
+        "D) South"
+      ],
+      "correct_option": "B",
+      "explanation": "Using the Right-Hand Thumb Rule, if current is North, the field above the wire points West.",
+      "marking_scheme_points": [
+        "1 mark for correct option B"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 11,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Easy",
+      "chapter": "Ch 11: Electricity",
+      "question_text": "The resistivity of a conductor depends on:",
+      "options": [
+        "A) Length",
+        "B) Area",
+        "C) Material",
+        "D) Shape"
+      ],
+      "correct_option": "C",
+      "explanation": "Resistivity is an intrinsic property of the material and depends on temperature, not geometry.",
+      "marking_scheme_points": [
+        "1 mark for correct option C"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 12,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Ch 12: Magnetic Effects of Electric Current",
+      "question_text": "The strength of the magnetic field inside a solenoid can be increased by:",
+      "options": [
+        "A) Decreasing current",
+        "B) Using a soft iron core",
+        "C) Increasing the length",
+        "D) Reducing the number of turns"
+      ],
+      "correct_option": "B",
+      "explanation": "Inserting a soft iron core increases the magnetic field strength significantly.",
+      "marking_scheme_points": [
+        "1 mark for correct option B"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 13,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Ch 11: Electricity",
+      "question_text": "Assertion (A): Tungsten is used for making filaments of electric bulbs. Reason (R): Tungsten has a very high melting point.",
+      "options": [
+        "A) Both A and R are true and R is the correct explanation of A",
+        "B) Both A and R are true but R is not the correct explanation of A",
+        "C) A is true but R is false",
+        "D) A is false but R is true"
+      ],
+      "correct_option": "A",
+      "explanation": "Tungsten's high melting point prevents it from melting at the high temperatures required for light emission.",
+      "marking_scheme_points": [
+        "1 mark for correct option A"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 14,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Ch 11: Electricity",
+      "question_text": "Assertion (A): The resistance of a conductor increases with an increase in temperature. Reason (R): The collision frequency of electrons increases with temperature.",
+      "options": [
+        "A) Both A and R are true and R is the correct explanation of A",
+        "B) Both A and R are true but R is not the correct explanation of A",
+        "C) A is true but R is false",
+        "D) A is false but R is true"
+      ],
+      "correct_option": "A",
+      "explanation": "Increased thermal vibration leads to more frequent collisions, increasing resistance.",
+      "marking_scheme_points": [
+        "1 mark for correct option A"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 15,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Ch 12: Magnetic Effects of Electric Current",
+      "question_text": "Assertion (A): Magnetic field lines never intersect each other. Reason (R): At the point of intersection, there would be two directions for the magnetic field, which is impossible.",
+      "options": [
+        "A) Both A and R are true and R is the correct explanation of A",
+        "B) Both A and R are true but R is not the correct explanation of A",
+        "C) A is true but R is false",
+        "D) A is false but R is true"
+      ],
+      "correct_option": "A",
+      "explanation": "A compass needle can only point in one direction at a single point.",
+      "marking_scheme_points": [
+        "1 mark for correct option A"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 16,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Ch 11: Electricity",
+      "question_text": "Assertion (A): A fuse wire is connected in series in the circuit. Reason (R): It protects the circuit from overloading.",
+      "options": [
+        "A) Both A and R are true and R is the correct explanation of A",
+        "B) Both A and R are true but R is not the correct explanation of A",
+        "C) A is true but R is false",
+        "D) A is false but R is true"
+      ],
+      "correct_option": "A",
+      "explanation": "Fuse must be in series to break the entire circuit when current exceeds the limit.",
+      "marking_scheme_points": [
+        "1 mark for correct option A"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 17,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Easy",
+      "chapter": "Ch 12: Magnetic Effects of Electric Current",
+      "question_text": "The device used to detect the presence of current in a circuit is:",
+      "options": [
+        "A) Ammeter",
+        "B) Voltmeter",
+        "C) Galvanometer",
+        "D) Rheostat"
+      ],
+      "correct_option": "C",
+      "explanation": "A galvanometer is highly sensitive and detects even small currents.",
+      "marking_scheme_points": [
+        "1 mark for correct option C"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 18,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Ch 11: Electricity",
+      "question_text": "Which of the following is a good conductor of electricity?",
+      "options": [
+        "A) Plastic",
+        "B) Rubber",
+        "C) Copper",
+        "D) Glass"
+      ],
+      "correct_option": "C",
+      "explanation": "Metals like copper have free electrons allowing current flow.",
+      "marking_scheme_points": [
+        "1 mark for correct option C"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 19,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Ch 12: Magnetic Effects of Electric Current",
+      "question_text": "The pattern of magnetic field lines around a current-carrying straight wire is:",
+      "options": [
+        "A) Straight lines",
+        "B) Concentric circles",
+        "C) Ellipses",
+        "D) Radial lines"
+      ],
+      "correct_option": "B",
+      "explanation": "Magnetic field lines around a straight wire form concentric circles centered on the wire.",
+      "marking_scheme_points": [
+        "1 mark for correct option B"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 20,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Easy",
+      "chapter": "Ch 11: Electricity",
+      "question_text": "The SI unit of electric potential is:",
+      "options": [
+        "A) Ampere",
+        "B) Ohm",
+        "C) Volt",
+        "D) Watt"
+      ],
+      "correct_option": "C",
+      "explanation": "Electric potential difference is measured in Volts.",
+      "marking_scheme_points": [
+        "1 mark for correct option C"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 21,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Medium",
+      "chapter": "Ch 11: Electricity",
+      "question_text": "Define resistivity. How does the resistivity of a metallic conductor change with an increase in temperature?",
+      "options": [],
+      "correct_option": "",
+      "explanation": "Resistivity is the resistance offered by a unit length of a material with a unit area of cross-section. It increases with temperature for metals.",
+      "marking_scheme_points": [
+        "Definition of resistivity (1 mark)",
+        "Variation with temperature: increases for metals (1 mark)"
+      ],
+      "model_answer": "Resistivity is the resistance of a conductor of unit length and unit area of cross-section. For metallic conductors, resistivity increases with an increase in temperature.",
+      "word_limit": "30-40 words"
+    },
+    {
+      "q_no": 22,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Medium",
+      "chapter": "Ch 11: Electricity",
+      "question_text": "Why is an ammeter always connected in series and a voltmeter in parallel in a circuit?",
+      "options": [],
+      "correct_option": "",
+      "explanation": "Ammeter has low resistance to measure current without changing it; Voltmeter has high resistance to measure potential difference without drawing significant current.",
+      "marking_scheme_points": [
+        "Ammeter in series due to low resistance (1 mark)",
+        "Voltmeter in parallel due to high resistance (1 mark)"
+      ],
+      "model_answer": "An ammeter is connected in series because it has very low resistance, so it does not significantly alter the current. A voltmeter is connected in parallel because it has very high resistance, ensuring it does not draw significant current from the circuit.",
+      "word_limit": "40-50 words"
+    },
+    {
+      "q_no": 23,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Medium",
+      "chapter": "Ch 12: Magnetic Effects of Electric Current",
+      "question_text": "List two factors on which the strength of the magnetic field produced by a current-carrying solenoid depends.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "Factors include the number of turns in the coil and the magnitude of current flowing through it.",
+      "marking_scheme_points": [
+        "Mentioning number of turns (1 mark)",
+        "Mentioning magnitude of current (1 mark)"
+      ],
+      "model_answer": "The strength of the magnetic field produced by a solenoid depends on: 1. The number of turns in the coil (more turns, stronger field). 2. The magnitude of the current flowing through it (higher current, stronger field).",
+      "word_limit": "30-40 words"
+    },
+    {
+      "q_no": 24,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Hard",
+      "chapter": "Ch 11: Electricity",
+      "question_text": "Calculate the resistance of a bulb rated $60 W, 220 V$.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "Use $P = V^2 / R$, so $R = V^2 / P = (220 × 220) / 60$.",
+      "marking_scheme_points": [
+        "Formula $R = V^2/P$ (1 mark)",
+        "Correct calculation $48400/60 = 806.67 \\Omega$ (1 mark)"
+      ],
+      "model_answer": "Given: $P = 60 W$, $V = 220 V$. Formula: $R = V^2 / P$. $R = (220 × 220) / 60 = 48400 / 60 = 806.67 \\Omega$.",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 25,
+      "section": "Section C",
+      "type": "written",
+      "marks": 3,
+      "level": "Hard",
+      "chapter": "Ch 11: Electricity",
+      "question_text": "State Joule's Law of Heating. Derive the mathematical expression for the heat produced in a conductor of resistance $R$ when a current $I$ flows through it for time $t$.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "Joule's Law: $H = I^2Rt$. Derivation involves $W = VQ$, $Q = It$, $V = IR$.",
+      "marking_scheme_points": [
+        "Statement of Joule's Law (1 mark)",
+        "Derivation steps (1 mark)",
+        "Final expression $H = I^2Rt$ (1 mark)"
+      ],
+      "model_answer": "Joule's Law of Heating states that the heat produced in a conductor is directly proportional to the square of the current, the resistance, and the time for which current flows. $H = V × Q$. Since $Q = I × t$ and $V = I × R$, substituting these gives $H = (IR) × (It) = I^2Rt$.",
+      "word_limit": "60-80 words"
+    },
+    {
+      "q_no": 26,
+      "section": "Section C",
+      "type": "written",
+      "marks": 3,
+      "level": "Medium",
+      "chapter": "Ch 12: Magnetic Effects of Electric Current",
+      "question_text": "Explain the Right-Hand Thumb Rule with a diagram description. How is it used to find the direction of the magnetic field around a straight current-carrying conductor?",
+      "options": [],
+      "correct_option": "",
+      "explanation": "Rule: Thumb points in current direction, curled fingers show magnetic field lines.",
+      "marking_scheme_points": [
+        "Statement of the rule (1 mark)",
+        "Application to straight conductor (1 mark)",
+        "Explanation of thumb and fingers (1 mark)"
+      ],
+      "model_answer": "The Right-Hand Thumb Rule states that if you hold a current-carrying conductor in your right hand such that your thumb points in the direction of the current, then your fingers curled around the conductor represent the direction of the magnetic field lines.",
+      "word_limit": "60-80 words"
+    },
+    {
+      "q_no": 27,
+      "section": "Section C",
+      "type": "written",
+      "marks": 3,
+      "level": "Hard",
+      "chapter": "Ch 11: Electricity",
+      "question_text": "Three resistors of $2 \\Omega, 4 \\Omega$, and $6 \\Omega$ are connected in parallel. Calculate the equivalent resistance of the combination.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "$1/R_p = 1/2 + 1/4 + 1/6 = (6+3+2)/12 = 11/12$. $R_p = 12/11 \\Omega$.",
+      "marking_scheme_points": [
+        "Formula $1/R_p = 1/R_1 + 1/R_2 + 1/R_3$ (1 mark)",
+        "Substitution (1 mark)",
+        "Final result $1.09 \\Omega$ or $12/11 \\Omega$ (1 mark)"
+      ],
+      "model_answer": "Given: $R_1=2 \\Omega, R_2=4 \\Omega, R_3=6 \\Omega$. In parallel, $1/R_p = 1/2 + 1/4 + 1/6$. Taking LCM = 12, $1/R_p = (6+3+2)/12 = 11/12$. Therefore, $R_p = 12/11 \\Omega ≈ 1.09 \\Omega$.",
+      "word_limit": "N/A"
+    }
+  ],
+  "status": "completed",
+  "evaluation": {
+    "completed_at": "2026-12-29T12:56:12",
+    "time_taken_sec": 875,
+    "time_taken_min": 14.58,
+    "mcq_score": 13.0,
+    "mcq_max": 20.0,
+    "written_score": 0.0,
+    "written_max": 17.0,
+    "total_score": 13.0,
+    "max_marks": 37.0,
+    "percentage": 35.1,
+    "uploaded_sheets": [],
+    "mcq_results": [
+      {
+        "q_no": 1,
+        "chapter": "Ch 11: Electricity",
+        "level": "Easy",
+        "question_text": "Which of the following units is equivalent to the Joule?",
+        "chosen": "B",
+        "chosen_text": "B) Watt / second",
+        "correct": "A",
+        "correct_text": "A) Watt × second",
+        "explanation": "Since Power = Work/Time, Work (Energy) = Power × Time. Therefore, Joule = Watt × second.",
+        "time_spent_sec": 41,
+        "marks_awarded": 0.0,
+        "max_marks": 1.0,
+        "is_correct": false
+      },
+      {
+        "q_no": 2,
+        "chapter": "Ch 11: Electricity",
+        "level": "Medium",
+        "question_text": "If the length of a metallic wire is doubled and its area of cross-section is halved, its resistance becomes:",
+        "chosen": "C",
+        "chosen_text": "C) Four times",
+        "correct": "C",
+        "correct_text": "C) Four times",
+        "explanation": "Resistance R = ρ(L/A). If L becomes 2L and A becomes A/2, R' = ρ(2L / (A/2)) = 4 × (ρL/A) = 4R.",
+        "time_spent_sec": 16,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 3,
+        "chapter": "Ch 11: Electricity",
+        "level": "Medium",
+        "question_text": "A student connects three resistors of $3 \\Omega$, $6 \\Omega$, and $9 \\Omega$ in series. The equivalent resistance is:",
+        "chosen": "B",
+        "chosen_text": "B) $18 \\Omega$",
+        "correct": "B",
+        "correct_text": "B) $18 \\Omega$",
+        "explanation": "In series, $R_{eq} = R_1 + R_2 + R_3 = 3 + 6 + 9 = 18 \\Omega$.",
+        "time_spent_sec": 11,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 4,
+        "chapter": "Ch 12: Magnetic Effects of Electric Current",
+        "level": "Easy",
+        "question_text": "The magnetic field lines inside a current-carrying solenoid are:",
+        "chosen": "C",
+        "chosen_text": "C) Parallel straight lines",
+        "correct": "C",
+        "correct_text": "C) Parallel straight lines",
+        "explanation": "Inside a solenoid, the magnetic field is uniform and represented by parallel straight lines.",
+        "time_spent_sec": 13,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 5,
+        "chapter": "Ch 12: Magnetic Effects of Electric Current",
+        "level": "Medium",
+        "question_text": "According to Fleming's Left-Hand Rule, the thumb points towards:",
+        "chosen": "D",
+        "chosen_text": "D) Direction of motion of charges",
+        "correct": "C",
+        "correct_text": "C) Direction of force on the conductor",
+        "explanation": "Fleming's Left-Hand Rule: Thumb indicates the direction of force/motion on the conductor.",
+        "time_spent_sec": 85,
+        "marks_awarded": 0.0,
+        "max_marks": 1.0,
+        "is_correct": false
+      },
+      {
+        "q_no": 6,
+        "chapter": "Ch 11: Electricity",
+        "level": "Hard",
+        "question_text": "Two resistors $R_1$ and $R_2$ are connected in parallel. If $R_1 > R_2$, the equivalent resistance $R_p$ is:",
+        "chosen": "D",
+        "chosen_text": "D) Between $R_1$ and $R_2$",
+        "correct": "B",
+        "correct_text": "B) Less than $R_2$",
+        "explanation": "In parallel, the equivalent resistance is always smaller than the smallest individual resistance in the combination.",
+        "time_spent_sec": 52,
+        "marks_awarded": 0.0,
+        "max_marks": 1.0,
+        "is_correct": false
+      },
+      {
+        "q_no": 7,
+        "chapter": "Ch 11: Electricity",
+        "level": "Medium",
+        "question_text": "The potential difference required to pass a current of $0.5 A$ through a resistor of $20 \\Omega$ is:",
+        "chosen": "B",
+        "chosen_text": "B) $10 V$",
+        "correct": "B",
+        "correct_text": "B) $10 V$",
+        "explanation": "Using Ohm's Law: $V = IR = 0.5 A × 20 \\Omega = 10 V$.",
+        "time_spent_sec": 64,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 8,
+        "chapter": "Ch 12: Magnetic Effects of Electric Current",
+        "level": "Easy",
+        "question_text": "Which of the following is not affected by a magnetic field?",
+        "chosen": "C",
+        "chosen_text": "C) A current-carrying wire",
+        "correct": "A",
+        "correct_text": "A) A stationary charge",
+        "explanation": "A stationary charge does not experience a force in a magnetic field.",
+        "time_spent_sec": 18,
+        "marks_awarded": 0.0,
+        "max_marks": 1.0,
+        "is_correct": false
+      },
+      {
+        "q_no": 9,
+        "chapter": "Ch 11: Electricity",
+        "level": "Medium",
+        "question_text": "Which of the following is the correct expression for electrical power?",
+        "chosen": "A",
+        "chosen_text": "A) $P = I^2R$",
+        "correct": "A",
+        "correct_text": "A) $P = I^2R$",
+        "explanation": "Power $P = VI$. Since $V = IR$, $P = (IR)I = I^2R$.",
+        "time_spent_sec": 52,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 10,
+        "chapter": "Ch 12: Magnetic Effects of Electric Current",
+        "level": "Hard",
+        "question_text": "A current flows through a straight wire from South to North. The direction of the magnetic field at a point directly above the wire is:",
+        "chosen": "A",
+        "chosen_text": "A) East",
+        "correct": "B",
+        "correct_text": "B) West",
+        "explanation": "Using the Right-Hand Thumb Rule, if current is North, the field above the wire points West.",
+        "time_spent_sec": 49,
+        "marks_awarded": 0.0,
+        "max_marks": 1.0,
+        "is_correct": false
+      },
+      {
+        "q_no": 11,
+        "chapter": "Ch 11: Electricity",
+        "level": "Easy",
+        "question_text": "The resistivity of a conductor depends on:",
+        "chosen": "C",
+        "chosen_text": "C) Material",
+        "correct": "C",
+        "correct_text": "C) Material",
+        "explanation": "Resistivity is an intrinsic property of the material and depends on temperature, not geometry.",
+        "time_spent_sec": 167,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 12,
+        "chapter": "Ch 12: Magnetic Effects of Electric Current",
+        "level": "Medium",
+        "question_text": "The strength of the magnetic field inside a solenoid can be increased by:",
+        "chosen": "B",
+        "chosen_text": "B) Using a soft iron core",
+        "correct": "B",
+        "correct_text": "B) Using a soft iron core",
+        "explanation": "Inserting a soft iron core increases the magnetic field strength significantly.",
+        "time_spent_sec": 15,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 13,
+        "chapter": "Ch 11: Electricity",
+        "level": "Medium",
+        "question_text": "Assertion (A): Tungsten is used for making filaments of electric bulbs. Reason (R): Tungsten has a very high melting point.",
+        "chosen": "A",
+        "chosen_text": "A) Both A and R are true and R is the correct explanation of A",
+        "correct": "A",
+        "correct_text": "A) Both A and R are true and R is the correct explanation of A",
+        "explanation": "Tungsten's high melting point prevents it from melting at the high temperatures required for light emission.",
+        "time_spent_sec": 180,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 14,
+        "chapter": "Ch 11: Electricity",
+        "level": "Medium",
+        "question_text": "Assertion (A): The resistance of a conductor increases with an increase in temperature. Reason (R): The collision frequency of electrons increases with temperature.",
+        "chosen": "A",
+        "chosen_text": "A) Both A and R are true and R is the correct explanation of A",
+        "correct": "A",
+        "correct_text": "A) Both A and R are true and R is the correct explanation of A",
+        "explanation": "Increased thermal vibration leads to more frequent collisions, increasing resistance.",
+        "time_spent_sec": 7,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 15,
+        "chapter": "Ch 12: Magnetic Effects of Electric Current",
+        "level": "Hard",
+        "question_text": "Assertion (A): Magnetic field lines never intersect each other. Reason (R): At the point of intersection, there would be two directions for the magnetic field, which is impossible.",
+        "chosen": "A",
+        "chosen_text": "A) Both A and R are true and R is the correct explanation of A",
+        "correct": "A",
+        "correct_text": "A) Both A and R are true and R is the correct explanation of A",
+        "explanation": "A compass needle can only point in one direction at a single point.",
+        "time_spent_sec": 13,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 16,
+        "chapter": "Ch 11: Electricity",
+        "level": "Medium",
+        "question_text": "Assertion (A): A fuse wire is connected in series in the circuit. Reason (R): It protects the circuit from overloading.",
+        "chosen": "B",
+        "chosen_text": "B) Both A and R are true but R is not the correct explanation of A",
+        "correct": "A",
+        "correct_text": "A) Both A and R are true and R is the correct explanation of A",
+        "explanation": "Fuse must be in series to break the entire circuit when current exceeds the limit.",
+        "time_spent_sec": 13,
+        "marks_awarded": 0.0,
+        "max_marks": 1.0,
+        "is_correct": false
+      },
+      {
+        "q_no": 17,
+        "chapter": "Ch 12: Magnetic Effects of Electric Current",
+        "level": "Easy",
+        "question_text": "The device used to detect the presence of current in a circuit is:",
+        "chosen": "B",
+        "chosen_text": "B) Voltmeter",
+        "correct": "C",
+        "correct_text": "C) Galvanometer",
+        "explanation": "A galvanometer is highly sensitive and detects even small currents.",
+        "time_spent_sec": 15,
+        "marks_awarded": 0.0,
+        "max_marks": 1.0,
+        "is_correct": false
+      },
+      {
+        "q_no": 18,
+        "chapter": "Ch 11: Electricity",
+        "level": "Medium",
+        "question_text": "Which of the following is a good conductor of electricity?",
+        "chosen": "C",
+        "chosen_text": "C) Copper",
+        "correct": "C",
+        "correct_text": "C) Copper",
+        "explanation": "Metals like copper have free electrons allowing current flow.",
+        "time_spent_sec": 15,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 19,
+        "chapter": "Ch 12: Magnetic Effects of Electric Current",
+        "level": "Medium",
+        "question_text": "The pattern of magnetic field lines around a current-carrying straight wire is:",
+        "chosen": "B",
+        "chosen_text": "B) Concentric circles",
+        "correct": "B",
+        "correct_text": "B) Concentric circles",
+        "explanation": "Magnetic field lines around a straight wire form concentric circles centered on the wire.",
+        "time_spent_sec": 6,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 20,
+        "chapter": "Ch 11: Electricity",
+        "level": "Easy",
+        "question_text": "The SI unit of electric potential is:",
+        "chosen": "C",
+        "chosen_text": "C) Volt",
+        "correct": "C",
+        "correct_text": "C) Volt",
+        "explanation": "Electric potential difference is measured in Volts.",
+        "time_spent_sec": 3,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      }
+    ],
+    "written_evaluations": [
+      {
+        "q_no": 21,
+        "marks_awarded": 0,
+        "max_marks": 2,
+        "what_was_correct": "No answer sheet uploaded.",
+        "what_was_missing_or_wrong": "Written answer sheet was not uploaded.",
+        "cbse_improvement_tip": "Write answers on paper and upload photos/PDF for step-wise CBSE evaluation.",
+        "chapter": "Ch 11: Electricity",
+        "level": "Medium",
+        "question_text": "Define resistivity. How does the resistivity of a metallic conductor change with an increase in temperature?",
+        "marking_scheme_points": [
+          "Definition of resistivity (1 mark)",
+          "Variation with temperature: increases for metals (1 mark)"
+        ],
+        "model_answer": "Resistivity is the resistance of a conductor of unit length and unit area of cross-section. For metallic conductors, resistivity increases with an increase in temperature.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 22,
+        "marks_awarded": 0,
+        "max_marks": 2,
+        "what_was_correct": "No answer sheet uploaded.",
+        "what_was_missing_or_wrong": "Written answer sheet was not uploaded.",
+        "cbse_improvement_tip": "Write answers on paper and upload photos/PDF for step-wise CBSE evaluation.",
+        "chapter": "Ch 11: Electricity",
+        "level": "Medium",
+        "question_text": "Why is an ammeter always connected in series and a voltmeter in parallel in a circuit?",
+        "marking_scheme_points": [
+          "Ammeter in series due to low resistance (1 mark)",
+          "Voltmeter in parallel due to high resistance (1 mark)"
+        ],
+        "model_answer": "An ammeter is connected in series because it has very low resistance, so it does not significantly alter the current. A voltmeter is connected in parallel because it has very high resistance, ensuring it does not draw significant current from the circuit.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 23,
+        "marks_awarded": 0,
+        "max_marks": 2,
+        "what_was_correct": "No answer sheet uploaded.",
+        "what_was_missing_or_wrong": "Written answer sheet was not uploaded.",
+        "cbse_improvement_tip": "Write answers on paper and upload photos/PDF for step-wise CBSE evaluation.",
+        "chapter": "Ch 12: Magnetic Effects of Electric Current",
+        "level": "Medium",
+        "question_text": "List two factors on which the strength of the magnetic field produced by a current-carrying solenoid depends.",
+        "marking_scheme_points": [
+          "Mentioning number of turns (1 mark)",
+          "Mentioning magnitude of current (1 mark)"
+        ],
+        "model_answer": "The strength of the magnetic field produced by a solenoid depends on: 1. The number of turns in the coil (more turns, stronger field). 2. The magnitude of the current flowing through it (higher current, stronger field).",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 24,
+        "marks_awarded": 0,
+        "max_marks": 2,
+        "what_was_correct": "No answer sheet uploaded.",
+        "what_was_missing_or_wrong": "Written answer sheet was not uploaded.",
+        "cbse_improvement_tip": "Write answers on paper and upload photos/PDF for step-wise CBSE evaluation.",
+        "chapter": "Ch 11: Electricity",
+        "level": "Hard",
+        "question_text": "Calculate the resistance of a bulb rated $60 W, 220 V$.",
+        "marking_scheme_points": [
+          "Formula $R = V^2/P$ (1 mark)",
+          "Correct calculation $48400/60 = 806.67 \\Omega$ (1 mark)"
+        ],
+        "model_answer": "Given: $P = 60 W$, $V = 220 V$. Formula: $R = V^2 / P$. $R = (220 × 220) / 60 = 48400 / 60 = 806.67 \\Omega$.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 25,
+        "marks_awarded": 0,
+        "max_marks": 3,
+        "what_was_correct": "No answer sheet uploaded.",
+        "what_was_missing_or_wrong": "Written answer sheet was not uploaded.",
+        "cbse_improvement_tip": "Write answers on paper and upload photos/PDF for step-wise CBSE evaluation.",
+        "chapter": "Ch 11: Electricity",
+        "level": "Hard",
+        "question_text": "State Joule's Law of Heating. Derive the mathematical expression for the heat produced in a conductor of resistance $R$ when a current $I$ flows through it for time $t$.",
+        "marking_scheme_points": [
+          "Statement of Joule's Law (1 mark)",
+          "Derivation steps (1 mark)",
+          "Final expression $H = I^2Rt$ (1 mark)"
+        ],
+        "model_answer": "Joule's Law of Heating states that the heat produced in a conductor is directly proportional to the square of the current, the resistance, and the time for which current flows. $H = V × Q$. Since $Q = I × t$ and $V = I × R$, substituting these gives $H = (IR) × (It) = I^2Rt$.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 26,
+        "marks_awarded": 0,
+        "max_marks": 3,
+        "what_was_correct": "No answer sheet uploaded.",
+        "what_was_missing_or_wrong": "Written answer sheet was not uploaded.",
+        "cbse_improvement_tip": "Write answers on paper and upload photos/PDF for step-wise CBSE evaluation.",
+        "chapter": "Ch 12: Magnetic Effects of Electric Current",
+        "level": "Medium",
+        "question_text": "Explain the Right-Hand Thumb Rule with a diagram description. How is it used to find the direction of the magnetic field around a straight current-carrying conductor?",
+        "marking_scheme_points": [
+          "Statement of the rule (1 mark)",
+          "Application to straight conductor (1 mark)",
+          "Explanation of thumb and fingers (1 mark)"
+        ],
+        "model_answer": "The Right-Hand Thumb Rule states that if you hold a current-carrying conductor in your right hand such that your thumb points in the direction of the current, then your fingers curled around the conductor represent the direction of the magnetic field lines.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 27,
+        "marks_awarded": 0,
+        "max_marks": 3,
+        "what_was_correct": "No answer sheet uploaded.",
+        "what_was_missing_or_wrong": "Written answer sheet was not uploaded.",
+        "cbse_improvement_tip": "Write answers on paper and upload photos/PDF for step-wise CBSE evaluation.",
+        "chapter": "Ch 11: Electricity",
+        "level": "Hard",
+        "question_text": "Three resistors of $2 \\Omega, 4 \\Omega$, and $6 \\Omega$ are connected in parallel. Calculate the equivalent resistance of the combination.",
+        "marking_scheme_points": [
+          "Formula $1/R_p = 1/R_1 + 1/R_2 + 1/R_3$ (1 mark)",
+          "Substitution (1 mark)",
+          "Final result $1.09 \\Omega$ or $12/11 \\Omega$ (1 mark)"
+        ],
+        "model_answer": "Given: $R_1=2 \\Omega, R_2=4 \\Omega, R_3=6 \\Omega$. In parallel, $1/R_p = 1/2 + 1/4 + 1/6$. Taking LCM = 12, $1/R_p = (6+3+2)/12 = 11/12$. Therefore, $R_p = 12/11 \\Omega ≈ 1.09 \\Omega$.",
+        "time_spent_sec": 0
+      }
+    ],
+    "overall_written_feedback": "No handwritten sheets were uploaded for the written questions."
+  }
+}
