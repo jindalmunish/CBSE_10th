@@ -52,6 +52,32 @@
     ]
   },
   {
+    "subject": "Social Science",
+    "chapter": "Power-sharing",
+    "attempts": 11,
+    "incorrect_count": 5,
+    "recent_mistakes": [
+      "'Power sharing is the very spirit of democracy.' Justify this statement with five suitable arguments.",
+      "Read the passage and answer the questions:\n'The Sri Lankan Tamils launched parties and struggles for the recognition of ",
+      "Describe the 'Community Government' in Belgium and its significance.",
+      "How does power sharing among different political parties and pressure groups help in a democracy?",
+      "Why was the minority French-speaking community in Belgium relatively rich and powerful compared to the Dutch-speaking co"
+    ]
+  },
+  {
+    "subject": "Social Science",
+    "chapter": "Federalism",
+    "attempts": 11,
+    "incorrect_count": 5,
+    "recent_mistakes": [
+      "Explain the five key features of federalism that make India a federal country.",
+      "Read the passage and answer the questions:\n'The creation of linguistic states was the first and a major test for democra",
+      "Read the passage and answer the questions:\n'The Constitution of India originally provided for a two-tier system of gover",
+      "Explain any three major steps taken towards decentralization in India in $1992$.",
+      "Who has the power to legislate on 'Residuary' subjects in India?"
+    ]
+  },
+  {
     "subject": "Science",
     "chapter": "Acids, Bases and Salts",
     "attempts": 11,

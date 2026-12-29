@@ -1687,5 +1687,254 @@
         "is_correct": false
       }
     ]
+  },
+  {
+    "exam_id": "exam_20261229_183954_a5f2cd",
+    "completed_at": "2026-12-29T20:04:44",
+    "title": "Class X Social Science (Political Science) Periodic Assessment - Session 2026-27",
+    "subject": "Social Science",
+    "chapters": [
+      "Pol Sci Ch 1: Power-sharing",
+      "Pol Sci Ch 2: Federalism"
+    ],
+    "score": 22.0,
+    "max_marks": 49.0,
+    "percentage": 44.9,
+    "time_taken_min": 84.28,
+    "duration_min": 92,
+    "question_timings": [
+      {
+        "q_no": 1,
+        "marks": 1.0,
+        "level": "Medium",
+        "chapter": "Power-sharing",
+        "time_sec": 48,
+        "visits": 1,
+        "answered_at_sec": 329,
+        "is_correct": true
+      },
+      {
+        "q_no": 2,
+        "marks": 1.0,
+        "level": "Medium",
+        "chapter": "Power-sharing",
+        "time_sec": 120,
+        "visits": 1,
+        "answered_at_sec": 378,
+        "is_correct": true
+      },
+      {
+        "q_no": 3,
+        "marks": 1.0,
+        "level": "Hard",
+        "chapter": "Power-sharing",
+        "time_sec": 34,
+        "visits": 1,
+        "answered_at_sec": 498,
+        "is_correct": true
+      },
+      {
+        "q_no": 4,
+        "marks": 1.0,
+        "level": "Easy",
+        "chapter": "Federalism",
+        "time_sec": 48,
+        "visits": 1,
+        "answered_at_sec": 559,
+        "is_correct": true
+      },
+      {
+        "q_no": 5,
+        "marks": 1.0,
+        "level": "Medium",
+        "chapter": "Federalism",
+        "time_sec": 177,
+        "visits": 1,
+        "answered_at_sec": 579,
+        "is_correct": true
+      },
+      {
+        "q_no": 6,
+        "marks": 1.0,
+        "level": "Hard",
+        "chapter": "Federalism",
+        "time_sec": 202,
+        "visits": 1,
+        "answered_at_sec": 820,
+        "is_correct": true
+      },
+      {
+        "q_no": 7,
+        "marks": 1.0,
+        "level": "Medium",
+        "chapter": "Federalism",
+        "time_sec": 20,
+        "visits": 1,
+        "answered_at_sec": 756,
+        "is_correct": true
+      },
+      {
+        "q_no": 8,
+        "marks": 1.0,
+        "level": "Easy",
+        "chapter": "Power-sharing",
+        "time_sec": 28,
+        "visits": 1,
+        "answered_at_sec": 776,
+        "is_correct": true
+      },
+      {
+        "q_no": 9,
+        "marks": 1.0,
+        "level": "Medium",
+        "chapter": "Federalism",
+        "time_sec": 95,
+        "visits": 1,
+        "answered_at_sec": 1005,
+        "is_correct": false
+      },
+      {
+        "q_no": 10,
+        "marks": 1.0,
+        "level": "Hard",
+        "chapter": "Power-sharing",
+        "time_sec": 0,
+        "visits": 1,
+        "answered_at_sec": 1100,
+        "is_correct": true
+      },
+      {
+        "q_no": 11,
+        "marks": 2.0,
+        "level": "Medium",
+        "chapter": "Power-sharing",
+        "time_sec": 0,
+        "visits": 0,
+        "marked_answered": true,
+        "answered_at_sec": 1595,
+        "is_correct": false
+      },
+      {
+        "q_no": 12,
+        "marks": 2.0,
+        "level": "Easy",
+        "chapter": "Federalism",
+        "time_sec": 0,
+        "visits": 0,
+        "marked_answered": true,
+        "answered_at_sec": 1846,
+        "is_correct": true
+      },
+      {
+        "q_no": 13,
+        "marks": 2.0,
+        "level": "Medium",
+        "chapter": "Federalism",
+        "time_sec": 0,
+        "visits": 0,
+        "marked_answered": true,
+        "answered_at_sec": 2044,
+        "is_correct": true
+      },
+      {
+        "q_no": 14,
+        "marks": 2.0,
+        "level": "Hard",
+        "chapter": "Power-sharing",
+        "time_sec": 0,
+        "visits": 0,
+        "marked_answered": false,
+        "answered_at_sec": null,
+        "is_correct": false
+      },
+      {
+        "q_no": 15,
+        "marks": 3.0,
+        "level": "Medium",
+        "chapter": "Power-sharing",
+        "time_sec": 0,
+        "visits": 0,
+        "marked_answered": true,
+        "answered_at_sec": 3101,
+        "is_correct": true
+      },
+      {
+        "q_no": 16,
+        "marks": 3.0,
+        "level": "Hard",
+        "chapter": "Federalism",
+        "time_sec": 0,
+        "visits": 0,
+        "marked_answered": true,
+        "answered_at_sec": 3307,
+        "is_correct": false
+      },
+      {
+        "q_no": 17,
+        "marks": 3.0,
+        "level": "Medium",
+        "chapter": "Power-sharing",
+        "time_sec": 0,
+        "visits": 0,
+        "marked_answered": true,
+        "answered_at_sec": 3884,
+        "is_correct": false
+      },
+      {
+        "q_no": 18,
+        "marks": 4.0,
+        "level": "Medium",
+        "chapter": "Power-sharing",
+        "time_sec": 0,
+        "visits": 0,
+        "marked_answered": true,
+        "answered_at_sec": 4313,
+        "is_correct": false
+      },
+      {
+        "q_no": 19,
+        "marks": 4.0,
+        "level": "Hard",
+        "chapter": "Federalism",
+        "time_sec": 0,
+        "visits": 0,
+        "marked_answered": false,
+        "answered_at_sec": null,
+        "is_correct": false
+      },
+      {
+        "q_no": 20,
+        "marks": 4.0,
+        "level": "Medium",
+        "chapter": "Federalism",
+        "time_sec": 0,
+        "visits": 0,
+        "marked_answered": false,
+        "answered_at_sec": null,
+        "is_correct": false
+      },
+      {
+        "q_no": 21,
+        "marks": 5.0,
+        "level": "Hard",
+        "chapter": "Power-sharing",
+        "time_sec": 0,
+        "visits": 0,
+        "marked_answered": false,
+        "answered_at_sec": null,
+        "is_correct": false
+      },
+      {
+        "q_no": 22,
+        "marks": 5.0,
+        "level": "Medium",
+        "chapter": "Federalism",
+        "time_sec": 0,
+        "visits": 0,
+        "marked_answered": true,
+        "answered_at_sec": 4704,
+        "is_correct": false
+      }
+    ]
   }
 ]

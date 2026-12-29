@@ -1,0 +1,870 @@
+{
+  "exam_id": "exam_20261229_183954_a5f2cd",
+  "created_at": "2026-12-29T18:39:54",
+  "subject": "Social Science",
+  "chapters": [
+    "Pol Sci Ch 1: Power-sharing",
+    "Pol Sci Ch 2: Federalism"
+  ],
+  "difficulty": "CBSE Standard Mix",
+  "duration_min": 92,
+  "total_marks": 49,
+  "title": "Class X Social Science (Political Science) Periodic Assessment - Session 2026-27",
+  "instructions": [
+    "The question paper comprises 22 questions divided into five sections.",
+    "Section A: Q1 to Q10 are MCQs of 1 mark each.",
+    "Section B: Q11 to Q14 are Very Short Answer Type Questions of 2 marks each.",
+    "Section C: Q15 to Q17 are Short Answer Type Questions of 3 marks each.",
+    "Section D: Q18 to Q20 are Case-Based Questions of 4 marks each.",
+    "Section E: Q21 to Q22 are Long Answer Type Questions of 5 marks each.",
+    "Total marks: 49. Time allowed: 92 minutes."
+  ],
+  "questions": [
+    {
+      "q_no": 1,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Power-sharing",
+      "question_text": "In Belgium, the tension between the Dutch-speaking and French-speaking communities was more acute in Brussels because:",
+      "options": [
+        "A) The Dutch-speaking people constituted a majority in the country but a minority in the capital.",
+        "B) The French-speaking people were economically weaker than the Dutch-speaking people.",
+        "C) The Dutch-speaking people were in a majority in both the country and the capital.",
+        "D) The French-speaking people demanded a separate nation-state for themselves."
+      ],
+      "correct_option": "A",
+      "explanation": "In Belgium, Dutch-speakers were $59\\%$ of the total population (majority) but only $20\\%$ in Brussels (minority), creating a unique power imbalance in the capital.",
+      "marking_scheme_points": [
+        "1 mark for identifying the correct demographic disparity in Brussels."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 2,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Power-sharing",
+      "question_text": "Which of the following is an example of 'Horizontal' distribution of power?",
+      "options": [
+        "A) Power shared between the Union Government and State Governments.",
+        "B) Power shared among different social groups like religious and linguistic groups.",
+        "C) Power shared among different organs of government such as the Legislature, Executive, and Judiciary.",
+        "D) Power shared between political parties, pressure groups, and movements."
+      ],
+      "correct_option": "C",
+      "explanation": "Horizontal distribution places different organs of government at the same level to exercise different powers, ensuring a system of checks and balances.",
+      "marking_scheme_points": [
+        "1 mark for selecting the option related to organs of government."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 3,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Power-sharing",
+      "question_text": "Consider the following statements about the 'Prudential' reason for power sharing and select the correct one:",
+      "options": [
+        "A) It emphasizes that power sharing is the very spirit of democracy.",
+        "B) It is based on a moral obligation to involve citizens in decision-making.",
+        "C) It stresses that power sharing will bring out better outcomes by reducing the possibility of conflict.",
+        "D) It suggests that power should be concentrated in one hand for quick decision-making."
+      ],
+      "correct_option": "C",
+      "explanation": "Prudential reasons are based on careful calculation of gains and losses, primarily aiming to ensure political stability and reduce social conflict.",
+      "marking_scheme_points": [
+        "1 mark for identifying the outcome-oriented nature of prudential reasons."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 4,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Easy",
+      "chapter": "Federalism",
+      "question_text": "Which of the following subjects falls under the 'Concurrent List' in the Indian Constitution?",
+      "options": [
+        "A) Defense",
+        "B) Agriculture",
+        "C) Education",
+        "D) Banking"
+      ],
+      "correct_option": "C",
+      "explanation": "Education is a subject of common interest to both the Union and State governments, thus placed in the Concurrent List.",
+      "marking_scheme_points": [
+        "1 mark for identifying Education as a concurrent subject."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 5,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Federalism",
+      "question_text": "In a 'Holding Together' federation:",
+      "options": [
+        "A) The central government tends to be more powerful vis-à-vis the states.",
+        "B) All constituent states usually have equal powers.",
+        "C) Independent states come together on their own to form a bigger unit.",
+        "D) The state governments are not answerable to the central government."
+      ],
+      "correct_option": "A",
+      "explanation": "In 'Holding Together' federations like India, a large country divides power between the center and states, with the center often retaining more authority.",
+      "marking_scheme_points": [
+        "1 mark for identifying the power dynamic in holding-together federations."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 6,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Federalism",
+      "question_text": "Assertion (A): The 1992 Constitutional Amendment was a significant step towards decentralization in India.\nReason (R): It made it constitutionally mandatory to hold regular elections to local government bodies.",
+      "options": [
+        "A) Both A and R are true and R is the correct explanation of A.",
+        "B) Both A and R are true but R is not the correct explanation of A.",
+        "C) A is true but R is false.",
+        "D) A is false but R is true."
+      ],
+      "correct_option": "A",
+      "explanation": "The amendment strengthened local bodies by providing constitutional status and mandatory elections, which directly facilitated decentralization.",
+      "marking_scheme_points": [
+        "1 mark for correctly identifying the relationship between the assertion and reason."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 7,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Federalism",
+      "question_text": "Identify the administrative unit that is governed directly by the Central Government in India:",
+      "options": [
+        "A) Linguistic States",
+        "B) Union Territories",
+        "C) Autonomous Districts",
+        "D) Special Category States"
+      ],
+      "correct_option": "B",
+      "explanation": "Union Territories are areas too small to become independent states and are administered by the Union Government.",
+      "marking_scheme_points": [
+        "1 mark for identifying Union Territories."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 8,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Easy",
+      "chapter": "Power-sharing",
+      "question_text": "Which community in Sri Lanka followed the policy of 'Majoritarianism'?",
+      "options": [
+        "A) Sri Lankan Tamils",
+        "B) Indian Tamils",
+        "C) Sinhala speakers",
+        "D) Christian community"
+      ],
+      "correct_option": "C",
+      "explanation": "The Sinhala community, being the majority ($74\\%$), established dominance through majoritarian measures after independence in $1948$.",
+      "marking_scheme_points": [
+        "1 mark for identifying the Sinhala community."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 9,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Federalism",
+      "question_text": "Who has the power to legislate on 'Residuary' subjects in India?",
+      "options": [
+        "A) State Governments",
+        "B) Local Panchayats",
+        "C) Union Government",
+        "D) Both Union and State Governments"
+      ],
+      "correct_option": "C",
+      "explanation": "According to the Indian Constitution, the Union Government has the power to legislate on subjects not mentioned in any of the three lists (Residuary subjects).",
+      "marking_scheme_points": [
+        "1 mark for identifying the Union Government's role in residuary powers."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 10,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Power-sharing",
+      "question_text": "Which of the following is NOT a feature of the Belgian model of accommodation?",
+      "options": [
+        "A) Equal number of Dutch and French-speaking ministers in the Central Government.",
+        "B) Brussels has a separate government with equal representation for both communities.",
+        "C) The State Governments are subordinate to the Central Government.",
+        "D) A 'Community Government' elected by people belonging to one language community."
+      ],
+      "correct_option": "C",
+      "explanation": "In the Belgian model, State Governments are NOT subordinate to the Central Government; they have their own powers.",
+      "marking_scheme_points": [
+        "1 mark for identifying the incorrect feature of the Belgian model."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 11,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Medium",
+      "chapter": "Power-sharing",
+      "question_text": "Why was the minority French-speaking community in Belgium relatively rich and powerful compared to the Dutch-speaking community?",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "1 mark for mentioning early access to economic development.",
+        "1 mark for mentioning early access to education."
+      ],
+      "model_answer": "The minority French-speaking community was relatively rich and powerful because they benefited from economic development and education much earlier than the Dutch-speaking community, who received these benefits much later despite being in the majority.",
+      "word_limit": "30-40 words"
+    },
+    {
+      "q_no": 12,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Easy",
+      "chapter": "Federalism",
+      "question_text": "Define 'Coming Together' federations and provide one example.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "1 mark for the definition (independent states pooling sovereignty).",
+        "1 mark for a correct example (USA, Switzerland, or Australia)."
+      ],
+      "model_answer": "'Coming Together' federations involve independent states coming together on their own to form a bigger unit, so that by pooling sovereignty and retaining identity they can increase their security. Example: USA.",
+      "word_limit": "30-40 words"
+    },
+    {
+      "q_no": 13,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Medium",
+      "chapter": "Federalism",
+      "question_text": "What is the role of the Judiciary in a federal system like India?",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "1 mark for mentioning the role as an umpire/interpreter of the Constitution.",
+        "1 mark for mentioning dispute resolution between different levels of government."
+      ],
+      "model_answer": "The Judiciary plays the role of an umpire in a federal system. It interprets the Constitution and has the power to settle disputes that arise between different levels of government (Union and State) regarding the exercise of their respective powers.",
+      "word_limit": "30-40 words"
+    },
+    {
+      "q_no": 14,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Hard",
+      "chapter": "Power-sharing",
+      "question_text": "How does power sharing among different political parties and pressure groups help in a democracy?",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "1 mark for mentioning competition ensuring power does not remain in one hand.",
+        "1 mark for mentioning the formation of coalition governments."
+      ],
+      "model_answer": "Power sharing among political parties ensures that power does not remain in one hand. In the long run, power is shared among different political parties that represent different ideologies and social groups, often leading to coalition governments where multiple parties share power.",
+      "word_limit": "30-40 words"
+    },
+    {
+      "q_no": 15,
+      "section": "Section C",
+      "type": "written",
+      "marks": 3,
+      "level": "Medium",
+      "chapter": "Power-sharing",
+      "question_text": "Compare the ethnic composition of Belgium and Sri Lanka.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "1.5 marks for Belgium's composition (Dutch $59\\%$, French $40\\%$, German $1\\%$).",
+        "1.5 marks for Sri Lanka's composition (Sinhala $74\\%$, Tamils $18\\%$, others $8\\%$)."
+      ],
+      "model_answer": "Belgium: $59\\%$ live in the Flemish region and speak Dutch, $40\\%$ live in the Wallonia region and speak French, and $1\\%$ speak German. In Brussels, $80\\%$ are French-speaking and $20\\%$ are Dutch-speaking.\nSri Lanka: $74\\%$ are Sinhala-speakers and $18\\%$ are Tamil-speakers (divided into Sri Lankan Tamils and Indian Tamils). The rest are Christians and Muslims.",
+      "word_limit": "60 words"
+    },
+    {
+      "q_no": 16,
+      "section": "Section C",
+      "type": "written",
+      "marks": 3,
+      "level": "Hard",
+      "chapter": "Federalism",
+      "question_text": "Explain any three major steps taken towards decentralization in India in $1992$.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "1 mark for mandatory regular elections.",
+        "1 mark for reservation of seats for SC/ST/OBC.",
+        "1 mark for reservation for women ($1/3^{rd}$) or State Election Commission."
+      ],
+      "model_answer": "Three steps taken in $1992$ were: 1. It became constitutionally mandatory to hold regular elections to local government bodies. 2. Seats were reserved in the elected bodies for Scheduled Castes, Scheduled Tribes, and Other Backward Classes. 3. At least one-third of all positions were reserved for women.",
+      "word_limit": "60 words"
+    },
+    {
+      "q_no": 17,
+      "section": "Section C",
+      "type": "written",
+      "marks": 3,
+      "level": "Medium",
+      "chapter": "Power-sharing",
+      "question_text": "Describe the 'Community Government' in Belgium and its significance.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "1 mark for who elects it (people belonging to one language community).",
+        "1 mark for its powers (cultural, educational, and language issues).",
+        "1 mark for its significance in avoiding social conflict."
+      ],
+      "model_answer": "The 'Community Government' is elected by people belonging to one language community—Dutch, French, and German-speaking—no matter where they live. This government has the power regarding cultural, educational, and language-related issues. It helps in protecting the interests of linguistic minorities and prevents social strife.",
+      "word_limit": "60 words"
+    },
+    {
+      "q_no": 18,
+      "section": "Section D",
+      "type": "written",
+      "marks": 4,
+      "level": "Medium",
+      "chapter": "Power-sharing",
+      "question_text": "Read the passage and answer the questions:\n'The Sri Lankan Tamils launched parties and struggles for the recognition of Tamil as an official language, for regional autonomy and equality of opportunity in securing education and jobs. But their demand for more autonomy to provinces populated by the Tamils was repeatedly denied. By $1980$s several political organisations were formed demanding an independent Tamil Eelam (state) in northern and eastern parts of Sri Lanka.'\n\n1. Why did Sri Lankan Tamils demand an independent state? (1M)\n2. Name the policy that led to the alienation of Tamils. (1M)\n3. What were the long-term consequences of this conflict on Sri Lanka? (2M)",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "1 mark for mentioning denial of autonomy/rights.",
+        "1 mark for 'Majoritarianism'.",
+        "2 marks for mentioning Civil War and its impact on social/economic life."
+      ],
+      "model_answer": "1. They demanded an independent state because their demands for regional autonomy, language recognition, and equal opportunities were repeatedly denied by the Sinhala-led government.\n2. The policy of Majoritarianism.\n3. The conflict turned into a bloody Civil War, causing thousands of deaths on both sides, forcing families to flee as refugees, and causing a terrible setback to the social, cultural, and economic life of the country.",
+      "word_limit": "100 words"
+    },
+    {
+      "q_no": 19,
+      "section": "Section D",
+      "type": "written",
+      "marks": 4,
+      "level": "Hard",
+      "chapter": "Federalism",
+      "question_text": "Read the passage and answer the questions:\n'The Constitution of India originally provided for a two-tier system of government, the Union Government and the State Governments. Later, a third tier of federalism was added in the form of Panchayats and Municipalities. As in any federation, these different tiers enjoy separate jurisdiction. The Constitution clearly provided a three-fold distribution of legislative powers between the Union Government and the State Governments.'\n\n1. Which list includes subjects like Police, Trade, and Commerce? (1M)\n2. What happens if there is a conflict between Union and State laws on a Concurrent subject? (1M)\n3. Why was the third tier of government added to the Indian federal structure? (2M)",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "1 mark for 'State List'.",
+        "1 mark for 'Union law prevails'.",
+        "2 marks for mentioning effective problem solving at the local level and decentralization."
+      ],
+      "model_answer": "1. The State List.\n2. In case of a conflict, the law made by the Union Government prevails.\n3. The third tier was added because a vast country like India cannot be run only through two tiers. Local people have better knowledge of local problems and better ideas on where to spend money and how to manage things more efficiently, promoting direct democratic participation.",
+      "word_limit": "100 words"
+    },
+    {
+      "q_no": 20,
+      "section": "Section D",
+      "type": "written",
+      "marks": 4,
+      "level": "Medium",
+      "chapter": "Federalism",
+      "question_text": "Read the passage and answer the questions:\n'The creation of linguistic states was the first and a major test for democratic politics in our country. Many old states have vanished and many new states have been created. Areas, boundaries and names of the states have been changed. In $1947$, the boundaries of several old states of India were changed in order to create new states. This was done to ensure that people who spoke the same language lived in the same state.'\n\n1. What was the primary basis for the creation of new states in India in $1947$? (1M)\n2. Mention one state created on the basis of culture or ethnicity rather than language. (1M)\n3. How did the creation of linguistic states help the Indian administration? (2M)",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "1 mark for 'Language'.",
+        "1 mark for 'Nagaland/Uttarakhand/Jharkhand'.",
+        "2 marks for mentioning national unity and ease of administration."
+      ],
+      "model_answer": "1. The primary basis was language, to ensure people speaking the same language lived together.\n2. Nagaland (or Uttarakhand/Jharkhand).\n3. It actually made the country more united and made administration easier by grouping people with similar linguistic and cultural backgrounds together, reducing friction and improving communication between the government and the governed.",
+      "word_limit": "100 words"
+    },
+    {
+      "q_no": 21,
+      "section": "Section E",
+      "type": "written",
+      "marks": 5,
+      "level": "Hard",
+      "chapter": "Power-sharing",
+      "question_text": "'Power sharing is the very spirit of democracy.' Justify this statement with five suitable arguments.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "1 mark for reducing social conflict.",
+        "1 mark for political stability.",
+        "1 mark for the moral value of involving citizens.",
+        "1 mark for legitimate government through participation.",
+        "1 mark for protecting the interests of minorities."
+      ],
+      "model_answer": "Power sharing is essential for democracy for the following reasons:\n1. It reduces the possibility of conflict between social groups, as social conflict often leads to violence and political instability.\n2. It ensures the stability of political order by distributing power across different levels and organs.\n3. It is the 'spirit of democracy' because a democratic rule involves sharing power with those affected by its exercise and who have to live with its effects.\n4. People have a right to be consulted on how they are to be governed, making the government more legitimate.\n5. It prevents the tyranny of the majority, which is not just oppressive for the minority but often brings ruin to the majority as well.",
+      "word_limit": "120 words"
+    },
+    {
+      "q_no": 22,
+      "section": "Section E",
+      "type": "written",
+      "marks": 5,
+      "level": "Medium",
+      "chapter": "Federalism",
+      "question_text": "Explain the five key features of federalism that make India a federal country.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "1 mark for Two or more levels of government.",
+        "1 mark for Separate jurisdictions.",
+        "1 mark for Constitutional guarantee of authority.",
+        "1 mark for Consent of both levels for constitutional changes.",
+        "1 mark for Financial autonomy/Sources of revenue."
+      ],
+      "model_answer": "The key features of federalism in India are:\n1. Two or more levels of government: India has a Union government, State governments, and Local governments.\n2. Separate Jurisdictions: Each tier has its own jurisdiction in specific matters of legislation, taxation, and administration, as defined by the three lists.\n3. Constitutional Guarantee: The existence and authority of each tier of government are constitutionally guaranteed.\n4. Rigid Constitution: Fundamental provisions of the constitution cannot be unilaterally changed by one level of government; consent of both levels is required.\n5. Financial Autonomy: Sources of revenue for each level of government are clearly specified to ensure its financial independence and smooth functioning.",
+      "word_limit": "120 words"
+    }
+  ],
+  "status": "completed",
+  "evaluation": {
+    "completed_at": "2026-12-29T20:04:44",
+    "time_taken_sec": 5057,
+    "time_taken_min": 84.28,
+    "mcq_score": 9.0,
+    "mcq_max": 10.0,
+    "written_score": 13.0,
+    "written_max": 39.0,
+    "total_score": 22.0,
+    "max_marks": 49.0,
+    "percentage": 44.9,
+    "uploaded_sheets": [
+      "1_IMG_1928.HEIC",
+      "2_IMG_1929.HEIC"
+    ],
+    "mcq_results": [
+      {
+        "q_no": 1,
+        "chapter": "Power-sharing",
+        "level": "Medium",
+        "question_text": "In Belgium, the tension between the Dutch-speaking and French-speaking communities was more acute in Brussels because:",
+        "chosen": "A",
+        "chosen_text": "A) The Dutch-speaking people constituted a majority in the country but a minority in the capital.",
+        "correct": "A",
+        "correct_text": "A) The Dutch-speaking people constituted a majority in the country but a minority in the capital.",
+        "explanation": "In Belgium, Dutch-speakers were $59\\%$ of the total population (majority) but only $20\\%$ in Brussels (minority), creating a unique power imbalance in the capital.",
+        "time_spent_sec": 48,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 2,
+        "chapter": "Power-sharing",
+        "level": "Medium",
+        "question_text": "Which of the following is an example of 'Horizontal' distribution of power?",
+        "chosen": "C",
+        "chosen_text": "C) Power shared among different organs of government such as the Legislature, Executive, and Judiciary.",
+        "correct": "C",
+        "correct_text": "C) Power shared among different organs of government such as the Legislature, Executive, and Judiciary.",
+        "explanation": "Horizontal distribution places different organs of government at the same level to exercise different powers, ensuring a system of checks and balances.",
+        "time_spent_sec": 120,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 3,
+        "chapter": "Power-sharing",
+        "level": "Hard",
+        "question_text": "Consider the following statements about the 'Prudential' reason for power sharing and select the correct one:",
+        "chosen": "C",
+        "chosen_text": "C) It stresses that power sharing will bring out better outcomes by reducing the possibility of conflict.",
+        "correct": "C",
+        "correct_text": "C) It stresses that power sharing will bring out better outcomes by reducing the possibility of conflict.",
+        "explanation": "Prudential reasons are based on careful calculation of gains and losses, primarily aiming to ensure political stability and reduce social conflict.",
+        "time_spent_sec": 34,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 4,
+        "chapter": "Federalism",
+        "level": "Easy",
+        "question_text": "Which of the following subjects falls under the 'Concurrent List' in the Indian Constitution?",
+        "chosen": "C",
+        "chosen_text": "C) Education",
+        "correct": "C",
+        "correct_text": "C) Education",
+        "explanation": "Education is a subject of common interest to both the Union and State governments, thus placed in the Concurrent List.",
+        "time_spent_sec": 48,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 5,
+        "chapter": "Federalism",
+        "level": "Medium",
+        "question_text": "In a 'Holding Together' federation:",
+        "chosen": "A",
+        "chosen_text": "A) The central government tends to be more powerful vis-à-vis the states.",
+        "correct": "A",
+        "correct_text": "A) The central government tends to be more powerful vis-à-vis the states.",
+        "explanation": "In 'Holding Together' federations like India, a large country divides power between the center and states, with the center often retaining more authority.",
+        "time_spent_sec": 177,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 6,
+        "chapter": "Federalism",
+        "level": "Hard",
+        "question_text": "Assertion (A): The 1992 Constitutional Amendment was a significant step towards decentralization in India.\nReason (R): It made it constitutionally mandatory to hold regular elections to local government bodies.",
+        "chosen": "A",
+        "chosen_text": "A) Both A and R are true and R is the correct explanation of A.",
+        "correct": "A",
+        "correct_text": "A) Both A and R are true and R is the correct explanation of A.",
+        "explanation": "The amendment strengthened local bodies by providing constitutional status and mandatory elections, which directly facilitated decentralization.",
+        "time_spent_sec": 202,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 7,
+        "chapter": "Federalism",
+        "level": "Medium",
+        "question_text": "Identify the administrative unit that is governed directly by the Central Government in India:",
+        "chosen": "B",
+        "chosen_text": "B) Union Territories",
+        "correct": "B",
+        "correct_text": "B) Union Territories",
+        "explanation": "Union Territories are areas too small to become independent states and are administered by the Union Government.",
+        "time_spent_sec": 20,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 8,
+        "chapter": "Power-sharing",
+        "level": "Easy",
+        "question_text": "Which community in Sri Lanka followed the policy of 'Majoritarianism'?",
+        "chosen": "C",
+        "chosen_text": "C) Sinhala speakers",
+        "correct": "C",
+        "correct_text": "C) Sinhala speakers",
+        "explanation": "The Sinhala community, being the majority ($74\\%$), established dominance through majoritarian measures after independence in $1948$.",
+        "time_spent_sec": 28,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 9,
+        "chapter": "Federalism",
+        "level": "Medium",
+        "question_text": "Who has the power to legislate on 'Residuary' subjects in India?",
+        "chosen": "D",
+        "chosen_text": "D) Both Union and State Governments",
+        "correct": "C",
+        "correct_text": "C) Union Government",
+        "explanation": "According to the Indian Constitution, the Union Government has the power to legislate on subjects not mentioned in any of the three lists (Residuary subjects).",
+        "time_spent_sec": 95,
+        "marks_awarded": 0.0,
+        "max_marks": 1.0,
+        "is_correct": false
+      },
+      {
+        "q_no": 10,
+        "chapter": "Power-sharing",
+        "level": "Hard",
+        "question_text": "Which of the following is NOT a feature of the Belgian model of accommodation?",
+        "chosen": "C",
+        "chosen_text": "C) The State Governments are subordinate to the Central Government.",
+        "correct": "C",
+        "correct_text": "C) The State Governments are subordinate to the Central Government.",
+        "explanation": "In the Belgian model, State Governments are NOT subordinate to the Central Government; they have their own powers.",
+        "time_spent_sec": 0,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      }
+    ],
+    "written_evaluations": [
+      {
+        "q_no": 11,
+        "marks_awarded": 0.5,
+        "max_marks": 2,
+        "what_was_correct": "The student correctly identified the geographical distribution (capital vs outskirts) and the nature of work (primary vs better work).",
+        "what_was_missing_or_wrong": "The answer failed to mention the specific keywords required by the marking scheme: 'early access to economic development' and 'early access to education'.",
+        "cbse_improvement_tip": "Always use technical terms from the NCERT textbook like 'economic development' and 'education' to secure full marks in Social Science.",
+        "suggested_exact_answer": "The minority French-speaking community was relatively rich and powerful because they benefited from economic development and education much earlier than the Dutch-speaking community.",
+        "chapter": "Power-sharing",
+        "level": "Medium",
+        "question_text": "Why was the minority French-speaking community in Belgium relatively rich and powerful compared to the Dutch-speaking community?",
+        "marking_scheme_points": [
+          "1 mark for mentioning early access to economic development.",
+          "1 mark for mentioning early access to education."
+        ],
+        "model_answer": "The minority French-speaking community was relatively rich and powerful because they benefited from economic development and education much earlier than the Dutch-speaking community, who received these benefits much later despite being in the majority.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 12,
+        "marks_awarded": 1.5,
+        "max_marks": 2,
+        "what_was_correct": "The student correctly identified that states come together to form a unit and provided the correct example (USA).",
+        "what_was_missing_or_wrong": "The definition lacked the crucial technical phrase 'pooling sovereignty and retaining identity'.",
+        "cbse_improvement_tip": "In definitions of political systems, terms like 'sovereignty' and 'identity' are essential for a complete answer.",
+        "suggested_exact_answer": "Coming Together federations involve independent states coming together on their own to form a bigger unit, so that by pooling sovereignty and retaining identity they can increase their security. Example: USA.",
+        "chapter": "Federalism",
+        "level": "Easy",
+        "question_text": "Define 'Coming Together' federations and provide one example.",
+        "marking_scheme_points": [
+          "1 mark for the definition (independent states pooling sovereignty).",
+          "1 mark for a correct example (USA, Switzerland, or Australia)."
+        ],
+        "model_answer": "'Coming Together' federations involve independent states coming together on their own to form a bigger unit, so that by pooling sovereignty and retaining identity they can increase their security. Example: USA.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 13,
+        "marks_awarded": 2.0,
+        "max_marks": 2,
+        "what_was_correct": "The student accurately identified the role of the Judiciary as an 'umpire' and its role in resolving conflicts between the Union and State governments.",
+        "what_was_missing_or_wrong": "None. The answer covers both key points of the marking scheme.",
+        "cbse_improvement_tip": "Excellent use of the term 'umpire'. To make it even better, you could add that it 'interprets the Constitution'.",
+        "suggested_exact_answer": "The Judiciary acts as an umpire in a federal system. It interprets the Constitution and settles disputes that arise between different levels of government regarding the exercise of their powers.",
+        "chapter": "Federalism",
+        "level": "Medium",
+        "question_text": "What is the role of the Judiciary in a federal system like India?",
+        "marking_scheme_points": [
+          "1 mark for mentioning the role as an umpire/interpreter of the Constitution.",
+          "1 mark for mentioning dispute resolution between different levels of government."
+        ],
+        "model_answer": "The Judiciary plays the role of an umpire in a federal system. It interprets the Constitution and has the power to settle disputes that arise between different levels of government (Union and State) regarding the exercise of their respective powers.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 14,
+        "marks_awarded": 0.0,
+        "max_marks": 2,
+        "what_was_correct": "Not attempted.",
+        "what_was_missing_or_wrong": "The question was left blank.",
+        "cbse_improvement_tip": "Never leave a question unattempted. Even writing about 'coalition governments' or 'competition' could have earned partial marks.",
+        "suggested_exact_answer": "Power sharing ensures power does not remain in one hand. It allows different parties representing different ideologies to share power, often through coalition governments.",
+        "chapter": "Power-sharing",
+        "level": "Hard",
+        "question_text": "How does power sharing among different political parties and pressure groups help in a democracy?",
+        "marking_scheme_points": [
+          "1 mark for mentioning competition ensuring power does not remain in one hand.",
+          "1 mark for mentioning the formation of coalition governments."
+        ],
+        "model_answer": "Power sharing among political parties ensures that power does not remain in one hand. In the long run, power is shared among different political parties that represent different ideologies and social groups, often leading to coalition governments where multiple parties share power.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 15,
+        "marks_awarded": 2.5,
+        "max_marks": 3,
+        "what_was_correct": "The student correctly identified the regional distribution in Belgium (Flemish/Walloon) and the basic percentages for Sri Lanka.",
+        "what_was_missing_or_wrong": "Minor inaccuracies in percentages (60% Dutch instead of 59%; 72% Sinhala instead of 74%). The German-speaking minority (1%) in Belgium was omitted.",
+        "cbse_improvement_tip": "Try to memorize the exact percentages for ethnic composition as they are frequently asked in 3-mark questions.",
+        "suggested_exact_answer": "Belgium: 59% Dutch-speakers (Flemish), 40% French-speakers (Wallonia), 1% German-speakers. Sri Lanka: 74% Sinhala-speakers, 18% Tamil-speakers, and 8% others (Christians/Muslims).",
+        "chapter": "Power-sharing",
+        "level": "Medium",
+        "question_text": "Compare the ethnic composition of Belgium and Sri Lanka.",
+        "marking_scheme_points": [
+          "1.5 marks for Belgium's composition (Dutch $59\\%$, French $40\\%$, German $1\\%$).",
+          "1.5 marks for Sri Lanka's composition (Sinhala $74\\%$, Tamils $18\\%$, others $8\\%$)."
+        ],
+        "model_answer": "Belgium: $59\\%$ live in the Flemish region and speak Dutch, $40\\%$ live in the Wallonia region and speak French, and $1\\%$ speak German. In Brussels, $80\\%$ are French-speaking and $20\\%$ are Dutch-speaking.\nSri Lanka: $74\\%$ are Sinhala-speakers and $18\\%$ are Tamil-speakers (divided into Sri Lankan Tamils and Indian Tamils). The rest are Christians and Muslims.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 16,
+        "marks_awarded": 0.5,
+        "max_marks": 3,
+        "what_was_correct": "The student understood the general concept of creating local government for grassroots decision-making.",
+        "what_was_missing_or_wrong": "Failed to mention the specific legal steps of the 1992 amendment: mandatory elections, seat reservations for SC/ST/OBC, and 1/3rd reservation for women.",
+        "cbse_improvement_tip": "For questions on 'steps' or 'amendments', you must list the specific provisions of the law.",
+        "suggested_exact_answer": "1. Mandatory regular elections to local bodies. 2. Reservation of seats for SC, ST, and OBCs. 3. At least one-third of all positions reserved for women.",
+        "chapter": "Federalism",
+        "level": "Hard",
+        "question_text": "Explain any three major steps taken towards decentralization in India in $1992$.",
+        "marking_scheme_points": [
+          "1 mark for mandatory regular elections.",
+          "1 mark for reservation of seats for SC/ST/OBC.",
+          "1 mark for reservation for women ($1/3^{rd}$) or State Election Commission."
+        ],
+        "model_answer": "Three steps taken in $1992$ were: 1. It became constitutionally mandatory to hold regular elections to local government bodies. 2. Seats were reserved in the elected bodies for Scheduled Castes, Scheduled Tribes, and Other Backward Classes. 3. At least one-third of all positions were reserved for women.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 17,
+        "marks_awarded": 1.5,
+        "max_marks": 3,
+        "what_was_correct": "Correctly identified that it is elected by people of one language community and mentioned its significance in strengthening federalism.",
+        "what_was_missing_or_wrong": "Did not specify the powers of this government (cultural, educational, and language-related issues).",
+        "cbse_improvement_tip": "When describing a specific 'type' of government, always list its specific areas of jurisdiction or power.",
+        "suggested_exact_answer": "Community Government is elected by people belonging to one language community. It has the power regarding cultural, educational, and language-related issues, which helps avoid social conflict.",
+        "chapter": "Power-sharing",
+        "level": "Medium",
+        "question_text": "Describe the 'Community Government' in Belgium and its significance.",
+        "marking_scheme_points": [
+          "1 mark for who elects it (people belonging to one language community).",
+          "1 mark for its powers (cultural, educational, and language issues).",
+          "1 mark for its significance in avoiding social conflict."
+        ],
+        "model_answer": "The 'Community Government' is elected by people belonging to one language community—Dutch, French, and German-speaking—no matter where they live. This government has the power regarding cultural, educational, and language-related issues. It helps in protecting the interests of linguistic minorities and prevents social strife.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 18,
+        "marks_awarded": 1.0,
+        "max_marks": 4,
+        "what_was_correct": "Correctly identified 'Majoritarianism' as the cause of alienation in the first sub-question.",
+        "what_was_missing_or_wrong": "Sub-questions 2 and 3 were not clearly answered or were missing from the sheet.",
+        "cbse_improvement_tip": "Label sub-questions (1, 2, 3) clearly to ensure the examiner can award marks for each part of a case-based question.",
+        "suggested_exact_answer": "1. Demands for autonomy and language recognition were denied. 2. Policy of Majoritarianism. 3. Led to a Civil War, causing thousands of deaths and a setback to social and economic life.",
+        "chapter": "Power-sharing",
+        "level": "Medium",
+        "question_text": "Read the passage and answer the questions:\n'The Sri Lankan Tamils launched parties and struggles for the recognition of Tamil as an official language, for regional autonomy and equality of opportunity in securing education and jobs. But their demand for more autonomy to provinces populated by the Tamils was repeatedly denied. By $1980$s several political organisations were formed demanding an independent Tamil Eelam (state) in northern and eastern parts of Sri Lanka.'\n\n1. Why did Sri Lankan Tamils demand an independent state? (1M)\n2. Name the policy that led to the alienation of Tamils. (1M)\n3. What were the long-term consequences of this conflict on Sri Lanka? (2M)",
+        "marking_scheme_points": [
+          "1 mark for mentioning denial of autonomy/rights.",
+          "1 mark for 'Majoritarianism'.",
+          "2 marks for mentioning Civil War and its impact on social/economic life."
+        ],
+        "model_answer": "1. They demanded an independent state because their demands for regional autonomy, language recognition, and equal opportunities were repeatedly denied by the Sinhala-led government.\n2. The policy of Majoritarianism.\n3. The conflict turned into a bloody Civil War, causing thousands of deaths on both sides, forcing families to flee as refugees, and causing a terrible setback to the social, cultural, and economic life of the country.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 19,
+        "marks_awarded": 0.0,
+        "max_marks": 4,
+        "what_was_correct": "Not attempted.",
+        "what_was_missing_or_wrong": "The question was not found in the uploaded sheets.",
+        "cbse_improvement_tip": "Case-based questions are scoring; always attempt them by referring back to the provided passage.",
+        "suggested_exact_answer": "1. State List. 2. Union law prevails. 3. To handle local problems efficiently and promote direct democratic participation.",
+        "chapter": "Federalism",
+        "level": "Hard",
+        "question_text": "Read the passage and answer the questions:\n'The Constitution of India originally provided for a two-tier system of government, the Union Government and the State Governments. Later, a third tier of federalism was added in the form of Panchayats and Municipalities. As in any federation, these different tiers enjoy separate jurisdiction. The Constitution clearly provided a three-fold distribution of legislative powers between the Union Government and the State Governments.'\n\n1. Which list includes subjects like Police, Trade, and Commerce? (1M)\n2. What happens if there is a conflict between Union and State laws on a Concurrent subject? (1M)\n3. Why was the third tier of government added to the Indian federal structure? (2M)",
+        "marking_scheme_points": [
+          "1 mark for 'State List'.",
+          "1 mark for 'Union law prevails'.",
+          "2 marks for mentioning effective problem solving at the local level and decentralization."
+        ],
+        "model_answer": "1. The State List.\n2. In case of a conflict, the law made by the Union Government prevails.\n3. The third tier was added because a vast country like India cannot be run only through two tiers. Local people have better knowledge of local problems and better ideas on where to spend money and how to manage things more efficiently, promoting direct democratic participation.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 20,
+        "marks_awarded": 0.0,
+        "max_marks": 4,
+        "what_was_correct": "Not attempted.",
+        "what_was_missing_or_wrong": "The question was not found in the uploaded sheets.",
+        "cbse_improvement_tip": "Linguistic states is a high-weightage topic; ensure you review the administrative benefits of this policy.",
+        "suggested_exact_answer": "1. Language. 2. Nagaland. 3. It made the country more united and administration easier.",
+        "chapter": "Federalism",
+        "level": "Medium",
+        "question_text": "Read the passage and answer the questions:\n'The creation of linguistic states was the first and a major test for democratic politics in our country. Many old states have vanished and many new states have been created. Areas, boundaries and names of the states have been changed. In $1947$, the boundaries of several old states of India were changed in order to create new states. This was done to ensure that people who spoke the same language lived in the same state.'\n\n1. What was the primary basis for the creation of new states in India in $1947$? (1M)\n2. Mention one state created on the basis of culture or ethnicity rather than language. (1M)\n3. How did the creation of linguistic states help the Indian administration? (2M)",
+        "marking_scheme_points": [
+          "1 mark for 'Language'.",
+          "1 mark for 'Nagaland/Uttarakhand/Jharkhand'.",
+          "2 marks for mentioning national unity and ease of administration."
+        ],
+        "model_answer": "1. The primary basis was language, to ensure people speaking the same language lived together.\n2. Nagaland (or Uttarakhand/Jharkhand).\n3. It actually made the country more united and made administration easier by grouping people with similar linguistic and cultural backgrounds together, reducing friction and improving communication between the government and the governed.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 21,
+        "marks_awarded": 0.0,
+        "max_marks": 5,
+        "what_was_correct": "Not attempted.",
+        "what_was_missing_or_wrong": "The question was not found in the uploaded sheets.",
+        "cbse_improvement_tip": "For 5-mark questions, use bullet points to cover both 'Prudential' and 'Moral' reasons for power sharing.",
+        "suggested_exact_answer": "Power sharing is the spirit of democracy because: 1. It reduces social conflict. 2. Ensures political stability. 3. Involves those affected by power. 4. Increases government legitimacy. 5. Prevents tyranny of the majority.",
+        "chapter": "Power-sharing",
+        "level": "Hard",
+        "question_text": "'Power sharing is the very spirit of democracy.' Justify this statement with five suitable arguments.",
+        "marking_scheme_points": [
+          "1 mark for reducing social conflict.",
+          "1 mark for political stability.",
+          "1 mark for the moral value of involving citizens.",
+          "1 mark for legitimate government through participation.",
+          "1 mark for protecting the interests of minorities."
+        ],
+        "model_answer": "Power sharing is essential for democracy for the following reasons:\n1. It reduces the possibility of conflict between social groups, as social conflict often leads to violence and political instability.\n2. It ensures the stability of political order by distributing power across different levels and organs.\n3. It is the 'spirit of democracy' because a democratic rule involves sharing power with those affected by its exercise and who have to live with its effects.\n4. People have a right to be consulted on how they are to be governed, making the government more legitimate.\n5. It prevents the tyranny of the majority, which is not just oppressive for the minority but often brings ruin to the majority as well.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 22,
+        "marks_awarded": 3.5,
+        "max_marks": 5,
+        "what_was_correct": "The student correctly listed: two or more levels, separate jurisdictions, sources of income (financial autonomy), and the role of the court.",
+        "what_was_missing_or_wrong": "Missed the point about 'Rigid Constitution' (consent of both levels for changes). The explanation for the court was slightly repetitive of Q13.",
+        "cbse_improvement_tip": "To get 5/5, ensure you have five distinct points. Mentioning that 'fundamental provisions cannot be changed unilaterally' is a key feature of Indian federalism.",
+        "suggested_exact_answer": "1. Two or more levels of government. 2. Separate jurisdictions for each tier. 3. Constitutional guarantee of authority. 4. Consent of both levels for constitutional changes. 5. Specified sources of revenue for financial autonomy.",
+        "chapter": "Federalism",
+        "level": "Medium",
+        "question_text": "Explain the five key features of federalism that make India a federal country.",
+        "marking_scheme_points": [
+          "1 mark for Two or more levels of government.",
+          "1 mark for Separate jurisdictions.",
+          "1 mark for Constitutional guarantee of authority.",
+          "1 mark for Consent of both levels for constitutional changes.",
+          "1 mark for Financial autonomy/Sources of revenue."
+        ],
+        "model_answer": "The key features of federalism in India are:\n1. Two or more levels of government: India has a Union government, State governments, and Local governments.\n2. Separate Jurisdictions: Each tier has its own jurisdiction in specific matters of legislation, taxation, and administration, as defined by the three lists.\n3. Constitutional Guarantee: The existence and authority of each tier of government are constitutionally guaranteed.\n4. Rigid Constitution: Fundamental provisions of the constitution cannot be unilaterally changed by one level of government; consent of both levels is required.\n5. Financial Autonomy: Sources of revenue for each level of government are clearly specified to ensure its financial independence and smooth functioning.",
+        "time_spent_sec": 0
+      }
+    ],
+    "overall_written_feedback": "Your handwriting is legible and your presentation using bullet points is good. You have a strong grasp of conceptual terms like 'umpire' and 'majoritarianism,' but you need to focus on memorizing specific constitutional provisions and exact percentages. Ensure you attempt all sections, especially the high-weightage 5-mark and case-based questions, to improve your overall score."
+  }
+}
