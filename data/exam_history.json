@@ -1936,5 +1936,303 @@
         "is_correct": false
       }
     ]
+  },
+  {
+    "exam_id": "exam_20261230_140110_2803db",
+    "completed_at": "2026-12-30T15:31:06",
+    "title": "CBSE Class 10 Science - Unit 1: Chemical Reactions and Equations (Session 2026-27)",
+    "subject": "Science",
+    "chapters": [
+      "Ch 1: Chemical Reactions and Equations"
+    ],
+    "score": 45.0,
+    "max_marks": 54.0,
+    "percentage": 83.3,
+    "time_taken_min": 89.48,
+    "duration_min": 101,
+    "question_timings": [
+      {
+        "q_no": 1,
+        "marks": 1.0,
+        "level": "Easy",
+        "chapter": "Chemical Reactions and Equations",
+        "time_sec": 103,
+        "visits": 1,
+        "answered_at_sec": 50,
+        "is_correct": true
+      },
+      {
+        "q_no": 2,
+        "marks": 1.0,
+        "level": "Medium",
+        "chapter": "Chemical Reactions and Equations",
+        "time_sec": 36,
+        "visits": 1,
+        "answered_at_sec": 153,
+        "is_correct": true
+      },
+      {
+        "q_no": 3,
+        "marks": 1.0,
+        "level": "Medium",
+        "chapter": "Chemical Reactions and Equations",
+        "time_sec": 60,
+        "visits": 1,
+        "answered_at_sec": 189,
+        "is_correct": true
+      },
+      {
+        "q_no": 4,
+        "marks": 1.0,
+        "level": "Hard",
+        "chapter": "Chemical Reactions and Equations",
+        "time_sec": 26,
+        "visits": 1,
+        "answered_at_sec": 249,
+        "is_correct": true
+      },
+      {
+        "q_no": 5,
+        "marks": 1.0,
+        "level": "Medium",
+        "chapter": "Chemical Reactions and Equations",
+        "time_sec": 23,
+        "visits": 1,
+        "answered_at_sec": 275,
+        "is_correct": true
+      },
+      {
+        "q_no": 6,
+        "marks": 1.0,
+        "level": "Easy",
+        "chapter": "Chemical Reactions and Equations",
+        "time_sec": 25,
+        "visits": 1,
+        "answered_at_sec": 298,
+        "is_correct": true
+      },
+      {
+        "q_no": 7,
+        "marks": 1.0,
+        "level": "Hard",
+        "chapter": "Chemical Reactions and Equations",
+        "time_sec": 29,
+        "visits": 1,
+        "answered_at_sec": 322,
+        "is_correct": true
+      },
+      {
+        "q_no": 8,
+        "marks": 1.0,
+        "level": "Medium",
+        "chapter": "Chemical Reactions and Equations",
+        "time_sec": 17,
+        "visits": 1,
+        "answered_at_sec": 352,
+        "is_correct": true
+      },
+      {
+        "q_no": 9,
+        "marks": 1.0,
+        "level": "Medium",
+        "chapter": "Chemical Reactions and Equations",
+        "time_sec": 12,
+        "visits": 1,
+        "answered_at_sec": 369,
+        "is_correct": true
+      },
+      {
+        "q_no": 10,
+        "marks": 1.0,
+        "level": "Medium",
+        "chapter": "Chemical Reactions and Equations",
+        "time_sec": 92,
+        "visits": 1,
+        "answered_at_sec": 380,
+        "is_correct": true
+      },
+      {
+        "q_no": 11,
+        "marks": 1.0,
+        "level": "Hard",
+        "chapter": "Chemical Reactions and Equations",
+        "time_sec": 6,
+        "visits": 1,
+        "answered_at_sec": 472,
+        "is_correct": false
+      },
+      {
+        "q_no": 12,
+        "marks": 1.0,
+        "level": "Medium",
+        "chapter": "Chemical Reactions and Equations",
+        "time_sec": 87,
+        "visits": 1,
+        "answered_at_sec": 520,
+        "is_correct": false
+      },
+      {
+        "q_no": 13,
+        "marks": 1.0,
+        "level": "Medium",
+        "chapter": "Chemical Reactions and Equations",
+        "time_sec": 19,
+        "visits": 1,
+        "answered_at_sec": 565,
+        "is_correct": true
+      },
+      {
+        "q_no": 14,
+        "marks": 1.0,
+        "level": "Hard",
+        "chapter": "Chemical Reactions and Equations",
+        "time_sec": 39,
+        "visits": 1,
+        "answered_at_sec": 584,
+        "is_correct": true
+      },
+      {
+        "q_no": 15,
+        "marks": 1.0,
+        "level": "Medium",
+        "chapter": "Chemical Reactions and Equations",
+        "time_sec": 0,
+        "visits": 1,
+        "answered_at_sec": 623,
+        "is_correct": true
+      },
+      {
+        "q_no": 16,
+        "marks": 2.0,
+        "level": "Medium",
+        "chapter": "Chemical Reactions and Equations",
+        "time_sec": 0,
+        "visits": 0,
+        "marked_answered": true,
+        "answered_at_sec": 1106,
+        "is_correct": true
+      },
+      {
+        "q_no": 17,
+        "marks": 2.0,
+        "level": "Medium",
+        "chapter": "Chemical Reactions and Equations",
+        "time_sec": 1,
+        "visits": 1,
+        "marked_answered": true,
+        "answered_at_sec": 1218,
+        "is_correct": false
+      },
+      {
+        "q_no": 18,
+        "marks": 2.0,
+        "level": "Hard",
+        "chapter": "Chemical Reactions and Equations",
+        "time_sec": 244,
+        "visits": 1,
+        "marked_answered": true,
+        "answered_at_sec": 1481,
+        "is_correct": true
+      },
+      {
+        "q_no": 19,
+        "marks": 2.0,
+        "level": "Easy",
+        "chapter": "Chemical Reactions and Equations",
+        "time_sec": 628,
+        "visits": 2,
+        "marked_answered": true,
+        "answered_at_sec": 2119,
+        "is_correct": true
+      },
+      {
+        "q_no": 20,
+        "marks": 3.0,
+        "level": "Medium",
+        "chapter": "Chemical Reactions and Equations",
+        "time_sec": 261,
+        "visits": 1,
+        "marked_answered": false,
+        "answered_at_sec": null,
+        "is_correct": false
+      },
+      {
+        "q_no": 21,
+        "marks": 3.0,
+        "level": "Hard",
+        "chapter": "Chemical Reactions and Equations",
+        "time_sec": 297,
+        "visits": 1,
+        "marked_answered": true,
+        "answered_at_sec": 2824,
+        "is_correct": false
+      },
+      {
+        "q_no": 22,
+        "marks": 3.0,
+        "level": "Medium",
+        "chapter": "Chemical Reactions and Equations",
+        "time_sec": 295,
+        "visits": 1,
+        "marked_answered": true,
+        "answered_at_sec": 3758,
+        "is_correct": true
+      },
+      {
+        "q_no": 23,
+        "marks": 4.0,
+        "level": "Medium",
+        "chapter": "Chemical Reactions and Equations",
+        "time_sec": 0,
+        "visits": 0,
+        "marked_answered": true,
+        "answered_at_sec": 4032,
+        "is_correct": true
+      },
+      {
+        "q_no": 24,
+        "marks": 4.0,
+        "level": "Hard",
+        "chapter": "Chemical Reactions and Equations",
+        "time_sec": 0,
+        "visits": 0,
+        "marked_answered": true,
+        "answered_at_sec": 4289,
+        "is_correct": true
+      },
+      {
+        "q_no": 25,
+        "marks": 4.0,
+        "level": "Hard",
+        "chapter": "Chemical Reactions and Equations",
+        "time_sec": 0,
+        "visits": 0,
+        "marked_answered": true,
+        "answered_at_sec": 4660,
+        "is_correct": true
+      },
+      {
+        "q_no": 26,
+        "marks": 5.0,
+        "level": "Hard",
+        "chapter": "Chemical Reactions and Equations",
+        "time_sec": 0,
+        "visits": 1,
+        "marked_answered": true,
+        "answered_at_sec": 5020,
+        "is_correct": true
+      },
+      {
+        "q_no": 27,
+        "marks": 5.0,
+        "level": "Hard",
+        "chapter": "Chemical Reactions and Equations",
+        "time_sec": 0,
+        "visits": 0,
+        "marked_answered": false,
+        "answered_at_sec": null,
+        "is_correct": true
+      }
+    ]
   }
 ]

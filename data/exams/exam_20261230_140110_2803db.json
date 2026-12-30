@@ -1,0 +1,1060 @@
+{
+  "exam_id": "exam_20261230_140110_2803db",
+  "created_at": "2026-12-30T14:01:10",
+  "subject": "Science",
+  "chapters": [
+    "Ch 1: Chemical Reactions and Equations"
+  ],
+  "difficulty": "CBSE Standard Mix",
+  "duration_min": 101,
+  "total_marks": 54,
+  "title": "CBSE Class 10 Science - Unit 1: Chemical Reactions and Equations (Session 2026-27)",
+  "instructions": [
+    "Total Marks: 54. Total Time: 101 Minutes.",
+    "Section A: Q1-15 are 1-mark MCQs/Assertion-Reason.",
+    "Section B: Q16-19 are 2-mark Very Short Answer questions.",
+    "Section C: Q20-22 are 3-mark Short Answer questions.",
+    "Section D: Q23-25 are 4-mark Case-Based questions.",
+    "Section E: Q26-27 are 5-mark Long Answer questions.",
+    "All mathematical and chemical notations are in LaTeX format."
+  ],
+  "questions": [
+    {
+      "q_no": 1,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Easy",
+      "chapter": "Chemical Reactions and Equations",
+      "question_text": "Which of the following is a physical change?",
+      "options": [
+        "A) Burning of Liquefied Petroleum Gas (LPG)",
+        "B) Boiling of water to give water vapour",
+        "C) Rusting of iron railings in humid weather",
+        "D) Digestion of food in the stomach"
+      ],
+      "correct_option": "B",
+      "explanation": "Boiling is a state change (physical); the others involve chemical transformations forming new substances.",
+      "marking_scheme_points": [
+        "1 mark for correct option B"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 2,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Chemical Reactions and Equations",
+      "question_text": "The following reaction is used for the preparation of oxygen gas in the laboratory: $2KClO_3 (s) \\xrightarrow[Catalyst]{\\text{Heat}} 2KCl (s) + 3O_2 (g)$. Which of the following statements is correct about the reaction?",
+      "options": [
+        "A) It is a decomposition reaction and endothermic in nature",
+        "B) It is a combination reaction",
+        "C) It is a decomposition reaction accompanied by release of heat",
+        "D) It is a photochemical decomposition reaction"
+      ],
+      "correct_option": "A",
+      "explanation": "The reaction involves breaking down a single reactant into multiple products using heat, making it a thermal decomposition (endothermic).",
+      "marking_scheme_points": [
+        "1 mark for correct option A"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 3,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Chemical Reactions and Equations",
+      "question_text": "Chemically, rust is:",
+      "options": [
+        "A) Ferric sulphate",
+        "B) Hydrated ferrous oxide",
+        "C) Hydrated ferric oxide",
+        "D) Only ferric oxide"
+      ],
+      "correct_option": "C",
+      "explanation": "Rust is chemically known as hydrated ferric oxide, represented as $Fe_2O_3 \\cdot xH_2O$.",
+      "marking_scheme_points": [
+        "1 mark for correct option C"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 4,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Chemical Reactions and Equations",
+      "question_text": "In the reaction: $MnO_2 + 4HCl \\rightarrow MnCl_2 + 2H_2O + Cl_2$, the substance oxidized and the oxidizing agent are respectively:",
+      "options": [
+        "A) $HCl$ and $MnO_2$",
+        "B) $MnO_2$ and $HCl$",
+        "C) $HCl$ and $HCl$",
+        "D) $MnO_2$ and $MnO_2$"
+      ],
+      "correct_option": "A",
+      "explanation": "$HCl$ loses hydrogen to form $Cl_2$ (oxidation), and $MnO_2$ provides oxygen/loses oxygen to facilitate this (oxidizing agent).",
+      "marking_scheme_points": [
+        "1 mark for correct option A"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 5,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Chemical Reactions and Equations",
+      "question_text": "Which of the following are exothermic processes?\n(i) Reaction of water with quick lime\n(ii) Dilution of an acid\n(iii) Evaporation of water\n(iv) Sublimation of camphor (crystals)",
+      "options": [
+        "A) (i) and (ii)",
+        "B) (ii) and (iii)",
+        "C) (i) and (iv)",
+        "D) (iii) and (iv)"
+      ],
+      "correct_option": "A",
+      "explanation": "Reaction of quick lime with water and dilution of acid release significant heat, while evaporation and sublimation absorb heat.",
+      "marking_scheme_points": [
+        "1 mark for correct option A"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 6,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Easy",
+      "chapter": "Chemical Reactions and Equations",
+      "question_text": "A student adds lead nitrate solution to a test tube containing potassium iodide solution. What does he observe?",
+      "options": [
+        "A) The solution turns red",
+        "B) A yellow precipitate is formed",
+        "C) A white precipitate is formed",
+        "D) The reaction mixture becomes hot"
+      ],
+      "correct_option": "B",
+      "explanation": "The reaction between $Pb(NO_3)_2$ and $KI$ forms Lead Iodide ($PbI_2$), which is a characteristic yellow precipitate.",
+      "marking_scheme_points": [
+        "1 mark for correct option B"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 7,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Chemical Reactions and Equations",
+      "question_text": "To balance the equation $aFe + bH_2O \\rightarrow cFe_3O_4 + dH_2$, the values of $a, b, c, d$ are:",
+      "options": [
+        "A) $a=1, b=1, c=1, d=1$",
+        "B) $a=3, b=4, c=1, d=4$",
+        "C) $a=3, b=2, c=1, d=2$",
+        "D) $a=2, b=3, c=1, d=3$"
+      ],
+      "correct_option": "B",
+      "explanation": "Balancing Fe: $a=3c$; Balancing O: $b=4c$; Balancing H: $2b=2d$. If $c=1$, then $a=3, b=4, d=4$.",
+      "marking_scheme_points": [
+        "1 mark for correct option B"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 8,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Chemical Reactions and Equations",
+      "question_text": "Which of the following is a double displacement reaction?",
+      "options": [
+        "A) $Pb + CuCl_2 \\rightarrow PbCl_2 + Cu$",
+        "B) $Na_2SO_4 + BaCl_2 \\rightarrow BaSO_4 + 2NaCl$",
+        "C) $C + O_2 \\rightarrow CO_2$",
+        "D) $CH_4 + 2O_2 \\rightarrow CO_2 + 2H_2O$"
+      ],
+      "correct_option": "B",
+      "explanation": "In option B, ions are exchanged between two compounds to form two new compounds, which is the definition of double displacement.",
+      "marking_scheme_points": [
+        "1 mark for correct option B"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 9,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Chemical Reactions and Equations",
+      "question_text": "Fatty foods become rancid due to the process of:",
+      "options": [
+        "A) Oxidation",
+        "B) Corrosion",
+        "C) Reduction",
+        "D) Hydrogenation"
+      ],
+      "correct_option": "A",
+      "explanation": "Rancidity is the oxidation of fats and oils in food, leading to unpleasant smell and taste.",
+      "marking_scheme_points": [
+        "1 mark for correct option A"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 10,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Chemical Reactions and Equations",
+      "question_text": "Silver articles become black on prolonged exposure to air. This is due to the formation of:",
+      "options": [
+        "A) $Ag_3N$",
+        "B) $Ag_2O$",
+        "C) $Ag_2S$",
+        "D) $Ag_2S$ and $Ag_3N$"
+      ],
+      "correct_option": "C",
+      "explanation": "Silver reacts with hydrogen sulphide in the air to form a black coating of silver sulphide ($Ag_2S$).",
+      "marking_scheme_points": [
+        "1 mark for correct option C"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 11,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Chemical Reactions and Equations",
+      "question_text": "When crystals of ferrous sulphate are heated strongly in a dry test tube, the sequence of observations is:",
+      "options": [
+        "A) Green color $\\rightarrow$ White color $\\rightarrow$ Brown solid",
+        "B) Green color $\\rightarrow$ Blue color $\\rightarrow$ White solid",
+        "C) Blue color $\\rightarrow$ Green color $\\rightarrow$ White solid",
+        "D) Green color $\\rightarrow$ Brown solid $\\rightarrow$ White solid"
+      ],
+      "correct_option": "A",
+      "explanation": "Ferrous sulphate heptahydrate (green) loses water to become anhydrous (white), then decomposes to ferric oxide (brown).",
+      "marking_scheme_points": [
+        "1 mark for correct option A"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 12,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Chemical Reactions and Equations",
+      "question_text": "Assertion (A): Decomposition of vegetable matter into compost is an endothermic reaction.\nReason (R): Decomposition reactions involve the breakdown of a single reactant into simpler products.",
+      "options": [
+        "A) Both A and R are true and R is the correct explanation of A.",
+        "B) Both A and R are true but R is not the correct explanation of A.",
+        "C) A is true but R is false.",
+        "D) A is false but R is true."
+      ],
+      "correct_option": "D",
+      "explanation": "Decomposition of vegetable matter is actually exothermic as it releases energy. The reason correctly defines decomposition reactions in general.",
+      "marking_scheme_points": [
+        "1 mark for correct option D"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 13,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Chemical Reactions and Equations",
+      "question_text": "Assertion (A): Burning of magnesium ribbon in air is a combination reaction.\nReason (R): Magnesium reacts with oxygen to form a single product, magnesium oxide.",
+      "options": [
+        "A) Both A and R are true and R is the correct explanation of A.",
+        "B) Both A and R are true but R is not the correct explanation of A.",
+        "C) A is true but R is false.",
+        "D) A is false but R is true."
+      ],
+      "correct_option": "A",
+      "explanation": "A combination reaction is one where two or more reactants form a single product, which accurately describes $2Mg + O_2 \\rightarrow 2MgO$.",
+      "marking_scheme_points": [
+        "1 mark for correct option A"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 14,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Chemical Reactions and Equations",
+      "question_text": "Assertion (A): Pungent smelling gas is produced when sulphur burns in air.\nReason (R): Sulphur trioxide is the main product formed when sulphur reacts with oxygen.",
+      "options": [
+        "A) Both A and R are true and R is the correct explanation of A.",
+        "B) Both A and R are true but R is not the correct explanation of A.",
+        "C) A is true but R is false.",
+        "D) A is false but R is true."
+      ],
+      "correct_option": "C",
+      "explanation": "Sulphur dioxide ($SO_2$) is the primary pungent gas formed; sulphur trioxide is not the main product of simple burning in air.",
+      "marking_scheme_points": [
+        "1 mark for correct option C"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 15,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Chemical Reactions and Equations",
+      "question_text": "Assertion (A): Chips manufacturers usually flush bags of chips with gas such as nitrogen.\nReason (R): Nitrogen is an antioxidant that prevents the chips from being oxidized.",
+      "options": [
+        "A) Both A and R are true and R is the correct explanation of A.",
+        "B) Both A and R are true but R is not the correct explanation of A.",
+        "C) A is true but R is false.",
+        "D) A is false but R is true."
+      ],
+      "correct_option": "A",
+      "explanation": "Nitrogen is an unreactive gas that acts as an antioxidant by displacing oxygen, thereby preventing rancidity.",
+      "marking_scheme_points": [
+        "1 mark for correct option A"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 16,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Medium",
+      "chapter": "Chemical Reactions and Equations",
+      "question_text": "What is observed when a solution of potassium iodide is added to a solution of lead nitrate taken in a test tube? Write the balanced chemical equation for this reaction.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "This is a double displacement and precipitation reaction.",
+      "marking_scheme_points": [
+        "Observation: A yellow precipitate is formed (1 mark)",
+        "Balanced Equation: $Pb(NO_3)_2 (aq) + 2KI (aq) \\rightarrow PbI_2 (s) + 2KNO_3 (aq)$ (1 mark)"
+      ],
+      "model_answer": "When potassium iodide is added to lead nitrate, a yellow precipitate of lead iodide is formed. The balanced chemical equation is: $Pb(NO_3)_2 (aq) + 2KI (aq) \\rightarrow PbI_2 (s) + 2KNO_3 (aq)$.",
+      "word_limit": "30-40 words"
+    },
+    {
+      "q_no": 17,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Medium",
+      "chapter": "Chemical Reactions and Equations",
+      "question_text": "Why is respiration considered an exothermic reaction? Explain.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "Respiration involves the oxidation of glucose which releases energy.",
+      "marking_scheme_points": [
+        "Mentioning that glucose combines with oxygen in cells (0.5 mark)",
+        "Mentioning the release of energy (1 mark)",
+        "Providing the equation: $C_6H_{12}O_6 + 6O_2 \\rightarrow 6CO_2 + 6H_2O + \\text{Energy}$ (0.5 mark)"
+      ],
+      "model_answer": "Respiration is considered an exothermic reaction because during digestion, carbohydrates are broken down into glucose. This glucose combines with oxygen in the cells of our body and provides energy. Equation: $C_6H_{12}O_6 (aq) + 6O_2 (aq) \\rightarrow 6CO_2 (aq) + 6H_2O (l) + \\text{Energy}$.",
+      "word_limit": "30-40 words"
+    },
+    {
+      "q_no": 18,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Hard",
+      "chapter": "Chemical Reactions and Equations",
+      "question_text": "Identify the substance oxidized and the substance reduced in the following reaction: $CuO (s) + H_2 (g) \\rightarrow Cu (s) + H_2O (l)$. Define the term 'Redox' based on this example.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "Classic redox example involving oxygen transfer.",
+      "marking_scheme_points": [
+        "Substance oxidized: $H_2$; Substance reduced: $CuO$ (1 mark)",
+        "Definition: A reaction where oxidation and reduction occur simultaneously (1 mark)"
+      ],
+      "model_answer": "In this reaction, $H_2$ is oxidized to $H_2O$ (gain of oxygen) and $CuO$ is reduced to $Cu$ (loss of oxygen). A 'Redox' reaction is a chemical reaction in which both oxidation and reduction take place simultaneously.",
+      "word_limit": "30-40 words"
+    },
+    {
+      "q_no": 19,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Easy",
+      "chapter": "Chemical Reactions and Equations",
+      "question_text": "Write a balanced chemical equation for the following: 'Barium chloride reacts with aluminium sulphate to give aluminium chloride and a precipitate of barium sulphate.'",
+      "options": [],
+      "correct_option": "",
+      "explanation": "Standard balancing exercise for double displacement.",
+      "marking_scheme_points": [
+        "Correct formulas for reactants and products (1 mark)",
+        "Correct balancing coefficients (1 mark)"
+      ],
+      "model_answer": "$3BaCl_2 (aq) + Al_2(SO_4)_3 (aq) \\rightarrow 2AlCl_3 (aq) + 3BaSO_4 (s)$",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 20,
+      "section": "Section C",
+      "type": "written",
+      "marks": 3,
+      "level": "Medium",
+      "chapter": "Chemical Reactions and Equations",
+      "question_text": "A shiny brown coloured element 'X' on heating in air becomes black in colour. Name the element 'X' and the black coloured compound formed. Write the balanced chemical equation for the reaction.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "Identification of copper oxidation.",
+      "marking_scheme_points": [
+        "Element X: Copper ($Cu$) (1 mark)",
+        "Black compound: Copper(II) oxide ($CuO$) (1 mark)",
+        "Equation: $2Cu + O_2 \\xrightarrow{\\text{Heat}} 2CuO$ (1 mark)"
+      ],
+      "model_answer": "The shiny brown element 'X' is Copper ($Cu$). When it is heated in air, it reacts with oxygen to form a black-coloured layer of Copper(II) oxide ($CuO$). The balanced equation is: $2Cu (s) + O_2 (g) \\xrightarrow{\\text{Heat}} 2CuO (s)$.",
+      "word_limit": "50-60 words"
+    },
+    {
+      "q_no": 21,
+      "section": "Section C",
+      "type": "written",
+      "marks": 3,
+      "level": "Hard",
+      "chapter": "Chemical Reactions and Equations",
+      "question_text": "Differentiate between displacement and double displacement reactions with one example for each in the form of balanced chemical equations.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "Conceptual comparison of reaction types.",
+      "marking_scheme_points": [
+        "Definition of displacement (more reactive displaces less reactive) + Equation (1.5 marks)",
+        "Definition of double displacement (exchange of ions) + Equation (1.5 marks)"
+      ],
+      "model_answer": "1. Displacement Reaction: A more reactive element displaces a less reactive element from its salt solution. Example: $Fe (s) + CuSO_4 (aq) \\rightarrow FeSO_4 (aq) + Cu (s)$.\n2. Double Displacement Reaction: Two compounds react by an exchange of ions to form two new compounds. Example: $Na_2SO_4 (aq) + BaCl_2 (aq) \\rightarrow BaSO_4 (s) + 2NaCl (aq)$.",
+      "word_limit": "60-80 words"
+    },
+    {
+      "q_no": 22,
+      "section": "Section C",
+      "type": "written",
+      "marks": 3,
+      "level": "Medium",
+      "chapter": "Chemical Reactions and Equations",
+      "question_text": "What is a decomposition reaction? Write one equation each for decomposition carried out with the help of (a) Heat, (b) Light, and (c) Electricity.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "Types of decomposition based on energy source.",
+      "marking_scheme_points": [
+        "Definition of decomposition (1 mark)",
+        "Thermal: $CaCO_3 \\xrightarrow{\\Delta} CaO + CO_2$ (0.5 mark)",
+        "Photolytic: $2AgCl \\xrightarrow{\\text{Sunlight}} 2Ag + Cl_2$ (0.5 mark)",
+        "Electrolytic: $2H_2O \\xrightarrow{\\text{Electricity}} 2H_2 + O_2$ (1 mark)"
+      ],
+      "model_answer": "A decomposition reaction is a reaction in which a single reactant breaks down to give simpler products.\n(a) Heat: $CaCO_3 (s) \\xrightarrow{\\text{Heat}} CaO (s) + CO_2 (g)$\n(b) Light: $2AgBr (s) \\xrightarrow{\\text{Sunlight}} 2Ag (s) + Br_2 (g)$\n(c) Electricity: $2H_2O (l) \\xrightarrow{\\text{Electricity}} 2H_2 (g) + O_2 (g)$",
+      "word_limit": "60-80 words"
+    },
+    {
+      "q_no": 23,
+      "section": "Section D",
+      "type": "written",
+      "marks": 4,
+      "level": "Medium",
+      "chapter": "Chemical Reactions and Equations",
+      "question_text": "Case Study: Electrolysis of Water\nA student set up an apparatus for the electrolysis of water. He took a plastic mug, drilled two holes at its base and fitted rubber stoppers. Carbon electrodes were inserted and connected to a 6V battery. The mug was filled with water such that the electrodes were immersed. A few drops of dilute sulphuric acid were added to the water. Two test tubes filled with water were inverted over the electrodes.\n\nQuestions:\n(i) Why is dilute sulphuric acid added to water?\n(ii) Which gas is collected at the cathode and which at the anode?\n(iii) Why is the volume of gas collected at one electrode double the volume collected at the other?\n(iv) Write the balanced chemical equation for the process.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "Practical application of electrolytic decomposition.",
+      "marking_scheme_points": [
+        "(i) To make water a good conductor/increase conductivity (1 mark)",
+        "(ii) Cathode: Hydrogen; Anode: Oxygen (1 mark)",
+        "(iii) Water contains two parts hydrogen to one part oxygen by volume ($H_2O$) (1 mark)",
+        "(iv) $2H_2O (l) \\xrightarrow{\\text{Electricity}} 2H_2 (g) + O_2 (g)$ (1 mark)"
+      ],
+      "model_answer": "(i) Dilute sulphuric acid is added to make water a good conductor of electricity as pure water is a poor conductor.\n(ii) Hydrogen gas is collected at the cathode and Oxygen gas is collected at the anode.\n(iii) According to the stoichiometry of the reaction, two molecules of water decompose to give two molecules of hydrogen and one molecule of oxygen. Thus, the volume of hydrogen is double that of oxygen.\n(iv) $2H_2O (l) \\xrightarrow{\\text{Electricity}} 2H_2 (g) + O_2 (g)$.",
+      "word_limit": "100-120 words"
+    },
+    {
+      "q_no": 24,
+      "section": "Section D",
+      "type": "written",
+      "marks": 4,
+      "level": "Hard",
+      "chapter": "Chemical Reactions and Equations",
+      "question_text": "Case Study: Corrosion and Prevention\nIron articles are shiny when new, but get coated with a reddish brown powder when left for some time. This process is commonly known as rusting of iron. Some other metals also get 'tarnished' in this manner. Corrosion causes damage to car bodies, bridges, iron railings, ships and to all objects made of metals, specially those of iron.\n\nQuestions:\n(i) What are the two essential conditions for the rusting of iron?\n(ii) Why is the nitrogen gas filled in potato chips packets?\n(iii) What is galvanization?\n(iv) Write the chemical formula of rust.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "Focus on oxidation in daily life.",
+      "marking_scheme_points": [
+        "(i) Presence of air (oxygen) and moisture (water) (1 mark)",
+        "(ii) To prevent oxidation/rancidity of fats and oils (1 mark)",
+        "(iii) Process of coating iron/steel with a thin layer of zinc (1 mark)",
+        "(iv) $Fe_2O_3 \\cdot xH_2O$ (1 mark)"
+      ],
+      "model_answer": "(i) The two essential conditions for rusting are the presence of oxygen (air) and moisture (water).\n(ii) Nitrogen is an inert gas; it is used to flush chip bags to prevent the oxidation of fats and oils, which causes rancidity.\n(iii) Galvanization is a method of protecting steel and iron from rusting by coating them with a thin layer of zinc.\n(iv) The chemical formula of rust is $Fe_2O_3 \\cdot xH_2O$.",
+      "word_limit": "80-100 words"
+    },
+    {
+      "q_no": 25,
+      "section": "Section D",
+      "type": "written",
+      "marks": 4,
+      "level": "Hard",
+      "chapter": "Chemical Reactions and Equations",
+      "question_text": "Case Study: Thermal Decomposition of Lead Nitrate\nWhen lead nitrate powder is heated in a boiling tube, we observe the emission of brown fumes and a yellow residue is left behind.\n\nQuestions:\n(i) Name the brown gas evolved.\n(ii) Identify the type of reaction.\n(iii) Write the balanced chemical equation for this reaction.\n(iv) What is the color of lead nitrate before heating?",
+      "options": [],
+      "correct_option": "",
+      "explanation": "Observation-based thermal decomposition.",
+      "marking_scheme_points": [
+        "(i) Nitrogen dioxide ($NO_2$) (1 mark)",
+        "(ii) Thermal decomposition (1 mark)",
+        "(iii) $2Pb(NO_3)_2 \\xrightarrow{\\Delta} 2PbO + 4NO_2 + O_2$ (1 mark)",
+        "(iv) White (1 mark)"
+      ],
+      "model_answer": "(i) The brown gas evolved is Nitrogen dioxide ($NO_2$).\n(ii) This is a thermal decomposition reaction.\n(iii) $2Pb(NO_3)_2 (s) \\xrightarrow{\\text{Heat}} 2PbO (s) + 4NO_2 (g) + O_2 (g)$.\n(iv) Lead nitrate is a white-coloured crystalline powder before heating.",
+      "word_limit": "80-100 words"
+    },
+    {
+      "q_no": 26,
+      "section": "Section E",
+      "type": "written",
+      "marks": 5,
+      "level": "Hard",
+      "chapter": "Chemical Reactions and Equations",
+      "question_text": "(a) Balance the following chemical equations:\n(i) $HNO_3 + Ca(OH)_2 \\rightarrow Ca(NO_3)_2 + H_2O$\n(ii) $NaOH + H_2SO_4 \\rightarrow Na_2SO_4 + H_2O$\n(iii) $NaCl + AgNO_3 \\rightarrow AgCl + NaNO_3$\n(b) Explain the term 'Antioxidant' with an example.\n(c) Why do we apply paint on iron articles?",
+      "options": [],
+      "correct_option": "",
+      "explanation": "Comprehensive testing of balancing and conceptual application.",
+      "marking_scheme_points": [
+        "(a) (i) $2HNO_3 + Ca(OH)_2 \\rightarrow Ca(NO_3)_2 + 2H_2O$ (1 mark)",
+        "(a) (ii) $2NaOH + H_2SO_4 \\rightarrow Na_2SO_4 + 2H_2O$ (1 mark)",
+        "(a) (iii) Already balanced (1 mark)",
+        "(b) Definition of antioxidant + example (e.g., Nitrogen or BHA) (1 mark)",
+        "(c) To prevent contact with air/moisture and stop rusting (1 mark)"
+      ],
+      "model_answer": "(a) Balanced equations:\n(i) $2HNO_3 + Ca(OH)_2 \\rightarrow Ca(NO_3)_2 + 2H_2O$\n(ii) $2NaOH + H_2SO_4 \\rightarrow Na_2SO_4 + 2H_2O$\n(iii) $NaCl + AgNO_3 \\rightarrow AgCl + NaNO_3$ (This is already balanced).\n(b) Antioxidants are substances that prevent oxidation. They are added to foods containing fats and oils to prevent rancidity. Example: Nitrogen gas in chip packets.\n(c) Paint is applied to iron articles to prevent them from coming into contact with air and moisture, which are the essential conditions for rusting.",
+      "word_limit": "120-150 words"
+    },
+    {
+      "q_no": 27,
+      "section": "Section E",
+      "type": "written",
+      "marks": 5,
+      "level": "Hard",
+      "chapter": "Chemical Reactions and Equations",
+      "question_text": "(a) Identify the type of chemical reaction in the following:\n(i) $A + BC \\rightarrow AC + B$\n(ii) $A + B \\rightarrow C$\n(iii) $PQ + RS \\rightarrow PS + RQ$\n(iv) $X \\rightarrow Y + Z$\n(b) A magnesium ribbon is burnt in oxygen to give a white compound 'X' accompanied by emission of light. If the burning ribbon is now placed in an atmosphere of nitrogen, it continues to burn and forms a compound 'Y'.\n(i) Write the chemical formulae of 'X' and 'Y'.\n(ii) Write a balanced chemical equation when 'X' is dissolved in water.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "Abstract reaction types and specific magnesium chemistry.",
+      "marking_scheme_points": [
+        "(a) (i) Displacement, (ii) Combination, (iii) Double Displacement, (iv) Decomposition (2 marks)",
+        "(b) (i) X is $MgO$, Y is $Mg_3N_2$ (2 marks)",
+        "(b) (ii) $MgO + H_2O \\rightarrow Mg(OH)_2$ (1 mark)"
+      ],
+      "model_answer": "(a) Types of reactions:\n(i) Displacement reaction\n(ii) Combination reaction\n(iii) Double displacement reaction\n(iv) Decomposition reaction\n(b) (i) The white compound 'X' is Magnesium Oxide ($MgO$). The compound 'Y' formed by reacting with nitrogen is Magnesium Nitride ($Mg_3N_2$).\n(ii) When 'X' (Magnesium oxide) is dissolved in water, it forms Magnesium hydroxide: $MgO (s) + H_2O (l) \\rightarrow Mg(OH)_2 (aq)$.",
+      "word_limit": "120-150 words"
+    }
+  ],
+  "status": "completed",
+  "evaluation": {
+    "completed_at": "2026-12-30T15:31:06",
+    "time_taken_sec": 5369,
+    "time_taken_min": 89.48,
+    "mcq_score": 13.0,
+    "mcq_max": 15.0,
+    "written_score": 32.0,
+    "written_max": 39.0,
+    "total_score": 45.0,
+    "max_marks": 54.0,
+    "percentage": 83.3,
+    "uploaded_sheets": [
+      "1_IMG_0964.JPG",
+      "2_IMG_0965.JPG"
+    ],
+    "mcq_results": [
+      {
+        "q_no": 1,
+        "chapter": "Chemical Reactions and Equations",
+        "level": "Easy",
+        "question_text": "Which of the following is a physical change?",
+        "chosen": "B",
+        "chosen_text": "B) Boiling of water to give water vapour",
+        "correct": "B",
+        "correct_text": "B) Boiling of water to give water vapour",
+        "explanation": "Boiling is a state change (physical); the others involve chemical transformations forming new substances.",
+        "time_spent_sec": 103,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 2,
+        "chapter": "Chemical Reactions and Equations",
+        "level": "Medium",
+        "question_text": "The following reaction is used for the preparation of oxygen gas in the laboratory: $2KClO_3 (s) \\xrightarrow[Catalyst]{\\text{Heat}} 2KCl (s) + 3O_2 (g)$. Which of the following statements is correct about the reaction?",
+        "chosen": "A",
+        "chosen_text": "A) It is a decomposition reaction and endothermic in nature",
+        "correct": "A",
+        "correct_text": "A) It is a decomposition reaction and endothermic in nature",
+        "explanation": "The reaction involves breaking down a single reactant into multiple products using heat, making it a thermal decomposition (endothermic).",
+        "time_spent_sec": 36,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 3,
+        "chapter": "Chemical Reactions and Equations",
+        "level": "Medium",
+        "question_text": "Chemically, rust is:",
+        "chosen": "C",
+        "chosen_text": "C) Hydrated ferric oxide",
+        "correct": "C",
+        "correct_text": "C) Hydrated ferric oxide",
+        "explanation": "Rust is chemically known as hydrated ferric oxide, represented as $Fe_2O_3 \\cdot xH_2O$.",
+        "time_spent_sec": 60,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 4,
+        "chapter": "Chemical Reactions and Equations",
+        "level": "Hard",
+        "question_text": "In the reaction: $MnO_2 + 4HCl \\rightarrow MnCl_2 + 2H_2O + Cl_2$, the substance oxidized and the oxidizing agent are respectively:",
+        "chosen": "A",
+        "chosen_text": "A) $HCl$ and $MnO_2$",
+        "correct": "A",
+        "correct_text": "A) $HCl$ and $MnO_2$",
+        "explanation": "$HCl$ loses hydrogen to form $Cl_2$ (oxidation), and $MnO_2$ provides oxygen/loses oxygen to facilitate this (oxidizing agent).",
+        "time_spent_sec": 26,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 5,
+        "chapter": "Chemical Reactions and Equations",
+        "level": "Medium",
+        "question_text": "Which of the following are exothermic processes?\n(i) Reaction of water with quick lime\n(ii) Dilution of an acid\n(iii) Evaporation of water\n(iv) Sublimation of camphor (crystals)",
+        "chosen": "A",
+        "chosen_text": "A) (i) and (ii)",
+        "correct": "A",
+        "correct_text": "A) (i) and (ii)",
+        "explanation": "Reaction of quick lime with water and dilution of acid release significant heat, while evaporation and sublimation absorb heat.",
+        "time_spent_sec": 23,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 6,
+        "chapter": "Chemical Reactions and Equations",
+        "level": "Easy",
+        "question_text": "A student adds lead nitrate solution to a test tube containing potassium iodide solution. What does he observe?",
+        "chosen": "B",
+        "chosen_text": "B) A yellow precipitate is formed",
+        "correct": "B",
+        "correct_text": "B) A yellow precipitate is formed",
+        "explanation": "The reaction between $Pb(NO_3)_2$ and $KI$ forms Lead Iodide ($PbI_2$), which is a characteristic yellow precipitate.",
+        "time_spent_sec": 25,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 7,
+        "chapter": "Chemical Reactions and Equations",
+        "level": "Hard",
+        "question_text": "To balance the equation $aFe + bH_2O \\rightarrow cFe_3O_4 + dH_2$, the values of $a, b, c, d$ are:",
+        "chosen": "B",
+        "chosen_text": "B) $a=3, b=4, c=1, d=4$",
+        "correct": "B",
+        "correct_text": "B) $a=3, b=4, c=1, d=4$",
+        "explanation": "Balancing Fe: $a=3c$; Balancing O: $b=4c$; Balancing H: $2b=2d$. If $c=1$, then $a=3, b=4, d=4$.",
+        "time_spent_sec": 29,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 8,
+        "chapter": "Chemical Reactions and Equations",
+        "level": "Medium",
+        "question_text": "Which of the following is a double displacement reaction?",
+        "chosen": "B",
+        "chosen_text": "B) $Na_2SO_4 + BaCl_2 \\rightarrow BaSO_4 + 2NaCl$",
+        "correct": "B",
+        "correct_text": "B) $Na_2SO_4 + BaCl_2 \\rightarrow BaSO_4 + 2NaCl$",
+        "explanation": "In option B, ions are exchanged between two compounds to form two new compounds, which is the definition of double displacement.",
+        "time_spent_sec": 17,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 9,
+        "chapter": "Chemical Reactions and Equations",
+        "level": "Medium",
+        "question_text": "Fatty foods become rancid due to the process of:",
+        "chosen": "A",
+        "chosen_text": "A) Oxidation",
+        "correct": "A",
+        "correct_text": "A) Oxidation",
+        "explanation": "Rancidity is the oxidation of fats and oils in food, leading to unpleasant smell and taste.",
+        "time_spent_sec": 12,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 10,
+        "chapter": "Chemical Reactions and Equations",
+        "level": "Medium",
+        "question_text": "Silver articles become black on prolonged exposure to air. This is due to the formation of:",
+        "chosen": "C",
+        "chosen_text": "C) $Ag_2S$",
+        "correct": "C",
+        "correct_text": "C) $Ag_2S$",
+        "explanation": "Silver reacts with hydrogen sulphide in the air to form a black coating of silver sulphide ($Ag_2S$).",
+        "time_spent_sec": 92,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 11,
+        "chapter": "Chemical Reactions and Equations",
+        "level": "Hard",
+        "question_text": "When crystals of ferrous sulphate are heated strongly in a dry test tube, the sequence of observations is:",
+        "chosen": "D",
+        "chosen_text": "D) Green color $\\rightarrow$ Brown solid $\\rightarrow$ White solid",
+        "correct": "A",
+        "correct_text": "A) Green color $\\rightarrow$ White color $\\rightarrow$ Brown solid",
+        "explanation": "Ferrous sulphate heptahydrate (green) loses water to become anhydrous (white), then decomposes to ferric oxide (brown).",
+        "time_spent_sec": 6,
+        "marks_awarded": 0.0,
+        "max_marks": 1.0,
+        "is_correct": false
+      },
+      {
+        "q_no": 12,
+        "chapter": "Chemical Reactions and Equations",
+        "level": "Medium",
+        "question_text": "Assertion (A): Decomposition of vegetable matter into compost is an endothermic reaction.\nReason (R): Decomposition reactions involve the breakdown of a single reactant into simpler products.",
+        "chosen": "A",
+        "chosen_text": "A) Both A and R are true and R is the correct explanation of A.",
+        "correct": "D",
+        "correct_text": "D) A is false but R is true.",
+        "explanation": "Decomposition of vegetable matter is actually exothermic as it releases energy. The reason correctly defines decomposition reactions in general.",
+        "time_spent_sec": 87,
+        "marks_awarded": 0.0,
+        "max_marks": 1.0,
+        "is_correct": false
+      },
+      {
+        "q_no": 13,
+        "chapter": "Chemical Reactions and Equations",
+        "level": "Medium",
+        "question_text": "Assertion (A): Burning of magnesium ribbon in air is a combination reaction.\nReason (R): Magnesium reacts with oxygen to form a single product, magnesium oxide.",
+        "chosen": "A",
+        "chosen_text": "A) Both A and R are true and R is the correct explanation of A.",
+        "correct": "A",
+        "correct_text": "A) Both A and R are true and R is the correct explanation of A.",
+        "explanation": "A combination reaction is one where two or more reactants form a single product, which accurately describes $2Mg + O_2 \\rightarrow 2MgO$.",
+        "time_spent_sec": 19,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 14,
+        "chapter": "Chemical Reactions and Equations",
+        "level": "Hard",
+        "question_text": "Assertion (A): Pungent smelling gas is produced when sulphur burns in air.\nReason (R): Sulphur trioxide is the main product formed when sulphur reacts with oxygen.",
+        "chosen": "C",
+        "chosen_text": "C) A is true but R is false.",
+        "correct": "C",
+        "correct_text": "C) A is true but R is false.",
+        "explanation": "Sulphur dioxide ($SO_2$) is the primary pungent gas formed; sulphur trioxide is not the main product of simple burning in air.",
+        "time_spent_sec": 39,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 15,
+        "chapter": "Chemical Reactions and Equations",
+        "level": "Medium",
+        "question_text": "Assertion (A): Chips manufacturers usually flush bags of chips with gas such as nitrogen.\nReason (R): Nitrogen is an antioxidant that prevents the chips from being oxidized.",
+        "chosen": "A",
+        "chosen_text": "A) Both A and R are true and R is the correct explanation of A.",
+        "correct": "A",
+        "correct_text": "A) Both A and R are true and R is the correct explanation of A.",
+        "explanation": "Nitrogen is an unreactive gas that acts as an antioxidant by displacing oxygen, thereby preventing rancidity.",
+        "time_spent_sec": 0,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      }
+    ],
+    "written_evaluations": [
+      {
+        "q_no": 16,
+        "marks_awarded": 1.5,
+        "max_marks": 2,
+        "what_was_correct": "The student correctly identified the observation of a yellow precipitate and provided the correct chemical formulas for the reactants and products.",
+        "what_was_missing_or_wrong": "The downward arrow (indicating a precipitate) was incorrectly placed next to potassium nitrate (2KNO3) instead of lead iodide (PbI2). Also, 'precipitate' was misspelled as 'presipitate'.",
+        "cbse_improvement_tip": "Always place the precipitate arrow (↓) next to the insoluble solid product. Ensure correct spelling of technical terms like 'precipitate'.",
+        "suggested_exact_answer": "Observation: A yellow precipitate is formed. Balanced Equation: Pb(NO3)2 (aq) + 2KI (aq) → PbI2 (s) + 2KNO3 (aq)",
+        "chapter": "Chemical Reactions and Equations",
+        "level": "Medium",
+        "question_text": "What is observed when a solution of potassium iodide is added to a solution of lead nitrate taken in a test tube? Write the balanced chemical equation for this reaction.",
+        "marking_scheme_points": [
+          "Observation: A yellow precipitate is formed (1 mark)",
+          "Balanced Equation: $Pb(NO_3)_2 (aq) + 2KI (aq) \\rightarrow PbI_2 (s) + 2KNO_3 (aq)$ (1 mark)"
+        ],
+        "model_answer": "When potassium iodide is added to lead nitrate, a yellow precipitate of lead iodide is formed. The balanced chemical equation is: $Pb(NO_3)_2 (aq) + 2KI (aq) \\rightarrow PbI_2 (s) + 2KNO_3 (aq)$.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 17,
+        "marks_awarded": 0.0,
+        "max_marks": 2,
+        "what_was_correct": "Nothing was correct.",
+        "what_was_missing_or_wrong": "The student incorrectly stated that respiration is an endothermic reaction. Respiration is an exothermic reaction because it releases energy. The explanation provided was factually wrong.",
+        "cbse_improvement_tip": "Remember that reactions involving the breakdown of glucose to provide energy for life processes are always exothermic.",
+        "suggested_exact_answer": "Respiration is an exothermic reaction because glucose combines with oxygen in our cells to release energy. Equation: C6H12O6 + 6O2 → 6CO2 + 6H2O + Energy",
+        "chapter": "Chemical Reactions and Equations",
+        "level": "Medium",
+        "question_text": "Why is respiration considered an exothermic reaction? Explain.",
+        "marking_scheme_points": [
+          "Mentioning that glucose combines with oxygen in cells (0.5 mark)",
+          "Mentioning the release of energy (1 mark)",
+          "Providing the equation: $C_6H_{12}O_6 + 6O_2 \\rightarrow 6CO_2 + 6H_2O + \\text{Energy}$ (0.5 mark)"
+        ],
+        "model_answer": "Respiration is considered an exothermic reaction because during digestion, carbohydrates are broken down into glucose. This glucose combines with oxygen in the cells of our body and provides energy. Equation: $C_6H_{12}O_6 (aq) + 6O_2 (aq) \\rightarrow 6CO_2 (aq) + 6H_2O (l) + \\text{Energy}$.",
+        "time_spent_sec": 1
+      },
+      {
+        "q_no": 18,
+        "marks_awarded": 2.0,
+        "max_marks": 2,
+        "what_was_correct": "Correct identification of the substance oxidized (H2) and reduced (CuO). The definition of Redox is accurate.",
+        "what_was_missing_or_wrong": "None. Minor spelling error in 'rections' and 'occours' but the concept is clear.",
+        "cbse_improvement_tip": "Good job! Try to maintain better spelling for a more professional presentation.",
+        "suggested_exact_answer": "Substance oxidized: H2; Substance reduced: CuO. Redox reaction: A reaction where oxidation and reduction occur simultaneously.",
+        "chapter": "Chemical Reactions and Equations",
+        "level": "Hard",
+        "question_text": "Identify the substance oxidized and the substance reduced in the following reaction: $CuO (s) + H_2 (g) \\rightarrow Cu (s) + H_2O (l)$. Define the term 'Redox' based on this example.",
+        "marking_scheme_points": [
+          "Substance oxidized: $H_2$; Substance reduced: $CuO$ (1 mark)",
+          "Definition: A reaction where oxidation and reduction occur simultaneously (1 mark)"
+        ],
+        "model_answer": "In this reaction, $H_2$ is oxidized to $H_2O$ (gain of oxygen) and $CuO$ is reduced to $Cu$ (loss of oxygen). A 'Redox' reaction is a chemical reaction in which both oxidation and reduction take place simultaneously.",
+        "time_spent_sec": 244
+      },
+      {
+        "q_no": 19,
+        "marks_awarded": 2.0,
+        "max_marks": 2,
+        "what_was_correct": "The chemical equation is perfectly balanced with correct formulas for all reactants and products.",
+        "what_was_missing_or_wrong": "None.",
+        "cbse_improvement_tip": "Excellent. Including state symbols like (aq) and (s) would make the answer perfect.",
+        "suggested_exact_answer": "3BaCl2 (aq) + Al2(SO4)3 (aq) → 2AlCl3 (aq) + 3BaSO4 (s)",
+        "chapter": "Chemical Reactions and Equations",
+        "level": "Easy",
+        "question_text": "Write a balanced chemical equation for the following: 'Barium chloride reacts with aluminium sulphate to give aluminium chloride and a precipitate of barium sulphate.'",
+        "marking_scheme_points": [
+          "Correct formulas for reactants and products (1 mark)",
+          "Correct balancing coefficients (1 mark)"
+        ],
+        "model_answer": "$3BaCl_2 (aq) + Al_2(SO_4)_3 (aq) \\rightarrow 2AlCl_3 (aq) + 3BaSO_4 (s)$",
+        "time_spent_sec": 628
+      },
+      {
+        "q_no": 20,
+        "marks_awarded": 1.0,
+        "max_marks": 3,
+        "what_was_correct": "Correct identification of element 'X' as Copper.",
+        "what_was_missing_or_wrong": "The black compound was named 'corroded copper' instead of 'Copper(II) oxide'. The balanced chemical equation was completely missing.",
+        "cbse_improvement_tip": "Always provide the chemical name (Copper(II) oxide) rather than descriptive terms. Never skip the chemical equation when asked.",
+        "suggested_exact_answer": "Element X: Copper (Cu). Black compound: Copper(II) oxide (CuO). Equation: 2Cu + O2 → 2CuO",
+        "chapter": "Chemical Reactions and Equations",
+        "level": "Medium",
+        "question_text": "A shiny brown coloured element 'X' on heating in air becomes black in colour. Name the element 'X' and the black coloured compound formed. Write the balanced chemical equation for the reaction.",
+        "marking_scheme_points": [
+          "Element X: Copper ($Cu$) (1 mark)",
+          "Black compound: Copper(II) oxide ($CuO$) (1 mark)",
+          "Equation: $2Cu + O_2 \\xrightarrow{\\text{Heat}} 2CuO$ (1 mark)"
+        ],
+        "model_answer": "The shiny brown element 'X' is Copper ($Cu$). When it is heated in air, it reacts with oxygen to form a black-coloured layer of Copper(II) oxide ($CuO$). The balanced equation is: $2Cu (s) + O_2 (g) \\xrightarrow{\\text{Heat}} 2CuO (s)$.",
+        "time_spent_sec": 261
+      },
+      {
+        "q_no": 21,
+        "marks_awarded": 2.0,
+        "max_marks": 3,
+        "what_was_correct": "Correct definition and example for displacement reaction. Correct conceptual definition for double displacement.",
+        "what_was_missing_or_wrong": "The equation for double displacement has incorrect formulas: 'BaCl' should be 'BaCl2' and 'BaNO3' should be 'Ba(NO3)2'.",
+        "cbse_improvement_tip": "Practice valency and formula writing. Barium has a valency of 2+, so it forms BaCl2 and Ba(NO3)2.",
+        "suggested_exact_answer": "Displacement: Fe + CuSO4 → FeSO4 + Cu. Double Displacement: Na2SO4 + BaCl2 → BaSO4 + 2NaCl.",
+        "chapter": "Chemical Reactions and Equations",
+        "level": "Hard",
+        "question_text": "Differentiate between displacement and double displacement reactions with one example for each in the form of balanced chemical equations.",
+        "marking_scheme_points": [
+          "Definition of displacement (more reactive displaces less reactive) + Equation (1.5 marks)",
+          "Definition of double displacement (exchange of ions) + Equation (1.5 marks)"
+        ],
+        "model_answer": "1. Displacement Reaction: A more reactive element displaces a less reactive element from its salt solution. Example: $Fe (s) + CuSO_4 (aq) \\rightarrow FeSO_4 (aq) + Cu (s)$.\n2. Double Displacement Reaction: Two compounds react by an exchange of ions to form two new compounds. Example: $Na_2SO_4 (aq) + BaCl_2 (aq) \\rightarrow BaSO_4 (s) + 2NaCl (aq)$.",
+        "time_spent_sec": 297
+      },
+      {
+        "q_no": 22,
+        "marks_awarded": 2.5,
+        "max_marks": 3,
+        "what_was_correct": "All three equations for thermal, photolytic, and electrolytic decomposition are correct.",
+        "what_was_missing_or_wrong": "In the definition, the student wrote 'breaks down into 2 or more reactants' instead of 'products'.",
+        "cbse_improvement_tip": "Be careful with terminology; reactants are what you start with, products are what you form.",
+        "suggested_exact_answer": "A decomposition reaction is one where a single reactant breaks down to give two or more simpler products. (a) CaCO3 → CaO + CO2 (b) 2AgCl → 2Ag + Cl2 (c) 2H2O → 2H2 + O2",
+        "chapter": "Chemical Reactions and Equations",
+        "level": "Medium",
+        "question_text": "What is a decomposition reaction? Write one equation each for decomposition carried out with the help of (a) Heat, (b) Light, and (c) Electricity.",
+        "marking_scheme_points": [
+          "Definition of decomposition (1 mark)",
+          "Thermal: $CaCO_3 \\xrightarrow{\\Delta} CaO + CO_2$ (0.5 mark)",
+          "Photolytic: $2AgCl \\xrightarrow{\\text{Sunlight}} 2Ag + Cl_2$ (0.5 mark)",
+          "Electrolytic: $2H_2O \\xrightarrow{\\text{Electricity}} 2H_2 + O_2$ (1 mark)"
+        ],
+        "model_answer": "A decomposition reaction is a reaction in which a single reactant breaks down to give simpler products.\n(a) Heat: $CaCO_3 (s) \\xrightarrow{\\text{Heat}} CaO (s) + CO_2 (g)$\n(b) Light: $2AgBr (s) \\xrightarrow{\\text{Sunlight}} 2Ag (s) + Br_2 (g)$\n(c) Electricity: $2H_2O (l) \\xrightarrow{\\text{Electricity}} 2H_2 (g) + O_2 (g)$",
+        "time_spent_sec": 295
+      },
+      {
+        "q_no": 23,
+        "marks_awarded": 4.0,
+        "max_marks": 4,
+        "what_was_correct": "All four parts of the case study are answered correctly with appropriate reasoning and a balanced equation.",
+        "what_was_missing_or_wrong": "None.",
+        "cbse_improvement_tip": "Very well explained. Keep using the term 'stoichiometry' for part (iii) to impress the examiner.",
+        "suggested_exact_answer": "(i) To increase conductivity. (ii) Cathode: Hydrogen, Anode: Oxygen. (iii) Water (H2O) contains two parts hydrogen to one part oxygen by volume. (iv) 2H2O → 2H2 + O2",
+        "chapter": "Chemical Reactions and Equations",
+        "level": "Medium",
+        "question_text": "Case Study: Electrolysis of Water\nA student set up an apparatus for the electrolysis of water. He took a plastic mug, drilled two holes at its base and fitted rubber stoppers. Carbon electrodes were inserted and connected to a 6V battery. The mug was filled with water such that the electrodes were immersed. A few drops of dilute sulphuric acid were added to the water. Two test tubes filled with water were inverted over the electrodes.\n\nQuestions:\n(i) Why is dilute sulphuric acid added to water?\n(ii) Which gas is collected at the cathode and which at the anode?\n(iii) Why is the volume of gas collected at one electrode double the volume collected at the other?\n(iv) Write the balanced chemical equation for the process.",
+        "marking_scheme_points": [
+          "(i) To make water a good conductor/increase conductivity (1 mark)",
+          "(ii) Cathode: Hydrogen; Anode: Oxygen (1 mark)",
+          "(iii) Water contains two parts hydrogen to one part oxygen by volume ($H_2O$) (1 mark)",
+          "(iv) $2H_2O (l) \\xrightarrow{\\text{Electricity}} 2H_2 (g) + O_2 (g)$ (1 mark)"
+        ],
+        "model_answer": "(i) Dilute sulphuric acid is added to make water a good conductor of electricity as pure water is a poor conductor.\n(ii) Hydrogen gas is collected at the cathode and Oxygen gas is collected at the anode.\n(iii) According to the stoichiometry of the reaction, two molecules of water decompose to give two molecules of hydrogen and one molecule of oxygen. Thus, the volume of hydrogen is double that of oxygen.\n(iv) $2H_2O (l) \\xrightarrow{\\text{Electricity}} 2H_2 (g) + O_2 (g)$.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 24,
+        "marks_awarded": 4.0,
+        "max_marks": 4,
+        "what_was_correct": "Accurate answers for all parts, including the complex formula for rust.",
+        "what_was_missing_or_wrong": "None.",
+        "cbse_improvement_tip": "Perfect. Your understanding of corrosion and its prevention is solid.",
+        "suggested_exact_answer": "(i) Air and moisture. (ii) To prevent oxidation/rancidity. (iii) Coating iron with zinc. (iv) Fe2O3 · xH2O",
+        "chapter": "Chemical Reactions and Equations",
+        "level": "Hard",
+        "question_text": "Case Study: Corrosion and Prevention\nIron articles are shiny when new, but get coated with a reddish brown powder when left for some time. This process is commonly known as rusting of iron. Some other metals also get 'tarnished' in this manner. Corrosion causes damage to car bodies, bridges, iron railings, ships and to all objects made of metals, specially those of iron.\n\nQuestions:\n(i) What are the two essential conditions for the rusting of iron?\n(ii) Why is the nitrogen gas filled in potato chips packets?\n(iii) What is galvanization?\n(iv) Write the chemical formula of rust.",
+        "marking_scheme_points": [
+          "(i) Presence of air (oxygen) and moisture (water) (1 mark)",
+          "(ii) To prevent oxidation/rancidity of fats and oils (1 mark)",
+          "(iii) Process of coating iron/steel with a thin layer of zinc (1 mark)",
+          "(iv) $Fe_2O_3 \\cdot xH_2O$ (1 mark)"
+        ],
+        "model_answer": "(i) The two essential conditions for rusting are the presence of oxygen (air) and moisture (water).\n(ii) Nitrogen is an inert gas; it is used to flush chip bags to prevent the oxidation of fats and oils, which causes rancidity.\n(iii) Galvanization is a method of protecting steel and iron from rusting by coating them with a thin layer of zinc.\n(iv) The chemical formula of rust is $Fe_2O_3 \\cdot xH_2O$.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 25,
+        "marks_awarded": 3.0,
+        "max_marks": 4,
+        "what_was_correct": "Correct identification of the gas, reaction type, and initial color.",
+        "what_was_missing_or_wrong": "The chemical equation provided (Pb(NO3)2 → Pb + 2NO3) is incorrect. It should produce Lead oxide, Nitrogen dioxide, and Oxygen.",
+        "cbse_improvement_tip": "The thermal decomposition of lead nitrate is a very important reaction; memorize the specific products (PbO, NO2, O2).",
+        "suggested_exact_answer": "(i) Nitrogen dioxide. (ii) Thermal decomposition. (iii) 2Pb(NO3)2 → 2PbO + 4NO2 + O2. (iv) White.",
+        "chapter": "Chemical Reactions and Equations",
+        "level": "Hard",
+        "question_text": "Case Study: Thermal Decomposition of Lead Nitrate\nWhen lead nitrate powder is heated in a boiling tube, we observe the emission of brown fumes and a yellow residue is left behind.\n\nQuestions:\n(i) Name the brown gas evolved.\n(ii) Identify the type of reaction.\n(iii) Write the balanced chemical equation for this reaction.\n(iv) What is the color of lead nitrate before heating?",
+        "marking_scheme_points": [
+          "(i) Nitrogen dioxide ($NO_2$) (1 mark)",
+          "(ii) Thermal decomposition (1 mark)",
+          "(iii) $2Pb(NO_3)_2 \\xrightarrow{\\Delta} 2PbO + 4NO_2 + O_2$ (1 mark)",
+          "(iv) White (1 mark)"
+        ],
+        "model_answer": "(i) The brown gas evolved is Nitrogen dioxide ($NO_2$).\n(ii) This is a thermal decomposition reaction.\n(iii) $2Pb(NO_3)_2 (s) \\xrightarrow{\\text{Heat}} 2PbO (s) + 4NO_2 (g) + O_2 (g)$.\n(iv) Lead nitrate is a white-coloured crystalline powder before heating.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 26,
+        "marks_awarded": 5.0,
+        "max_marks": 5,
+        "what_was_correct": "All equations balanced correctly. Definition of antioxidant and reason for painting iron are both accurate.",
+        "what_was_missing_or_wrong": "None.",
+        "cbse_improvement_tip": "Excellent work on the balancing section. Your conceptual clarity is high.",
+        "suggested_exact_answer": "(a) (i) 2HNO3 + Ca(OH)2 → Ca(NO3)2 + 2H2O (ii) 2NaOH + H2SO4 → Na2SO4 + 2H2O (iii) Balanced. (b) Antioxidants prevent oxidation (e.g., Nitrogen). (c) To prevent contact with air/moisture.",
+        "chapter": "Chemical Reactions and Equations",
+        "level": "Hard",
+        "question_text": "(a) Balance the following chemical equations:\n(i) $HNO_3 + Ca(OH)_2 \\rightarrow Ca(NO_3)_2 + H_2O$\n(ii) $NaOH + H_2SO_4 \\rightarrow Na_2SO_4 + H_2O$\n(iii) $NaCl + AgNO_3 \\rightarrow AgCl + NaNO_3$\n(b) Explain the term 'Antioxidant' with an example.\n(c) Why do we apply paint on iron articles?",
+        "marking_scheme_points": [
+          "(a) (i) $2HNO_3 + Ca(OH)_2 \\rightarrow Ca(NO_3)_2 + 2H_2O$ (1 mark)",
+          "(a) (ii) $2NaOH + H_2SO_4 \\rightarrow Na_2SO_4 + 2H_2O$ (1 mark)",
+          "(a) (iii) Already balanced (1 mark)",
+          "(b) Definition of antioxidant + example (e.g., Nitrogen or BHA) (1 mark)",
+          "(c) To prevent contact with air/moisture and stop rusting (1 mark)"
+        ],
+        "model_answer": "(a) Balanced equations:\n(i) $2HNO_3 + Ca(OH)_2 \\rightarrow Ca(NO_3)_2 + 2H_2O$\n(ii) $2NaOH + H_2SO_4 \\rightarrow Na_2SO_4 + 2H_2O$\n(iii) $NaCl + AgNO_3 \\rightarrow AgCl + NaNO_3$ (This is already balanced).\n(b) Antioxidants are substances that prevent oxidation. They are added to foods containing fats and oils to prevent rancidity. Example: Nitrogen gas in chip packets.\n(c) Paint is applied to iron articles to prevent them from coming into contact with air and moisture, which are the essential conditions for rusting.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 27,
+        "marks_awarded": 5.0,
+        "max_marks": 5,
+        "what_was_correct": "Correct identification of all reaction types and correct chemical formulas/equations for the magnesium ribbon case study.",
+        "what_was_missing_or_wrong": "None.",
+        "cbse_improvement_tip": "Great job identifying Magnesium Nitride (Mg3N2), which is a common point of error for many students.",
+        "suggested_exact_answer": "(a) (i) Displacement (ii) Combination (iii) Double Displacement (iv) Decomposition. (b) (i) X: MgO, Y: Mg3N2. (ii) MgO + H2O → Mg(OH)2.",
+        "chapter": "Chemical Reactions and Equations",
+        "level": "Hard",
+        "question_text": "(a) Identify the type of chemical reaction in the following:\n(i) $A + BC \\rightarrow AC + B$\n(ii) $A + B \\rightarrow C$\n(iii) $PQ + RS \\rightarrow PS + RQ$\n(iv) $X \\rightarrow Y + Z$\n(b) A magnesium ribbon is burnt in oxygen to give a white compound 'X' accompanied by emission of light. If the burning ribbon is now placed in an atmosphere of nitrogen, it continues to burn and forms a compound 'Y'.\n(i) Write the chemical formulae of 'X' and 'Y'.\n(ii) Write a balanced chemical equation when 'X' is dissolved in water.",
+        "marking_scheme_points": [
+          "(a) (i) Displacement, (ii) Combination, (iii) Double Displacement, (iv) Decomposition (2 marks)",
+          "(b) (i) X is $MgO$, Y is $Mg_3N_2$ (2 marks)",
+          "(b) (ii) $MgO + H_2O \\rightarrow Mg(OH)_2$ (1 mark)"
+        ],
+        "model_answer": "(a) Types of reactions:\n(i) Displacement reaction\n(ii) Combination reaction\n(iii) Double displacement reaction\n(iv) Decomposition reaction\n(b) (i) The white compound 'X' is Magnesium Oxide ($MgO$). The compound 'Y' formed by reacting with nitrogen is Magnesium Nitride ($Mg_3N_2$).\n(ii) When 'X' (Magnesium oxide) is dissolved in water, it forms Magnesium hydroxide: $MgO (s) + H_2O (l) \\rightarrow Mg(OH)_2 (aq)$.",
+        "time_spent_sec": 0
+      }
+    ],
+    "overall_written_feedback": "The student demonstrates a strong grasp of chemical reactions and balancing, particularly in the latter half of the paper. Handwriting is legible, though there are several spelling errors in technical terms. Significant marks were lost on Q17 due to a fundamental conceptual error regarding respiration; focusing on energy changes in biological reactions will be beneficial."
+  }
+}

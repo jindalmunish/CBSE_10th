@@ -79,6 +79,19 @@
   },
   {
     "subject": "Science",
+    "chapter": "Chemical Reactions and Equations",
+    "attempts": 35,
+    "incorrect_count": 5,
+    "recent_mistakes": [
+      "Differentiate between displacement and double displacement reactions with one example for each in the form of balanced c",
+      "A shiny brown coloured element 'X' on heating in air becomes black in colour. Name the element 'X' and the black coloure",
+      "Why is respiration considered an exothermic reaction? Explain.",
+      "Assertion (A): Decomposition of vegetable matter into compost is an endothermic reaction.\nReason (R): Decomposition reac",
+      "When crystals of ferrous sulphate are heated strongly in a dry test tube, the sequence of observations is:"
+    ]
+  },
+  {
+    "subject": "Science",
     "chapter": "Acids, Bases and Salts",
     "attempts": 11,
     "incorrect_count": 4,
@@ -174,13 +187,6 @@
     "subject": "Hindi Course-A",
     "chapter": "Alankar",
     "attempts": 1,
-    "incorrect_count": 0,
-    "recent_mistakes": []
-  },
-  {
-    "subject": "Science",
-    "chapter": "Chemical Reactions and Equations",
-    "attempts": 8,
     "incorrect_count": 0,
     "recent_mistakes": []
   },
