@@ -1,0 +1,1070 @@
+{
+  "exam_id": "exam_20261230_231635_fd743e",
+  "created_at": "2026-12-30T23:16:35",
+  "subject": "Mathematics",
+  "chapters": [
+    "Ch 1: Real Numbers"
+  ],
+  "difficulty": "CBSE Standard Mix",
+  "duration_min": 101,
+  "total_marks": 54,
+  "title": "CBSE Class 10 Mathematics (Standard) - Unit Test 2026-27: Real Numbers",
+  "instructions": [
+    "This question paper contains 27 questions divided into five sections: A, B, C, D, and E.",
+    "Section A comprises 15 MCQs (including Assertion-Reason) of 1 mark each.",
+    "Section B comprises 4 Very Short Answer (VSA) questions of 2 marks each.",
+    "Section C comprises 3 Short Answer (SA) questions of 3 marks each.",
+    "Section D comprises 2 Long Answer (LA) questions of 5 marks each.",
+    "Section E comprises 3 Case-Based questions of 4 marks each.",
+    "All questions are compulsory. Use of calculators is not permitted.",
+    "Time allowed: 101 minutes. Total marks: 54."
+  ],
+  "questions": [
+    {
+      "q_no": 1,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Easy",
+      "chapter": "Real Numbers",
+      "question_text": "The LCM of the smallest two-digit prime number and the smallest composite number is:",
+      "options": [
+        "A) 22",
+        "B) 44",
+        "C) 11",
+        "D) 4"
+      ],
+      "correct_option": "B",
+      "explanation": "Smallest two-digit prime is 11. Smallest composite number is 4. $LCM(11, 4) = 44$.",
+      "marking_scheme_points": [
+        "Identifying numbers: 11 and 4 (0.5 mark)",
+        "Calculating LCM: 44 (0.5 mark)"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 2,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Real Numbers",
+      "question_text": "If two positive integers $p$ and $q$ can be expressed as $p = ab^2$ and $q = a^3b$, where $a, b$ are prime numbers, then $LCM(p, q)$ is:",
+      "options": [
+        "A) $ab$",
+        "B) $a^2b^2$",
+        "C) $a^3b^2$",
+        "D) $a^4b^3$"
+      ],
+      "correct_option": "C",
+      "explanation": "LCM is the product of the highest powers of all prime factors involved. For $a$, highest power is $a^3$; for $b$, highest power is $b^2$.",
+      "marking_scheme_points": [
+        "Applying LCM definition for exponents (1 mark)"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 3,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Real Numbers",
+      "question_text": "The total number of factors of a prime number is:",
+      "options": [
+        "A) 1",
+        "B) 0",
+        "C) 2",
+        "D) 3"
+      ],
+      "correct_option": "C",
+      "explanation": "By definition, a prime number has exactly two factors: 1 and the number itself.",
+      "marking_scheme_points": [
+        "Definition of prime number (1 mark)"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 4,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Real Numbers",
+      "question_text": "If $HCF(306, 657) = 9$, then $LCM(306, 657)$ is:",
+      "options": [
+        "A) 22338",
+        "B) 22383",
+        "C) 23238",
+        "D) 22339"
+      ],
+      "correct_option": "A",
+      "explanation": "$LCM = \\frac{Product}{HCF} = \\frac{306 \\times 657}{9} = 34 \\times 657 = 22338$.",
+      "marking_scheme_points": [
+        "Using formula $HCF \\times LCM = a \\times b$ (1 mark)"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 5,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Real Numbers",
+      "question_text": "If $n$ is any natural number, then $6^n - 5^n$ always ends with the digit:",
+      "options": [
+        "A) 1",
+        "B) 3",
+        "C) 5",
+        "D) 0"
+      ],
+      "correct_option": "A",
+      "explanation": "$6^n$ always ends in 6 and $5^n$ always ends in 5. $6 - 5 = 1$.",
+      "marking_scheme_points": [
+        "Analyzing unit digits of $6^n$ and $5^n$ (1 mark)"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 6,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Real Numbers",
+      "question_text": "The sum of exponents of prime factors in the prime factorization of 196 is:",
+      "options": [
+        "A) 3",
+        "B) 4",
+        "C) 5",
+        "D) 2"
+      ],
+      "correct_option": "B",
+      "explanation": "$196 = 2^2 \\times 7^2$. Sum of exponents = $2 + 2 = 4$.",
+      "marking_scheme_points": [
+        "Prime factorization of 196 (0.5 mark)",
+        "Summing exponents (0.5 mark)"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 7,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Real Numbers",
+      "question_text": "The product of a non-zero rational and an irrational number is:",
+      "options": [
+        "A) always rational",
+        "B) always irrational",
+        "C) rational or irrational",
+        "D) one"
+      ],
+      "correct_option": "B",
+      "explanation": "The product of any non-zero rational number and an irrational number is always irrational.",
+      "marking_scheme_points": [
+        "Property of irrational numbers (1 mark)"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 8,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Real Numbers",
+      "question_text": "If the $HCF$ of 65 and 117 is expressible in the form $65m - 117$, then the value of $m$ is:",
+      "options": [
+        "A) 4",
+        "B) 2",
+        "C) 1",
+        "D) 3"
+      ],
+      "correct_option": "B",
+      "explanation": "$HCF(65, 117) = 13$. $65m - 117 = 13 \\implies 65m = 130 \\implies m = 2$.",
+      "marking_scheme_points": [
+        "Finding HCF = 13 (0.5 mark)",
+        "Solving for m (0.5 mark)"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 9,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Real Numbers",
+      "question_text": "The largest number which divides 70 and 125, leaving remainders 5 and 8 respectively, is:",
+      "options": [
+        "A) 13",
+        "B) 65",
+        "C) 875",
+        "D) 1750"
+      ],
+      "correct_option": "A",
+      "explanation": "$HCF(70-5, 125-8) = HCF(65, 117) = 13$.",
+      "marking_scheme_points": [
+        "Subtracting remainders (0.5 mark)",
+        "Finding HCF of 65 and 117 (0.5 mark)"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 10,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Easy",
+      "chapter": "Real Numbers",
+      "question_text": "If $p$ is a prime number, then $\\sqrt{p}$ is:",
+      "options": [
+        "A) A rational number",
+        "B) An irrational number",
+        "C) An integer",
+        "D) A whole number"
+      ],
+      "correct_option": "B",
+      "explanation": "Square root of any prime number is always irrational.",
+      "marking_scheme_points": [
+        "Property of roots of primes (1 mark)"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 11,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Real Numbers",
+      "question_text": "If $LCM(x, 18) = 36$ and $HCF(x, 18) = 2$, then $x$ is:",
+      "options": [
+        "A) 2",
+        "B) 3",
+        "C) 4",
+        "D) 1"
+      ],
+      "correct_option": "C",
+      "explanation": "$x \\times 18 = 36 \\times 2 \\implies 18x = 72 \\implies x = 4$.",
+      "marking_scheme_points": [
+        "Applying $HCF \\times LCM = a \\times b$ (1 mark)"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 12,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Real Numbers",
+      "question_text": "The exponent of 2 in the prime factorization of 144 is:",
+      "options": [
+        "A) 2",
+        "B) 3",
+        "C) 4",
+        "D) 5"
+      ],
+      "correct_option": "C",
+      "explanation": "$144 = 12^2 = (2^2 \\times 3)^2 = 2^4 \\times 3^2$. Exponent of 2 is 4.",
+      "marking_scheme_points": [
+        "Factorizing 144 (1 mark)"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 13,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Real Numbers",
+      "question_text": "If $p_1$ and $p_2$ are two odd prime numbers such that $p_1 > p_2$, then $p_1^2 - p_2^2$ is:",
+      "options": [
+        "A) an even number",
+        "B) an odd number",
+        "C) an odd prime number",
+        "D) a prime number"
+      ],
+      "correct_option": "A",
+      "explanation": "Square of an odd number is odd. $Odd - Odd = Even$.",
+      "marking_scheme_points": [
+        "Analyzing parity of squares of odd primes (1 mark)"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 14,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Real Numbers",
+      "question_text": "Direction: In the following question, a statement of Assertion (A) is followed by a statement of Reason (R).\nAssertion (A): The number $5^n$ cannot end with the digit 0 for any natural number $n$.\nReason (R): Prime factorization of 5 contains only the prime 5.",
+      "options": [
+        "A) Both (A) and (R) are true and (R) is the correct explanation of (A).",
+        "B) Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+        "C) (A) is true but (R) is false.",
+        "D) (A) is false but (R) is true."
+      ],
+      "correct_option": "A",
+      "explanation": "For a number to end in 0, its prime factorization must contain both 2 and 5. $5^n$ only contains 5, so it cannot end in 0.",
+      "marking_scheme_points": [
+        "Validating Assertion (0.5 mark)",
+        "Validating Reason and its link (0.5 mark)"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 15,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Real Numbers",
+      "question_text": "Direction: In the following question, a statement of Assertion (A) is followed by a statement of Reason (R).\nAssertion (A): $\\sqrt{2}$ is an irrational number.\nReason (R): The square root of any positive integer which is not a perfect square is an irrational number.",
+      "options": [
+        "A) Both (A) and (R) are true and (R) is the correct explanation of (A).",
+        "B) Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+        "C) (A) is true but (R) is false.",
+        "D) (A) is false but (R) is true."
+      ],
+      "correct_option": "A",
+      "explanation": "2 is not a perfect square, hence its root is irrational by the general property stated in Reason.",
+      "marking_scheme_points": [
+        "Validating Assertion (0.5 mark)",
+        "Validating Reason as a general theorem (0.5 mark)"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 16,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Easy",
+      "chapter": "Real Numbers",
+      "question_text": "Find the HCF and LCM of 96 and 404 by the prime factorization method.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Prime factorization of 96: $2^5 \\times 3$ (0.5 mark)",
+        "Prime factorization of 404: $2^2 \\times 101$ (0.5 mark)",
+        "HCF = $2^2 = 4$ (0.5 mark)",
+        "LCM = $2^5 \\times 3 \\times 101 = 9696$ (0.5 mark)"
+      ],
+      "model_answer": "$96 = 2 \\times 2 \\times 2 \\times 2 \\times 2 \\times 3 = 2^5 \\times 3$\n$404 = 2 \\times 2 \\times 101 = 2^2 \\times 101$\n$HCF(96, 404) = 2^2 = 4$\n$LCM(96, 404) = 2^5 \\times 3 \\times 101 = 32 \\times 3 \\times 101 = 96 \\times 101 = 9696$.",
+      "word_limit": "30-40 words"
+    },
+    {
+      "q_no": 17,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Medium",
+      "chapter": "Real Numbers",
+      "question_text": "Explain why $7 \\times 11 \\times 13 + 13$ and $7 \\times 6 \\times 5 \\times 4 \\times 3 \\times 2 \\times 1 + 5$ are composite numbers.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Taking 13 common: $13(7 \\times 11 + 1)$ (0.5 mark)",
+        "Taking 5 common: $5(7 \\times 6 \\times 4 \\times 3 \\times 2 \\times 1 + 1)$ (0.5 mark)",
+        "Stating they have more than two factors (1 mark)"
+      ],
+      "model_answer": "$7 \\times 11 \\times 13 + 13 = 13(77 + 1) = 13 \\times 78$. Since it has factors other than 1 and itself, it is composite.\n$7 \\times 6 \\times 5 \\times 4 \\times 3 \\times 2 \\times 1 + 5 = 5(7 \\times 6 \\times 4 \\times 3 \\times 2 \\times 1 + 1) = 5(1008 + 1) = 5 \\times 1009$. Since it has factors other than 1 and itself, it is composite.",
+      "word_limit": "40-50 words"
+    },
+    {
+      "q_no": 18,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Medium",
+      "chapter": "Real Numbers",
+      "question_text": "Check whether $4^n$ can end with the digit 0 for any natural number $n$.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Prime factors of 4 are 2 (1 mark)",
+        "Condition for ending in 0 (needs 2 and 5) (0.5 mark)",
+        "Conclusion (0.5 mark)"
+      ],
+      "model_answer": "If any number ends with the digit 0, it should be divisible by 10, meaning its prime factorization must contain 2 and 5. \n$4^n = (2^2)^n = 2^{2n}$. \nThe only prime in the factorization of $4^n$ is 2. Since 5 is not a prime factor, $4^n$ cannot end with the digit 0 for any natural number $n$.",
+      "word_limit": "40-50 words"
+    },
+    {
+      "q_no": 19,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Medium",
+      "chapter": "Real Numbers",
+      "question_text": "Find the HCF of 510 and 92. Also, verify that $HCF \\times LCM = \\text{product of the two numbers}$.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "HCF = 2 (0.5 mark)",
+        "LCM = 23460 (0.5 mark)",
+        "Verification $2 \\times 23460 = 510 \\times 92$ (1 mark)"
+      ],
+      "model_answer": "$510 = 2 \\times 3 \\times 5 \\times 17$\n$92 = 2^2 \\times 23$\n$HCF = 2$\n$LCM = 2^2 \\times 3 \\times 5 \\times 17 \\times 23 = 23460$\nVerification: $HCF \\times LCM = 2 \\times 23460 = 46920$. Product of numbers = $510 \\times 92 = 46920$. Hence verified.",
+      "word_limit": "40-50 words"
+    },
+    {
+      "q_no": 20,
+      "section": "Section C",
+      "type": "written",
+      "marks": 3,
+      "level": "Hard",
+      "chapter": "Real Numbers",
+      "question_text": "Prove that $\\sqrt{5}$ is an irrational number.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Assumption that $\\sqrt{5}$ is rational (0.5 mark)",
+        "Writing $\\sqrt{5} = a/b$ and squaring (0.5 mark)",
+        "Showing $a^2$ is divisible by 5, so $a$ is divisible by 5 (1 mark)",
+        "Showing $b^2$ is divisible by 5, so $b$ is divisible by 5 (0.5 mark)",
+        "Contradiction and conclusion (0.5 mark)"
+      ],
+      "model_answer": "Let $\\sqrt{5}$ be rational. Then $\\sqrt{5} = a/b$ where $a, b$ are co-prime integers and $b \\neq 0$.\nSquaring both sides: $5 = a^2/b^2 \\implies 5b^2 = a^2$. \nThus, $a^2$ is divisible by 5, which implies $a$ is divisible by 5. Let $a = 5c$.\nSubstituting: $5b^2 = (5c)^2 = 25c^2 \\implies b^2 = 5c^2$.\nThus, $b^2$ is divisible by 5, which implies $b$ is divisible by 5.\nSince $a$ and $b$ both have 5 as a common factor, they are not co-prime. This contradicts our assumption. Hence, $\\sqrt{5}$ is irrational.",
+      "word_limit": "80-100 words"
+    },
+    {
+      "q_no": 21,
+      "section": "Section C",
+      "type": "written",
+      "marks": 3,
+      "level": "Medium",
+      "chapter": "Real Numbers",
+      "question_text": "There is a circular path around a sports field. Sonia takes 18 minutes to drive one round of the field, while Ravi takes 12 minutes for the same. Suppose they both start at the same point and at the same time, and go in the same direction. After how many minutes will they meet again at the starting point?",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Identifying that LCM needs to be calculated (1 mark)",
+        "Prime factorization of 18 and 12 (1 mark)",
+        "Calculating LCM = 36 and final answer (1 mark)"
+      ],
+      "model_answer": "To find the time when they meet again at the starting point, we need to find the LCM of 18 and 12.\n$18 = 2 \\times 3^2$\n$12 = 2^2 \\times 3$\n$LCM(18, 12) = 2^2 \\times 3^2 = 4 \\times 9 = 36$.\nTherefore, they will meet again at the starting point after 36 minutes.",
+      "word_limit": "50-60 words"
+    },
+    {
+      "q_no": 22,
+      "section": "Section C",
+      "type": "written",
+      "marks": 3,
+      "level": "Hard",
+      "chapter": "Real Numbers",
+      "question_text": "Given that $\\sqrt{3}$ is irrational, prove that $2 + 5\\sqrt{3}$ is an irrational number.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Assumption of rationality (0.5 mark)",
+        "Rearranging to isolate $\\sqrt{3}$ (1.5 marks)",
+        "Contradiction argument (1 mark)"
+      ],
+      "model_answer": "Let $2 + 5\\sqrt{3}$ be rational. Then $2 + 5\\sqrt{3} = r$, where $r$ is a rational number.\n$5\\sqrt{3} = r - 2$\n$\\sqrt{3} = \\frac{r - 2}{5}$\nSince $r$ is rational, $r - 2$ is rational, and $\\frac{r - 2}{5}$ is also rational.\nThis implies $\\sqrt{3}$ is rational. But it is given that $\\sqrt{3}$ is irrational.\nThis contradiction arises because our assumption was wrong. Therefore, $2 + 5\\sqrt{3}$ is irrational.",
+      "word_limit": "60-80 words"
+    },
+    {
+      "q_no": 23,
+      "section": "Section E",
+      "type": "written",
+      "marks": 4,
+      "level": "Medium",
+      "chapter": "Real Numbers",
+      "question_text": "Case Study 1: A school library has 280 books of Science and 350 books of Mathematics. The librarian wants to arrange these books in stacks such that each stack has the same number of books and contains only one subject. \n(i) Find the maximum number of books that can be placed in each stack. (1M)\n(ii) Find the total number of stacks formed. (1M)\n(iii) If the librarian adds 70 more Science books, what will be the new maximum number of books per stack? (2M)",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "(i) HCF(280, 350) = 70 (1 mark)",
+        "(ii) (280/70) + (350/70) = 4 + 5 = 9 stacks (1 mark)",
+        "(iii) New Science = 350. HCF(350, 350) = 350 (2 marks)"
+      ],
+      "model_answer": "(i) Max books per stack = $HCF(280, 350)$. $280 = 2^3 \\times 5 \\times 7$, $350 = 2 \\times 5^2 \\times 7$. $HCF = 2 \\times 5 \\times 7 = 70$.\n(ii) Total stacks = $280/70 + 350/70 = 4 + 5 = 9$.\n(iii) New Science books = $280 + 70 = 350$. New $HCF(350, 350) = 350$. So, 350 books per stack.",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 24,
+      "section": "Section E",
+      "type": "written",
+      "marks": 4,
+      "level": "Medium",
+      "chapter": "Real Numbers",
+      "question_text": "Case Study 2: Three sets of English, Hindi and Mathematics books have to be stacked in such a way that all the books are stored topic-wise and the height of each stack is the same. The number of English books is 96, the number of Hindi books is 240 and the number of Mathematics books is 336. \n(i) What is the maximum number of books in each stack? (1M)\n(ii) How many stacks of Mathematics books will be there? (1M)\n(iii) Find the total number of stacks for all subjects. (2M)",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "(i) HCF(96, 240, 336) = 48 (1 mark)",
+        "(ii) 336 / 48 = 7 (1 mark)",
+        "(iii) (96/48) + (240/48) + (336/48) = 2 + 5 + 7 = 14 (2 marks)"
+      ],
+      "model_answer": "(i) $HCF(96, 240, 336) = 48$. Max books per stack = 48.\n(ii) Stacks of Math = $336 / 48 = 7$.\n(iii) Total stacks = $96/48 + 240/48 + 336/48 = 2 + 5 + 7 = 14$.",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 25,
+      "section": "Section E",
+      "type": "written",
+      "marks": 4,
+      "level": "Hard",
+      "chapter": "Real Numbers",
+      "question_text": "Case Study 3: A fruit vendor has 990 apples and 945 oranges. He packs them into baskets. Each basket contains only one type of fruit and the number of fruits in each basket is the same. \n(i) What is the largest number of fruits possible in each basket? (1M)\n(ii) If he had 5 more apples, would the HCF change? (1M)\n(iii) Find the number of baskets required for apples and oranges separately. (2M)",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "(i) HCF(990, 945) = 45 (1 mark)",
+        "(ii) Yes, HCF(995, 945) is 5 (1 mark)",
+        "(iii) Apples: 990/45 = 22; Oranges: 945/45 = 21 (2 marks)"
+      ],
+      "model_answer": "(i) $HCF(990, 945) = 45$. Largest number of fruits = 45.\n(ii) Yes, $HCF(995, 945) = 5$, so the HCF would change.\n(iii) Baskets for apples = $990/45 = 22$. Baskets for oranges = $945/45 = 21$.",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 26,
+      "section": "Section D",
+      "type": "written",
+      "marks": 5,
+      "level": "Hard",
+      "chapter": "Real Numbers",
+      "question_text": "(a) Prove that $3 + 2\\sqrt{5}$ is irrational. (3M)\n(b) Find the smallest number which when increased by 17 is exactly divisible by both 520 and 468. (2M)",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "(a) Assumption, isolation of root, contradiction (3 marks)",
+        "(b) LCM(520, 468) calculation (1 mark)",
+        "(b) Subtracting 17 from LCM (1 mark)"
+      ],
+      "model_answer": "(a) Let $3 + 2\\sqrt{5} = r$ (rational). $2\\sqrt{5} = r - 3 \\implies \\sqrt{5} = (r-3)/2$. Since $r$ is rational, $(r-3)/2$ is rational, implying $\\sqrt{5}$ is rational, which is a contradiction. Thus $3 + 2\\sqrt{5}$ is irrational.\n(b) Required number = $LCM(520, 468) - 17$.\n$520 = 2^3 \\times 5 \\times 13$\n$468 = 2^2 \\times 3^2 \\times 13$\n$LCM = 2^3 \\times 3^2 \\times 5 \\times 13 = 8 \\times 9 \\times 5 \\times 13 = 4680$.\nNumber = $4680 - 17 = 4663$.",
+      "word_limit": "100-120 words"
+    },
+    {
+      "q_no": 27,
+      "section": "Section D",
+      "type": "written",
+      "marks": 5,
+      "level": "Hard",
+      "chapter": "Real Numbers",
+      "question_text": "(a) State the Fundamental Theorem of Arithmetic. (1M)\n(b) Using the theorem, find the HCF and LCM of 120, 144 and 204. (3M)\n(c) Check if $LCM(120, 144, 204) \\times HCF(120, 144, 204) = 120 \\times 144 \\times 204$. (1M)",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "(a) Correct statement (1 mark)",
+        "(b) Prime factorization and HCF/LCM (3 marks)",
+        "(c) Verification (showing it is NOT equal for 3 numbers) (1 mark)"
+      ],
+      "model_answer": "(a) Every composite number can be expressed as a product of primes, and this factorization is unique apart from the order in which the prime factors occur.\n(b) $120 = 2^3 \\times 3 \\times 5$; $144 = 2^4 \\times 3^2$; $204 = 2^2 \\times 3 \\times 17$.\n$HCF = 2^2 \\times 3 = 12$.\n$LCM = 2^4 \\times 3^2 \\times 5 \\times 17 = 16 \\times 9 \\times 5 \\times 17 = 12240$.\n(c) $HCF \\times LCM = 12 \\times 12240 = 146880$. Product = $120 \\times 144 \\times 204 = 3525120$. They are not equal. (Note: The property $HCF \\times LCM = a \\times b$ only holds for two numbers).",
+      "word_limit": "100-120 words"
+    }
+  ],
+  "status": "completed",
+  "evaluation": {
+    "completed_at": "2026-12-31T00:39:21",
+    "time_taken_sec": 4946,
+    "time_taken_min": 82.43,
+    "mcq_score": 14.0,
+    "mcq_max": 15.0,
+    "written_score": 21.5,
+    "written_max": 39.0,
+    "total_score": 35.5,
+    "max_marks": 54.0,
+    "percentage": 65.7,
+    "uploaded_sheets": [
+      "1_IMG_0966.JPG",
+      "2_IMG_0967.JPG",
+      "3_IMG_0968.JPG"
+    ],
+    "mcq_results": [
+      {
+        "q_no": 1,
+        "chapter": "Real Numbers",
+        "level": "Easy",
+        "question_text": "The LCM of the smallest two-digit prime number and the smallest composite number is:",
+        "chosen": "B",
+        "chosen_text": "B) 44",
+        "correct": "B",
+        "correct_text": "B) 44",
+        "explanation": "Smallest two-digit prime is 11. Smallest composite number is 4. $LCM(11, 4) = 44$.",
+        "time_spent_sec": 80,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 2,
+        "chapter": "Real Numbers",
+        "level": "Medium",
+        "question_text": "If two positive integers $p$ and $q$ can be expressed as $p = ab^2$ and $q = a^3b$, where $a, b$ are prime numbers, then $LCM(p, q)$ is:",
+        "chosen": "C",
+        "chosen_text": "C) $a^3b^2$",
+        "correct": "C",
+        "correct_text": "C) $a^3b^2$",
+        "explanation": "LCM is the product of the highest powers of all prime factors involved. For $a$, highest power is $a^3$; for $b$, highest power is $b^2$.",
+        "time_spent_sec": 40,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 3,
+        "chapter": "Real Numbers",
+        "level": "Medium",
+        "question_text": "The total number of factors of a prime number is:",
+        "chosen": "C",
+        "chosen_text": "C) 2",
+        "correct": "C",
+        "correct_text": "C) 2",
+        "explanation": "By definition, a prime number has exactly two factors: 1 and the number itself.",
+        "time_spent_sec": 106,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 4,
+        "chapter": "Real Numbers",
+        "level": "Medium",
+        "question_text": "If $HCF(306, 657) = 9$, then $LCM(306, 657)$ is:",
+        "chosen": "A",
+        "chosen_text": "A) 22338",
+        "correct": "A",
+        "correct_text": "A) 22338",
+        "explanation": "$LCM = \\frac{Product}{HCF} = \\frac{306 \\times 657}{9} = 34 \\times 657 = 22338$.",
+        "time_spent_sec": 36,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 5,
+        "chapter": "Real Numbers",
+        "level": "Hard",
+        "question_text": "If $n$ is any natural number, then $6^n - 5^n$ always ends with the digit:",
+        "chosen": "A",
+        "chosen_text": "A) 1",
+        "correct": "A",
+        "correct_text": "A) 1",
+        "explanation": "$6^n$ always ends in 6 and $5^n$ always ends in 5. $6 - 5 = 1$.",
+        "time_spent_sec": 50,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 6,
+        "chapter": "Real Numbers",
+        "level": "Medium",
+        "question_text": "The sum of exponents of prime factors in the prime factorization of 196 is:",
+        "chosen": "B",
+        "chosen_text": "B) 4",
+        "correct": "B",
+        "correct_text": "B) 4",
+        "explanation": "$196 = 2^2 \\times 7^2$. Sum of exponents = $2 + 2 = 4$.",
+        "time_spent_sec": 182,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 7,
+        "chapter": "Real Numbers",
+        "level": "Medium",
+        "question_text": "The product of a non-zero rational and an irrational number is:",
+        "chosen": "B",
+        "chosen_text": "B) always irrational",
+        "correct": "B",
+        "correct_text": "B) always irrational",
+        "explanation": "The product of any non-zero rational number and an irrational number is always irrational.",
+        "time_spent_sec": 724,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 8,
+        "chapter": "Real Numbers",
+        "level": "Hard",
+        "question_text": "If the $HCF$ of 65 and 117 is expressible in the form $65m - 117$, then the value of $m$ is:",
+        "chosen": "B",
+        "chosen_text": "B) 2",
+        "correct": "B",
+        "correct_text": "B) 2",
+        "explanation": "$HCF(65, 117) = 13$. $65m - 117 = 13 \\implies 65m = 130 \\implies m = 2$.",
+        "time_spent_sec": 136,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 9,
+        "chapter": "Real Numbers",
+        "level": "Medium",
+        "question_text": "The largest number which divides 70 and 125, leaving remainders 5 and 8 respectively, is:",
+        "chosen": "A",
+        "chosen_text": "A) 13",
+        "correct": "A",
+        "correct_text": "A) 13",
+        "explanation": "$HCF(70-5, 125-8) = HCF(65, 117) = 13$.",
+        "time_spent_sec": 97,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 10,
+        "chapter": "Real Numbers",
+        "level": "Easy",
+        "question_text": "If $p$ is a prime number, then $\\sqrt{p}$ is:",
+        "chosen": "B",
+        "chosen_text": "B) An irrational number",
+        "correct": "B",
+        "correct_text": "B) An irrational number",
+        "explanation": "Square root of any prime number is always irrational.",
+        "time_spent_sec": 33,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 11,
+        "chapter": "Real Numbers",
+        "level": "Hard",
+        "question_text": "If $LCM(x, 18) = 36$ and $HCF(x, 18) = 2$, then $x$ is:",
+        "chosen": "C",
+        "chosen_text": "C) 4",
+        "correct": "C",
+        "correct_text": "C) 4",
+        "explanation": "$x \\times 18 = 36 \\times 2 \\implies 18x = 72 \\implies x = 4$.",
+        "time_spent_sec": 99,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 12,
+        "chapter": "Real Numbers",
+        "level": "Medium",
+        "question_text": "The exponent of 2 in the prime factorization of 144 is:",
+        "chosen": "C",
+        "chosen_text": "C) 4",
+        "correct": "C",
+        "correct_text": "C) 4",
+        "explanation": "$144 = 12^2 = (2^2 \\times 3)^2 = 2^4 \\times 3^2$. Exponent of 2 is 4.",
+        "time_spent_sec": 40,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 13,
+        "chapter": "Real Numbers",
+        "level": "Hard",
+        "question_text": "If $p_1$ and $p_2$ are two odd prime numbers such that $p_1 > p_2$, then $p_1^2 - p_2^2$ is:",
+        "chosen": "A",
+        "chosen_text": "A) an even number",
+        "correct": "A",
+        "correct_text": "A) an even number",
+        "explanation": "Square of an odd number is odd. $Odd - Odd = Even$.",
+        "time_spent_sec": 151,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 14,
+        "chapter": "Real Numbers",
+        "level": "Hard",
+        "question_text": "Direction: In the following question, a statement of Assertion (A) is followed by a statement of Reason (R).\nAssertion (A): The number $5^n$ cannot end with the digit 0 for any natural number $n$.\nReason (R): Prime factorization of 5 contains only the prime 5.",
+        "chosen": "C",
+        "chosen_text": "C) (A) is true but (R) is false.",
+        "correct": "A",
+        "correct_text": "A) Both (A) and (R) are true and (R) is the correct explanation of (A).",
+        "explanation": "For a number to end in 0, its prime factorization must contain both 2 and 5. $5^n$ only contains 5, so it cannot end in 0.",
+        "time_spent_sec": 63,
+        "marks_awarded": 0.0,
+        "max_marks": 1.0,
+        "is_correct": false
+      },
+      {
+        "q_no": 15,
+        "chapter": "Real Numbers",
+        "level": "Hard",
+        "question_text": "Direction: In the following question, a statement of Assertion (A) is followed by a statement of Reason (R).\nAssertion (A): $\\sqrt{2}$ is an irrational number.\nReason (R): The square root of any positive integer which is not a perfect square is an irrational number.",
+        "chosen": "A",
+        "chosen_text": "A) Both (A) and (R) are true and (R) is the correct explanation of (A).",
+        "correct": "A",
+        "correct_text": "A) Both (A) and (R) are true and (R) is the correct explanation of (A).",
+        "explanation": "2 is not a perfect square, hence its root is irrational by the general property stated in Reason.",
+        "time_spent_sec": 0,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      }
+    ],
+    "written_evaluations": [
+      {
+        "q_no": 16,
+        "marks_awarded": 2.0,
+        "max_marks": 2,
+        "what_was_correct": "The student correctly performed the prime factorization for both 96 and 404 and accurately calculated both the HCF and LCM.",
+        "what_was_missing_or_wrong": "None. The steps are clear and the final answers are correct.",
+        "cbse_improvement_tip": "To make the presentation even better, explicitly write the prime factors in exponent form (e.g., 2^5 × 3) before calculating HCF/LCM.",
+        "suggested_exact_answer": "96 = 2^5 × 3; 404 = 2^2 × 101. HCF = 2^2 = 4. LCM = 2^5 × 3 × 101 = 9696.",
+        "chapter": "Real Numbers",
+        "level": "Easy",
+        "question_text": "Find the HCF and LCM of 96 and 404 by the prime factorization method.",
+        "marking_scheme_points": [
+          "Prime factorization of 96: $2^5 \\times 3$ (0.5 mark)",
+          "Prime factorization of 404: $2^2 \\times 101$ (0.5 mark)",
+          "HCF = $2^2 = 4$ (0.5 mark)",
+          "LCM = $2^5 \\times 3 \\times 101 = 9696$ (0.5 mark)"
+        ],
+        "model_answer": "$96 = 2 \\times 2 \\times 2 \\times 2 \\times 2 \\times 3 = 2^5 \\times 3$\n$404 = 2 \\times 2 \\times 101 = 2^2 \\times 101$\n$HCF(96, 404) = 2^2 = 4$\n$LCM(96, 404) = 2^5 \\times 3 \\times 101 = 32 \\times 3 \\times 101 = 96 \\times 101 = 9696$.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 17,
+        "marks_awarded": 0.0,
+        "max_marks": 2,
+        "what_was_correct": "None.",
+        "what_was_missing_or_wrong": "Not attempted.",
+        "cbse_improvement_tip": "Always attempt questions involving composite numbers by taking the common factor out to show the number has factors other than 1 and itself.",
+        "suggested_exact_answer": "7 × 11 × 13 + 13 = 13(77 + 1) = 13 × 78. Since it has factors other than 1 and itself, it is composite. Similarly, 5(1008 + 1) = 5 × 1009 is composite.",
+        "chapter": "Real Numbers",
+        "level": "Medium",
+        "question_text": "Explain why $7 \\times 11 \\times 13 + 13$ and $7 \\times 6 \\times 5 \\times 4 \\times 3 \\times 2 \\times 1 + 5$ are composite numbers.",
+        "marking_scheme_points": [
+          "Taking 13 common: $13(7 \\times 11 + 1)$ (0.5 mark)",
+          "Taking 5 common: $5(7 \\times 6 \\times 4 \\times 3 \\times 2 \\times 1 + 1)$ (0.5 mark)",
+          "Stating they have more than two factors (1 mark)"
+        ],
+        "model_answer": "$7 \\times 11 \\times 13 + 13 = 13(77 + 1) = 13 \\times 78$. Since it has factors other than 1 and itself, it is composite.\n$7 \\times 6 \\times 5 \\times 4 \\times 3 \\times 2 \\times 1 + 5 = 5(7 \\times 6 \\times 4 \\times 3 \\times 2 \\times 1 + 1) = 5(1008 + 1) = 5 \\times 1009$. Since it has factors other than 1 and itself, it is composite.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 18,
+        "marks_awarded": 2.0,
+        "max_marks": 2,
+        "what_was_correct": "The student correctly identified that the prime factorization of 4 does not contain the factor 5, which is necessary for a number to end in 0.",
+        "what_was_missing_or_wrong": "None. The logic is sound.",
+        "cbse_improvement_tip": "Mentioning the 'Fundamental Theorem of Arithmetic' guarantees the uniqueness of factorization, which strengthens the argument.",
+        "suggested_exact_answer": "4^n = (2^2)^n = 2^{2n}. For a number to end with 0, its prime factorization must contain both 2 and 5. Since 5 is not a factor of 4^n, it cannot end with 0.",
+        "chapter": "Real Numbers",
+        "level": "Medium",
+        "question_text": "Check whether $4^n$ can end with the digit 0 for any natural number $n$.",
+        "marking_scheme_points": [
+          "Prime factors of 4 are 2 (1 mark)",
+          "Condition for ending in 0 (needs 2 and 5) (0.5 mark)",
+          "Conclusion (0.5 mark)"
+        ],
+        "model_answer": "If any number ends with the digit 0, it should be divisible by 10, meaning its prime factorization must contain 2 and 5. \n$4^n = (2^2)^n = 2^{2n}$. \nThe only prime in the factorization of $4^n$ is 2. Since 5 is not a prime factor, $4^n$ cannot end with the digit 0 for any natural number $n$.",
+        "time_spent_sec": 38
+      },
+      {
+        "q_no": 19,
+        "marks_awarded": 2.0,
+        "max_marks": 2,
+        "what_was_correct": "Correct prime factorization, HCF, and LCM. The verification step using the product of numbers was also shown correctly.",
+        "what_was_missing_or_wrong": "None.",
+        "cbse_improvement_tip": "In the verification step, clearly state 'LHS = HCF × LCM' and 'RHS = Product of numbers' for better structure.",
+        "suggested_exact_answer": "HCF = 2, LCM = 23460. Verification: 2 × 23460 = 46920; 510 × 92 = 46920. LHS = RHS.",
+        "chapter": "Real Numbers",
+        "level": "Medium",
+        "question_text": "Find the HCF of 510 and 92. Also, verify that $HCF \\times LCM = \\text{product of the two numbers}$.",
+        "marking_scheme_points": [
+          "HCF = 2 (0.5 mark)",
+          "LCM = 23460 (0.5 mark)",
+          "Verification $2 \\times 23460 = 510 \\times 92$ (1 mark)"
+        ],
+        "model_answer": "$510 = 2 \\times 3 \\times 5 \\times 17$\n$92 = 2^2 \\times 23$\n$HCF = 2$\n$LCM = 2^2 \\times 3 \\times 5 \\times 17 \\times 23 = 23460$\nVerification: $HCF \\times LCM = 2 \\times 23460 = 46920$. Product of numbers = $510 \\times 92 = 46920$. Hence verified.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 20,
+        "marks_awarded": 3.0,
+        "max_marks": 3,
+        "what_was_correct": "Excellent proof by contradiction. The student correctly assumed the opposite, used squaring, and showed that both p and q share a common factor of 5.",
+        "what_was_missing_or_wrong": "None.",
+        "cbse_improvement_tip": "Ensure you explicitly state that 'p and q are co-prime' at the beginning, as this is the specific condition you contradict later.",
+        "suggested_exact_answer": "Let √5 = a/b (a, b co-prime). 5b^2 = a^2 ⇒ 5 divides a. Let a = 5c ⇒ 5b^2 = 25c^2 ⇒ b^2 = 5c^2 ⇒ 5 divides b. This contradicts that a, b are co-prime.",
+        "chapter": "Real Numbers",
+        "level": "Hard",
+        "question_text": "Prove that $\\sqrt{5}$ is an irrational number.",
+        "marking_scheme_points": [
+          "Assumption that $\\sqrt{5}$ is rational (0.5 mark)",
+          "Writing $\\sqrt{5} = a/b$ and squaring (0.5 mark)",
+          "Showing $a^2$ is divisible by 5, so $a$ is divisible by 5 (1 mark)",
+          "Showing $b^2$ is divisible by 5, so $b$ is divisible by 5 (0.5 mark)",
+          "Contradiction and conclusion (0.5 mark)"
+        ],
+        "model_answer": "Let $\\sqrt{5}$ be rational. Then $\\sqrt{5} = a/b$ where $a, b$ are co-prime integers and $b \\neq 0$.\nSquaring both sides: $5 = a^2/b^2 \\implies 5b^2 = a^2$. \nThus, $a^2$ is divisible by 5, which implies $a$ is divisible by 5. Let $a = 5c$.\nSubstituting: $5b^2 = (5c)^2 = 25c^2 \\implies b^2 = 5c^2$.\nThus, $b^2$ is divisible by 5, which implies $b$ is divisible by 5.\nSince $a$ and $b$ both have 5 as a common factor, they are not co-prime. This contradicts our assumption. Hence, $\\sqrt{5}$ is irrational.",
+        "time_spent_sec": 3
+      },
+      {
+        "q_no": 21,
+        "marks_awarded": 3.0,
+        "max_marks": 3,
+        "what_was_correct": "Correct identification of the need for LCM and accurate calculation of the result (36 minutes).",
+        "what_was_missing_or_wrong": "None.",
+        "cbse_improvement_tip": "Always include the final unit (minutes) in your concluding statement.",
+        "suggested_exact_answer": "LCM(18, 12) = 36. They will meet again at the starting point after 36 minutes.",
+        "chapter": "Real Numbers",
+        "level": "Medium",
+        "question_text": "There is a circular path around a sports field. Sonia takes 18 minutes to drive one round of the field, while Ravi takes 12 minutes for the same. Suppose they both start at the same point and at the same time, and go in the same direction. After how many minutes will they meet again at the starting point?",
+        "marking_scheme_points": [
+          "Identifying that LCM needs to be calculated (1 mark)",
+          "Prime factorization of 18 and 12 (1 mark)",
+          "Calculating LCM = 36 and final answer (1 mark)"
+        ],
+        "model_answer": "To find the time when they meet again at the starting point, we need to find the LCM of 18 and 12.\n$18 = 2 \\times 3^2$\n$12 = 2^2 \\times 3$\n$LCM(18, 12) = 2^2 \\times 3^2 = 4 \\times 9 = 36$.\nTherefore, they will meet again at the starting point after 36 minutes.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 22,
+        "marks_awarded": 3.0,
+        "max_marks": 3,
+        "what_was_correct": "The student correctly isolated the irrational part and used the contradiction between rational and irrational numbers to prove the statement.",
+        "what_was_missing_or_wrong": "None.",
+        "cbse_improvement_tip": "Good use of the 'LHS ≠ RHS' argument.",
+        "suggested_exact_answer": "Let 2 + 5√3 = r (rational). √3 = (r-2)/5. Since r is rational, (r-2)/5 is rational, contradicting that √3 is irrational. Thus, 2 + 5√3 is irrational.",
+        "chapter": "Real Numbers",
+        "level": "Hard",
+        "question_text": "Given that $\\sqrt{3}$ is irrational, prove that $2 + 5\\sqrt{3}$ is an irrational number.",
+        "marking_scheme_points": [
+          "Assumption of rationality (0.5 mark)",
+          "Rearranging to isolate $\\sqrt{3}$ (1.5 marks)",
+          "Contradiction argument (1 mark)"
+        ],
+        "model_answer": "Let $2 + 5\\sqrt{3}$ be rational. Then $2 + 5\\sqrt{3} = r$, where $r$ is a rational number.\n$5\\sqrt{3} = r - 2$\n$\\sqrt{3} = \\frac{r - 2}{5}$\nSince $r$ is rational, $r - 2$ is rational, and $\\frac{r - 2}{5}$ is also rational.\nThis implies $\\sqrt{3}$ is rational. But it is given that $\\sqrt{3}$ is irrational.\nThis contradiction arises because our assumption was wrong. Therefore, $2 + 5\\sqrt{3}$ is irrational.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 23,
+        "marks_awarded": 0.0,
+        "max_marks": 4,
+        "what_was_correct": "None.",
+        "what_was_missing_or_wrong": "Not attempted.",
+        "cbse_improvement_tip": "Case studies are high-scoring; always look for HCF/LCM applications in these problems.",
+        "suggested_exact_answer": "(i) HCF(280, 350) = 70. (ii) 4+5 = 9 stacks. (iii) New HCF(350, 350) = 350.",
+        "chapter": "Real Numbers",
+        "level": "Medium",
+        "question_text": "Case Study 1: A school library has 280 books of Science and 350 books of Mathematics. The librarian wants to arrange these books in stacks such that each stack has the same number of books and contains only one subject. \n(i) Find the maximum number of books that can be placed in each stack. (1M)\n(ii) Find the total number of stacks formed. (1M)\n(iii) If the librarian adds 70 more Science books, what will be the new maximum number of books per stack? (2M)",
+        "marking_scheme_points": [
+          "(i) HCF(280, 350) = 70 (1 mark)",
+          "(ii) (280/70) + (350/70) = 4 + 5 = 9 stacks (1 mark)",
+          "(iii) New Science = 350. HCF(350, 350) = 350 (2 marks)"
+        ],
+        "model_answer": "(i) Max books per stack = $HCF(280, 350)$. $280 = 2^3 \\times 5 \\times 7$, $350 = 2 \\times 5^2 \\times 7$. $HCF = 2 \\times 5 \\times 7 = 70$.\n(ii) Total stacks = $280/70 + 350/70 = 4 + 5 = 9$.\n(iii) New Science books = $280 + 70 = 350$. New $HCF(350, 350) = 350$. So, 350 books per stack.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 24,
+        "marks_awarded": 0.0,
+        "max_marks": 4,
+        "what_was_correct": "None.",
+        "what_was_missing_or_wrong": "Not attempted.",
+        "cbse_improvement_tip": "Practice finding HCF for three numbers using prime factorization.",
+        "suggested_exact_answer": "(i) HCF(96, 240, 336) = 48. (ii) 336/48 = 7. (iii) 2+5+7 = 14.",
+        "chapter": "Real Numbers",
+        "level": "Medium",
+        "question_text": "Case Study 2: Three sets of English, Hindi and Mathematics books have to be stacked in such a way that all the books are stored topic-wise and the height of each stack is the same. The number of English books is 96, the number of Hindi books is 240 and the number of Mathematics books is 336. \n(i) What is the maximum number of books in each stack? (1M)\n(ii) How many stacks of Mathematics books will be there? (1M)\n(iii) Find the total number of stacks for all subjects. (2M)",
+        "marking_scheme_points": [
+          "(i) HCF(96, 240, 336) = 48 (1 mark)",
+          "(ii) 336 / 48 = 7 (1 mark)",
+          "(iii) (96/48) + (240/48) + (336/48) = 2 + 5 + 7 = 14 (2 marks)"
+        ],
+        "model_answer": "(i) $HCF(96, 240, 336) = 48$. Max books per stack = 48.\n(ii) Stacks of Math = $336 / 48 = 7$.\n(iii) Total stacks = $96/48 + 240/48 + 336/48 = 2 + 5 + 7 = 14$.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 25,
+        "marks_awarded": 0.0,
+        "max_marks": 4,
+        "what_was_correct": "None.",
+        "what_was_missing_or_wrong": "Not attempted.",
+        "cbse_improvement_tip": "In part (ii), remember that changing even one number usually changes the HCF unless the new number is still a multiple of the old HCF.",
+        "suggested_exact_answer": "(i) HCF(990, 945) = 45. (ii) Yes, HCF(995, 945) = 5. (iii) Apples: 22, Oranges: 21.",
+        "chapter": "Real Numbers",
+        "level": "Hard",
+        "question_text": "Case Study 3: A fruit vendor has 990 apples and 945 oranges. He packs them into baskets. Each basket contains only one type of fruit and the number of fruits in each basket is the same. \n(i) What is the largest number of fruits possible in each basket? (1M)\n(ii) If he had 5 more apples, would the HCF change? (1M)\n(iii) Find the number of baskets required for apples and oranges separately. (2M)",
+        "marking_scheme_points": [
+          "(i) HCF(990, 945) = 45 (1 mark)",
+          "(ii) Yes, HCF(995, 945) is 5 (1 mark)",
+          "(iii) Apples: 990/45 = 22; Oranges: 945/45 = 21 (2 marks)"
+        ],
+        "model_answer": "(i) $HCF(990, 945) = 45$. Largest number of fruits = 45.\n(ii) Yes, $HCF(995, 945) = 5$, so the HCF would change.\n(iii) Baskets for apples = $990/45 = 22$. Baskets for oranges = $945/45 = 21$.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 26,
+        "marks_awarded": 5.0,
+        "max_marks": 5,
+        "what_was_correct": "Part (a) proof is logically perfect. Part (b) correctly identifies the need for LCM and correctly subtracts 17 to find the required number.",
+        "what_was_missing_or_wrong": "None.",
+        "cbse_improvement_tip": "For part (b), explicitly stating 'Required number = LCM - 17' helps the examiner follow your logic immediately.",
+        "suggested_exact_answer": "(a) Proof by contradiction as shown. (b) LCM(520, 468) = 4680. Number = 4680 - 17 = 4663.",
+        "chapter": "Real Numbers",
+        "level": "Hard",
+        "question_text": "(a) Prove that $3 + 2\\sqrt{5}$ is irrational. (3M)\n(b) Find the smallest number which when increased by 17 is exactly divisible by both 520 and 468. (2M)",
+        "marking_scheme_points": [
+          "(a) Assumption, isolation of root, contradiction (3 marks)",
+          "(b) LCM(520, 468) calculation (1 mark)",
+          "(b) Subtracting 17 from LCM (1 mark)"
+        ],
+        "model_answer": "(a) Let $3 + 2\\sqrt{5} = r$ (rational). $2\\sqrt{5} = r - 3 \\implies \\sqrt{5} = (r-3)/2$. Since $r$ is rational, $(r-3)/2$ is rational, implying $\\sqrt{5}$ is rational, which is a contradiction. Thus $3 + 2\\sqrt{5}$ is irrational.\n(b) Required number = $LCM(520, 468) - 17$.\n$520 = 2^3 \\times 5 \\times 13$\n$468 = 2^2 \\times 3^2 \\times 13$\n$LCM = 2^3 \\times 3^2 \\times 5 \\times 13 = 8 \\times 9 \\times 5 \\times 13 = 4680$.\nNumber = $4680 - 17 = 4663$.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 27,
+        "marks_awarded": 1.5,
+        "max_marks": 5,
+        "what_was_correct": "The student correctly calculated the LCM for the three numbers (12240) using the division method.",
+        "what_was_missing_or_wrong": "Part (a) was not attempted. In part (b), the HCF calculation is incorrect; the student included a factor of 2 that did not divide all three numbers (10, 12, 17). Part (c) was not attempted.",
+        "cbse_improvement_tip": "When using the common division method for HCF, stop as soon as there is no common factor that divides ALL numbers. Also, remember that HCF × LCM = Product of numbers is NOT valid for three numbers.",
+        "suggested_exact_answer": "(a) Fundamental Theorem: Every composite number has a unique prime factorization. (b) HCF = 12, LCM = 12240. (c) 12 × 12240 ≠ 120 × 144 × 204.",
+        "chapter": "Real Numbers",
+        "level": "Hard",
+        "question_text": "(a) State the Fundamental Theorem of Arithmetic. (1M)\n(b) Using the theorem, find the HCF and LCM of 120, 144 and 204. (3M)\n(c) Check if $LCM(120, 144, 204) \\times HCF(120, 144, 204) = 120 \\times 144 \\times 204$. (1M)",
+        "marking_scheme_points": [
+          "(a) Correct statement (1 mark)",
+          "(b) Prime factorization and HCF/LCM (3 marks)",
+          "(c) Verification (showing it is NOT equal for 3 numbers) (1 mark)"
+        ],
+        "model_answer": "(a) Every composite number can be expressed as a product of primes, and this factorization is unique apart from the order in which the prime factors occur.\n(b) $120 = 2^3 \\times 3 \\times 5$; $144 = 2^4 \\times 3^2$; $204 = 2^2 \\times 3 \\times 17$.\n$HCF = 2^2 \\times 3 = 12$.\n$LCM = 2^4 \\times 3^2 \\times 5 \\times 17 = 16 \\times 9 \\times 5 \\times 17 = 12240$.\n(c) $HCF \\times LCM = 12 \\times 12240 = 146880$. Product = $120 \\times 144 \\times 204 = 3525120$. They are not equal. (Note: The property $HCF \\times LCM = a \\times b$ only holds for two numbers).",
+        "time_spent_sec": 0
+      }
+    ],
+    "overall_written_feedback": "The student demonstrates a very strong grasp of Real Numbers, particularly in proofs of irrationality and basic HCF/LCM calculations. Handwriting is legible and the step-wise approach is commendable. To improve, the student should ensure all sections of the paper (especially Case Studies) are attempted and be more careful with HCF calculations involving three numbers."
+  }
+}

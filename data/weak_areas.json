@@ -52,6 +52,19 @@
     ]
   },
   {
+    "subject": "Mathematics",
+    "chapter": "Real Numbers",
+    "attempts": 32,
+    "incorrect_count": 6,
+    "recent_mistakes": [
+      "(a) State the Fundamental Theorem of Arithmetic. (1M)\n(b) Using the theorem, find the HCF and LCM of 120, 144 and 204. (",
+      "Case Study 3: A fruit vendor has 990 apples and 945 oranges. He packs them into baskets. Each basket contains only one t",
+      "Case Study 2: Three sets of English, Hindi and Mathematics books have to be stacked in such a way that all the books are",
+      "Case Study 1: A school library has 280 books of Science and 350 books of Mathematics. The librarian wants to arrange the",
+      "Explain why $7 \\times 11 \\times 13 + 13$ and $7 \\times 6 \\times 5 \\times 4 \\times 3 \\times 2 \\times 1 + 5$ are composite"
+    ]
+  },
+  {
     "subject": "Social Science",
     "chapter": "Power-sharing",
     "attempts": 11,
@@ -140,13 +153,6 @@
     "recent_mistakes": [
       "A part of monthly hostel charges is fixed and the remaining depends on the number of days one has taken food in the mess"
     ]
-  },
-  {
-    "subject": "Mathematics",
-    "chapter": "Real Numbers",
-    "attempts": 5,
-    "incorrect_count": 0,
-    "recent_mistakes": []
   },
   {
     "subject": "Hindi Course-A",
