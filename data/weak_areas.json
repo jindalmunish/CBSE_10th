@@ -170,12 +170,17 @@
   },
   {
     "subject": "Mathematics",
-    "chapter": "Pair of Linear Equations in Two Variables",
-    "attempts": 8,
+    "chapter": "Ch 1: Real Numbers",
+    "attempts": 5,
     "incorrect_count": 1,
-    "recent_mistakes": [
-      "A part of monthly hostel charges is fixed and the remaining depends on the number of days one has taken food in the mess"
-    ]
+    "recent_mistakes": []
+  },
+  {
+    "subject": "Mathematics",
+    "chapter": "Real Numbers",
+    "attempts": 5,
+    "incorrect_count": 0,
+    "recent_mistakes": []
   },
   {
     "subject": "Hindi Course-A",

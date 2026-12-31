@@ -30,6 +30,31 @@ function formatDate(val) {
   return `${dd}-${mmm}-${yy}`;
 }
 
+function normChapter(s) {
+  return String(s || '')
+    .toLowerCase()
+    .replace(/^(history|geography|pol sci|economics|section [abc]|khand [a-z]+|bhaag [ivx]+|part [ab]( unit \d+)?|ch\s*\d+)\s*[:\-]?\s*/i, '')
+    .replace(/&/g, ' and ')
+    .replace(/[^a-z0-9]+/g, ' ')
+    .trim();
+}
+
+function chapterMatches(chName, examOrQtChapter) {
+  const raw = String(examOrQtChapter || '').trim();
+  if (!raw) return false;
+  if (raw === 'Full Syllabus' || raw === chName) return true;
+  const nFull = normChapter(chName);
+  const nShort = chName.includes(':') ? normChapter(chName.split(':')[1]) : nFull;
+  const nCandidate = normChapter(raw);
+  if (!nCandidate) return false;
+  return (
+    nFull === nCandidate ||
+    nShort === nCandidate ||
+    nFull.includes(nCandidate) ||
+    nCandidate.includes(nShort)
+  );
+}
+
 function renderMath(el) {
   if (window.renderMathInElement && el) {
     try {
@@ -85,6 +110,25 @@ async function bootstrap() {
   } else {
     apiBadge.textContent = 'Add GEMINI_API_KEY in .env';
     apiBadge.className = 'status-pill err';
+  }
+
+  const syncBadge = document.getElementById('syncBadge');
+  const gs = data.git_sync || {};
+  if (syncBadge) {
+    if (!gs.initialized) {
+      syncBadge.textContent = 'Git Not Linked';
+      syncBadge.className = 'status-pill err';
+    } else if (gs.last_sync && gs.last_sync.ok === false) {
+      syncBadge.textContent = 'Sync Issue (Check Push)';
+      syncBadge.title = gs.last_sync.message || '';
+      syncBadge.className = 'status-pill err';
+    } else if ((gs.unpushed || 0) > 0 || (gs.uncommitted || 0) > 0) {
+      syncBadge.textContent = `${gs.unpushed || 0} unpushed / ${gs.uncommitted || 0} unsaved`;
+      syncBadge.className = 'status-pill';
+    } else {
+      syncBadge.textContent = 'GitHub Synced ✓';
+      syncBadge.className = 'status-pill ok';
+    }
   }
 
   updateCountdown();
@@ -156,16 +200,20 @@ async function loadParentReport() {
       `<tr><td>${w.subject}</td><td>${w.chapter}</td><td>${w.incorrect_count}/${w.attempts}</td><td>${(w.recent_mistakes || [])[0] || '-'}</td></tr>`
     ).join('') || '<tr><td colspan="4">No weak areas flagged yet.</td></tr>';
 
-    const examRows = (r.recent_exams || []).map(ex =>
-      `<tr>
-        <td>${formatDate(ex.completed_at)}</td>
+    const examRows = (r.all_generated || r.recent_exams || []).map(ex => {
+      const dt = ex.date || ex.completed_at;
+      const st = ex.status || 'completed';
+      const scoreTxt = st === 'completed' ? `${ex.score} / ${ex.max_marks} (${ex.percentage}%)` : st;
+      const timeTxt = st === 'completed' ? `${ex.time_taken_min} min` : '-';
+      return `<tr>
+        <td>${formatDate(dt)}</td>
         <td><strong>${ex.subject}</strong></td>
         <td>${(ex.chapters || []).join(', ')}</td>
-        <td>${ex.score} / ${ex.max_marks} (${ex.percentage}%)</td>
-        <td>${ex.time_taken_min} min</td>
+        <td>${scoreTxt}</td>
+        <td>${timeTxt}</td>
         <td><button class="btn-link" onclick="viewPastExam('${ex.exam_id}')">Review</button> | <button class="btn-link" onclick="openPrintPdf('${ex.exam_id}')">Single PDF (Q&amp;A)</button></td>
-      </tr>`
-    ).join('') || '<tr><td colspan="6">No completed tests yet.</td></tr>';
+      </tr>`;
+    }).join('') || '<tr><td colspan="6">No tests generated yet.</td></tr>';
 
     const uploadRows = (r.uploads || []).map(u =>
       `<tr><td>${formatDate(u.uploaded_at)}</td><td>${u.subject}</td><td>${u.relative_path}</td><td>${u.remarks || '-'}</td></tr>`
@@ -232,14 +280,14 @@ function renderMomDashboard() {
       const chName = ch.name;
       const chShort = chName.includes(':') ? chName.split(':')[1].trim() : chName;
       const matching = subjHistory.filter(h =>
-        (h.chapters || []).some(c => c === chName || c === 'Full Syllabus' || chName.includes(c) || c.includes(chShort))
+        (h.chapters || []).some(c => chapterMatches(chName, c)) ||
+        (h.question_timings || []).some(qt => chapterMatches(chName, qt.chapter))
       );
 
       let qCount = 0, qRight = 0, secSpent = 0;
       subjHistory.forEach(h => {
         (h.question_timings || []).forEach(qt => {
-          const qtCh = (qt.chapter || '').toLowerCase();
-          if (qtCh && (chName.toLowerCase().includes(qtCh) || qtCh.includes(chShort.toLowerCase()))) {
+          if (chapterMatches(chName, qt.chapter)) {
             qCount++;
             if (qt.is_correct) qRight++;
             secSpent += (qt.time_sec || 0);
@@ -363,9 +411,9 @@ function getCoverageSummary() {
     const pendingList = [];
     chs.forEach(ch => {
       totalChapters++;
-      const chShort = ch.name.includes(':') ? ch.name.split(':')[1].trim() : ch.name;
       const touched = subjHistory.some(h =>
-        (h.chapters || []).some(c => c === ch.name || c === 'Full Syllabus' || ch.name.includes(c) || c.includes(chShort))
+        (h.chapters || []).some(c => chapterMatches(ch.name, c)) ||
+        (h.question_timings || []).some(qt => chapterMatches(ch.name, qt.chapter))
       );
       if (touched) coveredChapters++;
       else pendingList.push(ch.name);
@@ -995,7 +1043,8 @@ function renderCoverage() {
       const chName = ch.name;
       const chShort = chName.includes(':') ? chName.split(':')[1].trim() : chName;
       const matchingExams = subjHistory.filter(h =>
-        (h.chapters || []).some(c => c === chName || c === 'Full Syllabus' || chName.includes(c) || c.includes(chShort))
+        (h.chapters || []).some(c => chapterMatches(chName, c)) ||
+        (h.question_timings || []).some(qt => chapterMatches(chName, qt.chapter))
       );
 
       let qCount = 0;
@@ -1003,8 +1052,7 @@ function renderCoverage() {
       let timeSec = 0;
       subjHistory.forEach(h => {
         (h.question_timings || []).forEach(qt => {
-          const qtCh = (qt.chapter || '').toLowerCase();
-          if (qtCh && (chName.toLowerCase().includes(qtCh) || qtCh.includes(chShort.toLowerCase()))) {
+          if (chapterMatches(chName, qt.chapter)) {
             qCount++;
             if (qt.is_correct) qCorrect++;
             timeSec += (qt.time_sec || 0);
