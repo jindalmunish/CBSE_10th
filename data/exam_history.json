@@ -355,8 +355,6 @@
         "level": "Easy",
         "chapter": "Chemical Reactions and Equations",
         "time_sec": 8,
-        "visits": 1,
-        "answered_at_sec": 21,
         "is_correct": true
       },
       {
@@ -365,8 +363,6 @@
         "level": "Medium",
         "chapter": "Chemical Reactions and Equations",
         "time_sec": 18,
-        "visits": 1,
-        "answered_at_sec": 29,
         "is_correct": true
       },
       {
@@ -375,8 +371,6 @@
         "level": "Medium",
         "chapter": "Chemical Reactions and Equations",
         "time_sec": 20,
-        "visits": 1,
-        "answered_at_sec": 47,
         "is_correct": true
       },
       {
@@ -385,8 +379,6 @@
         "level": "Hard",
         "chapter": "Chemical Reactions and Equations",
         "time_sec": 26,
-        "visits": 1,
-        "answered_at_sec": 79,
         "is_correct": true
       },
       {
@@ -395,41 +387,30 @@
         "level": "Medium",
         "chapter": "Chemical Reactions and Equations",
         "time_sec": 0,
-        "visits": 1,
-        "answered_at_sec": 92,
         "is_correct": true
       },
       {
         "q_no": 6,
-        "marks": 2.0,
+        "marks": 2,
         "level": "Medium",
         "chapter": "Chemical Reactions and Equations",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": true,
-        "answered_at_sec": 184,
         "is_correct": true
       },
       {
         "q_no": 7,
-        "marks": 2.0,
+        "marks": 2,
         "level": "Medium",
         "chapter": "Chemical Reactions and Equations",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": true,
-        "answered_at_sec": 470,
         "is_correct": true
       },
       {
         "q_no": 8,
-        "marks": 3.0,
+        "marks": 3,
         "level": "Hard",
         "chapter": "Chemical Reactions and Equations",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": true,
-        "answered_at_sec": 879,
         "is_correct": true
       }
     ]
@@ -454,8 +435,6 @@
         "level": "Medium",
         "chapter": "Polynomials",
         "time_sec": 22,
-        "visits": 1,
-        "answered_at_sec": 29,
         "is_correct": true
       },
       {
@@ -464,8 +443,6 @@
         "level": "Easy",
         "chapter": "Polynomials",
         "time_sec": 5,
-        "visits": 1,
-        "answered_at_sec": 50,
         "is_correct": true
       },
       {
@@ -474,8 +451,6 @@
         "level": "Hard",
         "chapter": "Polynomials",
         "time_sec": 0,
-        "visits": 1,
-        "answered_at_sec": 186,
         "is_correct": true
       },
       {
@@ -484,8 +459,6 @@
         "level": "Medium",
         "chapter": "Polynomials",
         "time_sec": 104,
-        "visits": 1,
-        "answered_at_sec": 55,
         "is_correct": true
       },
       {
@@ -494,41 +467,30 @@
         "level": "Hard",
         "chapter": "Polynomials",
         "time_sec": 27,
-        "visits": 1,
-        "answered_at_sec": 159,
         "is_correct": true
       },
       {
         "q_no": 6,
-        "marks": 2.0,
+        "marks": 2,
         "level": "Medium",
         "chapter": "Polynomials",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": true,
-        "answered_at_sec": 354,
         "is_correct": true
       },
       {
         "q_no": 7,
-        "marks": 2.0,
+        "marks": 2,
         "level": "Hard",
         "chapter": "Polynomials",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": true,
-        "answered_at_sec": 503,
         "is_correct": true
       },
       {
         "q_no": 8,
-        "marks": 3.0,
+        "marks": 3,
         "level": "Hard",
         "chapter": "Polynomials",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": true,
-        "answered_at_sec": 647,
         "is_correct": true
       }
     ]
@@ -553,8 +515,6 @@
         "level": "Easy",
         "chapter": "Pair of Linear Equations in Two Variables",
         "time_sec": 39,
-        "visits": 1,
-        "answered_at_sec": 9,
         "is_correct": true
       },
       {
@@ -563,8 +523,6 @@
         "level": "Medium",
         "chapter": "Pair of Linear Equations in Two Variables",
         "time_sec": 71,
-        "visits": 1,
-        "answered_at_sec": 47,
         "is_correct": true
       },
       {
@@ -573,8 +531,6 @@
         "level": "Hard",
         "chapter": "Pair of Linear Equations in Two Variables",
         "time_sec": 34,
-        "visits": 1,
-        "answered_at_sec": 118,
         "is_correct": true
       },
       {
@@ -583,8 +539,6 @@
         "level": "Hard",
         "chapter": "Pair of Linear Equations in Two Variables",
         "time_sec": 54,
-        "visits": 1,
-        "answered_at_sec": 152,
         "is_correct": true
       },
       {
@@ -593,41 +547,30 @@
         "level": "Medium",
         "chapter": "Pair of Linear Equations in Two Variables",
         "time_sec": 0,
-        "visits": 1,
-        "answered_at_sec": 206,
         "is_correct": true
       },
       {
         "q_no": 6,
-        "marks": 2.0,
+        "marks": 2,
         "level": "Medium",
         "chapter": "Pair of Linear Equations in Two Variables",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": true,
-        "answered_at_sec": 473,
         "is_correct": true
       },
       {
         "q_no": 7,
-        "marks": 2.0,
+        "marks": 2,
         "level": "Hard",
         "chapter": "Pair of Linear Equations in Two Variables",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": true,
-        "answered_at_sec": 719,
         "is_correct": true
       },
       {
         "q_no": 8,
-        "marks": 3.0,
+        "marks": 3,
         "level": "Medium",
         "chapter": "Pair of Linear Equations in Two Variables",
         "time_sec": 370,
-        "visits": 1,
-        "marked_answered": false,
-        "answered_at_sec": null,
         "is_correct": false
       }
     ]
@@ -652,8 +595,6 @@
         "level": "Easy",
         "chapter": "Acids, Bases and Salts",
         "time_sec": 20,
-        "visits": 1,
-        "answered_at_sec": 43,
         "is_correct": true
       },
       {
@@ -662,8 +603,6 @@
         "level": "Medium",
         "chapter": "Acids, Bases and Salts",
         "time_sec": 5,
-        "visits": 1,
-        "answered_at_sec": 63,
         "is_correct": true
       },
       {
@@ -672,8 +611,6 @@
         "level": "Medium",
         "chapter": "Acids, Bases and Salts",
         "time_sec": 77,
-        "visits": 2,
-        "answered_at_sec": 105,
         "is_correct": false
       },
       {
@@ -682,8 +619,6 @@
         "level": "Hard",
         "chapter": "Acids, Bases and Salts",
         "time_sec": 6,
-        "visits": 1,
-        "answered_at_sec": 180,
         "is_correct": true
       },
       {
@@ -692,74 +627,54 @@
         "level": "Hard",
         "chapter": "Acids, Bases and Salts",
         "time_sec": 0,
-        "visits": 1,
-        "answered_at_sec": 226,
         "is_correct": true
       },
       {
         "q_no": 6,
-        "marks": 2.0,
+        "marks": 2,
         "level": "Medium",
         "chapter": "Acids, Bases and Salts",
         "time_sec": 34,
-        "visits": 1,
-        "marked_answered": true,
-        "answered_at_sec": 358,
         "is_correct": true
       },
       {
         "q_no": 7,
-        "marks": 2.0,
+        "marks": 2,
         "level": "Hard",
         "chapter": "Acids, Bases and Salts",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": true,
-        "answered_at_sec": 504,
         "is_correct": false
       },
       {
         "q_no": 8,
-        "marks": 3.0,
+        "marks": 3,
         "level": "Medium",
         "chapter": "Acids, Bases and Salts",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": true,
-        "answered_at_sec": 692,
         "is_correct": false
       },
       {
         "q_no": 9,
-        "marks": 3.0,
+        "marks": 3,
         "level": "Hard",
         "chapter": "Acids, Bases and Salts",
         "time_sec": 0,
-        "visits": 1,
-        "marked_answered": true,
-        "answered_at_sec": 863,
         "is_correct": true
       },
       {
         "q_no": 10,
-        "marks": 4.0,
+        "marks": 4,
         "level": "Medium",
         "chapter": "Acids, Bases and Salts",
         "time_sec": 2,
-        "visits": 2,
-        "marked_answered": true,
-        "answered_at_sec": 1364,
         "is_correct": false
       },
       {
         "q_no": 11,
-        "marks": 5.0,
+        "marks": 5,
         "level": "Hard",
         "chapter": "Acids, Bases and Salts",
         "time_sec": 2,
-        "visits": 1,
-        "marked_answered": true,
-        "answered_at_sec": 1741,
         "is_correct": true
       }
     ]
@@ -784,8 +699,6 @@
         "level": "Easy",
         "chapter": "Electricity",
         "time_sec": 21,
-        "visits": 1,
-        "answered_at_sec": 52,
         "is_correct": true
       },
       {
@@ -794,8 +707,6 @@
         "level": "Medium",
         "chapter": "Electricity",
         "time_sec": 25,
-        "visits": 1,
-        "answered_at_sec": 73,
         "is_correct": true
       },
       {
@@ -804,8 +715,6 @@
         "level": "Medium",
         "chapter": "Electricity",
         "time_sec": 17,
-        "visits": 1,
-        "answered_at_sec": 98,
         "is_correct": true
       },
       {
@@ -814,8 +723,6 @@
         "level": "Hard",
         "chapter": "Electricity",
         "time_sec": 244,
-        "visits": 1,
-        "answered_at_sec": 237,
         "is_correct": true
       },
       {
@@ -824,8 +731,6 @@
         "level": "Medium",
         "chapter": "Electricity",
         "time_sec": 98,
-        "visits": 1,
-        "answered_at_sec": 358,
         "is_correct": true
       },
       {
@@ -834,8 +739,6 @@
         "level": "Hard",
         "chapter": "Electricity",
         "time_sec": 8,
-        "visits": 1,
-        "answered_at_sec": 457,
         "is_correct": false
       },
       {
@@ -844,8 +747,6 @@
         "level": "Easy",
         "chapter": "Electricity",
         "time_sec": 194,
-        "visits": 1,
-        "answered_at_sec": 513,
         "is_correct": true
       },
       {
@@ -854,8 +755,6 @@
         "level": "Medium",
         "chapter": "Electricity",
         "time_sec": 57,
-        "visits": 1,
-        "answered_at_sec": 672,
         "is_correct": false
       },
       {
@@ -864,8 +763,6 @@
         "level": "Medium",
         "chapter": "Electricity",
         "time_sec": 40,
-        "visits": 1,
-        "answered_at_sec": 716,
         "is_correct": true
       },
       {
@@ -874,8 +771,6 @@
         "level": "Easy",
         "chapter": "Electricity",
         "time_sec": 9,
-        "visits": 2,
-        "answered_at_sec": 1139,
         "is_correct": true
       },
       {
@@ -884,8 +779,6 @@
         "level": "Medium",
         "chapter": "Electricity",
         "time_sec": 144,
-        "visits": 1,
-        "answered_at_sec": 799,
         "is_correct": false
       },
       {
@@ -894,8 +787,6 @@
         "level": "Medium",
         "chapter": "Electricity",
         "time_sec": 34,
-        "visits": 1,
-        "answered_at_sec": 764,
         "is_correct": false
       },
       {
@@ -904,8 +795,6 @@
         "level": "Hard",
         "chapter": "Electricity",
         "time_sec": 56,
-        "visits": 1,
-        "answered_at_sec": 943,
         "is_correct": true
       },
       {
@@ -914,8 +803,6 @@
         "level": "Medium",
         "chapter": "Electricity",
         "time_sec": 8,
-        "visits": 1,
-        "answered_at_sec": 998,
         "is_correct": true
       },
       {
@@ -924,151 +811,110 @@
         "level": "Medium",
         "chapter": "Electricity",
         "time_sec": 0,
-        "visits": 1,
-        "answered_at_sec": 1013,
         "is_correct": true
       },
       {
         "q_no": 16,
-        "marks": 2.0,
+        "marks": 2,
         "level": "Easy",
         "chapter": "Electricity",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": true,
-        "answered_at_sec": 1262,
         "is_correct": false
       },
       {
         "q_no": 17,
-        "marks": 2.0,
+        "marks": 2,
         "level": "Medium",
         "chapter": "Electricity",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": true,
-        "answered_at_sec": 1427,
         "is_correct": true
       },
       {
         "q_no": 18,
-        "marks": 2.0,
+        "marks": 2,
         "level": "Medium",
         "chapter": "Electricity",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": true,
-        "answered_at_sec": 1698,
         "is_correct": false
       },
       {
         "q_no": 19,
-        "marks": 2.0,
+        "marks": 2,
         "level": "Hard",
         "chapter": "Electricity",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": true,
-        "answered_at_sec": 1808,
         "is_correct": true
       },
       {
         "q_no": 20,
-        "marks": 3.0,
+        "marks": 3,
         "level": "Medium",
         "chapter": "Electricity",
         "time_sec": 238,
-        "visits": 1,
-        "marked_answered": true,
-        "answered_at_sec": 2139,
         "is_correct": false
       },
       {
         "q_no": 21,
-        "marks": 3.0,
+        "marks": 3,
         "level": "Hard",
         "chapter": "Electricity",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": true,
-        "answered_at_sec": 2414,
         "is_correct": true
       },
       {
         "q_no": 22,
-        "marks": 3.0,
+        "marks": 3,
         "level": "Medium",
         "chapter": "Electricity",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": true,
-        "answered_at_sec": 2649,
         "is_correct": true
       },
       {
         "q_no": 23,
-        "marks": 3.0,
+        "marks": 3,
         "level": "Hard",
         "chapter": "Electricity",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": true,
-        "answered_at_sec": 3080,
         "is_correct": true
       },
       {
         "q_no": 24,
-        "marks": 4.0,
+        "marks": 4,
         "level": "Medium",
         "chapter": "Electricity",
         "time_sec": 366,
-        "visits": 1,
-        "marked_answered": true,
-        "answered_at_sec": 3592,
         "is_correct": true
       },
       {
         "q_no": 25,
-        "marks": 4.0,
+        "marks": 4,
         "level": "Hard",
         "chapter": "Electricity",
         "time_sec": 0,
-        "visits": 1,
-        "marked_answered": true,
-        "answered_at_sec": 3958,
         "is_correct": true
       },
       {
         "q_no": 26,
-        "marks": 4.0,
+        "marks": 4,
         "level": "Medium",
         "chapter": "Electricity",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": true,
-        "answered_at_sec": 4474,
         "is_correct": true
       },
       {
         "q_no": 27,
-        "marks": 5.0,
+        "marks": 5,
         "level": "Hard",
         "chapter": "Electricity",
         "time_sec": 236,
-        "visits": 1,
-        "marked_answered": true,
-        "answered_at_sec": 5733,
         "is_correct": true
       },
       {
         "q_no": 28,
-        "marks": 5.0,
+        "marks": 5,
         "level": "Hard",
         "chapter": "Electricity",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": true,
-        "answered_at_sec": 5938,
         "is_correct": true
       }
     ]
@@ -1094,8 +940,6 @@
         "level": "Easy",
         "chapter": "Introduction to Trigonometry",
         "time_sec": 255,
-        "visits": 1,
-        "answered_at_sec": 68,
         "is_correct": true
       },
       {
@@ -1104,8 +948,6 @@
         "level": "Medium",
         "chapter": "Introduction to Trigonometry",
         "time_sec": 64,
-        "visits": 1,
-        "answered_at_sec": 323,
         "is_correct": true
       },
       {
@@ -1114,8 +956,6 @@
         "level": "Medium",
         "chapter": "Introduction to Trigonometry",
         "time_sec": 4,
-        "visits": 1,
-        "answered_at_sec": 387,
         "is_correct": true
       },
       {
@@ -1124,8 +964,6 @@
         "level": "Hard",
         "chapter": "Introduction to Trigonometry",
         "time_sec": 342,
-        "visits": 1,
-        "answered_at_sec": null,
         "is_correct": false
       },
       {
@@ -1134,8 +972,6 @@
         "level": "Medium",
         "chapter": "Some Applications of Trigonometry",
         "time_sec": 152,
-        "visits": 1,
-        "answered_at_sec": 854,
         "is_correct": true
       },
       {
@@ -1144,8 +980,6 @@
         "level": "Easy",
         "chapter": "Introduction to Trigonometry",
         "time_sec": 131,
-        "visits": 1,
-        "answered_at_sec": 885,
         "is_correct": true
       },
       {
@@ -1154,8 +988,6 @@
         "level": "Medium",
         "chapter": "Introduction to Trigonometry",
         "time_sec": 0,
-        "visits": 0,
-        "answered_at_sec": null,
         "is_correct": false
       },
       {
@@ -1164,8 +996,6 @@
         "level": "Medium",
         "chapter": "Some Applications of Trigonometry",
         "time_sec": 347,
-        "visits": 1,
-        "answered_at_sec": 1153,
         "is_correct": true
       },
       {
@@ -1174,8 +1004,6 @@
         "level": "Hard",
         "chapter": "Introduction to Trigonometry",
         "time_sec": 0,
-        "visits": 0,
-        "answered_at_sec": null,
         "is_correct": false
       },
       {
@@ -1184,8 +1012,6 @@
         "level": "Easy",
         "chapter": "Introduction to Trigonometry",
         "time_sec": 159,
-        "visits": 1,
-        "answered_at_sec": 1362,
         "is_correct": true
       },
       {
@@ -1194,8 +1020,6 @@
         "level": "Medium",
         "chapter": "Some Applications of Trigonometry",
         "time_sec": 249,
-        "visits": 1,
-        "answered_at_sec": 1521,
         "is_correct": true
       },
       {
@@ -1204,8 +1028,6 @@
         "level": "Hard",
         "chapter": "Introduction to Trigonometry",
         "time_sec": 0,
-        "visits": 0,
-        "answered_at_sec": null,
         "is_correct": false
       },
       {
@@ -1214,8 +1036,6 @@
         "level": "Hard",
         "chapter": "Introduction to Trigonometry",
         "time_sec": 0,
-        "visits": 0,
-        "answered_at_sec": null,
         "is_correct": false
       },
       {
@@ -1224,8 +1044,6 @@
         "level": "Medium",
         "chapter": "Some Applications of Trigonometry",
         "time_sec": 0,
-        "visits": 0,
-        "answered_at_sec": null,
         "is_correct": false
       },
       {
@@ -1234,162 +1052,118 @@
         "level": "Medium",
         "chapter": "Introduction to Trigonometry",
         "time_sec": 0,
-        "visits": 1,
-        "answered_at_sec": 1770,
         "is_correct": true
       },
       {
         "q_no": 16,
-        "marks": 2.0,
+        "marks": 2,
         "level": "Medium",
         "chapter": "Introduction to Trigonometry",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": true,
-        "answered_at_sec": 1983,
         "is_correct": true
       },
       {
         "q_no": 17,
-        "marks": 2.0,
+        "marks": 2,
         "level": "Easy",
         "chapter": "Introduction to Trigonometry",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": true,
-        "answered_at_sec": 2116,
         "is_correct": true
       },
       {
         "q_no": 18,
-        "marks": 2.0,
+        "marks": 2,
         "level": "Medium",
         "chapter": "Some Applications of Trigonometry",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": true,
-        "answered_at_sec": 2438,
         "is_correct": true
       },
       {
         "q_no": 19,
-        "marks": 2.0,
+        "marks": 2,
         "level": "Medium",
         "chapter": "Introduction to Trigonometry",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": true,
-        "answered_at_sec": 4163,
         "is_correct": true
       },
       {
         "q_no": 20,
-        "marks": 3.0,
+        "marks": 3,
         "level": "Hard",
         "chapter": "Introduction to Trigonometry",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": false,
-        "answered_at_sec": null,
         "is_correct": false
       },
       {
         "q_no": 21,
-        "marks": 3.0,
+        "marks": 3,
         "level": "Medium",
         "chapter": "Some Applications of Trigonometry",
         "time_sec": 133,
-        "visits": 1,
-        "marked_answered": true,
-        "answered_at_sec": 4153,
         "is_correct": true
       },
       {
         "q_no": 22,
-        "marks": 3.0,
+        "marks": 3,
         "level": "Hard",
         "chapter": "Introduction to Trigonometry",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": false,
-        "answered_at_sec": null,
         "is_correct": true
       },
       {
         "q_no": 23,
-        "marks": 3.0,
+        "marks": 3,
         "level": "Medium",
         "chapter": "Some Applications of Trigonometry",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": true,
-        "answered_at_sec": 4954,
         "is_correct": true
       },
       {
         "q_no": 24,
-        "marks": 3.0,
+        "marks": 3,
         "level": "Medium",
         "chapter": "Introduction to Trigonometry",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": false,
-        "answered_at_sec": null,
         "is_correct": true
       },
       {
         "q_no": 25,
-        "marks": 5.0,
+        "marks": 5,
         "level": "Hard",
         "chapter": "Some Applications of Trigonometry",
         "time_sec": 35,
-        "visits": 1,
-        "marked_answered": true,
-        "answered_at_sec": 5588,
         "is_correct": true
       },
       {
         "q_no": 26,
-        "marks": 5.0,
+        "marks": 5,
         "level": "Hard",
         "chapter": "Introduction to Trigonometry",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": false,
-        "answered_at_sec": null,
         "is_correct": false
       },
       {
         "q_no": 27,
-        "marks": 4.0,
+        "marks": 4,
         "level": "Medium",
         "chapter": "Some Applications of Trigonometry",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": false,
-        "answered_at_sec": null,
         "is_correct": false
       },
       {
         "q_no": 28,
-        "marks": 4.0,
+        "marks": 4,
         "level": "Medium",
         "chapter": "Some Applications of Trigonometry",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": false,
-        "answered_at_sec": null,
         "is_correct": false
       },
       {
         "q_no": 29,
-        "marks": 4.0,
+        "marks": 4,
         "level": "Hard",
         "chapter": "Introduction to Trigonometry",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": false,
-        "answered_at_sec": null,
         "is_correct": false
       }
     ]
@@ -1415,8 +1189,6 @@
         "level": "Easy",
         "chapter": "Ch 11: Electricity",
         "time_sec": 41,
-        "visits": 1,
-        "answered_at_sec": 43,
         "is_correct": false
       },
       {
@@ -1425,8 +1197,6 @@
         "level": "Medium",
         "chapter": "Ch 11: Electricity",
         "time_sec": 16,
-        "visits": 1,
-        "answered_at_sec": 84,
         "is_correct": true
       },
       {
@@ -1435,8 +1205,6 @@
         "level": "Medium",
         "chapter": "Ch 11: Electricity",
         "time_sec": 11,
-        "visits": 1,
-        "answered_at_sec": 100,
         "is_correct": true
       },
       {
@@ -1445,8 +1213,6 @@
         "level": "Easy",
         "chapter": "Ch 12: Magnetic Effects of Electric Current",
         "time_sec": 13,
-        "visits": 1,
-        "answered_at_sec": 110,
         "is_correct": true
       },
       {
@@ -1455,8 +1221,6 @@
         "level": "Medium",
         "chapter": "Ch 12: Magnetic Effects of Electric Current",
         "time_sec": 85,
-        "visits": 1,
-        "answered_at_sec": 124,
         "is_correct": false
       },
       {
@@ -1465,8 +1229,6 @@
         "level": "Hard",
         "chapter": "Ch 11: Electricity",
         "time_sec": 52,
-        "visits": 1,
-        "answered_at_sec": 237,
         "is_correct": false
       },
       {
@@ -1475,8 +1237,6 @@
         "level": "Medium",
         "chapter": "Ch 11: Electricity",
         "time_sec": 64,
-        "visits": 1,
-        "answered_at_sec": 260,
         "is_correct": true
       },
       {
@@ -1485,8 +1245,6 @@
         "level": "Easy",
         "chapter": "Ch 12: Magnetic Effects of Electric Current",
         "time_sec": 18,
-        "visits": 1,
-        "answered_at_sec": 324,
         "is_correct": false
       },
       {
@@ -1495,8 +1253,6 @@
         "level": "Medium",
         "chapter": "Ch 11: Electricity",
         "time_sec": 52,
-        "visits": 1,
-        "answered_at_sec": 341,
         "is_correct": true
       },
       {
@@ -1505,8 +1261,6 @@
         "level": "Hard",
         "chapter": "Ch 12: Magnetic Effects of Electric Current",
         "time_sec": 49,
-        "visits": 1,
-        "answered_at_sec": 393,
         "is_correct": false
       },
       {
@@ -1515,8 +1269,6 @@
         "level": "Easy",
         "chapter": "Ch 11: Electricity",
         "time_sec": 167,
-        "visits": 1,
-        "answered_at_sec": 442,
         "is_correct": true
       },
       {
@@ -1525,8 +1277,6 @@
         "level": "Medium",
         "chapter": "Ch 12: Magnetic Effects of Electric Current",
         "time_sec": 15,
-        "visits": 1,
-        "answered_at_sec": 610,
         "is_correct": true
       },
       {
@@ -1535,8 +1285,6 @@
         "level": "Medium",
         "chapter": "Ch 11: Electricity",
         "time_sec": 180,
-        "visits": 1,
-        "answered_at_sec": 624,
         "is_correct": true
       },
       {
@@ -1545,8 +1293,6 @@
         "level": "Medium",
         "chapter": "Ch 11: Electricity",
         "time_sec": 7,
-        "visits": 1,
-        "answered_at_sec": 805,
         "is_correct": true
       },
       {
@@ -1555,8 +1301,6 @@
         "level": "Hard",
         "chapter": "Ch 12: Magnetic Effects of Electric Current",
         "time_sec": 13,
-        "visits": 1,
-        "answered_at_sec": 824,
         "is_correct": true
       },
       {
@@ -1565,8 +1309,6 @@
         "level": "Medium",
         "chapter": "Ch 11: Electricity",
         "time_sec": 13,
-        "visits": 1,
-        "answered_at_sec": 814,
         "is_correct": false
       },
       {
@@ -1575,8 +1317,6 @@
         "level": "Easy",
         "chapter": "Ch 12: Magnetic Effects of Electric Current",
         "time_sec": 15,
-        "visits": 1,
-        "answered_at_sec": 837,
         "is_correct": false
       },
       {
@@ -1585,8 +1325,6 @@
         "level": "Medium",
         "chapter": "Ch 11: Electricity",
         "time_sec": 15,
-        "visits": 1,
-        "answered_at_sec": 852,
         "is_correct": true
       },
       {
@@ -1595,8 +1333,6 @@
         "level": "Medium",
         "chapter": "Ch 12: Magnetic Effects of Electric Current",
         "time_sec": 6,
-        "visits": 1,
-        "answered_at_sec": 867,
         "is_correct": true
       },
       {
@@ -1605,85 +1341,62 @@
         "level": "Easy",
         "chapter": "Ch 11: Electricity",
         "time_sec": 3,
-        "visits": 1,
-        "answered_at_sec": 872,
         "is_correct": true
       },
       {
         "q_no": 21,
-        "marks": 2.0,
+        "marks": 2,
         "level": "Medium",
         "chapter": "Ch 11: Electricity",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": false,
-        "answered_at_sec": null,
         "is_correct": false
       },
       {
         "q_no": 22,
-        "marks": 2.0,
+        "marks": 2,
         "level": "Medium",
         "chapter": "Ch 11: Electricity",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": false,
-        "answered_at_sec": null,
         "is_correct": false
       },
       {
         "q_no": 23,
-        "marks": 2.0,
+        "marks": 2,
         "level": "Medium",
         "chapter": "Ch 12: Magnetic Effects of Electric Current",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": false,
-        "answered_at_sec": null,
         "is_correct": false
       },
       {
         "q_no": 24,
-        "marks": 2.0,
+        "marks": 2,
         "level": "Hard",
         "chapter": "Ch 11: Electricity",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": false,
-        "answered_at_sec": null,
         "is_correct": false
       },
       {
         "q_no": 25,
-        "marks": 3.0,
+        "marks": 3,
         "level": "Hard",
         "chapter": "Ch 11: Electricity",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": false,
-        "answered_at_sec": null,
         "is_correct": false
       },
       {
         "q_no": 26,
-        "marks": 3.0,
+        "marks": 3,
         "level": "Medium",
         "chapter": "Ch 12: Magnetic Effects of Electric Current",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": false,
-        "answered_at_sec": null,
         "is_correct": false
       },
       {
         "q_no": 27,
-        "marks": 3.0,
+        "marks": 3,
         "level": "Hard",
         "chapter": "Ch 11: Electricity",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": false,
-        "answered_at_sec": null,
         "is_correct": false
       }
     ]
@@ -1709,8 +1422,6 @@
         "level": "Medium",
         "chapter": "Power-sharing",
         "time_sec": 48,
-        "visits": 1,
-        "answered_at_sec": 329,
         "is_correct": true
       },
       {
@@ -1719,8 +1430,6 @@
         "level": "Medium",
         "chapter": "Power-sharing",
         "time_sec": 120,
-        "visits": 1,
-        "answered_at_sec": 378,
         "is_correct": true
       },
       {
@@ -1729,8 +1438,6 @@
         "level": "Hard",
         "chapter": "Power-sharing",
         "time_sec": 34,
-        "visits": 1,
-        "answered_at_sec": 498,
         "is_correct": true
       },
       {
@@ -1739,8 +1446,6 @@
         "level": "Easy",
         "chapter": "Federalism",
         "time_sec": 48,
-        "visits": 1,
-        "answered_at_sec": 559,
         "is_correct": true
       },
       {
@@ -1749,8 +1454,6 @@
         "level": "Medium",
         "chapter": "Federalism",
         "time_sec": 177,
-        "visits": 1,
-        "answered_at_sec": 579,
         "is_correct": true
       },
       {
@@ -1759,8 +1462,6 @@
         "level": "Hard",
         "chapter": "Federalism",
         "time_sec": 202,
-        "visits": 1,
-        "answered_at_sec": 820,
         "is_correct": true
       },
       {
@@ -1769,8 +1470,6 @@
         "level": "Medium",
         "chapter": "Federalism",
         "time_sec": 20,
-        "visits": 1,
-        "answered_at_sec": 756,
         "is_correct": true
       },
       {
@@ -1779,8 +1478,6 @@
         "level": "Easy",
         "chapter": "Power-sharing",
         "time_sec": 28,
-        "visits": 1,
-        "answered_at_sec": 776,
         "is_correct": true
       },
       {
@@ -1789,8 +1486,6 @@
         "level": "Medium",
         "chapter": "Federalism",
         "time_sec": 95,
-        "visits": 1,
-        "answered_at_sec": 1005,
         "is_correct": false
       },
       {
@@ -1799,140 +1494,102 @@
         "level": "Hard",
         "chapter": "Power-sharing",
         "time_sec": 0,
-        "visits": 1,
-        "answered_at_sec": 1100,
         "is_correct": true
       },
       {
         "q_no": 11,
-        "marks": 2.0,
+        "marks": 2,
         "level": "Medium",
         "chapter": "Power-sharing",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": true,
-        "answered_at_sec": 1595,
         "is_correct": false
       },
       {
         "q_no": 12,
-        "marks": 2.0,
+        "marks": 2,
         "level": "Easy",
         "chapter": "Federalism",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": true,
-        "answered_at_sec": 1846,
         "is_correct": true
       },
       {
         "q_no": 13,
-        "marks": 2.0,
+        "marks": 2,
         "level": "Medium",
         "chapter": "Federalism",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": true,
-        "answered_at_sec": 2044,
         "is_correct": true
       },
       {
         "q_no": 14,
-        "marks": 2.0,
+        "marks": 2,
         "level": "Hard",
         "chapter": "Power-sharing",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": false,
-        "answered_at_sec": null,
         "is_correct": false
       },
       {
         "q_no": 15,
-        "marks": 3.0,
+        "marks": 3,
         "level": "Medium",
         "chapter": "Power-sharing",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": true,
-        "answered_at_sec": 3101,
         "is_correct": true
       },
       {
         "q_no": 16,
-        "marks": 3.0,
+        "marks": 3,
         "level": "Hard",
         "chapter": "Federalism",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": true,
-        "answered_at_sec": 3307,
         "is_correct": false
       },
       {
         "q_no": 17,
-        "marks": 3.0,
+        "marks": 3,
         "level": "Medium",
         "chapter": "Power-sharing",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": true,
-        "answered_at_sec": 3884,
         "is_correct": false
       },
       {
         "q_no": 18,
-        "marks": 4.0,
+        "marks": 4,
         "level": "Medium",
         "chapter": "Power-sharing",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": true,
-        "answered_at_sec": 4313,
         "is_correct": false
       },
       {
         "q_no": 19,
-        "marks": 4.0,
+        "marks": 4,
         "level": "Hard",
         "chapter": "Federalism",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": false,
-        "answered_at_sec": null,
         "is_correct": false
       },
       {
         "q_no": 20,
-        "marks": 4.0,
+        "marks": 4,
         "level": "Medium",
         "chapter": "Federalism",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": false,
-        "answered_at_sec": null,
         "is_correct": false
       },
       {
         "q_no": 21,
-        "marks": 5.0,
+        "marks": 5,
         "level": "Hard",
         "chapter": "Power-sharing",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": false,
-        "answered_at_sec": null,
         "is_correct": false
       },
       {
         "q_no": 22,
-        "marks": 5.0,
+        "marks": 5,
         "level": "Medium",
         "chapter": "Federalism",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": true,
-        "answered_at_sec": 4704,
         "is_correct": false
       }
     ]
@@ -1957,8 +1614,6 @@
         "level": "Easy",
         "chapter": "Chemical Reactions and Equations",
         "time_sec": 103,
-        "visits": 1,
-        "answered_at_sec": 50,
         "is_correct": true
       },
       {
@@ -1967,8 +1622,6 @@
         "level": "Medium",
         "chapter": "Chemical Reactions and Equations",
         "time_sec": 36,
-        "visits": 1,
-        "answered_at_sec": 153,
         "is_correct": true
       },
       {
@@ -1977,8 +1630,6 @@
         "level": "Medium",
         "chapter": "Chemical Reactions and Equations",
         "time_sec": 60,
-        "visits": 1,
-        "answered_at_sec": 189,
         "is_correct": true
       },
       {
@@ -1987,8 +1638,6 @@
         "level": "Hard",
         "chapter": "Chemical Reactions and Equations",
         "time_sec": 26,
-        "visits": 1,
-        "answered_at_sec": 249,
         "is_correct": true
       },
       {
@@ -1997,8 +1646,6 @@
         "level": "Medium",
         "chapter": "Chemical Reactions and Equations",
         "time_sec": 23,
-        "visits": 1,
-        "answered_at_sec": 275,
         "is_correct": true
       },
       {
@@ -2007,8 +1654,6 @@
         "level": "Easy",
         "chapter": "Chemical Reactions and Equations",
         "time_sec": 25,
-        "visits": 1,
-        "answered_at_sec": 298,
         "is_correct": true
       },
       {
@@ -2017,8 +1662,6 @@
         "level": "Hard",
         "chapter": "Chemical Reactions and Equations",
         "time_sec": 29,
-        "visits": 1,
-        "answered_at_sec": 322,
         "is_correct": true
       },
       {
@@ -2027,8 +1670,6 @@
         "level": "Medium",
         "chapter": "Chemical Reactions and Equations",
         "time_sec": 17,
-        "visits": 1,
-        "answered_at_sec": 352,
         "is_correct": true
       },
       {
@@ -2037,8 +1678,6 @@
         "level": "Medium",
         "chapter": "Chemical Reactions and Equations",
         "time_sec": 12,
-        "visits": 1,
-        "answered_at_sec": 369,
         "is_correct": true
       },
       {
@@ -2047,8 +1686,6 @@
         "level": "Medium",
         "chapter": "Chemical Reactions and Equations",
         "time_sec": 92,
-        "visits": 1,
-        "answered_at_sec": 380,
         "is_correct": true
       },
       {
@@ -2057,8 +1694,6 @@
         "level": "Hard",
         "chapter": "Chemical Reactions and Equations",
         "time_sec": 6,
-        "visits": 1,
-        "answered_at_sec": 472,
         "is_correct": false
       },
       {
@@ -2067,8 +1702,6 @@
         "level": "Medium",
         "chapter": "Chemical Reactions and Equations",
         "time_sec": 87,
-        "visits": 1,
-        "answered_at_sec": 520,
         "is_correct": false
       },
       {
@@ -2077,8 +1710,6 @@
         "level": "Medium",
         "chapter": "Chemical Reactions and Equations",
         "time_sec": 19,
-        "visits": 1,
-        "answered_at_sec": 565,
         "is_correct": true
       },
       {
@@ -2087,8 +1718,6 @@
         "level": "Hard",
         "chapter": "Chemical Reactions and Equations",
         "time_sec": 39,
-        "visits": 1,
-        "answered_at_sec": 584,
         "is_correct": true
       },
       {
@@ -2097,140 +1726,102 @@
         "level": "Medium",
         "chapter": "Chemical Reactions and Equations",
         "time_sec": 0,
-        "visits": 1,
-        "answered_at_sec": 623,
         "is_correct": true
       },
       {
         "q_no": 16,
-        "marks": 2.0,
+        "marks": 2,
         "level": "Medium",
         "chapter": "Chemical Reactions and Equations",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": true,
-        "answered_at_sec": 1106,
         "is_correct": true
       },
       {
         "q_no": 17,
-        "marks": 2.0,
+        "marks": 2,
         "level": "Medium",
         "chapter": "Chemical Reactions and Equations",
         "time_sec": 1,
-        "visits": 1,
-        "marked_answered": true,
-        "answered_at_sec": 1218,
         "is_correct": false
       },
       {
         "q_no": 18,
-        "marks": 2.0,
+        "marks": 2,
         "level": "Hard",
         "chapter": "Chemical Reactions and Equations",
         "time_sec": 244,
-        "visits": 1,
-        "marked_answered": true,
-        "answered_at_sec": 1481,
         "is_correct": true
       },
       {
         "q_no": 19,
-        "marks": 2.0,
+        "marks": 2,
         "level": "Easy",
         "chapter": "Chemical Reactions and Equations",
         "time_sec": 628,
-        "visits": 2,
-        "marked_answered": true,
-        "answered_at_sec": 2119,
         "is_correct": true
       },
       {
         "q_no": 20,
-        "marks": 3.0,
+        "marks": 3,
         "level": "Medium",
         "chapter": "Chemical Reactions and Equations",
         "time_sec": 261,
-        "visits": 1,
-        "marked_answered": false,
-        "answered_at_sec": null,
         "is_correct": false
       },
       {
         "q_no": 21,
-        "marks": 3.0,
+        "marks": 3,
         "level": "Hard",
         "chapter": "Chemical Reactions and Equations",
         "time_sec": 297,
-        "visits": 1,
-        "marked_answered": true,
-        "answered_at_sec": 2824,
         "is_correct": false
       },
       {
         "q_no": 22,
-        "marks": 3.0,
+        "marks": 3,
         "level": "Medium",
         "chapter": "Chemical Reactions and Equations",
         "time_sec": 295,
-        "visits": 1,
-        "marked_answered": true,
-        "answered_at_sec": 3758,
         "is_correct": true
       },
       {
         "q_no": 23,
-        "marks": 4.0,
+        "marks": 4,
         "level": "Medium",
         "chapter": "Chemical Reactions and Equations",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": true,
-        "answered_at_sec": 4032,
         "is_correct": true
       },
       {
         "q_no": 24,
-        "marks": 4.0,
+        "marks": 4,
         "level": "Hard",
         "chapter": "Chemical Reactions and Equations",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": true,
-        "answered_at_sec": 4289,
         "is_correct": true
       },
       {
         "q_no": 25,
-        "marks": 4.0,
+        "marks": 4,
         "level": "Hard",
         "chapter": "Chemical Reactions and Equations",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": true,
-        "answered_at_sec": 4660,
         "is_correct": true
       },
       {
         "q_no": 26,
-        "marks": 5.0,
+        "marks": 5,
         "level": "Hard",
         "chapter": "Chemical Reactions and Equations",
         "time_sec": 0,
-        "visits": 1,
-        "marked_answered": true,
-        "answered_at_sec": 5020,
         "is_correct": true
       },
       {
         "q_no": 27,
-        "marks": 5.0,
+        "marks": 5,
         "level": "Hard",
         "chapter": "Chemical Reactions and Equations",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": false,
-        "answered_at_sec": null,
         "is_correct": true
       }
     ]
@@ -2255,8 +1846,6 @@
         "level": "Easy",
         "chapter": "Real Numbers",
         "time_sec": 80,
-        "visits": 1,
-        "answered_at_sec": 85,
         "is_correct": true
       },
       {
@@ -2265,8 +1854,6 @@
         "level": "Medium",
         "chapter": "Real Numbers",
         "time_sec": 40,
-        "visits": 2,
-        "answered_at_sec": 176,
         "is_correct": true
       },
       {
@@ -2275,8 +1862,6 @@
         "level": "Medium",
         "chapter": "Real Numbers",
         "time_sec": 106,
-        "visits": 2,
-        "answered_at_sec": 166,
         "is_correct": true
       },
       {
@@ -2285,8 +1870,6 @@
         "level": "Medium",
         "chapter": "Real Numbers",
         "time_sec": 36,
-        "visits": 1,
-        "answered_at_sec": 279,
         "is_correct": true
       },
       {
@@ -2295,8 +1878,6 @@
         "level": "Hard",
         "chapter": "Real Numbers",
         "time_sec": 50,
-        "visits": 1,
-        "answered_at_sec": 316,
         "is_correct": true
       },
       {
@@ -2305,8 +1886,6 @@
         "level": "Medium",
         "chapter": "Real Numbers",
         "time_sec": 182,
-        "visits": 1,
-        "answered_at_sec": 365,
         "is_correct": true
       },
       {
@@ -2315,8 +1894,6 @@
         "level": "Medium",
         "chapter": "Real Numbers",
         "time_sec": 724,
-        "visits": 1,
-        "answered_at_sec": 547,
         "is_correct": true
       },
       {
@@ -2325,8 +1902,6 @@
         "level": "Hard",
         "chapter": "Real Numbers",
         "time_sec": 136,
-        "visits": 1,
-        "answered_at_sec": 1271,
         "is_correct": true
       },
       {
@@ -2335,8 +1910,6 @@
         "level": "Medium",
         "chapter": "Real Numbers",
         "time_sec": 97,
-        "visits": 1,
-        "answered_at_sec": 1411,
         "is_correct": true
       },
       {
@@ -2345,8 +1918,6 @@
         "level": "Easy",
         "chapter": "Real Numbers",
         "time_sec": 33,
-        "visits": 1,
-        "answered_at_sec": 1504,
         "is_correct": true
       },
       {
@@ -2355,8 +1926,6 @@
         "level": "Hard",
         "chapter": "Real Numbers",
         "time_sec": 99,
-        "visits": 1,
-        "answered_at_sec": 1537,
         "is_correct": true
       },
       {
@@ -2365,8 +1934,6 @@
         "level": "Medium",
         "chapter": "Real Numbers",
         "time_sec": 40,
-        "visits": 1,
-        "answered_at_sec": 1636,
         "is_correct": true
       },
       {
@@ -2375,8 +1942,6 @@
         "level": "Hard",
         "chapter": "Real Numbers",
         "time_sec": 151,
-        "visits": 1,
-        "answered_at_sec": 1676,
         "is_correct": true
       },
       {
@@ -2385,8 +1950,6 @@
         "level": "Hard",
         "chapter": "Real Numbers",
         "time_sec": 63,
-        "visits": 1,
-        "answered_at_sec": 1835,
         "is_correct": false
       },
       {
@@ -2395,140 +1958,102 @@
         "level": "Hard",
         "chapter": "Real Numbers",
         "time_sec": 0,
-        "visits": 1,
-        "answered_at_sec": 1891,
         "is_correct": true
       },
       {
         "q_no": 16,
-        "marks": 2.0,
+        "marks": 2,
         "level": "Easy",
         "chapter": "Real Numbers",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": true,
-        "answered_at_sec": 2245,
         "is_correct": true
       },
       {
         "q_no": 17,
-        "marks": 2.0,
+        "marks": 2,
         "level": "Medium",
         "chapter": "Real Numbers",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": false,
-        "answered_at_sec": null,
         "is_correct": false
       },
       {
         "q_no": 18,
-        "marks": 2.0,
+        "marks": 2,
         "level": "Medium",
         "chapter": "Real Numbers",
         "time_sec": 38,
-        "visits": 1,
-        "marked_answered": true,
-        "answered_at_sec": 2328,
         "is_correct": true
       },
       {
         "q_no": 19,
-        "marks": 2.0,
+        "marks": 2,
         "level": "Medium",
         "chapter": "Real Numbers",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": true,
-        "answered_at_sec": 2972,
         "is_correct": true
       },
       {
         "q_no": 20,
-        "marks": 3.0,
+        "marks": 3,
         "level": "Hard",
         "chapter": "Real Numbers",
         "time_sec": 3,
-        "visits": 1,
-        "marked_answered": true,
-        "answered_at_sec": 3462,
         "is_correct": true
       },
       {
         "q_no": 21,
-        "marks": 3.0,
+        "marks": 3,
         "level": "Medium",
         "chapter": "Real Numbers",
         "time_sec": 0,
-        "visits": 1,
-        "marked_answered": true,
-        "answered_at_sec": 3585,
         "is_correct": true
       },
       {
         "q_no": 22,
-        "marks": 3.0,
+        "marks": 3,
         "level": "Hard",
         "chapter": "Real Numbers",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": true,
-        "answered_at_sec": 3699,
         "is_correct": true
       },
       {
         "q_no": 23,
-        "marks": 4.0,
+        "marks": 4,
         "level": "Medium",
         "chapter": "Real Numbers",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": false,
-        "answered_at_sec": null,
         "is_correct": false
       },
       {
         "q_no": 24,
-        "marks": 4.0,
+        "marks": 4,
         "level": "Medium",
         "chapter": "Real Numbers",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": false,
-        "answered_at_sec": null,
         "is_correct": false
       },
       {
         "q_no": 25,
-        "marks": 4.0,
+        "marks": 4,
         "level": "Hard",
         "chapter": "Real Numbers",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": false,
-        "answered_at_sec": null,
         "is_correct": false
       },
       {
         "q_no": 26,
-        "marks": 5.0,
+        "marks": 5,
         "level": "Hard",
         "chapter": "Real Numbers",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": true,
-        "answered_at_sec": 4426,
         "is_correct": true
       },
       {
         "q_no": 27,
-        "marks": 5.0,
+        "marks": 5,
         "level": "Hard",
         "chapter": "Real Numbers",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": true,
-        "answered_at_sec": 4859,
         "is_correct": false
       }
     ]
@@ -2554,8 +2079,6 @@
         "level": "Easy",
         "chapter": "Development",
         "time_sec": 21,
-        "visits": 1,
-        "answered_at_sec": 19,
         "is_correct": true
       },
       {
@@ -2564,8 +2087,6 @@
         "level": "Medium",
         "chapter": "Sectors of the Indian Economy",
         "time_sec": 18,
-        "visits": 1,
-        "answered_at_sec": 35,
         "is_correct": true
       },
       {
@@ -2574,8 +2095,6 @@
         "level": "Hard",
         "chapter": "Development",
         "time_sec": 45,
-        "visits": 1,
-        "answered_at_sec": 73,
         "is_correct": false
       },
       {
@@ -2584,8 +2103,6 @@
         "level": "Medium",
         "chapter": "Sectors of the Indian Economy",
         "time_sec": 17,
-        "visits": 1,
-        "answered_at_sec": 97,
         "is_correct": true
       },
       {
@@ -2594,8 +2111,6 @@
         "level": "Hard",
         "chapter": "Development",
         "time_sec": 8,
-        "visits": 1,
-        "answered_at_sec": 115,
         "is_correct": true
       },
       {
@@ -2604,8 +2119,6 @@
         "level": "Medium",
         "chapter": "Sectors of the Indian Economy",
         "time_sec": 37,
-        "visits": 1,
-        "answered_at_sec": 123,
         "is_correct": true
       },
       {
@@ -2614,8 +2127,6 @@
         "level": "Medium",
         "chapter": "Development",
         "time_sec": 10,
-        "visits": 1,
-        "answered_at_sec": 160,
         "is_correct": true
       },
       {
@@ -2624,8 +2135,6 @@
         "level": "Hard",
         "chapter": "Sectors of the Indian Economy",
         "time_sec": 34,
-        "visits": 1,
-        "answered_at_sec": 204,
         "is_correct": true
       },
       {
@@ -2634,8 +2143,6 @@
         "level": "Easy",
         "chapter": "Development",
         "time_sec": 9,
-        "visits": 1,
-        "answered_at_sec": 170,
         "is_correct": true
       },
       {
@@ -2644,8 +2151,6 @@
         "level": "Medium",
         "chapter": "Sectors of the Indian Economy",
         "time_sec": 17,
-        "visits": 1,
-        "answered_at_sec": 213,
         "is_correct": true
       },
       {
@@ -2654,8 +2159,6 @@
         "level": "Medium",
         "chapter": "Development",
         "time_sec": 11,
-        "visits": 1,
-        "answered_at_sec": 230,
         "is_correct": true
       },
       {
@@ -2664,8 +2167,6 @@
         "level": "Easy",
         "chapter": "Sectors of the Indian Economy",
         "time_sec": 66,
-        "visits": 1,
-        "answered_at_sec": 241,
         "is_correct": true
       },
       {
@@ -2674,8 +2175,6 @@
         "level": "Hard",
         "chapter": "Development",
         "time_sec": 72,
-        "visits": 1,
-        "answered_at_sec": 307,
         "is_correct": true
       },
       {
@@ -2684,8 +2183,6 @@
         "level": "Medium",
         "chapter": "Sectors of the Indian Economy",
         "time_sec": 18,
-        "visits": 1,
-        "answered_at_sec": 385,
         "is_correct": true
       },
       {
@@ -2694,140 +2191,102 @@
         "level": "Easy",
         "chapter": "Development",
         "time_sec": 0,
-        "visits": 1,
-        "answered_at_sec": 396,
         "is_correct": true
       },
       {
         "q_no": 16,
-        "marks": 2.0,
+        "marks": 2,
         "level": "Medium",
         "chapter": "Development",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": true,
-        "answered_at_sec": 864,
         "is_correct": true
       },
       {
         "q_no": 17,
-        "marks": 2.0,
+        "marks": 2,
         "level": "Medium",
         "chapter": "Sectors of the Indian Economy",
         "time_sec": 4,
-        "visits": 1,
-        "marked_answered": true,
-        "answered_at_sec": 929,
         "is_correct": true
       },
       {
         "q_no": 18,
-        "marks": 2.0,
+        "marks": 2,
         "level": "Easy",
         "chapter": "Development",
         "time_sec": 0,
-        "visits": 1,
-        "marked_answered": false,
-        "answered_at_sec": null,
         "is_correct": true
       },
       {
         "q_no": 19,
-        "marks": 2.0,
+        "marks": 2,
         "level": "Hard",
         "chapter": "Sectors of the Indian Economy",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": false,
-        "answered_at_sec": null,
         "is_correct": false
       },
       {
         "q_no": 20,
-        "marks": 3.0,
+        "marks": 3,
         "level": "Medium",
         "chapter": "Development",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": false,
-        "answered_at_sec": null,
         "is_correct": false
       },
       {
         "q_no": 21,
-        "marks": 3.0,
+        "marks": 3,
         "level": "Medium",
         "chapter": "Sectors of the Indian Economy",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": true,
-        "answered_at_sec": 3228,
         "is_correct": true
       },
       {
         "q_no": 22,
-        "marks": 3.0,
+        "marks": 3,
         "level": "Hard",
         "chapter": "Sectors of the Indian Economy",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": true,
-        "answered_at_sec": 3404,
         "is_correct": false
       },
       {
         "q_no": 23,
-        "marks": 4.0,
+        "marks": 4,
         "level": "Medium",
         "chapter": "Development",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": true,
-        "answered_at_sec": 3620,
         "is_correct": true
       },
       {
         "q_no": 24,
-        "marks": 4.0,
+        "marks": 4,
         "level": "Medium",
         "chapter": "Sectors of the Indian Economy",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": true,
-        "answered_at_sec": 4098,
         "is_correct": true
       },
       {
         "q_no": 25,
-        "marks": 4.0,
+        "marks": 4,
         "level": "Hard",
         "chapter": "Sectors of the Indian Economy",
         "time_sec": 0,
-        "visits": 1,
-        "marked_answered": true,
-        "answered_at_sec": 4363,
         "is_correct": false
       },
       {
         "q_no": 26,
-        "marks": 5.0,
+        "marks": 5,
         "level": "Hard",
         "chapter": "Development",
         "time_sec": 0,
-        "visits": 1,
-        "marked_answered": false,
-        "answered_at_sec": null,
         "is_correct": false
       },
       {
         "q_no": 27,
-        "marks": 5.0,
+        "marks": 5,
         "level": "Hard",
         "chapter": "Sectors of the Indian Economy",
         "time_sec": 0,
-        "visits": 0,
-        "marked_answered": false,
-        "answered_at_sec": null,
         "is_correct": false
       }
     ]
