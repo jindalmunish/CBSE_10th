@@ -155,6 +155,21 @@ async function loadParentReport() {
       `<tr><td>${w.subject}</td><td>${w.chapter}</td><td>${w.incorrect_count}/${w.attempts}</td><td>${(w.recent_mistakes || [])[0] || '-'}</td></tr>`
     ).join('') || '<tr><td colspan="4">No weak areas flagged yet.</td></tr>';
 
+    const examRows = (r.recent_exams || []).map(ex =>
+      `<tr>
+        <td>${formatDate(ex.completed_at)}</td>
+        <td><strong>${ex.subject}</strong></td>
+        <td>${(ex.chapters || []).join(', ')}</td>
+        <td>${ex.score} / ${ex.max_marks} (${ex.percentage}%)</td>
+        <td>${ex.time_taken_min} min</td>
+        <td><button class="btn-link" onclick="viewPastExam('${ex.exam_id}')">Review</button> | <button class="btn-link" onclick="openPrintPdf('${ex.exam_id}')">Single PDF (Q&amp;A)</button></td>
+      </tr>`
+    ).join('') || '<tr><td colspan="6">No completed tests yet.</td></tr>';
+
+    const uploadRows = (r.uploads || []).map(u =>
+      `<tr><td>${formatDate(u.uploaded_at)}</td><td>${u.subject}</td><td>${u.relative_path}</td><td>${u.remarks || '-'}</td></tr>`
+    ).join('') || '<tr><td colspan="4">No student PDF uploads yet.</td></tr>';
+
     el.innerHTML = `
       <div class="summary-cards">
         <div class="stat-card"><div class="stat-val">${r.total_tests}</div><div class="stat-lbl">Total Tests Completed</div></div>
@@ -179,6 +194,12 @@ async function loadParentReport() {
 
       <h3 style="margin-top:18px;">4. Weak Chapters &amp; Mistakes to Reinforce</h3>
       <table><tr><th>Subject</th><th>Chapter</th><th>Incorrect / Attempts</th><th>Recent Mistake</th></tr>${weakRows}</table>
+
+      <h3 style="margin-top:18px;">5. All Completed Tests (Click "Single PDF (Q&amp;A)" for Full Paper + Answers)</h3>
+      <table><tr><th>Date</th><th>Subject</th><th>Chapters</th><th>Score</th><th>Time</th><th>Actions</th></tr>${examRows}</table>
+
+      <h3 style="margin-top:18px;">6. Student Uploaded PDFs &amp; Remarks</h3>
+      <table><tr><th>Date</th><th>Subject</th><th>File</th><th>Remarks</th></tr>${uploadRows}</table>
     `;
   } catch (err) {
     el.innerHTML = `<p style="color:#dc2626;">Error loading report: ${err.message}</p>`;

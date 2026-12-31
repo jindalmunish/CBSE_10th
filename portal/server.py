@@ -94,15 +94,107 @@ class TutorQuestionRequest(BaseModel):
     subject: str = "General"
 
 
-def _auto_push_student_data(reason: str) -> None:
-    """Commit and push student progress/uploads in the background if Git is configured."""
-    def _worker():
-        if not (ROOT_DIR / ".git").exists():
-            return
+def _ensure_git_identity() -> None:
+    if not (ROOT_DIR / ".git").exists():
+        return
+    if not subprocess.run(["git", "config", "user.name"], cwd=str(ROOT_DIR), capture_output=True, text=True).stdout.strip():
+        subprocess.run(["git", "config", "user.name", "CBSE Student"], cwd=str(ROOT_DIR), capture_output=True)
+    if not subprocess.run(["git", "config", "user.email"], cwd=str(ROOT_DIR), capture_output=True, text=True).stdout.strip():
+        subprocess.run(["git", "config", "user.email", "student@cbse10.local"], cwd=str(ROOT_DIR), capture_output=True)
+
+
+def _rebuild_history_from_exams() -> List[Dict[str, Any]]:
+    """Rebuild complete history from data/exams/*.json so no completed test is ever lost."""
+    if not EXAMS_DIR.exists():
+        return _read_json(DATA_DIR / "exam_history.json", [])
+    items: List[Dict[str, Any]] = []
+    for p in sorted(EXAMS_DIR.glob("*.json")):
         try:
-            subprocess.run(["git", "add", "data", "materials/student_uploads"], cwd=str(ROOT_DIR), capture_output=True, timeout=20)
-            subprocess.run(["git", "commit", "-m", f"Auto-sync: {reason}"], cwd=str(ROOT_DIR), capture_output=True, timeout=20)
-            subprocess.run(["git", "push"], cwd=str(ROOT_DIR), capture_output=True, timeout=45)
+            ex = _read_json(p, {})
+        except Exception:
+            continue
+        if ex.get("status") != "completed":
+            continue
+        ev = ex.get("evaluation") or {}
+        q_timings = [
+            {
+                "q_no": r.get("q_no"),
+                "marks": r.get("max_marks", 1),
+                "level": r.get("level", "Medium"),
+                "chapter": r.get("chapter", ""),
+                "time_sec": r.get("time_spent_sec", 0),
+                "is_correct": r.get("is_correct", False),
+            }
+            for r in ev.get("mcq_results", [])
+        ] + [
+            {
+                "q_no": w.get("q_no"),
+                "marks": w.get("max_marks", 2),
+                "level": w.get("level", "Medium"),
+                "chapter": w.get("chapter", ""),
+                "time_sec": w.get("time_spent_sec", 0),
+                "is_correct": float(w.get("marks_awarded", 0)) >= 0.75 * (float(w.get("max_marks", 2)) or 1.0),
+            }
+            for w in ev.get("written_evaluations", [])
+        ]
+        items.append(
+            {
+                "exam_id": ex.get("exam_id", p.stem),
+                "completed_at": ev.get("completed_at") or ex.get("created_at", ""),
+                "title": ex.get("title", ""),
+                "subject": ex.get("subject", ""),
+                "chapters": ex.get("chapters", []),
+                "score": ev.get("total_score", 0),
+                "max_marks": ev.get("max_marks", ex.get("total_marks", 0)),
+                "percentage": ev.get("percentage", 0),
+                "time_taken_min": ev.get("time_taken_min", 0),
+                "duration_min": ex.get("duration_min", 0),
+                "question_timings": q_timings,
+            }
+        )
+    items.sort(key=lambda x: x.get("completed_at", ""))
+    _write_json(DATA_DIR / "exam_history.json", items)
+    return items
+
+
+def _safe_git_pull() -> Dict[str, Any]:
+    if not (ROOT_DIR / ".git").exists():
+        return {"ok": False, "output": "Git not initialized."}
+    _ensure_git_identity()
+    st = subprocess.run(["git", "status", "--porcelain"], cwd=str(ROOT_DIR), capture_output=True, text=True, timeout=20)
+    if st.stdout.strip():
+        subprocess.run(["git", "add", "-A"], cwd=str(ROOT_DIR), capture_output=True, timeout=20)
+        subprocess.run(["git", "commit", "-m", "Auto-save local student data before pull"], cwd=str(ROOT_DIR), capture_output=True, timeout=20)
+    res = subprocess.run(["git", "pull", "--rebase", "--autostash"], cwd=str(ROOT_DIR), capture_output=True, text=True, timeout=60)
+    if res.returncode != 0:
+        # Abort failed rebase if any and retry with merge favouring unique exam files
+        subprocess.run(["git", "rebase", "--abort"], cwd=str(ROOT_DIR), capture_output=True, timeout=20)
+        res = subprocess.run(["git", "pull", "--no-rebase", "-X", "theirs", "--no-edit"], cwd=str(ROOT_DIR), capture_output=True, text=True, timeout=60)
+    _rebuild_history_from_exams()
+    return {"ok": res.returncode == 0, "output": (res.stdout or "") + (res.stderr or "")}
+
+
+def _safe_git_push(reason: str, all_files: bool = False) -> Dict[str, Any]:
+    if not (ROOT_DIR / ".git").exists():
+        return {"ok": False, "output": "Git not initialized."}
+    _ensure_git_identity()
+    add_args = ["git", "add", "-A"] if all_files else ["git", "add", "data", "materials/student_uploads"]
+    subprocess.run(add_args, cwd=str(ROOT_DIR), capture_output=True, timeout=20)
+    commit_res = subprocess.run(["git", "commit", "-m", reason], cwd=str(ROOT_DIR), capture_output=True, text=True, timeout=20)
+    # Always pull --rebase before pushing so diverged branches never reject push
+    pull_res = _safe_git_pull()
+    push_res = subprocess.run(["git", "push", "origin", "main"], cwd=str(ROOT_DIR), capture_output=True, text=True, timeout=60)
+    combined = "\n".join(
+        [s for s in [commit_res.stdout, pull_res.get("output", ""), push_res.stdout, push_res.stderr] if s and s.strip()]
+    )
+    return {"ok": push_res.returncode == 0, "output": combined or "Synced."}
+
+
+def _auto_push_student_data(reason: str) -> None:
+    """Commit, pull-rebase, and push student progress/uploads in the background."""
+    def _worker():
+        try:
+            _safe_git_push(f"Auto-sync: {reason}", all_files=False)
         except Exception:
             pass
     threading.Thread(target=_worker, daemon=True).start()
@@ -161,11 +253,12 @@ def bootstrap() -> Dict[str, Any]:
     api_key = os.getenv("GEMINI_API_KEY", "").strip()
     key_ready = bool(api_key and api_key != "your_gemini_api_key_here")
     syllabus = _read_json(PORTAL_DIR / "syllabus_index.json", {})
+    history = _rebuild_history_from_exams()
     return {
         "api_key_configured": key_ready,
         "profile": _read_json(DATA_DIR / "student_profile.json", {}),
         "syllabus": syllabus,
-        "history": _read_json(DATA_DIR / "exam_history.json", []),
+        "history": history,
         "weak_areas": _read_json(DATA_DIR / "weak_areas.json", []),
         "uploads": _read_json(UPLOADS_DIR / "uploads_log.json", []),
         "materials_inventory": _build_materials_inventory(syllabus),
@@ -183,6 +276,9 @@ def update_profile(req: ProfileUpdate) -> Dict[str, Any]:
 
 @app.post("/api/exams/generate")
 def api_generate_exam(req: GenerateExamRequest) -> Dict[str, Any]:
+    # Auto-pull latest updates before generating a test
+    _safe_git_pull()
+
     syllabus = _read_json(PORTAL_DIR / "syllabus_index.json", {})
     if req.subject not in syllabus:
         raise HTTPException(status_code=400, detail=f"Unknown subject: {req.subject}")
@@ -255,6 +351,7 @@ def api_generate_exam(req: GenerateExamRequest) -> Dict[str, Any]:
         "status": "in_progress",
     }
     _write_json(EXAMS_DIR / f"{exam_id}.json", exam_record)
+    _auto_push_student_data(f"generated {req.subject} test")
     return exam_record
 
 
@@ -572,9 +669,10 @@ def api_guidance() -> Dict[str, Any]:
 @app.get("/api/parent/report")
 def api_parent_report() -> Dict[str, Any]:
     """Build exhaustive parent progress report from all completed exams and weak areas."""
-    history = _read_json(DATA_DIR / "exam_history.json", [])
+    history = _rebuild_history_from_exams()
     weak_areas = _read_json(DATA_DIR / "weak_areas.json", [])
     syllabus = _read_json(PORTAL_DIR / "syllabus_index.json", {})
+    uploads = _read_json(UPLOADS_DIR / "uploads_log.json", [])
 
     by_level: Dict[str, Dict[str, Any]] = {}
     by_marks: Dict[str, Dict[str, Any]] = {}
@@ -648,7 +746,8 @@ def api_parent_report() -> Dict[str, Any]:
         "by_level": list(by_level.values()),
         "by_question_marks": list(by_marks.values()),
         "weak_areas": [w for w in weak_areas if w.get("incorrect_count", 0) > 0][:15],
-        "recent_exams": list(reversed(history[-20:])),
+        "recent_exams": list(reversed(history)),
+        "uploads": uploads,
     }
 
 
@@ -819,29 +918,17 @@ def api_git_sync(req: GitActionRequest) -> Dict[str, Any]:
         return {"ok": res.returncode == 0, "output": res.stdout + res.stderr}
 
     if req.action == "pull":
-        st = run_git(["status", "--porcelain"])
-        if st.stdout.strip():
-            run_git(["add", "-A"])
-            run_git(["commit", "-m", "Auto-save local student data before pull"])
-        res = run_git(["pull", "--rebase", "--autostash"])
-        if res.returncode == 0 and "Already up to date" not in (res.stdout or ""):
+        res = _safe_git_pull()
+        if res["ok"] and "Already up to date" not in res["output"]:
             subprocess.run(
                 [sys.executable, "-m", "pip", "install", "-q", "-r", str(PORTAL_DIR / "requirements.txt")],
                 capture_output=True,
                 timeout=90,
             )
-        return {"ok": res.returncode == 0, "output": res.stdout + res.stderr}
+        return res
 
     if req.action == "push":
-        add_res = run_git(["add", "-A"])
-        if add_res.returncode != 0:
-            return {"ok": False, "output": add_res.stdout + add_res.stderr}
-        commit_res = run_git(["commit", "-m", req.message])
-        push_res = run_git(["push"])
-        combined = "\n".join(
-            [s for s in [commit_res.stdout, commit_res.stderr, push_res.stdout, push_res.stderr] if s.strip()]
-        )
-        return {"ok": push_res.returncode == 0, "output": combined or "Up to date."}
+        return _safe_git_push(req.message, all_files=True)
 
     raise HTTPException(status_code=400, detail="Invalid git action")
 
