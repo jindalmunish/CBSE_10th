@@ -1023,7 +1023,7 @@ function renderCoverage() {
         avgPct = `${pct}% (${qCorrect}/${qCount} Qs)`;
         if (pct >= 75 && attempts >= 2) {
           status = 'Mastered (2x+)';
-          effort = 'Strong — quick revision before Jan 31';
+          effort = 'Strong — quick revision before 15-Jan-27';
         } else if (pct < 65) {
           status = 'Needs Practice';
           effort = 'Weak score — repeat 2+ more targeted tests';
