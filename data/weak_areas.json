@@ -20,6 +20,13 @@
   },
   {
     "subject": "Mathematics",
+    "chapter": "Ch 1: Real Numbers",
+    "attempts": 5,
+    "incorrect_count": 1,
+    "recent_mistakes": []
+  },
+  {
+    "subject": "Mathematics",
     "chapter": "Real Numbers",
     "attempts": 5,
     "incorrect_count": 0,

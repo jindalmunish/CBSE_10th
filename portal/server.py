@@ -1,6 +1,7 @@
 import asyncio
 import json
 import os
+import re
 import subprocess
 import sys
 import threading
@@ -94,6 +95,52 @@ class TutorQuestionRequest(BaseModel):
     subject: str = "General"
 
 
+_LAST_SYNC_STATUS: Dict[str, Any] = {"ok": True, "message": "", "updated_at": ""}
+
+
+def _norm_ch(s: str) -> str:
+    txt = str(s or "").lower()
+    txt = re.sub(r"^(history|geography|pol sci|economics|section [abc]|khand [a-z]+|bhaag [ivx]+|part [ab]( unit \d+)?|ch\s*\d+)\s*[:\-]?\s*", "", txt)
+    txt = txt.replace("&", " and ")
+    return re.sub(r"[^a-z0-9]+", " ", txt).strip()
+
+
+def _chapter_matches(ch_name: str, candidate: str) -> bool:
+    raw = str(candidate or "").strip()
+    if not raw:
+        return False
+    if raw == "Full Syllabus" or raw == ch_name:
+        return True
+    n_full = _norm_ch(ch_name)
+    n_short = _norm_ch(ch_name.split(":", 1)[1]) if ":" in ch_name else n_full
+    n_cand = _norm_ch(raw)
+    if not n_cand:
+        return False
+    return n_full == n_cand or n_short == n_cand or (n_cand in n_full) or (n_short in n_cand)
+
+
+def _git_env() -> Dict[str, str]:
+    env = os.environ.copy()
+    env["GIT_TERMINAL_PROMPT"] = "0"
+    return env
+
+
+def _get_git_sync_info() -> Dict[str, Any]:
+    if not (ROOT_DIR / ".git").exists():
+        return {"initialized": False, "unpushed": 0, "uncommitted": 0, "last_sync": _LAST_SYNC_STATUS}
+    uncommitted = len(
+        subprocess.run(["git", "status", "--porcelain"], cwd=str(ROOT_DIR), capture_output=True, text=True, env=_git_env()).stdout.strip().splitlines()
+    )
+    ahead_res = subprocess.run(["git", "rev-list", "--count", "@{u}..HEAD"], cwd=str(ROOT_DIR), capture_output=True, text=True, env=_git_env())
+    unpushed = int(ahead_res.stdout.strip()) if ahead_res.returncode == 0 and ahead_res.stdout.strip().isdigit() else 0
+    return {
+        "initialized": True,
+        "unpushed": unpushed,
+        "uncommitted": uncommitted,
+        "last_sync": _LAST_SYNC_STATUS,
+    }
+
+
 def _ensure_git_identity() -> None:
     if not (ROOT_DIR / ".git").exists():
         return
@@ -154,40 +201,92 @@ def _rebuild_history_from_exams() -> List[Dict[str, Any]]:
         )
     items.sort(key=lambda x: x.get("completed_at", ""))
     _write_json(DATA_DIR / "exam_history.json", items)
+
+    # Also rebuild weak_areas.json deterministically from all completed exams
+    weak_map: Dict[tuple, Dict[str, Any]] = {}
+    for p in sorted(EXAMS_DIR.glob("*.json")):
+        try:
+            ex = _read_json(p, {})
+        except Exception:
+            continue
+        if ex.get("status") != "completed":
+            continue
+        subj = ex.get("subject", "")
+        ev = ex.get("evaluation") or {}
+        for r in ev.get("mcq_results", []):
+            ch = r.get("chapter") or (ex.get("chapters") or ["General"])[0]
+            key = (subj, ch)
+            entry = weak_map.setdefault(key, {"subject": subj, "chapter": ch, "attempts": 0, "incorrect_count": 0, "recent_mistakes": []})
+            entry["attempts"] += 1
+            if not r.get("is_correct"):
+                entry["incorrect_count"] += 1
+                snip = (r.get("question_text") or "")[:120]
+                if snip and snip not in entry["recent_mistakes"]:
+                    entry["recent_mistakes"] = ([snip] + entry["recent_mistakes"])[:5]
+        for w in ev.get("written_evaluations", []):
+            ch = w.get("chapter") or (ex.get("chapters") or ["General"])[0]
+            key = (subj, ch)
+            entry = weak_map.setdefault(key, {"subject": subj, "chapter": ch, "attempts": 0, "incorrect_count": 0, "recent_mistakes": []})
+            entry["attempts"] += 1
+            w_max = float(w.get("max_marks", 1)) or 1.0
+            if float(w.get("marks_awarded", 0)) < 0.75 * w_max:
+                entry["incorrect_count"] += 1
+                snip = (w.get("question_text") or "")[:120]
+                if snip and snip not in entry["recent_mistakes"]:
+                    entry["recent_mistakes"] = ([snip] + entry["recent_mistakes"])[:5]
+    sorted_weak = sorted(
+        weak_map.values(),
+        key=lambda x: (x["incorrect_count"], x["incorrect_count"] / max(1, x["attempts"])),
+        reverse=True,
+    )
+    _write_json(DATA_DIR / "weak_areas.json", sorted_weak)
     return items
 
 
 def _safe_git_pull() -> Dict[str, Any]:
+    global _LAST_SYNC_STATUS
     if not (ROOT_DIR / ".git").exists():
         return {"ok": False, "output": "Git not initialized."}
     _ensure_git_identity()
-    st = subprocess.run(["git", "status", "--porcelain"], cwd=str(ROOT_DIR), capture_output=True, text=True, timeout=20)
+    git_dir = ROOT_DIR / ".git"
+    if (git_dir / "rebase-merge").exists() or (git_dir / "rebase-apply").exists():
+        subprocess.run(["git", "rebase", "--abort"], cwd=str(ROOT_DIR), capture_output=True, timeout=20, env=_git_env())
+    if (git_dir / "MERGE_HEAD").exists():
+        subprocess.run(["git", "merge", "--abort"], cwd=str(ROOT_DIR), capture_output=True, timeout=20, env=_git_env())
+    head_ref = subprocess.run(["git", "symbolic-ref", "-q", "HEAD"], cwd=str(ROOT_DIR), capture_output=True, text=True, env=_git_env())
+    if head_ref.returncode != 0:
+        subprocess.run(["git", "checkout", "main"], cwd=str(ROOT_DIR), capture_output=True, timeout=20, env=_git_env())
+
+    st = subprocess.run(["git", "status", "--porcelain"], cwd=str(ROOT_DIR), capture_output=True, text=True, timeout=20, env=_git_env())
     if st.stdout.strip():
-        subprocess.run(["git", "add", "-A"], cwd=str(ROOT_DIR), capture_output=True, timeout=20)
-        subprocess.run(["git", "commit", "-m", "Auto-save local student data before pull"], cwd=str(ROOT_DIR), capture_output=True, timeout=20)
-    res = subprocess.run(["git", "pull", "--rebase", "--autostash"], cwd=str(ROOT_DIR), capture_output=True, text=True, timeout=60)
+        subprocess.run(["git", "add", "-A"], cwd=str(ROOT_DIR), capture_output=True, timeout=20, env=_git_env())
+        subprocess.run(["git", "commit", "-m", "Auto-save local student data before pull"], cwd=str(ROOT_DIR), capture_output=True, timeout=20, env=_git_env())
+    res = subprocess.run(["git", "pull", "--rebase", "--autostash"], cwd=str(ROOT_DIR), capture_output=True, text=True, timeout=60, env=_git_env())
     if res.returncode != 0:
-        # Abort failed rebase if any and retry with merge favouring unique exam files
-        subprocess.run(["git", "rebase", "--abort"], cwd=str(ROOT_DIR), capture_output=True, timeout=20)
-        res = subprocess.run(["git", "pull", "--no-rebase", "-X", "theirs", "--no-edit"], cwd=str(ROOT_DIR), capture_output=True, text=True, timeout=60)
+        subprocess.run(["git", "rebase", "--abort"], cwd=str(ROOT_DIR), capture_output=True, timeout=20, env=_git_env())
+        res = subprocess.run(["git", "pull", "--no-rebase", "-X", "theirs", "--no-edit"], cwd=str(ROOT_DIR), capture_output=True, text=True, timeout=60, env=_git_env())
     _rebuild_history_from_exams()
-    return {"ok": res.returncode == 0, "output": (res.stdout or "") + (res.stderr or "")}
+    out = (res.stdout or "") + (res.stderr or "")
+    _LAST_SYNC_STATUS = {"ok": res.returncode == 0, "message": out.strip()[:300], "updated_at": datetime.now().isoformat(timespec="seconds")}
+    return {"ok": res.returncode == 0, "output": out}
 
 
 def _safe_git_push(reason: str, all_files: bool = False) -> Dict[str, Any]:
+    global _LAST_SYNC_STATUS
     if not (ROOT_DIR / ".git").exists():
         return {"ok": False, "output": "Git not initialized."}
     _ensure_git_identity()
     add_args = ["git", "add", "-A"] if all_files else ["git", "add", "data", "materials/student_uploads"]
-    subprocess.run(add_args, cwd=str(ROOT_DIR), capture_output=True, timeout=20)
-    commit_res = subprocess.run(["git", "commit", "-m", reason], cwd=str(ROOT_DIR), capture_output=True, text=True, timeout=20)
-    # Always pull --rebase before pushing so diverged branches never reject push
+    subprocess.run(add_args, cwd=str(ROOT_DIR), capture_output=True, timeout=20, env=_git_env())
+    commit_res = subprocess.run(["git", "commit", "-m", reason], cwd=str(ROOT_DIR), capture_output=True, text=True, timeout=20, env=_git_env())
     pull_res = _safe_git_pull()
-    push_res = subprocess.run(["git", "push", "origin", "main"], cwd=str(ROOT_DIR), capture_output=True, text=True, timeout=60)
+    push_res = subprocess.run(["git", "push", "origin", "main"], cwd=str(ROOT_DIR), capture_output=True, text=True, timeout=60, env=_git_env())
     combined = "\n".join(
         [s for s in [commit_res.stdout, pull_res.get("output", ""), push_res.stdout, push_res.stderr] if s and s.strip()]
     )
-    return {"ok": push_res.returncode == 0, "output": combined or "Synced."}
+    ok = push_res.returncode == 0
+    _LAST_SYNC_STATUS = {"ok": ok, "message": (push_res.stderr or combined).strip()[:300], "updated_at": datetime.now().isoformat(timespec="seconds")}
+    return {"ok": ok, "output": combined or "Synced."}
 
 
 def _auto_push_student_data(reason: str) -> None:
@@ -270,6 +369,7 @@ def bootstrap() -> Dict[str, Any]:
         "weak_areas": _read_json(DATA_DIR / "weak_areas.json", []),
         "uploads": _read_json(UPLOADS_DIR / "uploads_log.json", []),
         "materials_inventory": _build_materials_inventory(syllabus),
+        "git_sync": _get_git_sync_info(),
     }
 
 
@@ -732,15 +832,37 @@ def api_parent_report() -> Dict[str, Any]:
         subj_hist = [h for h in history if h.get("subject") == subj]
         for ch in meta.get("chapters", []):
             ch_name = ch["name"]
-            ch_short = ch_name.split(":")[1].strip() if ":" in ch_name else ch_name
             matches = [
                 h for h in subj_hist
-                if any(c == ch_name or c == "Full Syllabus" or ch_name in c or c in ch_short for c in h.get("chapters", []))
+                if any(_chapter_matches(ch_name, c) for c in h.get("chapters", []))
+                or any(_chapter_matches(ch_name, qt.get("chapter", "")) for qt in h.get("question_timings", []))
             ]
             if len(matches) >= 1:
                 touched_1x += 1
             if len(matches) >= 2 and (sum(m.get("percentage", 0) for m in matches) / len(matches)) >= 75:
                 mastered_2x += 1
+
+    all_generated: List[Dict[str, Any]] = []
+    if EXAMS_DIR.exists():
+        for ep in sorted(EXAMS_DIR.glob("*.json"), reverse=True):
+            try:
+                ex_d = _read_json(ep, {})
+                ev_d = ex_d.get("evaluation") or {}
+                all_generated.append(
+                    {
+                        "exam_id": ex_d.get("exam_id", ep.stem),
+                        "date": ev_d.get("completed_at") or ex_d.get("created_at", ""),
+                        "subject": ex_d.get("subject", ""),
+                        "chapters": ex_d.get("chapters", []),
+                        "status": ex_d.get("status", "in_progress"),
+                        "score": ev_d.get("total_score", 0),
+                        "max_marks": ev_d.get("max_marks", ex_d.get("total_marks", 0)),
+                        "percentage": ev_d.get("percentage", 0),
+                        "time_taken_min": ev_d.get("time_taken_min", 0),
+                    }
+                )
+            except Exception:
+                continue
 
     return {
         "total_tests": len(history),
@@ -755,7 +877,9 @@ def api_parent_report() -> Dict[str, Any]:
         "by_question_marks": list(by_marks.values()),
         "weak_areas": [w for w in weak_areas if w.get("incorrect_count", 0) > 0][:15],
         "recent_exams": list(reversed(history)),
+        "all_generated": all_generated,
         "uploads": uploads,
+        "git_sync": _get_git_sync_info(),
     }
 
 
