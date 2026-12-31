@@ -24,7 +24,7 @@ cat > "$PLIST_PATH" <<EOF
   <array>
     <string>/bin/zsh</string>
     <string>-c</string>
-    <string>cd "$REPO_DIR" &amp;&amp; git add data materials/student_uploads &amp;&amp; git commit -m "Daily auto-sync" &amp;&amp; git push</string>
+    <string>cd "$REPO_DIR" &amp;&amp; git add data materials/student_uploads &amp;&amp; (git commit -m "Daily auto-sync" || true) &amp;&amp; git pull --rebase --autostash &amp;&amp; git push origin main</string>
   </array>
   <key>StartCalendarInterval</key>
   <dict>
