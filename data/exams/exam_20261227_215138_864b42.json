@@ -1,0 +1,926 @@
+{
+  "exam_id": "exam_20261227_215138_864b42",
+  "created_at": "2026-12-27T21:51:38",
+  "subject": "Mathematics",
+  "chapters": [
+    "Ch 10: Circles"
+  ],
+  "difficulty": "CBSE Standard Mix",
+  "duration_min": 180,
+  "total_marks": 95,
+  "title": "Class X Mathematics (Standard) - Periodic Test 2026-27 (Unit: Geometry - Circles)",
+  "instructions": [
+    "This question paper contains 44 questions divided into five sections: A, B, C, D, and E.",
+    "Section A comprises 20 MCQs of 1 mark each (including Assertion-Reason).",
+    "Section B comprises 10 VSA-type questions of 2 marks each.",
+    "Section C comprises 5 SA-type questions of 3 marks each.",
+    "Section D comprises 5 Case Study-based questions of 4 marks each.",
+    "Section E comprises 4 LA-type questions of 5 marks each.",
+    "Use of calculators is strictly prohibited. Use $\\pi = \\frac{22}{7}$ unless specified otherwise."
+  ],
+  "questions": [
+    {
+      "q_no": 1,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Easy",
+      "chapter": "Circles",
+      "question_text": "If a point $P$ is $13\\text{ cm}$ from the centre of a circle of radius $5\\text{ cm}$, then the length of the tangent drawn from $P$ to the circle is:",
+      "options": [
+        "A) $10\\text{ cm}$",
+        "B) $11\\text{ cm}$",
+        "C) $12\\text{ cm}$",
+        "D) $13\\text{ cm}$"
+      ],
+      "correct_option": "C",
+      "explanation": "Using Pythagoras theorem in the right triangle formed by radius, tangent, and distance from centre: $13^2 = 5^2 + x^2 \\Rightarrow 169 - 25 = x^2 \\Rightarrow x = 12$.",
+      "marking_scheme_points": [
+        "Correct application of Pythagoras theorem",
+        "Calculation of length as 12 cm"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 2,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Circles",
+      "question_text": "In the given figure, if $\\angle AOB = 125^\\circ$, then $\\angle COD$ is equal to (where $ABCD$ is a quadrilateral circumscribing a circle with centre $O$):",
+      "options": [
+        "A) $62.5^\\circ$",
+        "B) $45^\\circ$",
+        "C) $35^\\circ$",
+        "D) $55^\\circ$"
+      ],
+      "correct_option": "D",
+      "explanation": "Opposite sides of a quadrilateral circumscribing a circle subtend supplementary angles at the centre. So, $\\angle COD = 180^\\circ - 125^\\circ = 55^\\circ$.",
+      "marking_scheme_points": [
+        "Property of supplementary angles at centre",
+        "Subtraction from 180 degrees"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 3,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Circles",
+      "question_text": "If two tangents inclined at an angle of $60^\\circ$ are drawn to a circle of radius $3\\text{ cm}$, then the length of each tangent is:",
+      "options": [
+        "A) $3\\sqrt{3}\\text{ cm}$",
+        "B) $\\frac{3\\sqrt{3}}{2}\\text{ cm}$",
+        "C) $3\\text{ cm}$",
+        "D) $6\\text{ cm}$"
+      ],
+      "correct_option": "A",
+      "explanation": "The line joining the external point to the centre bisects the angle between tangents. In $\\triangle PAO$, $\\tan 30^\\circ = \\frac{3}{PA} \\Rightarrow PA = 3\\sqrt{3}$.",
+      "marking_scheme_points": [
+        "Identification of 30 degree angle",
+        "Use of tan ratio"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 4,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Circles",
+      "question_text": "A circle touches all the four sides of a quadrilateral $ABCD$ whose sides are $AB = 6\\text{ cm}$, $BC = 7\\text{ cm}$ and $CD = 4\\text{ cm}$. The length of side $AD$ is:",
+      "options": [
+        "A) $3\\text{ cm}$",
+        "B) $4\\text{ cm}$",
+        "C) $5\\text{ cm}$",
+        "D) $6\\text{ cm}$"
+      ],
+      "correct_option": "A",
+      "explanation": "In a circumscribed quadrilateral, $AB + CD = BC + AD$. Therefore, $6 + 4 = 7 + AD \\Rightarrow AD = 3$.",
+      "marking_scheme_points": [
+        "Property: sum of opposite sides is equal",
+        "Calculation of AD"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 5,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Circles",
+      "question_text": "The distance between two parallel tangents of a circle of radius $4.5\\text{ cm}$ is:",
+      "options": [
+        "A) $4.5\\text{ cm}$",
+        "B) $9\\text{ cm}$",
+        "C) $13.5\\text{ cm}$",
+        "D) $18\\text{ cm}$"
+      ],
+      "correct_option": "B",
+      "explanation": "The distance between parallel tangents is equal to the diameter of the circle. $2 \\times 4.5 = 9$.",
+      "marking_scheme_points": [
+        "Distance equals diameter",
+        "Calculation"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 6,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Easy",
+      "chapter": "Circles",
+      "question_text": "A tangent $PQ$ at a point $P$ of a circle of radius $5\\text{ cm}$ meets a line through the centre $O$ at a point $Q$ so that $OQ = 12\\text{ cm}$. Length $PQ$ is:",
+      "options": [
+        "A) $12\\text{ cm}$",
+        "B) $13\\text{ cm}$",
+        "C) $8.5\\text{ cm}$",
+        "D) $\\sqrt{119}\\text{ cm}$"
+      ],
+      "correct_option": "D",
+      "explanation": "$PQ = \\sqrt{OQ^2 - OP^2} = \\sqrt{12^2 - 5^2} = \\sqrt{144 - 25} = \\sqrt{119}$.",
+      "marking_scheme_points": [
+        "Pythagoras theorem application",
+        "Square root calculation"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 7,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Circles",
+      "question_text": "If $PA$ and $PB$ are tangents to a circle with centre $O$ such that $\\angle APB = 80^\\circ$, then $\\angle POA$ is equal to:",
+      "options": [
+        "A) $50^\\circ$",
+        "B) $60^\\circ$",
+        "C) $70^\\circ$",
+        "D) $80^\\circ$"
+      ],
+      "correct_option": "A",
+      "explanation": "$\\angle AOB = 180^\\circ - 80^\\circ = 100^\\circ$. Since $OP$ bisects $\\angle AOB$, $\\angle POA = 100^\\circ / 2 = 50^\\circ$.",
+      "marking_scheme_points": [
+        "Supplementary angle property",
+        "Bisection of angle at centre"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 8,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Circles",
+      "question_text": "The length of the tangent from an external point $P$ to a circle of radius $r$ is $l$. If the distance of $P$ from the centre is $d$, then:",
+      "options": [
+        "A) $l^2 = d^2 + r^2$",
+        "B) $d^2 = l^2 + r^2$",
+        "C) $r^2 = l^2 + d^2$",
+        "D) $d = l + r$"
+      ],
+      "correct_option": "B",
+      "explanation": "In the right triangle formed by the radius, tangent, and distance from the centre, the distance from the centre ($d$) is the hypotenuse.",
+      "marking_scheme_points": [
+        "Identification of hypotenuse",
+        "Pythagorean relation"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 9,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Circles",
+      "question_text": "From a point $P$ which is at a distance of $13\\text{ cm}$ from the centre $O$ of a circle of radius $5\\text{ cm}$, the pair of tangents $PQ$ and $PR$ to the circle are drawn. Then the area of the quadrilateral $PQOR$ is:",
+      "options": [
+        "A) $60\\text{ cm}^2$",
+        "B) $65\\text{ cm}^2$",
+        "C) $30\\text{ cm}^2$",
+        "D) $32.5\\text{ cm}^2$"
+      ],
+      "correct_option": "A",
+      "explanation": "Tangent length $PQ = 12\\text{ cm}$. Area of $\\triangle PQO = \\frac{1}{2} \\times 5 \\times 12 = 30$. Area of quad $PQOR = 2 \\times 30 = 60$.",
+      "marking_scheme_points": [
+        "Finding tangent length",
+        "Summing areas of two congruent triangles"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 10,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Circles",
+      "question_text": "If the angle between two radii of a circle is $110^\\circ$, then the angle between the tangents at the ends of the radii is:",
+      "options": [
+        "A) $90^\\circ$",
+        "B) $50^\\circ$",
+        "C) $70^\\circ$",
+        "D) $40^\\circ$"
+      ],
+      "correct_option": "C",
+      "explanation": "The angle between the tangents and the angle between the radii are supplementary. $180^\\circ - 110^\\circ = 70^\\circ$.",
+      "marking_scheme_points": [
+        "Supplementary property",
+        "Calculation"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 11,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Easy",
+      "chapter": "Circles",
+      "question_text": "How many tangents can a circle have at most?",
+      "options": [
+        "A) One",
+        "B) Two",
+        "C) Infinitely many",
+        "D) None"
+      ],
+      "correct_option": "C",
+      "explanation": "A circle is made of infinitely many points, and a tangent can be drawn at each point.",
+      "marking_scheme_points": [
+        "Conceptual understanding of circle points"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 12,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Circles",
+      "question_text": "Two concentric circles are of radii $5\\text{ cm}$ and $3\\text{ cm}$. The length of the chord of the larger circle which touches the smaller circle is:",
+      "options": [
+        "A) $8\\text{ cm}$",
+        "B) $10\\text{ cm}$",
+        "C) $4\\text{ cm}$",
+        "D) $7\\text{ cm}$"
+      ],
+      "correct_option": "A",
+      "explanation": "Half chord length $= \\sqrt{5^2 - 3^2} = 4$. Full chord $= 2 \\times 4 = 8$.",
+      "marking_scheme_points": [
+        "Pythagoras in concentric circles",
+        "Doubling the segment"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 13,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Real Numbers",
+      "question_text": "If two positive integers $p$ and $q$ can be expressed as $p = ab^2$ and $q = a^3b$, where $a, b$ are prime numbers, then $LCM(p, q)$ is:",
+      "options": [
+        "A) $ab$",
+        "B) $a^2b^2$",
+        "C) $a^3b^2$",
+        "D) $a^4b^3$"
+      ],
+      "correct_option": "C",
+      "explanation": "LCM is the product of the highest powers of all prime factors involved: $a^3$ and $b^2$.",
+      "marking_scheme_points": [
+        "Definition of LCM with prime powers"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 14,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Quadratic Equations",
+      "question_text": "The value(s) of $m$ for which the quadratic equation $x^2 - mx + 9 = 0$ has real and equal roots is:",
+      "options": [
+        "A) $6$ only",
+        "B) $-6$ only",
+        "C) $\\pm 6$",
+        "D) $9$"
+      ],
+      "correct_option": "C",
+      "explanation": "For equal roots, $D = b^2 - 4ac = 0$. So, $(-m)^2 - 4(1)(9) = 0 \\Rightarrow m^2 = 36 \\Rightarrow m = \\pm 6$.",
+      "marking_scheme_points": [
+        "Discriminant condition $D=0$",
+        "Solving for m"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 15,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Quadratic Equations",
+      "question_text": "If the discriminant of the quadratic equation $3x^2 - 2x + k = 0$ is $16$, then the value of $k$ is:",
+      "options": [
+        "A) $1$",
+        "B) $-1$",
+        "C) $2$",
+        "D) $-2$"
+      ],
+      "correct_option": "B",
+      "explanation": "$D = b^2 - 4ac \\Rightarrow 16 = (-2)^2 - 4(3)(k) \\Rightarrow 16 = 4 - 12k \\Rightarrow 12 = -12k \\Rightarrow k = -1$.",
+      "marking_scheme_points": [
+        "Substitution in discriminant formula",
+        "Linear equation solving"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 16,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Quadratic Equations",
+      "question_text": "Which of the following quadratic equations has no real roots?",
+      "options": [
+        "A) $x^2 - 4x + 3 = 0$",
+        "B) $x^2 + 4x - 1 = 0$",
+        "C) $x^2 - 4x + 5 = 0$",
+        "D) $3x^2 + 4x + 1 = 0$"
+      ],
+      "correct_option": "C",
+      "explanation": "For $x^2 - 4x + 5 = 0$, $D = (-4)^2 - 4(1)(5) = 16 - 20 = -4 < 0$.",
+      "marking_scheme_points": [
+        "Checking $D < 0$ for each option"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 17,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Real Numbers",
+      "question_text": "The HCF of the smallest composite number and the smallest prime number is:",
+      "options": [
+        "A) $1$",
+        "B) $2$",
+        "C) $3$",
+        "D) $4$"
+      ],
+      "correct_option": "B",
+      "explanation": "Smallest composite number is $4$. Smallest prime number is $2$. $HCF(4, 2) = 2$.",
+      "marking_scheme_points": [
+        "Identifying 4 and 2",
+        "Finding HCF"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 18,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Quadratic Equations",
+      "question_text": "If the sum of the roots of the equation $x^2 - (k+6)x + 2(2k-1) = 0$ is equal to half of their product, then $k$ is:",
+      "options": [
+        "A) $6$",
+        "B) $7$",
+        "C) $8$",
+        "D) $5$"
+      ],
+      "correct_option": "B",
+      "explanation": "Sum $= k+6$, Product $= 2(2k-1)$. Given $k+6 = \\frac{1}{2}[2(2k-1)] \\Rightarrow k+6 = 2k-1 \\Rightarrow k = 7$.",
+      "marking_scheme_points": [
+        "Sum and product formulas",
+        "Solving the relation"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 19,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Circles",
+      "question_text": "Assertion (A): If the length of a tangent from an external point to a circle is $8\\text{ cm}$ and the radius is $6\\text{ cm}$, then the distance of the point from the centre is $10\\text{ cm}$. \nReason (R): The tangent at any point of a circle is perpendicular to the radius through the point of contact.",
+      "options": [
+        "A) Both A and R are true and R is the correct explanation of A.",
+        "B) Both A and R are true but R is not the correct explanation of A.",
+        "C) A is true but R is false.",
+        "D) A is false but R is true."
+      ],
+      "correct_option": "A",
+      "explanation": "The reason correctly identifies the right angle, allowing the use of Pythagoras theorem ($8^2 + 6^2 = 10^2$) in the assertion.",
+      "marking_scheme_points": [
+        "Verification of Pythagoras triplet",
+        "Correctness of theorem statement"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 20,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Quadratic Equations",
+      "question_text": "Assertion (A): The equation $x^2 + 3x + 4 = 0$ has no real roots. \nReason (R): A quadratic equation $ax^2 + bx + c = 0$ has no real roots if $b^2 - 4ac < 0$.",
+      "options": [
+        "A) Both A and R are true and R is the correct explanation of A.",
+        "B) Both A and R are true but R is not the correct explanation of A.",
+        "C) A is true but R is false.",
+        "D) A is false but R is true."
+      ],
+      "correct_option": "A",
+      "explanation": "$D = 3^2 - 4(1)(4) = 9 - 16 = -7 < 0$. The reason correctly explains why the roots are not real.",
+      "marking_scheme_points": [
+        "Calculation of D",
+        "Linking D < 0 to nature of roots"
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 21,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Easy",
+      "chapter": "Circles",
+      "question_text": "Prove that in two concentric circles, the chord of the larger circle, which touches the smaller circle, is bisected at the point of contact.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Drawing the figure and identifying the right triangle (0.5 mark)",
+        "Stating radius is perpendicular to tangent (0.5 mark)",
+        "Applying the property that perpendicular from centre to chord bisects it (1 mark)"
+      ],
+      "model_answer": "Let $O$ be the centre of two concentric circles $C_1$ and $C_2$. Let $AB$ be a chord of $C_1$ touching $C_2$ at $P$. Since $OP$ is the radius of $C_2$ and $AB$ is a tangent to $C_2$ at $P$, $OP \\perp AB$. In circle $C_1$, $AB$ is a chord and $OP \\perp AB$. We know the perpendicular from the centre to a chord bisects the chord. Therefore, $AP = PB$.",
+      "word_limit": "50 words"
+    },
+    {
+      "q_no": 22,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Medium",
+      "chapter": "Circles",
+      "question_text": "If $PA$ and $PB$ are two tangents drawn from an external point $P$ to a circle with centre $O$ and radius $r$, and if $OP = 2r$, show that $\\triangle APB$ is equilateral.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Using $\\sin \\angle APO = r/2r = 1/2$ (1 mark)",
+        "Finding $\\angle APB = 60^\\circ$ and concluding equilateral (1 mark)"
+      ],
+      "model_answer": "In $\\triangle OAP$, $\\sin \\angle OPA = \\frac{OA}{OP} = \\frac{r}{2r} = \\frac{1}{2}$. Thus, $\\angle OPA = 30^\\circ$. Since $OP$ bisects $\\angle APB$, $\\angle APB = 2 \\times 30^\\circ = 60^\\circ$. In $\\triangle APB$, $PA = PB$ (tangents from external point), so $\\angle PAB = \\angle PBA = \\frac{180-60}{2} = 60^\\circ$. Since all angles are $60^\\circ$, $\\triangle APB$ is equilateral.",
+      "word_limit": "60 words"
+    },
+    {
+      "q_no": 23,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Medium",
+      "chapter": "Circles",
+      "question_text": "Two tangents $TP$ and $TQ$ are drawn to a circle with centre $O$ from an external point $T$. Prove that $\\angle PTQ = 2\\angle OPQ$.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Let $\\angle PTQ = \\theta$, then $\\angle TPQ = 90 - \\theta/2$ (1 mark)",
+        "Using $\\angle OPT = 90$ to find $\\angle OPQ$ (1 mark)"
+      ],
+      "model_answer": "Let $\\angle PTQ = \\theta$. In $\\triangle TPQ$, $TP = TQ$, so $\\angle TPQ = \\angle TQP = \\frac{1}{2}(180 - \\theta) = 90 - \\frac{\\theta}{2}$. Also, $\\angle OPT = 90^\\circ$. Now, $\\angle OPQ = \\angle OPT - \\angle TPQ = 90 - (90 - \\frac{\\theta}{2}) = \\frac{\\theta}{2}$. Therefore, $\\angle PTQ = 2\\angle OPQ$.",
+      "word_limit": "60 words"
+    },
+    {
+      "q_no": 24,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Easy",
+      "chapter": "Circles",
+      "question_text": "A quadrilateral $ABCD$ is drawn to circumscribe a circle. Prove that $AB + CD = AD + BC$.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Stating tangents from external points are equal (1 mark)",
+        "Adding the four equations to get the result (1 mark)"
+      ],
+      "model_answer": "Let the circle touch sides $AB, BC, CD, DA$ at $P, Q, R, S$. Then $AP=AS, BP=BQ, CR=CQ, DR=DS$. Adding these: $(AP+BP) + (CR+DR) = (AS+DS) + (BQ+CQ) \\Rightarrow AB + CD = AD + BC$.",
+      "word_limit": "50 words"
+    },
+    {
+      "q_no": 25,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Medium",
+      "chapter": "Circles",
+      "question_text": "From a point $P$, the length of the tangent to a circle is $24\\text{ cm}$ and the distance of $P$ from the centre is $25\\text{ cm}$. Find the radius of the circle.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Applying Pythagoras theorem (1 mark)",
+        "Calculation of radius as 7 cm (1 mark)"
+      ],
+      "model_answer": "Let $O$ be the centre and $T$ be the point of contact. $OT^2 + PT^2 = OP^2 \\Rightarrow r^2 + 24^2 = 25^2 \\Rightarrow r^2 = 625 - 576 = 49 \\Rightarrow r = 7\\text{ cm}$.",
+      "word_limit": "30 words"
+    },
+    {
+      "q_no": 26,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Medium",
+      "chapter": "Circles",
+      "question_text": "If a chord $AB$ subtends an angle of $60^\\circ$ at the centre of a circle of radius $5\\text{ cm}$, find the length of the tangent drawn from an external point $P$ to the circle, given $P$ is $13\\text{ cm}$ from the centre.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Identifying radius is 5 cm (1 mark)",
+        "Using distance 13 cm to find tangent length 12 cm (1 mark)"
+      ],
+      "model_answer": "Radius $r = 5\\text{ cm}$. Distance from centre $d = 13\\text{ cm}$. Length of tangent $= \\sqrt{d^2 - r^2} = \\sqrt{13^2 - 5^2} = \\sqrt{169 - 25} = \\sqrt{144} = 12\\text{ cm}$.",
+      "word_limit": "40 words"
+    },
+    {
+      "q_no": 27,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Hard",
+      "chapter": "Circles",
+      "question_text": "Prove that the tangents drawn at the ends of a diameter of a circle are parallel.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Stating radius is perpendicular to tangent at both ends (1 mark)",
+        "Using alternate interior angles or co-interior angles to prove parallel (1 mark)"
+      ],
+      "model_answer": "Let $AB$ be the diameter. Tangents $L$ and $M$ are drawn at $A$ and $B$. Since radius is perpendicular to tangent, $\\angle OAL = 90^\\circ$ and $\\angle OBM = 90^\\circ$. These are alternate interior angles. Since they are equal, the tangents must be parallel.",
+      "word_limit": "50 words"
+    },
+    {
+      "q_no": 28,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Medium",
+      "chapter": "Circles",
+      "question_text": "In a circle of radius $7\\text{ cm}$, find the angle between two tangents if the length of each tangent is $7\\text{ cm}$.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Using $\\tan(\\theta/2) = r/l = 7/7 = 1$ (1 mark)",
+        "Finding $\\theta = 90^\\circ$ (1 mark)"
+      ],
+      "model_answer": "Let the angle between tangents be $\\theta$. $\\tan(\\theta/2) = \\text{Radius} / \\text{Tangent length} = 7/7 = 1$. Thus, $\\theta/2 = 45^\\circ$, which means $\\theta = 90^\\circ$.",
+      "word_limit": "40 words"
+    },
+    {
+      "q_no": 29,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Hard",
+      "chapter": "Quadratic Equations",
+      "question_text": "Find the value of $p$ for which the quadratic equation $(p-12)x^2 + 2(p-12)x + 2 = 0$ has real and equal roots.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Setting $D = 0$ (1 mark)",
+        "Solving for $p$ and excluding $p=12$ (1 mark)"
+      ],
+      "model_answer": "For equal roots, $D = [2(p-12)]^2 - 4(p-12)(2) = 0$. $4(p-12)^2 - 8(p-12) = 0 \\Rightarrow 4(p-12)[(p-12) - 2] = 0$. Either $p=12$ or $p=14$. But $p \\neq 12$ as it would not be a quadratic. So, $p=14$.",
+      "word_limit": "50 words"
+    },
+    {
+      "q_no": 30,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Medium",
+      "chapter": "Quadratic Equations",
+      "question_text": "Solve for $x$: $x^2 - 2ax + (a^2 - b^2) = 0$.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Using quadratic formula or factorization (1 mark)",
+        "Finding roots $a+b$ and $a-b$ (1 mark)"
+      ],
+      "model_answer": "$x = \\frac{2a \\pm \\sqrt{(-2a)^2 - 4(1)(a^2-b^2)}}{2} = \\frac{2a \\pm \\sqrt{4a^2 - 4a^2 + 4b^2}}{2} = \\frac{2a \\pm 2b}{2} = a \\pm b$. Roots are $a+b, a-b$.",
+      "word_limit": "40 words"
+    },
+    {
+      "q_no": 31,
+      "section": "Section C",
+      "type": "written",
+      "marks": 3,
+      "level": "Medium",
+      "chapter": "Circles",
+      "question_text": "Prove that the lengths of tangents drawn from an external point to a circle are equal.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Given, To Prove, Construction (1 mark)",
+        "Proving $\\triangle OAP \\cong \\triangle OBP$ by RHS (1.5 marks)",
+        "CPCT conclusion (0.5 mark)"
+      ],
+      "model_answer": "Given: A circle $C(O, r)$ and a point $P$ outside it. $PA$ and $PB$ are tangents. To prove: $PA = PB$. Construction: Join $OA, OB, OP$. Proof: In $\\triangle OAP$ and $\\triangle OBP$, $OA = OB$ (radii), $\\angle OAP = \\angle OBP = 90^\\circ$ (radius $\\perp$ tangent), $OP = OP$ (common). By RHS congruence, $\\triangle OAP \\cong \\triangle OBP$. Hence, $PA = PB$ by CPCT.",
+      "word_limit": "80 words"
+    },
+    {
+      "q_no": 32,
+      "section": "Section C",
+      "type": "written",
+      "marks": 3,
+      "level": "Hard",
+      "chapter": "Circles",
+      "question_text": "In the given figure, $XY$ and $X'Y'$ are two parallel tangents to a circle with centre $O$ and another tangent $AB$ with point of contact $C$ intersecting $XY$ at $A$ and $X'Y'$ at $B$. Prove that $\\angle AOB = 90^\\circ$.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Joining OC and proving $\\triangle OPA \\cong \\triangle OCA$ (1 mark)",
+        "Showing $\\angle AOB = \\frac{1}{2} \\times 180^\\circ$ (1.5 marks)",
+        "Final conclusion (0.5 mark)"
+      ],
+      "model_answer": "Join $OC$. In $\\triangle OPA$ and $\\triangle OCA$, $OP=OC, AP=AC, OA=OA$. So $\\triangle OPA \\cong \\triangle OCA \\Rightarrow \\angle POA = \\angle COA$. Similarly, $\\triangle OQB \\cong \\triangle OCB \\Rightarrow \\angle QOB = \\angle COB$. Since $POQ$ is a diameter, $\\angle POA + \\angle COA + \\angle COB + \\angle QOB = 180^\\circ \\Rightarrow 2\\angle COA + 2\\angle COB = 180^\\circ \\Rightarrow \\angle COA + \\angle COB = 90^\\circ \\Rightarrow \\angle AOB = 90^\\circ$.",
+      "word_limit": "100 words"
+    },
+    {
+      "q_no": 33,
+      "section": "Section C",
+      "type": "written",
+      "marks": 3,
+      "level": "Medium",
+      "chapter": "Circles",
+      "question_text": "A triangle $ABC$ is drawn to circumscribe a circle of radius $4\\text{ cm}$ such that the segments $BD$ and $DC$ into which $BC$ is divided by the point of contact $D$ are of lengths $8\\text{ cm}$ and $6\\text{ cm}$ respectively. Find the sides $AB$ and $AC$.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Using Heron's formula for area (1 mark)",
+        "Using Area $= \\frac{1}{2} \\times \\text{Perimeter} \\times \\text{radius}$ (1 mark)",
+        "Equating and solving for $x$ (1 mark)"
+      ],
+      "model_answer": "Let $AF = AE = x$. Sides are $14, 6+x, 8+x$. Semi-perimeter $s = 14+x$. Area $= \\sqrt{(14+x)(x)(8)(6)}$. Also Area $= \\frac{1}{2} \\times 4 \\times (28+2x) = 4(14+x)$. Equating: $48x(14+x) = 16(14+x)^2 \\Rightarrow 3x = 14+x \\Rightarrow x = 7$. Sides are $AC = 13\\text{ cm}, AB = 15\\text{ cm}$.",
+      "word_limit": "100 words"
+    },
+    {
+      "q_no": 34,
+      "section": "Section C",
+      "type": "written",
+      "marks": 3,
+      "level": "Hard",
+      "chapter": "Circles",
+      "question_text": "Prove that the angle between the two tangents drawn from an external point to a circle is supplementary to the angle subtended by the line-segment joining the points of contact at the centre.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Identifying quadrilateral $OAPB$ (1 mark)",
+        "Using angle sum property of quadrilateral (1 mark)",
+        "Showing sum of opposite angles is 180 (1 mark)"
+      ],
+      "model_answer": "In quadrilateral $OAPB$, where $P$ is the external point and $A, B$ are points of contact. $\\angle OAP = 90^\\circ$ and $\\angle OBP = 90^\\circ$ (radius $\\perp$ tangent). Sum of angles $= 360^\\circ$. $\\angle APB + \\angle AOB + 90^\\circ + 90^\\circ = 360^\\circ \\Rightarrow \\angle APB + \\angle AOB = 180^\\circ$. Hence, they are supplementary.",
+      "word_limit": "70 words"
+    },
+    {
+      "q_no": 35,
+      "section": "Section C",
+      "type": "written",
+      "marks": 3,
+      "level": "Medium",
+      "chapter": "Circles",
+      "question_text": "If from an external point $P$ of a circle with centre $O$, two tangents $PQ$ and $PR$ are drawn such that $\\angle QPR = 120^\\circ$, prove that $OP = 2PQ$.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Identifying $\\angle QPO = 60^\\circ$ (1 mark)",
+        "Using $\\cos 60^\\circ = PQ/OP$ (1.5 marks)",
+        "Conclusion (0.5 mark)"
+      ],
+      "model_answer": "In $\\triangle OQP$, $\\angle OQP = 90^\\circ$. Since $OP$ bisects $\\angle QPR$, $\\angle QPO = 120/2 = 60^\\circ$. Now, $\\cos 60^\\circ = \\frac{PQ}{OP} \\Rightarrow \\frac{1}{2} = \\frac{PQ}{OP} \\Rightarrow OP = 2PQ$.",
+      "word_limit": "60 words"
+    },
+    {
+      "q_no": 36,
+      "section": "Section D",
+      "type": "written",
+      "marks": 4,
+      "level": "Medium",
+      "chapter": "Circles",
+      "question_text": "Case Study 1: A circular park has a radius of $10\\text{ m}$. A security guard stands at a point $P$ which is $26\\text{ m}$ away from the centre $O$ of the park. He observes two CCTV cameras installed at points $A$ and $B$ on the boundary such that $PA$ and $PB$ are tangents to the park.\n(i) Find the length of the tangent $PA$. (1 mark)\n(ii) If $\\angle APB = 60^\\circ$, find the length of the chord $AB$. (1 mark)\n(iii) Find the area of the quadrilateral $PAOB$. (2 marks)",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "(i) $PA = \\sqrt{26^2 - 10^2} = 24\\text{ m}$ (1 mark)",
+        "(ii) In $\\triangle PAB$, $PA=PB$ and angle 60 means equilateral, so $AB=24\\text{ m}$ (1 mark)",
+        "(iii) Area $= 2 \\times (1/2 \\times 10 \\times 24) = 240\\text{ m}^2$ (2 marks)"
+      ],
+      "model_answer": "(i) $PA = \\sqrt{26^2 - 10^2} = \\sqrt{676 - 100} = 24\\text{ m}$.\n(ii) Since $PA=PB$ and $\\angle APB = 60^\\circ$, $\\triangle PAB$ is equilateral. Thus $AB = 24\\text{ m}$.\n(iii) Area of $PAOB = 2 \\times \\text{Area}(\\triangle PAO) = 2 \\times (\\frac{1}{2} \\times 10 \\times 24) = 240\\text{ m}^2$.",
+      "word_limit": "80 words"
+    },
+    {
+      "q_no": 37,
+      "section": "Section D",
+      "type": "written",
+      "marks": 4,
+      "level": "Hard",
+      "chapter": "Circles",
+      "question_text": "Case Study 2: A satellite is orbiting the earth at a height. The point $P$ represents the satellite. The tangents $PA$ and $PB$ represent the line of sight to the earth's horizon. The radius of the earth is $R$ and the distance of the satellite from the centre of the earth is $d$.\n(i) If $d = 3R$, find the angle $\\angle APB$. (2 marks)\n(ii) Find the length of the line of sight $PA$ in terms of $R$. (2 marks)",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "(i) $\\sin(\\theta/2) = R/3R = 1/3$, find angle (2 marks)",
+        "(ii) $PA = \\sqrt{(3R)^2 - R^2} = \\sqrt{8}R$ (2 marks)"
+      ],
+      "model_answer": "(i) In $\\triangle OAP$, $\\sin \\angle OPA = \\frac{OA}{OP} = \\frac{R}{3R} = \\frac{1}{3}$. $\\angle OPA = \\sin^{-1}(1/3)$. $\\angle APB = 2\\sin^{-1}(1/3)$.\n(ii) $PA = \\sqrt{OP^2 - OA^2} = \\sqrt{(3R)^2 - R^2} = \\sqrt{9R^2 - R^2} = \\sqrt{8R^2} = 2\\sqrt{2}R$.",
+      "word_limit": "70 words"
+    },
+    {
+      "q_no": 38,
+      "section": "Section D",
+      "type": "written",
+      "marks": 4,
+      "level": "Medium",
+      "chapter": "Circles",
+      "question_text": "Case Study 3: A pulley system consists of a circular wheel of radius $7\\text{ cm}$. Two strings are attached to a point $P$ outside the wheel and are tangent to the wheel at $A$ and $B$. The angle between the strings is $90^\\circ$.\n(i) What is the shape of the quadrilateral $OAPB$? (1 mark)\n(ii) Find the length of each tangent. (1 mark)\n(iii) Find the distance $OP$. (2 marks)",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "(i) Square (1 mark)",
+        "(ii) $7\\text{ cm}$ (1 mark)",
+        "(iii) $7\\sqrt{2}\\text{ cm}$ (2 marks)"
+      ],
+      "model_answer": "(i) Since $\\angle A = \\angle B = \\angle P = 90^\\circ$ and $OA=OB$, $OAPB$ is a square.\n(ii) In a square, all sides are equal. So $PA = PB = OA = 7\\text{ cm}$.\n(iii) $OP$ is the diagonal of the square $= \\text{side} \\times \\sqrt{2} = 7\\sqrt{2}\\text{ cm}$.",
+      "word_limit": "60 words"
+    },
+    {
+      "q_no": 39,
+      "section": "Section D",
+      "type": "written",
+      "marks": 4,
+      "level": "Medium",
+      "chapter": "Circles",
+      "question_text": "Case Study 4: A brooch is made with silver wire in the form of a circle with diameter $35\\text{ mm}$. The wire is also used in making 5 diameters which divide the circle into 10 equal sectors.\n(i) Find the total length of the silver wire used. (2 marks)\n(ii) Find the area of each sector of the brooch. (2 marks)",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "(i) Circumference + 5 diameters (2 marks)",
+        "(ii) $1/10 \\times \\text{Area of circle}$ (2 marks)"
+      ],
+      "model_answer": "(i) Length $= \\pi d + 5d = \\frac{22}{7} \\times 35 + 5 \\times 35 = 110 + 175 = 285\\text{ mm}$.\n(ii) Area of circle $= \\pi r^2 = \\frac{22}{7} \\times \\frac{35}{2} \\times \\frac{35}{2} = 962.5\\text{ mm}^2$. Area of each sector $= 962.5 / 10 = 96.25\\text{ mm}^2$.",
+      "word_limit": "70 words"
+    },
+    {
+      "q_no": 40,
+      "section": "Section D",
+      "type": "written",
+      "marks": 4,
+      "level": "Hard",
+      "chapter": "Circles",
+      "question_text": "Case Study 5: An architect designs a window in the shape of a triangle $ABC$ with an inscribed circular glass. The sides of the triangle are $BC = 12\\text{ cm}$, $AB = 10\\text{ cm}$ and $AC = 8\\text{ cm}$.\n(i) Find the distance from $A$ to the point of contact on $AB$. (2 marks)\n(ii) Find the radius of the inscribed circle if the area of the triangle is $15\\sqrt{7}\\text{ cm}^2$. (2 marks)",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "(i) Using $x+y=10, y+z=12, x+z=8$ to find $x=3$ (2 marks)",
+        "(ii) $r = \\text{Area}/s$ (2 marks)"
+      ],
+      "model_answer": "(i) Let tangents from $A, B, C$ be $x, y, z$. $x+y=10, y+z=12, x+z=8$. Adding: $2(x+y+z) = 30 \\Rightarrow x+y+z=15$. $x = 15 - (y+z) = 15 - 12 = 3\\text{ cm}$.\n(ii) Semi-perimeter $s = 15$. $r = \\text{Area}/s = \\frac{15\\sqrt{7}}{15} = \\sqrt{7}\\text{ cm}$.",
+      "word_limit": "80 words"
+    },
+    {
+      "q_no": 41,
+      "section": "Section E",
+      "type": "written",
+      "marks": 5,
+      "level": "Hard",
+      "chapter": "Circles",
+      "question_text": "Prove that the parallelogram circumscribing a circle is a rhombus.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Stating $ABCD$ is a parallelogram, so $AB=CD$ and $BC=AD$ (1 mark)",
+        "Using property $AB+CD = BC+AD$ for circumscribed quadrilateral (2 marks)",
+        "Substituting to get $2AB = 2BC \\Rightarrow AB=BC$ (1 mark)",
+        "Concluding it is a rhombus (1 mark)"
+      ],
+      "model_answer": "Let $ABCD$ be a parallelogram circumscribing a circle. Thus $AB = CD$ and $BC = AD$ (opposite sides of parallelogram). Let the circle touch the sides at $P, Q, R, S$. We know $AB + CD = AD + BC$ (sum of opposite sides of a circumscribed quadrilateral). Substituting the parallelogram properties: $AB + AB = BC + BC \\Rightarrow 2AB = 2BC \\Rightarrow AB = BC$. Since adjacent sides of the parallelogram are equal, $ABCD$ is a rhombus.",
+      "word_limit": "100 words"
+    },
+    {
+      "q_no": 42,
+      "section": "Section E",
+      "type": "written",
+      "marks": 5,
+      "level": "Hard",
+      "chapter": "Circles",
+      "question_text": "In the given figure, $PQ$ is a chord of length $8\\text{ cm}$ of a circle of radius $5\\text{ cm}$. The tangents at $P$ and $Q$ intersect at a point $T$. Find the length $TP$.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Finding $OR = 3\\text{ cm}$ using Pythagoras in $\\triangle OPR$ (1 mark)",
+        "Proving $\\triangle TRP \\sim \\triangle PRO$ (2 marks)",
+        "Using ratios to find $TP = 20/3\\text{ cm}$ (2 marks)"
+      ],
+      "model_answer": "Let $TR = y$ and $TP = x$. In $\\triangle OPR$, $PR = 4, OP = 5$, so $OR = \\sqrt{5^2-4^2} = 3$. In $\\triangle TRP$, $x^2 = y^2 + 16$. In $\\triangle TOP$, $OT^2 = TP^2 + OP^2 \\Rightarrow (y+3)^2 = x^2 + 25$. Substituting $x^2$: $y^2 + 6y + 9 = y^2 + 16 + 25 \\Rightarrow 6y = 32 \\Rightarrow y = 16/3$. Then $x^2 = (16/3)^2 + 16 = 256/9 + 144/9 = 400/9 \\Rightarrow x = 20/3\\text{ cm}$.",
+      "word_limit": "120 words"
+    },
+    {
+      "q_no": 43,
+      "section": "Section E",
+      "type": "written",
+      "marks": 5,
+      "level": "Hard",
+      "chapter": "Circles",
+      "question_text": "Prove that the angle between the two tangents drawn from an external point to a circle is supplementary to the angle subtended by the line-segment joining the points of contact at the centre. Also, if the angle between tangents is $60^\\circ$ and radius is $5\\text{ cm}$, find the length of the chord joining the points of contact.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Proof of supplementary angles (2 marks)",
+        "Identifying $\\triangle OAB$ or $\\triangle PAB$ properties (1 mark)",
+        "Calculating chord length as $5\\sqrt{3}\\text{ cm}$ or $5\\text{ cm}$ based on geometry (2 marks)"
+      ],
+      "model_answer": "Part 1: In quad $OAPB$, $\\angle A = \\angle B = 90^\\circ$. $\\angle P + \\angle O + 180 = 360 \\Rightarrow \\angle P + \\angle O = 180^\\circ$. Part 2: If $\\angle P = 60^\\circ$, then $\\angle O = 120^\\circ$. In $\\triangle OAB$, $OA=OB=5$. Using cosine rule or splitting into two $30-60-90$ triangles: $AB = 2 \\times (5 \\sin 60^\\circ) = 2 \\times 5 \\times \\frac{\\sqrt{3}}{2} = 5\\sqrt{3}\\text{ cm}$.",
+      "word_limit": "120 words"
+    },
+    {
+      "q_no": 44,
+      "section": "Section E",
+      "type": "written",
+      "marks": 5,
+      "level": "Hard",
+      "chapter": "Circles",
+      "question_text": "$AB$ is a chord of length $16\\text{ cm}$ of a circle of radius $10\\text{ cm}$. The tangents at $A$ and $B$ intersect at a point $P$. Find the length of $PA$. If another tangent $CD$ is drawn to the circle at a point $E$ on the minor arc $AB$ intersecting $PA$ at $C$ and $PB$ at $D$, find the perimeter of $\\triangle PCD$.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Finding $PA = 40/3\\text{ cm}$ (2 marks)",
+        "Stating perimeter of $\\triangle PCD = 2 \\times PA$ (2 marks)",
+        "Final calculation $80/3\\text{ cm}$ (1 mark)"
+      ],
+      "model_answer": "1. In $\\triangle OAM$ ($M$ is midpoint of $AB$), $AM=8, OA=10$, so $OM=6$. $\\triangle OAM \\sim \\triangle OAP \\Rightarrow \\frac{AM}{OM} = \\frac{PA}{OA} \\Rightarrow \\frac{8}{6} = \\frac{PA}{10} \\Rightarrow PA = \\frac{80}{6} = \\frac{40}{3}\\text{ cm}$. 2. Perimeter of $\\triangle PCD = PC + CD + PD = PC + (CE + ED) + PD$. Since $CE=CA$ and $ED=DB$, Perimeter $= (PC+CA) + (PD+DB) = PA + PB = 2PA = 2 \\times \\frac{40}{3} = \\frac{80}{3}\\text{ cm}$.",
+      "word_limit": "120 words"
+    }
+  ],
+  "status": "not_attempted"
+}
