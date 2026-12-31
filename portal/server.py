@@ -254,11 +254,19 @@ def bootstrap() -> Dict[str, Any]:
     key_ready = bool(api_key and api_key != "your_gemini_api_key_here")
     syllabus = _read_json(PORTAL_DIR / "syllabus_index.json", {})
     history = _rebuild_history_from_exams()
+    in_progress_exam = None
+    if EXAMS_DIR.exists():
+        for ep in sorted(EXAMS_DIR.glob("*.json"), reverse=True):
+            ex_d = _read_json(ep, {})
+            if ex_d.get("status") == "in_progress":
+                in_progress_exam = ex_d
+                break
     return {
         "api_key_configured": key_ready,
         "profile": _read_json(DATA_DIR / "student_profile.json", {}),
         "syllabus": syllabus,
         "history": history,
+        "in_progress_exam": in_progress_exam,
         "weak_areas": _read_json(DATA_DIR / "weak_areas.json", []),
         "uploads": _read_json(UPLOADS_DIR / "uploads_log.json", []),
         "materials_inventory": _build_materials_inventory(syllabus),

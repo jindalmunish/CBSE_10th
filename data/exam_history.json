@@ -131,8 +131,6 @@
         "level": "Medium",
         "chapter": "Real Numbers",
         "time_sec": 106,
-        "visits": 1,
-        "answered_at_sec": 68,
         "is_correct": true
       },
       {
@@ -141,8 +139,6 @@
         "level": "Hard",
         "chapter": "Real Numbers",
         "time_sec": 77,
-        "visits": 1,
-        "answered_at_sec": 174,
         "is_correct": true
       },
       {
@@ -151,8 +147,6 @@
         "level": "Medium",
         "chapter": "Real Numbers",
         "time_sec": 11,
-        "visits": 1,
-        "answered_at_sec": 251,
         "is_correct": true
       },
       {
@@ -161,8 +155,6 @@
         "level": "Medium",
         "chapter": "Real Numbers",
         "time_sec": 191,
-        "visits": 1,
-        "answered_at_sec": 409,
         "is_correct": true
       },
       {
@@ -171,8 +163,6 @@
         "level": "Medium",
         "chapter": "Real Numbers",
         "time_sec": 147,
-        "visits": 1,
-        "answered_at_sec": 358,
         "is_correct": true
       }
     ]
@@ -197,8 +187,6 @@
         "level": "Medium",
         "chapter": "Mata ka Anchal",
         "time_sec": 24,
-        "visits": 1,
-        "answered_at_sec": 21,
         "is_correct": true
       },
       {
@@ -207,8 +195,6 @@
         "level": "Easy",
         "chapter": "Sana-Sana Hath Jodi",
         "time_sec": 27,
-        "visits": 1,
-        "answered_at_sec": 44,
         "is_correct": true
       },
       {
@@ -217,8 +203,6 @@
         "level": "Hard",
         "chapter": "Main Kyon Likhta Hoon?",
         "time_sec": 39,
-        "visits": 1,
-        "answered_at_sec": 72,
         "is_correct": true
       },
       {
@@ -227,8 +211,6 @@
         "level": "Medium",
         "chapter": "Sana-Sana Hath Jodi",
         "time_sec": 45,
-        "visits": 1,
-        "answered_at_sec": 111,
         "is_correct": true
       },
       {
@@ -237,8 +219,6 @@
         "level": "Easy",
         "chapter": "Mata ka Anchal",
         "time_sec": 21,
-        "visits": 1,
-        "answered_at_sec": 156,
         "is_correct": true
       }
     ]
@@ -263,8 +243,6 @@
         "level": "Medium",
         "chapter": "Vakya ke Bhed (Rachna ke adhar par)",
         "time_sec": 40,
-        "visits": 1,
-        "answered_at_sec": 26,
         "is_correct": true
       },
       {
@@ -273,8 +251,6 @@
         "level": "Medium",
         "chapter": "Vachya",
         "time_sec": 42,
-        "visits": 1,
-        "answered_at_sec": 66,
         "is_correct": true
       },
       {
@@ -283,8 +259,6 @@
         "level": "Hard",
         "chapter": "Pad-Parichay",
         "time_sec": 148,
-        "visits": 2,
-        "answered_at_sec": 368,
         "is_correct": false
       },
       {
@@ -293,8 +267,6 @@
         "level": "Medium",
         "chapter": "Alankar",
         "time_sec": 91,
-        "visits": 1,
-        "answered_at_sec": 206,
         "is_correct": true
       },
       {
@@ -303,8 +275,6 @@
         "level": "Hard",
         "chapter": "Vachya",
         "time_sec": 22,
-        "visits": 1,
-        "answered_at_sec": 297,
         "is_correct": true
       }
     ]
@@ -329,8 +299,6 @@
         "level": "Hard",
         "chapter": "Quadratic Equations",
         "time_sec": 103,
-        "visits": 1,
-        "answered_at_sec": 10,
         "is_correct": true
       },
       {
@@ -339,8 +307,6 @@
         "level": "Medium",
         "chapter": "Quadratic Equations",
         "time_sec": 44,
-        "visits": 1,
-        "answered_at_sec": 241,
         "is_correct": true
       },
       {
@@ -349,8 +315,6 @@
         "level": "Hard",
         "chapter": "Quadratic Equations",
         "time_sec": 57,
-        "visits": 1,
-        "answered_at_sec": 113,
         "is_correct": true
       },
       {
@@ -359,8 +323,6 @@
         "level": "Medium",
         "chapter": "Quadratic Equations",
         "time_sec": 16,
-        "visits": 1,
-        "answered_at_sec": 170,
         "is_correct": true
       },
       {
@@ -369,8 +331,6 @@
         "level": "Hard",
         "chapter": "Quadratic Equations",
         "time_sec": 14,
-        "visits": 1,
-        "answered_at_sec": 186,
         "is_correct": true
       }
     ]

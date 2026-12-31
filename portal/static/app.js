@@ -101,6 +101,7 @@ async function bootstrap() {
   renderDateSheet();
   populateSettings();
   recalcMarks();
+  await restoreInterruptedExam(data.in_progress_exam);
 }
 
 function renderInventory() {
@@ -378,21 +379,21 @@ function renderDailyBriefing() {
   const el = document.getElementById('dailyBriefing');
   if (!el) return;
   const now = new Date();
-  const jan31 = new Date('2027-01-31T23:59:59');
-  const dJan = Math.max(0, Math.ceil((jan31 - now) / 86400000));
+  const jan15 = new Date('2027-01-15T23:59:59');
+  const dJan = Math.max(0, Math.ceil((jan15 - now) / 86400000));
   const cov = getCoverageSummary();
   const pendingCount = cov.totalChapters - cov.coveredChapters;
 
   const quotes = [
     "Small daily progress adds up to big board results. Stay steady, trust your practice, and give your best today!",
     "Every chapter you master today makes February effortless. You are capable, focused, and getting stronger every day!",
-    "Consistency beats last-minute cramming. Knock out today's 3–5 hour target and celebrate each step forward!",
+    "Consistency beats last-minute cramming. Knock out today's study target and celebrate each step forward!",
     "Mistakes in practice tests are your best teachers — every error fixed now is a guaranteed mark in the Board Exam!",
-    "Keep your chin up and your pen moving! Steady effort by Jan 31 will make your Feb–Mar exams feel like a breeze."
+    "Keep your chin up and your pen moving! Steady effort by 15-Jan-27 will make your Feb–Mar exams feel like a breeze."
   ];
   const dayIdx = Math.floor(now.getTime() / 86400000) % quotes.length;
   el.innerHTML = `
-    <h3>Daily Focus Reminder — ${dJan} Days Left to 31-Jan-27</h3>
+    <h3>Daily Focus Reminder — ${dJan} Days Left to 15-Jan-27</h3>
     <p><strong>Progress:</strong> ${cov.coveredChapters} of ${cov.totalChapters} syllabus chapters/units attempted • <strong>${pendingCount} pending</strong> before 01-Feb-27 full-paper rehearsals.</p>
     <p style="color:#166534;font-weight:600;">${quotes[dayIdx]}</p>
   `;
@@ -400,12 +401,12 @@ function renderDailyBriefing() {
 
 function updateCountdown() {
   const now = new Date();
-  const jan31 = new Date('2027-01-31T23:59:59');
+  const jan15 = new Date('2027-01-15T23:59:59');
   const feb17 = new Date('2027-02-17T10:30:00');
-  const dJan = Math.max(0, Math.ceil((jan31 - now) / 86400000));
+  const dJan = Math.max(0, Math.ceil((jan15 - now) / 86400000));
   const dFeb = Math.max(0, Math.ceil((feb17 - now) / 86400000));
   document.getElementById('countdownText').textContent =
-    `${dJan} days to 31-Jan-27 syllabus target • ${dFeb} days to First Board Exam (17-Feb-27)`;
+    `${dJan} days to 15-Jan-27 syllabus target • ${dFeb} days to First Board Exam (17-Feb-27)`;
 }
 
 function populateSubjects() {
@@ -560,15 +561,16 @@ async function generateExam() {
   }
 }
 
-function startExamView(exam) {
+function startExamView(exam, savedState) {
   state.activeExam = exam;
   state.isSubmitting = false;
-  state.questionTimes = {};
-  state.questionMeta = {};
+  state.questionTimes = (savedState && savedState.questionTimes) || {};
+  state.questionMeta = (savedState && savedState.questionMeta) || {};
+  const savedMcq = (savedState && savedState.mcq_answers) || {};
   (exam.questions || []).forEach(q => {
     const k = String(q.q_no);
-    state.questionTimes[k] = 0;
-    state.questionMeta[k] = { visits: 0, answered: false, answered_at_sec: null };
+    if (state.questionTimes[k] === undefined) state.questionTimes[k] = 0;
+    if (!state.questionMeta[k]) state.questionMeta[k] = { visits: 0, answered: false, answered_at_sec: null };
   });
   state.activeQuestionNo = null;
   state.questionStartMs = 0;
@@ -600,12 +602,14 @@ function startExamView(exam) {
     if (q.type === 'mcq' && q.options) {
       optsHtml = q.options.map((opt, idx) => {
         const letter = ['A', 'B', 'C', 'D'][idx] || opt.charAt(0);
-        return `<label class="mcq-opt"><input type="radio" name="mcq_${q.q_no}" value="${letter}" onchange="onMcqAnswered('${qKey}')" /> ${opt}</label>`;
+        const chk = savedMcq[qKey] === letter ? 'checked' : '';
+        return `<label class="mcq-opt"><input type="radio" name="mcq_${q.q_no}" value="${letter}" ${chk} onchange="onMcqAnswered('${qKey}')" /> ${opt}</label>`;
       }).join('');
     } else {
+      const isDone = !!(state.questionMeta[qKey] && state.questionMeta[qKey].answered);
       optsHtml = `
         <p class="hint">Write on paper (${q.word_limit || 'CBSE format'}) and click below once finished:</p>
-        <button type="button" class="q-answered-btn" id="qdone_${qKey}" onclick="markWrittenAnswered('${qKey}')">Mark as Answered</button>
+        <button type="button" class="q-answered-btn ${isDone ? 'done' : ''}" id="qdone_${qKey}" onclick="markWrittenAnswered('${qKey}')">${isDone ? 'Answered ✓' : 'Mark as Answered'}</button>
       `;
     }
     div.innerHTML = `
@@ -620,8 +624,46 @@ function startExamView(exam) {
   });
 
   renderMath(qc);
-  const totalSec = Math.max(60, (Number(exam.duration_min) || 15) * 60);
-  startTimer(totalSec);
+  const fullSec = Math.max(60, (Number(exam.duration_min) || 15) * 60);
+  const remSec = (savedState && savedState.secondsRemaining > 0) ? savedState.secondsRemaining : fullSec;
+  const elapSec = (savedState && savedState.secondsElapsed >= 0) ? savedState.secondsElapsed : 0;
+  startTimer(remSec, elapSec);
+}
+
+function saveActiveExamState() {
+  if (!state.activeExam) return;
+  const mcq_answers = {};
+  (state.activeExam.questions || []).forEach(q => {
+    if (q.type === 'mcq') {
+      const ch = document.querySelector(`input[name="mcq_${q.q_no}"]:checked`);
+      if (ch) mcq_answers[String(q.q_no)] = ch.value;
+    }
+  });
+  localStorage.setItem('active_exam_state', JSON.stringify({
+    exam_id: state.activeExam.exam_id,
+    mcq_answers,
+    secondsRemaining: state.secondsRemaining,
+    secondsElapsed: state.secondsElapsed,
+    questionTimes: state.questionTimes,
+    questionMeta: state.questionMeta,
+  }));
+}
+
+async function restoreInterruptedExam(serverInProgress) {
+  if (state.activeExam) return;
+  let saved = null;
+  try { saved = JSON.parse(localStorage.getItem('active_exam_state') || 'null'); } catch (_) {}
+  const targetId = (saved && saved.exam_id) || (serverInProgress && serverInProgress.exam_id);
+  if (!targetId) return;
+
+  try {
+    const res = await fetch(`/api/exams/${targetId}`);
+    if (!res.ok) return localStorage.removeItem('active_exam_state');
+    const exam = await res.json();
+    if (exam.status !== 'in_progress') return localStorage.removeItem('active_exam_state');
+    startExamView(exam, saved && saved.exam_id === exam.exam_id ? saved : null);
+    showToast('Resumed your interrupted exam automatically!');
+  } catch (_) {}
 }
 
 function flushActiveQuestionTime() {
@@ -677,24 +719,26 @@ function formatSec(sec) {
   return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
 }
 
-function startTimer(totalSec) {
+function startTimer(totalSec, initialElapsed = 0) {
   if (state.timerInterval) clearInterval(state.timerInterval);
-  state.examStartMs = Date.now();
-  state.examEndMs = state.examStartMs + totalSec * 1000;
-  state.secondsElapsed = 0;
+  state.examStartMs = Date.now() - initialElapsed * 1000;
+  state.examEndMs = Date.now() + totalSec * 1000;
+  state.secondsElapsed = initialElapsed;
   state.secondsRemaining = totalSec;
   updateTimerDisplay();
+  saveActiveExamState();
   state.timerInterval = setInterval(() => {
     const now = Date.now();
     state.secondsElapsed = Math.max(0, Math.round((now - state.examStartMs) / 1000));
     state.secondsRemaining = Math.max(0, Math.ceil((state.examEndMs - now) / 1000));
     updateTimerDisplay();
+    saveActiveExamState();
     if (state.secondsRemaining <= 0 && !state.isSubmitting) {
       clearInterval(state.timerInterval);
       showToast('Time is up! Auto-submitting your exam...');
       submitExam();
     }
-  }, 500);
+  }, 1000);
 }
 
 function updateTimerDisplay() {
@@ -713,6 +757,7 @@ function updateTimerDisplay() {
 async function cancelActiveExam() {
   if (state.timerInterval) clearInterval(state.timerInterval);
   const examId = state.activeExam && state.activeExam.exam_id;
+  localStorage.removeItem('active_exam_state');
   state.activeExam = null;
   state.activeQuestionNo = null;
   state.questionStartMs = 0;
@@ -758,6 +803,8 @@ async function submitExam() {
     });
     const evaluated = await res.json();
     if (!res.ok) throw new Error(evaluated.detail || 'Submission failed');
+    localStorage.removeItem('active_exam_state');
+    state.activeExam = null;
     showResult(evaluated);
     await bootstrap();
   } catch (err) {
@@ -866,7 +913,8 @@ function renderAnalytics() {
   if (weeklyWrap) {
     const cov = getCoverageSummary();
     const pendingCount = cov.totalChapters - cov.coveredChapters;
-    const dJan = Math.max(1, Math.ceil((new Date('2027-01-31T23:59:59') - new Date()) / 86400000));
+    const jan15 = new Date('2027-01-15T23:59:59');
+    const dJan = Math.max(1, Math.ceil((jan15 - new Date()) / 86400000));
     const weeksLeft = Math.max(1, (dJan / 7)).toFixed(1);
     const chaptersPerWeek = (pendingCount / Math.max(1, dJan / 7)).toFixed(1);
     const suggestedHrs = pendingCount > 45 ? '4.5–5 hrs/day' : pendingCount > 25 ? '3.5–4.5 hrs/day' : '3–3.5 hrs/day';
@@ -885,7 +933,7 @@ function renderAnalytics() {
       weeks[wkKey].mins += (h.time_taken_min || 0);
     });
 
-    let wkHtml = `<p class="hint" style="margin-bottom:8px;"><strong>Pace Target to Finish by Jan 31:</strong> ${pendingCount} chapters pending over ${weeksLeft} weeks → <strong>~${chaptersPerWeek} chapters/week</strong> • Recommended study time: <strong>${suggestedHrs}</strong>.</p>`;
+    let wkHtml = `<p class="hint" style="margin-bottom:8px;"><strong>Pace Target to Finish by 15-Jan-27:</strong> ${pendingCount} chapters pending over ${weeksLeft} weeks → <strong>~${chaptersPerWeek} chapters/week</strong> • Recommended study time: <strong>${suggestedHrs}</strong>.</p>`;
     const wkKeys = Object.keys(weeks).sort().reverse();
     if (!wkKeys.length) {
       wkHtml += '<p class="hint">Weekly breakdown will appear after your first completed exam.</p>';
@@ -1465,8 +1513,8 @@ function renderPaceForecast() {
   const pendingCh = Math.max(0, totalCh - doneCh);
 
   const now = new Date();
-  const jan31 = new Date('2027-01-31T23:59:59');
-  const daysLeft = Math.max(1, Math.ceil((jan31 - now) / 86400000));
+  const jan15 = new Date('2027-01-15T23:59:59');
+  const daysLeft = Math.max(1, Math.ceil((jan15 - now) / 86400000));
 
   // Estimate current pace from first recorded exam (minimum 1 day elapsed)
   let firstMs = now.getTime();
@@ -1486,8 +1534,8 @@ function renderPaceForecast() {
   const dailyHoursNeeded = Math.min(6.0, Math.max(3.0, (pendingCh * 2.2) / daysLeft)).toFixed(1);
 
   const boostMsg = onTrack
-    ? `Awesome momentum! At your current pace (~${(currentRatePerDay * 7).toFixed(1)} chapters/week), you are projected to reach <strong>${projectedPctAtJan31}%</strong> by Jan 31. Keep spending <strong>${dailyHoursNeeded} hrs/day</strong> to lock 2x revision!`
-    : `Wake-up Push: At your current pace (${doneCh} chapters in ${elapsedDays} day${elapsedDays > 1 ? 's' : ''}), you would only reach <strong>${projectedPctAtJan31}%</strong> by Jan 31! Spend <strong>${dailyHoursNeeded} hrs/day</strong> (${(requiredRatePerDay * 7).toFixed(1)} chapters/week) to hit <strong>100%</strong> with 2x practice. You can easily catch up starting today!`;
+    ? `Awesome momentum! At your current pace (~${(currentRatePerDay * 7).toFixed(1)} chapters/week), you are projected to reach <strong>${projectedPctAtJan31}%</strong> by 15-Jan-27. Keep spending <strong>${dailyHoursNeeded} hrs/day</strong> to lock 2x revision!`
+    : `Wake-up Push: At your current pace (${doneCh} chapters in ${elapsedDays} day${elapsedDays > 1 ? 's' : ''}), you would only reach <strong>${projectedPctAtJan31}%</strong> by 15-Jan-27! Spend <strong>${dailyHoursNeeded} hrs/day</strong> (${(requiredRatePerDay * 7).toFixed(1)} chapters/week) to hit <strong>100%</strong> with 2x practice. You can easily catch up starting today!`;
 
   const w = 520, h = 180, pad = 32;
   const x0 = pad, x1 = w - pad;
@@ -1513,7 +1561,7 @@ function renderPaceForecast() {
   el.innerHTML = `
     <div class="forecast-box ${onTrack ? 'ahead' : 'behind'}">
       <div class="row-between" style="margin-bottom:8px;">
-        <h3 style="margin:0;">Jan 31 Syllabus Completion Forecast</h3>
+        <h3 style="margin:0;">15-Jan-27 Syllabus Completion Forecast</h3>
         <span class="badge" style="background:${onTrack ? '#16a34a' : '#dc2626'};font-size:0.85rem;padding:4px 12px;">Recommended: ${dailyHoursNeeded} hrs / day</span>
       </div>
       <p style="margin:0 0 12px;font-size:0.92rem;">${boostMsg}</p>
@@ -1542,7 +1590,7 @@ function renderPaceForecast() {
             <circle cx="${x1}" cy="${yTop}" r="5" fill="#16a34a" />
             <circle cx="${x1}" cy="${yProj}" r="5" fill="${onTrack ? '#2563eb' : '#dc2626'}" />
             <text x="${x0}" y="${h - 10}" font-size="11" font-weight="700" fill="#334155">Today (${pctDone}%)</text>
-            <text x="${x1 - 78}" y="${h - 10}" font-size="11" font-weight="700" fill="#334155">31-Jan-27</text>
+            <text x="${x1 - 78}" y="${h - 10}" font-size="11" font-weight="700" fill="#334155">15-Jan-27</text>
             <text x="${x1 - 105}" y="${yTop - 5}" font-size="11" font-weight="700" fill="#15803d">Required: 100%</text>
             <text x="${x1 - 135}" y="${Math.min(yBottom - 8, yProj + 16)}" font-size="11" font-weight="700" fill="${onTrack ? '#1d4ed8' : '#b91c1c'}">Current Pace: ${projectedPctAtJan31}%</text>
           </svg>

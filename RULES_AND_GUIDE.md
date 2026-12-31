@@ -8,7 +8,7 @@
 
 | Phase | Dates | Objective | Focus |
 | :--- | :--- | :--- | :--- |
-| **Phase 1: Syllabus & Gap Mastery** | Dec 20, 2026 – Jan 31, 2027 | **100% syllabus completion** with zero weak chapters | Chapter-wise & multi-chapter tests, NCERT mastery, speed building, fixing weak areas |
+| **Phase 1: Syllabus & Gap Mastery** | Dec 20, 2026 – Jan 15, 2027 | **100% syllabus completion** with zero weak chapters | Chapter-wise & multi-chapter tests, NCERT mastery, speed building, fixing weak areas |
 | **Phase 2: Full-Paper Rehearsal** | Feb 1, 2027 – Feb 10, 2027 | **Board-exam simulation** | Full 80-mark (50-mark for IT) timed papers under strict 3-hour / 2-hour exam conditions |
 | **Phase 3: Date-Sheet Paper-Wise Prep** | Feb 11, 2027 – Mar 8, 2027 | **Exam-specific revision** | Targeted revision & rapid drills aligned to the exact 2027 Board Date Sheet & gap days |
 

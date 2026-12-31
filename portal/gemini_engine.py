@@ -331,7 +331,7 @@ def generate_study_guidance(
         return {
             "summary": "No exams completed yet. Start with Chapter-wise tests in Maths, Science, and Punjabi (which is back-to-back with Hindi on Mar 4!).",
             "priority_actions": [
-                "Target 100% syllabus completion by January 31, 2027.",
+                "Target 100% syllabus completion by 15-Jan-27.",
                 "Complete chapter-wise tests to identify weak concepts and track per-question speed.",
             ],
             "speed_insight": "Per-question speed vs. difficulty level analysis will appear after your first timed test.",
@@ -368,12 +368,12 @@ Analyze the student's exam history strictly based on the work done so far, subje
 - Tracked Weak Areas: {json.dumps((weak_areas or [])[:15])}
 
 Note on Timing Gaps: If a student skips an unanswered question (e.g. visits > 1) and returns later, or forgets to click immediately when switching, per-question seconds may have minor overlap/gaps. Adjust for natural exam-switching behavior rather than taking minor anomalies literally; focus on clear speed patterns relative to question difficulty (Easy/Medium/Hard) and marks.
-Target Mastery Rule: Ensure the student practices every concept & question type at least TWICE (2x+), covers questions from all past papers at least once, and repeats high-weightage important questions multiple times before Jan 31.
+Target Mastery Rule: Ensure the student practices every concept & question type at least TWICE (2x+), covers questions from all past papers at least once, and repeats high-weightage important questions multiple times before 15-Jan-27.
 
 Provide actionable, specific guidance in JSON:
 {{
   "summary": "overall readiness assessment based on actual tests completed so far",
-  "weekly_plan_recommendation": "how many hours per day and chapters per week he must spend from today until Jan 31 to complete the remaining syllabus on time",
+  "weekly_plan_recommendation": "how many hours per day and chapters per week he must spend from today until 15-Jan-27 to complete the remaining syllabus on time",
   "priority_actions": ["3 to 5 specific next actions by subject/chapter and weak concepts"],
   "speed_insight": "detailed observation of where the student spent too much time relative to question difficulty level (Easy/Medium/Hard) and marks, and what concepts need more practice",
   "subject_wise_suggestions": [
