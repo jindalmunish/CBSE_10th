@@ -1,0 +1,1047 @@
+{
+  "exam_id": "exam_20261231_155214_77113a",
+  "created_at": "2026-12-31T15:52:14",
+  "subject": "Social Science",
+  "chapters": [
+    "Economics Ch 1: Development",
+    "Economics Ch 2: Sectors of the Indian Economy"
+  ],
+  "difficulty": "CBSE Standard Mix",
+  "duration_min": 101,
+  "total_marks": 54,
+  "title": "CBSE Class 10 Social Science Board Practice Paper (2026-27) - Economics",
+  "instructions": [
+    "The question paper comprises 27 questions divided into five sections.",
+    "Section A: Q1 to Q15 are MCQs/Assertion-Reason of 1 mark each.",
+    "Section B: Q16 to Q19 are Very Short Answer (VSA) type questions of 2 marks each.",
+    "Section C: Q20 to Q22 are Short Answer (SA) type questions of 3 marks each.",
+    "Section D: Q23 to Q25 are Case-Based questions of 4 marks each.",
+    "Section E: Q26 to Q27 are Long Answer (LA) type questions of 5 marks each.",
+    "The total duration is 101 minutes and maximum marks are 54."
+  ],
+  "questions": [
+    {
+      "q_no": 1,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Easy",
+      "chapter": "Development",
+      "question_text": "Suppose the total income of a country is $500,000$ and the total population is $100$. What is the Per Capita Income of that country?",
+      "options": [
+        "A) $5,000$",
+        "B) $50,000$",
+        "C) $500$",
+        "D) $50$"
+      ],
+      "correct_option": "A",
+      "explanation": "Per Capita Income is calculated by dividing the total income of the country by its total population ($500,000 / 100 = 5,000$).",
+      "marking_scheme_points": [
+        "1 mark for correct calculation/option."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 2,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Sectors of the Indian Economy",
+      "question_text": "Which of the following activities is NOT part of the Tertiary sector?",
+      "options": [
+        "A) Banking and Insurance",
+        "B) Transportation of goods",
+        "C) Manufacturing of steel",
+        "D) Teaching in a school"
+      ],
+      "correct_option": "C",
+      "explanation": "Manufacturing of steel involves processing raw materials into finished goods, which falls under the Secondary sector.",
+      "marking_scheme_points": [
+        "1 mark for identifying the secondary sector activity."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 3,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Development",
+      "question_text": "An adult whose weight is $65$ kg and height is $1.6$ meters has a Body Mass Index (BMI) of approximately $25.4$. Based on the World Health Organization standards, this person would be classified as:",
+      "options": [
+        "A) Underweight",
+        "B) Normal weight",
+        "C) Overweight",
+        "D) Obese"
+      ],
+      "correct_option": "C",
+      "explanation": "BMI is calculated as $Weight / Height^2$. A BMI between $18.5$ and $24.9$ is normal; $25$ or above is considered overweight.",
+      "marking_scheme_points": [
+        "1 mark for correct classification based on BMI range."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 4,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Sectors of the Indian Economy",
+      "question_text": "In a rural village, $8$ members of a family work on a small plot of land that actually requires only $5$ people. This situation is an example of:",
+      "options": [
+        "A) Seasonal unemployment",
+        "B) Disguised unemployment",
+        "C) Structural unemployment",
+        "D) Frictional unemployment"
+      ],
+      "correct_option": "B",
+      "explanation": "Disguised unemployment occurs when more people are working than necessary, and their marginal productivity is zero.",
+      "marking_scheme_points": [
+        "1 mark for identifying disguised unemployment."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 5,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Development",
+      "question_text": "Assertion (A): Groundwater is an example of renewable resources, yet we are facing a crisis of its depletion in many parts of India.\nReason (R): Overuse of groundwater beyond its replenishment rate by rain leads to its exhaustion.",
+      "options": [
+        "A) Both A and R are true and R is the correct explanation of A.",
+        "B) Both A and R are true but R is not the correct explanation of A.",
+        "C) A is true but R is false.",
+        "D) A is false but R is true."
+      ],
+      "correct_option": "A",
+      "explanation": "Renewability does not mean infinite availability; if extraction exceeds recharge, the resource depletes.",
+      "marking_scheme_points": [
+        "1 mark for correct logic of Assertion and Reason."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 6,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Sectors of the Indian Economy",
+      "question_text": "Which of the following is a primary objective of the MGNREGA $2005$?",
+      "options": [
+        "A) To provide free education to rural children.",
+        "B) To guarantee $100$ days of employment in a year to rural households.",
+        "C) To provide high-interest loans to farmers.",
+        "D) To privatize the agricultural sector."
+      ],
+      "correct_option": "B",
+      "explanation": "MGNREGA (Mahatma Gandhi National Rural Employment Guarantee Act) aims to enhance livelihood security by providing at least $100$ days of guaranteed wage employment.",
+      "marking_scheme_points": [
+        "1 mark for identifying the employment guarantee feature."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 7,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Development",
+      "question_text": "The Human Development Index (HDI) published by UNDP compares countries based on which of the following criteria?",
+      "options": [
+        "A) Only Per Capita Income",
+        "B) Health status and Literacy levels only",
+        "C) Educational levels, Health status, and Per Capita Income",
+        "D) Industrial growth and Military power"
+      ],
+      "correct_option": "C",
+      "explanation": "HDI is a composite index that looks beyond just income to include health (life expectancy) and education.",
+      "marking_scheme_points": [
+        "1 mark for identifying the three pillars of HDI."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 8,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Sectors of the Indian Economy",
+      "question_text": "Assertion (A): In India, the share of the Tertiary sector in GDP has increased significantly, but its share in employment has not increased to the same extent.\nReason (R): Most of the new jobs created in the Tertiary sector require high levels of skills and education, leaving many unskilled workers in the Primary sector.",
+      "options": [
+        "A) Both A and R are true and R is the correct explanation of A.",
+        "B) Both A and R are true but R is not the correct explanation of A.",
+        "C) A is true but R is false.",
+        "D) A is false but R is true."
+      ],
+      "correct_option": "A",
+      "explanation": "This reflects the 'jobless growth' phenomenon where GDP rises due to high-value services, but mass employment remains stuck in agriculture.",
+      "marking_scheme_points": [
+        "1 mark for analyzing the mismatch between GDP and employment share."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 9,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Easy",
+      "chapter": "Development",
+      "question_text": "What is the main criterion used by the World Bank in classifying different countries in its World Development Report?",
+      "options": [
+        "A) Gross National Happiness",
+        "B) Average Income (Per Capita Income)",
+        "C) Total Population",
+        "D) Literacy Rate"
+      ],
+      "correct_option": "B",
+      "explanation": "The World Bank primarily uses Per Capita Income to categorize countries into high, middle, and low-income groups.",
+      "marking_scheme_points": [
+        "1 mark for identifying Average Income."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 10,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Sectors of the Indian Economy",
+      "question_text": "A worker in the 'Organized Sector' enjoys which of the following benefits?",
+      "options": [
+        "A) No fixed working hours",
+        "B) No provision for paid leave",
+        "C) Security of employment",
+        "D) Absence of medical benefits"
+      ],
+      "correct_option": "C",
+      "explanation": "The organized sector is registered with the government and follows laws like the Factories Act, ensuring job security.",
+      "marking_scheme_points": [
+        "1 mark for identifying job security."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 11,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Development",
+      "question_text": "Why does Kerala have a lower Infant Mortality Rate (IMR) than Haryana, despite having a lower Per Capita Income?",
+      "options": [
+        "A) Kerala has better climate conditions.",
+        "B) Kerala has adequate provision of basic health and educational facilities.",
+        "C) Haryana has a higher population density.",
+        "D) Haryana's industries cause more pollution."
+      ],
+      "correct_option": "B",
+      "explanation": "Low IMR is a result of public investment in health and literacy, showing that income is not the only indicator of development.",
+      "marking_scheme_points": [
+        "1 mark for identifying public facility investment."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 12,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Easy",
+      "chapter": "Sectors of the Indian Economy",
+      "question_text": "Which sector is also known as the 'Service Sector'?",
+      "options": [
+        "A) Primary Sector",
+        "B) Secondary Sector",
+        "C) Tertiary Sector",
+        "D) Quaternary Sector"
+      ],
+      "correct_option": "C",
+      "explanation": "The Tertiary sector provides services rather than producing tangible goods, hence it is called the service sector.",
+      "marking_scheme_points": [
+        "1 mark for correct sector identification."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 13,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Development",
+      "question_text": "Consider two countries, A and B. In Country A, most citizens have a moderate income and there is low inequality. In Country B, a few people are extremely rich while the majority are very poor. Both have the same Per Capita Income. Which country is better for a common citizen?",
+      "options": [
+        "A) Country B, because it has rich people who can invest.",
+        "B) Country A, because the distribution of income is more equitable.",
+        "C) Both are equally good as PCI is the same.",
+        "D) Neither, as PCI is a misleading indicator for both."
+      ],
+      "correct_option": "B",
+      "explanation": "Average income hides disparities; equitable distribution ensures a better quality of life for the majority.",
+      "marking_scheme_points": [
+        "1 mark for understanding income distribution."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 14,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Sectors of the Indian Economy",
+      "question_text": "The value of final goods and services produced in each sector during a particular year provides the total production of the sector for that year. The sum of production in the three sectors gives the:",
+      "options": [
+        "A) Net National Product",
+        "B) Gross Domestic Product (GDP)",
+        "C) Gross National Income",
+        "D) Per Capita Income"
+      ],
+      "correct_option": "B",
+      "explanation": "GDP is the total value of all final goods and services produced within a country's borders in a year.",
+      "marking_scheme_points": [
+        "1 mark for correct definition of GDP."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 15,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Easy",
+      "chapter": "Development",
+      "question_text": "Literacy rate measures the proportion of literate population in the age group of:",
+      "options": [
+        "A) $5$ years and above",
+        "B) $7$ years and above",
+        "C) $10$ years and above",
+        "D) $15$ years and above"
+      ],
+      "correct_option": "B",
+      "explanation": "As per the census definition in India, literacy is measured for the population aged $7$ years and above.",
+      "marking_scheme_points": [
+        "1 mark for identifying the correct age group."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 16,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Medium",
+      "chapter": "Development",
+      "question_text": "Why is Per Capita Income not considered a perfect indicator of development? Give two reasons.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "1 mark for mentioning it hides disparities/inequality.",
+        "1 mark for mentioning it ignores non-material factors like health and education."
+      ],
+      "model_answer": "Per Capita Income is not a perfect indicator because: 1) It hides disparities as it does not show how income is distributed among the people. 2) It ignores essential non-material aspects of development such as literacy rates, healthcare facilities, and freedom.",
+      "word_limit": "30-40 words"
+    },
+    {
+      "q_no": 17,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Medium",
+      "chapter": "Sectors of the Indian Economy",
+      "question_text": "Distinguish between 'Intermediate Goods' and 'Final Goods' with an example.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "1 mark for defining intermediate goods (used in production).",
+        "1 mark for defining final goods (consumed by end user) with example."
+      ],
+      "model_answer": "Intermediate goods are used as raw materials for further production (e.g., flour used by a baker). Final goods are those that reach the consumer for final use (e.g., the bread sold to a customer). Only the value of final goods is included in GDP to avoid double counting.",
+      "word_limit": "30-40 words"
+    },
+    {
+      "q_no": 18,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Easy",
+      "chapter": "Development",
+      "question_text": "Define 'Sustainable Development'. Why is it important for the future?",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "1 mark for definition (meeting present needs without compromising future).",
+        "1 mark for importance (resource conservation)."
+      ],
+      "model_answer": "Sustainable development means development that meets the needs of the present without compromising the ability of future generations to meet their own needs. It is important because resources are finite, and over-exploitation today will lead to a crisis for future generations.",
+      "word_limit": "30-40 words"
+    },
+    {
+      "q_no": 19,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Hard",
+      "chapter": "Sectors of the Indian Economy",
+      "question_text": "Explain the term 'Underemployment' in the context of the service sector.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "1 mark for explaining the concept (working less than potential).",
+        "1 mark for specific service sector example (casual laborers/painters)."
+      ],
+      "model_answer": "In the service sector, underemployment is seen among thousands of casual workers like painters, plumbers, and repair persons. They search for work daily but may not find it every day, or they work the whole day but earn very little, performing tasks below their potential.",
+      "word_limit": "30-40 words"
+    },
+    {
+      "q_no": 20,
+      "section": "Section C",
+      "type": "written",
+      "marks": 3,
+      "level": "Medium",
+      "chapter": "Development",
+      "question_text": "'Money in your pocket cannot buy all the goods and services that you may need to live well.' Justify this statement with three suitable arguments.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "1 mark for pollution-free environment argument.",
+        "1 mark for protection from infectious diseases/public health.",
+        "1 mark for social factors like respect, freedom, and security."
+      ],
+      "model_answer": "1) Money cannot buy a pollution-free environment or ensure that you get unadulterated medicines. 2) It cannot protect you from infectious diseases unless the whole community takes preventive steps. 3) Quality of life also depends on non-material things like equal treatment, freedom, security, and respect of others, which cannot be bought with money.",
+      "word_limit": "50-60 words"
+    },
+    {
+      "q_no": 21,
+      "section": "Section C",
+      "type": "written",
+      "marks": 3,
+      "level": "Medium",
+      "chapter": "Sectors of the Indian Economy",
+      "question_text": "Compare and contrast the 'Organized Sector' and the 'Unorganized Sector' based on working conditions and rules.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "1 mark for registration and rules (Organized vs Unorganized).",
+        "1 mark for job security and benefits.",
+        "1 mark for working hours and overtime."
+      ],
+      "model_answer": "The Organized sector is registered with the government, follows formal procedures, and provides job security, fixed working hours, and benefits like paid leave. In contrast, the Unorganized sector consists of small, scattered units outside government control. Jobs here are low-paid, insecure, have no provision for overtime or paid leave, and workers can be asked to leave without reason.",
+      "word_limit": "60 words"
+    },
+    {
+      "q_no": 22,
+      "section": "Section C",
+      "type": "written",
+      "marks": 3,
+      "level": "Hard",
+      "chapter": "Sectors of the Indian Economy",
+      "question_text": "Suggest any three ways to increase employment opportunities in rural areas without relying solely on the agricultural sector.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "1 mark for promoting cottage/small-scale industries (e.g., dal mills).",
+        "1 mark for improving infrastructure (cold storage/transport).",
+        "1 mark for promoting tourism or regional craft industries."
+      ],
+      "model_answer": "1) Setting up small-scale industries like dal mills or honey collection centers near villages. 2) Improving rural infrastructure such as cold storage facilities, which allows farmers to store and sell produce at better prices, creating logistics jobs. 3) Promoting regional tourism or local crafts can provide alternative livelihoods to rural youth.",
+      "word_limit": "60 words"
+    },
+    {
+      "q_no": 23,
+      "section": "Section D",
+      "type": "written",
+      "marks": 4,
+      "level": "Medium",
+      "chapter": "Development",
+      "question_text": "Read the following data and answer the questions:\nState | Per Capita Income ($2018-19$) | IMR (per $1000$) | Literacy Rate ($\\%$)\n--- | --- | --- | ---\nHaryana | $2,36,147$ | $30$ | $82$\nKerala | $2,04,105$ | $7$ | $94$\nBihar | $40,982$ | $32$ | $62$\n\n1. Which state has the highest Per Capita Income? (1M)\n2. Why does Kerala have a better Literacy Rate and lower IMR despite lower income than Haryana? (2M)\n3. What does the data of Bihar suggest about its development status? (1M)",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "1 mark for Haryana.",
+        "2 marks for explaining public facilities and health/education investment in Kerala.",
+        "1 mark for identifying Bihar as lagging in both income and social indicators."
+      ],
+      "model_answer": "1. Haryana has the highest Per Capita Income. 2. Kerala performs better because it has invested heavily in public facilities, health, and education over decades, ensuring basic services reach everyone. 3. Bihar's data suggests it is a low-income state with poor social indicators, indicating a low level of overall human development.",
+      "word_limit": "80-100 words"
+    },
+    {
+      "q_no": 24,
+      "section": "Section D",
+      "type": "written",
+      "marks": 4,
+      "level": "Medium",
+      "chapter": "Sectors of the Indian Economy",
+      "question_text": "Read the passage and answer the questions:\n'The Right to Work is a fundamental concept where the government ensures employment to those who are able and in need of work. In India, the MGNREGA $2005$ was implemented to realize this. If the government fails in its duty to provide employment, it must give unemployment allowances to the people.'\n\n1. What is the full form of MGNREGA? (1M)\n2. How many days of employment are guaranteed under this Act? (1M)\n3. Why is this Act often referred to as 'Right to Work'? (2M)",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "1 mark for Mahatma Gandhi National Rural Employment Guarantee Act.",
+        "1 mark for $100$ days.",
+        "2 marks for explaining the legal guarantee and the unemployment allowance provision."
+      ],
+      "model_answer": "1. Mahatma Gandhi National Rural Employment Guarantee Act. 2. It guarantees $100$ days of employment. 3. It is called 'Right to Work' because it makes the provision of employment a legal obligation of the government. If the government fails to provide work within $15$ days, it is legally bound to pay an unemployment allowance to the applicant.",
+      "word_limit": "80-100 words"
+    },
+    {
+      "q_no": 25,
+      "section": "Section D",
+      "type": "written",
+      "marks": 4,
+      "level": "Hard",
+      "chapter": "Sectors of the Indian Economy",
+      "question_text": "Read the following excerpt and answer the questions:\n'Historically, the primary sector was the most important sector of economic activity. As farming methods changed and the sector began to prosper, it produced much more food than before. Many people could now take up other activities. Over a long time, and especially because new methods of manufacturing were introduced, factories came up and started expanding.'\n\n1. Which sector was dominant in the early stages of civilization? (1M)\n2. What led to the shift from the Primary to the Secondary sector? (1M)\n3. In the context of India, why has the shift in GDP not been matched by a shift in employment? (2M)",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "1 mark for Primary sector.",
+        "1 mark for new manufacturing methods and factory expansion.",
+        "2 marks for explaining that secondary/tertiary sectors didn't create enough jobs, leaving labor surplus in agriculture."
+      ],
+      "model_answer": "1. The Primary sector was dominant. 2. The introduction of new manufacturing methods and the rise of factories led to the shift. 3. In India, while the Tertiary sector's contribution to GDP grew massively, it didn't create enough jobs. Consequently, more than half of the workers remain in the Primary sector (agriculture) producing only a small fraction of the GDP, leading to disguised unemployment.",
+      "word_limit": "80-100 words"
+    },
+    {
+      "q_no": 26,
+      "section": "Section E",
+      "type": "written",
+      "marks": 5,
+      "level": "Hard",
+      "chapter": "Development",
+      "question_text": "'The Earth has enough resources to meet the needs of all but not enough to satisfy the greed of even one person.' Justify this statement in the context of sustainable development and resource management. Suggest three measures to ensure sustainability.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "2 marks for justifying the statement (over-exploitation vs needs).",
+        "3 marks for three measures (Renewable energy, recycling, community participation/decentralization)."
+      ],
+      "model_answer": "This statement by Mahatma Gandhi highlights that environmental degradation is not just a technical issue but a result of greed and over-consumption. 1) Resource depletion: We are using non-renewable resources like crude oil at a rate that will exhaust them in a few decades. 2) Environmental damage: Overuse leads to pollution and climate change. \nMeasures for sustainability: \n1) Shift to renewable energy sources like solar and wind to reduce dependence on fossil fuels. \n2) Implement the $3$Rs (Reduce, Reuse, Recycle) in industrial and domestic waste management. \n3) Decentralized planning: Involving local communities in managing their own natural resources (like water harvesting) ensures more equitable and careful use.",
+      "word_limit": "120 words"
+    },
+    {
+      "q_no": 27,
+      "section": "Section E",
+      "type": "written",
+      "marks": 5,
+      "level": "Hard",
+      "chapter": "Sectors of the Indian Economy",
+      "question_text": "Analyze the problem of underemployment in the Indian economy. Why is it more prevalent in the agricultural sector, and how does it affect the overall economic growth? Suggest two government initiatives to tackle this.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "2 marks for analyzing underemployment in agriculture (disguised unemployment).",
+        "1 mark for impact on growth (low productivity/poverty).",
+        "2 marks for initiatives (MGNREGA and Skill India/Rural credit)."
+      ],
+      "model_answer": "Underemployment, or disguised unemployment, occurs when people work less than their potential. In India, it is most prevalent in agriculture because there are few alternative job opportunities in rural areas, forcing entire families to work on small plots. \nImpact: It leads to low labor productivity and keeps rural incomes low, which reduces the overall demand in the economy and slows down growth. \nGovernment Initiatives: \n1) MGNREGA $2005$: Provides a legal guarantee of $100$ days of work, creating rural assets and providing income. \n2) Promotion of Tertiary activities: Government investment in rural tourism, cold chains, and credit facilities for small businesses helps diversify the rural economy away from agriculture.",
+      "word_limit": "120 words"
+    }
+  ],
+  "status": "completed",
+  "evaluation": {
+    "completed_at": "2026-12-31T17:06:21",
+    "time_taken_sec": 4428,
+    "time_taken_min": 73.8,
+    "mcq_score": 14.0,
+    "mcq_max": 15.0,
+    "written_score": 19.5,
+    "written_max": 39.0,
+    "total_score": 33.5,
+    "max_marks": 54.0,
+    "percentage": 62.0,
+    "uploaded_sheets": [
+      "1_IMG_1933.HEIC",
+      "2_IMG_1934.HEIC"
+    ],
+    "mcq_results": [
+      {
+        "q_no": 1,
+        "chapter": "Development",
+        "level": "Easy",
+        "question_text": "Suppose the total income of a country is $500,000$ and the total population is $100$. What is the Per Capita Income of that country?",
+        "chosen": "A",
+        "chosen_text": "A) $5,000$",
+        "correct": "A",
+        "correct_text": "A) $5,000$",
+        "explanation": "Per Capita Income is calculated by dividing the total income of the country by its total population ($500,000 / 100 = 5,000$).",
+        "time_spent_sec": 21,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 2,
+        "chapter": "Sectors of the Indian Economy",
+        "level": "Medium",
+        "question_text": "Which of the following activities is NOT part of the Tertiary sector?",
+        "chosen": "C",
+        "chosen_text": "C) Manufacturing of steel",
+        "correct": "C",
+        "correct_text": "C) Manufacturing of steel",
+        "explanation": "Manufacturing of steel involves processing raw materials into finished goods, which falls under the Secondary sector.",
+        "time_spent_sec": 18,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 3,
+        "chapter": "Development",
+        "level": "Hard",
+        "question_text": "An adult whose weight is $65$ kg and height is $1.6$ meters has a Body Mass Index (BMI) of approximately $25.4$. Based on the World Health Organization standards, this person would be classified as:",
+        "chosen": "B",
+        "chosen_text": "B) Normal weight",
+        "correct": "C",
+        "correct_text": "C) Overweight",
+        "explanation": "BMI is calculated as $Weight / Height^2$. A BMI between $18.5$ and $24.9$ is normal; $25$ or above is considered overweight.",
+        "time_spent_sec": 45,
+        "marks_awarded": 0.0,
+        "max_marks": 1.0,
+        "is_correct": false
+      },
+      {
+        "q_no": 4,
+        "chapter": "Sectors of the Indian Economy",
+        "level": "Medium",
+        "question_text": "In a rural village, $8$ members of a family work on a small plot of land that actually requires only $5$ people. This situation is an example of:",
+        "chosen": "B",
+        "chosen_text": "B) Disguised unemployment",
+        "correct": "B",
+        "correct_text": "B) Disguised unemployment",
+        "explanation": "Disguised unemployment occurs when more people are working than necessary, and their marginal productivity is zero.",
+        "time_spent_sec": 17,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 5,
+        "chapter": "Development",
+        "level": "Hard",
+        "question_text": "Assertion (A): Groundwater is an example of renewable resources, yet we are facing a crisis of its depletion in many parts of India.\nReason (R): Overuse of groundwater beyond its replenishment rate by rain leads to its exhaustion.",
+        "chosen": "A",
+        "chosen_text": "A) Both A and R are true and R is the correct explanation of A.",
+        "correct": "A",
+        "correct_text": "A) Both A and R are true and R is the correct explanation of A.",
+        "explanation": "Renewability does not mean infinite availability; if extraction exceeds recharge, the resource depletes.",
+        "time_spent_sec": 8,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 6,
+        "chapter": "Sectors of the Indian Economy",
+        "level": "Medium",
+        "question_text": "Which of the following is a primary objective of the MGNREGA $2005$?",
+        "chosen": "B",
+        "chosen_text": "B) To guarantee $100$ days of employment in a year to rural households.",
+        "correct": "B",
+        "correct_text": "B) To guarantee $100$ days of employment in a year to rural households.",
+        "explanation": "MGNREGA (Mahatma Gandhi National Rural Employment Guarantee Act) aims to enhance livelihood security by providing at least $100$ days of guaranteed wage employment.",
+        "time_spent_sec": 37,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 7,
+        "chapter": "Development",
+        "level": "Medium",
+        "question_text": "The Human Development Index (HDI) published by UNDP compares countries based on which of the following criteria?",
+        "chosen": "C",
+        "chosen_text": "C) Educational levels, Health status, and Per Capita Income",
+        "correct": "C",
+        "correct_text": "C) Educational levels, Health status, and Per Capita Income",
+        "explanation": "HDI is a composite index that looks beyond just income to include health (life expectancy) and education.",
+        "time_spent_sec": 10,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 8,
+        "chapter": "Sectors of the Indian Economy",
+        "level": "Hard",
+        "question_text": "Assertion (A): In India, the share of the Tertiary sector in GDP has increased significantly, but its share in employment has not increased to the same extent.\nReason (R): Most of the new jobs created in the Tertiary sector require high levels of skills and education, leaving many unskilled workers in the Primary sector.",
+        "chosen": "A",
+        "chosen_text": "A) Both A and R are true and R is the correct explanation of A.",
+        "correct": "A",
+        "correct_text": "A) Both A and R are true and R is the correct explanation of A.",
+        "explanation": "This reflects the 'jobless growth' phenomenon where GDP rises due to high-value services, but mass employment remains stuck in agriculture.",
+        "time_spent_sec": 34,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 9,
+        "chapter": "Development",
+        "level": "Easy",
+        "question_text": "What is the main criterion used by the World Bank in classifying different countries in its World Development Report?",
+        "chosen": "B",
+        "chosen_text": "B) Average Income (Per Capita Income)",
+        "correct": "B",
+        "correct_text": "B) Average Income (Per Capita Income)",
+        "explanation": "The World Bank primarily uses Per Capita Income to categorize countries into high, middle, and low-income groups.",
+        "time_spent_sec": 9,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 10,
+        "chapter": "Sectors of the Indian Economy",
+        "level": "Medium",
+        "question_text": "A worker in the 'Organized Sector' enjoys which of the following benefits?",
+        "chosen": "C",
+        "chosen_text": "C) Security of employment",
+        "correct": "C",
+        "correct_text": "C) Security of employment",
+        "explanation": "The organized sector is registered with the government and follows laws like the Factories Act, ensuring job security.",
+        "time_spent_sec": 17,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 11,
+        "chapter": "Development",
+        "level": "Medium",
+        "question_text": "Why does Kerala have a lower Infant Mortality Rate (IMR) than Haryana, despite having a lower Per Capita Income?",
+        "chosen": "B",
+        "chosen_text": "B) Kerala has adequate provision of basic health and educational facilities.",
+        "correct": "B",
+        "correct_text": "B) Kerala has adequate provision of basic health and educational facilities.",
+        "explanation": "Low IMR is a result of public investment in health and literacy, showing that income is not the only indicator of development.",
+        "time_spent_sec": 11,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 12,
+        "chapter": "Sectors of the Indian Economy",
+        "level": "Easy",
+        "question_text": "Which sector is also known as the 'Service Sector'?",
+        "chosen": "C",
+        "chosen_text": "C) Tertiary Sector",
+        "correct": "C",
+        "correct_text": "C) Tertiary Sector",
+        "explanation": "The Tertiary sector provides services rather than producing tangible goods, hence it is called the service sector.",
+        "time_spent_sec": 66,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 13,
+        "chapter": "Development",
+        "level": "Hard",
+        "question_text": "Consider two countries, A and B. In Country A, most citizens have a moderate income and there is low inequality. In Country B, a few people are extremely rich while the majority are very poor. Both have the same Per Capita Income. Which country is better for a common citizen?",
+        "chosen": "B",
+        "chosen_text": "B) Country A, because the distribution of income is more equitable.",
+        "correct": "B",
+        "correct_text": "B) Country A, because the distribution of income is more equitable.",
+        "explanation": "Average income hides disparities; equitable distribution ensures a better quality of life for the majority.",
+        "time_spent_sec": 72,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 14,
+        "chapter": "Sectors of the Indian Economy",
+        "level": "Medium",
+        "question_text": "The value of final goods and services produced in each sector during a particular year provides the total production of the sector for that year. The sum of production in the three sectors gives the:",
+        "chosen": "B",
+        "chosen_text": "B) Gross Domestic Product (GDP)",
+        "correct": "B",
+        "correct_text": "B) Gross Domestic Product (GDP)",
+        "explanation": "GDP is the total value of all final goods and services produced within a country's borders in a year.",
+        "time_spent_sec": 18,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      },
+      {
+        "q_no": 15,
+        "chapter": "Development",
+        "level": "Easy",
+        "question_text": "Literacy rate measures the proportion of literate population in the age group of:",
+        "chosen": "B",
+        "chosen_text": "B) $7$ years and above",
+        "correct": "B",
+        "correct_text": "B) $7$ years and above",
+        "explanation": "As per the census definition in India, literacy is measured for the population aged $7$ years and above.",
+        "time_spent_sec": 0,
+        "marks_awarded": 1.0,
+        "max_marks": 1.0,
+        "is_correct": true
+      }
+    ],
+    "written_evaluations": [
+      {
+        "q_no": 16,
+        "marks_awarded": 2.0,
+        "max_marks": 2,
+        "what_was_correct": "The student correctly identified that Per Capita Income hides income disparities and fails to account for public services/non-material goals.",
+        "what_was_missing_or_wrong": "Nothing significant, though 'concidered' is a spelling error.",
+        "cbse_improvement_tip": "Excellent use of bullet points. Ensure you use the term 'non-material factors' specifically as per the NCERT text.",
+        "suggested_exact_answer": "Per Capita Income is not a perfect indicator because: 1) It hides disparities as it does not show how income is distributed. 2) It ignores essential non-material aspects of development such as health and education.",
+        "chapter": "Development",
+        "level": "Medium",
+        "question_text": "Why is Per Capita Income not considered a perfect indicator of development? Give two reasons.",
+        "marking_scheme_points": [
+          "1 mark for mentioning it hides disparities/inequality.",
+          "1 mark for mentioning it ignores non-material factors like health and education."
+        ],
+        "model_answer": "Per Capita Income is not a perfect indicator because: 1) It hides disparities as it does not show how income is distributed among the people. 2) It ignores essential non-material aspects of development such as literacy rates, healthcare facilities, and freedom.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 17,
+        "marks_awarded": 2.0,
+        "max_marks": 2,
+        "what_was_correct": "The distinction between the two types of goods is clear, and the example of tomatoes vs. ketchup is very appropriate.",
+        "what_was_missing_or_wrong": "Minor spelling errors like 'finale' and 'costumeres'.",
+        "cbse_improvement_tip": "The tabular format is perfect for 'Distinguish' questions. Keep it up!",
+        "suggested_exact_answer": "Intermediate goods are used as raw materials for further production (e.g., flour used by a baker). Final goods reach the consumer for final use (e.g., bread). Only final goods are counted in GDP.",
+        "chapter": "Sectors of the Indian Economy",
+        "level": "Medium",
+        "question_text": "Distinguish between 'Intermediate Goods' and 'Final Goods' with an example.",
+        "marking_scheme_points": [
+          "1 mark for defining intermediate goods (used in production).",
+          "1 mark for defining final goods (consumed by end user) with example."
+        ],
+        "model_answer": "Intermediate goods are used as raw materials for further production (e.g., flour used by a baker). Final goods are those that reach the consumer for final use (e.g., the bread sold to a customer). Only the value of final goods is included in GDP to avoid double counting.",
+        "time_spent_sec": 4
+      },
+      {
+        "q_no": 18,
+        "marks_awarded": 1.5,
+        "max_marks": 2,
+        "what_was_correct": "The student correctly identified the importance of saving resources for future generations.",
+        "what_was_missing_or_wrong": "The definition is slightly narrow, focusing only on non-renewable resources rather than the broader 'meeting present needs without compromising the future' definition.",
+        "cbse_improvement_tip": "Memorize the standard Brundtland Commission definition: 'Development that meets the needs of the present without compromising the ability of future generations to meet their own needs.'",
+        "suggested_exact_answer": "Sustainable development is development that meets the needs of the present without compromising the ability of future generations to meet their own needs. It is important to prevent resource exhaustion and environmental crisis.",
+        "chapter": "Development",
+        "level": "Easy",
+        "question_text": "Define 'Sustainable Development'. Why is it important for the future?",
+        "marking_scheme_points": [
+          "1 mark for definition (meeting present needs without compromising future).",
+          "1 mark for importance (resource conservation)."
+        ],
+        "model_answer": "Sustainable development means development that meets the needs of the present without compromising the ability of future generations to meet their own needs. It is important because resources are finite, and over-exploitation today will lead to a crisis for future generations.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 19,
+        "marks_awarded": 0.0,
+        "max_marks": 2,
+        "what_was_correct": "None",
+        "what_was_missing_or_wrong": "Not attempted",
+        "cbse_improvement_tip": "Always try to attempt questions from the service sector; remember examples like casual laborers or repair persons.",
+        "suggested_exact_answer": "Underemployment in the service sector refers to people working less than their potential, such as casual painters or plumbers who search for work daily but may not find it or earn very little.",
+        "chapter": "Sectors of the Indian Economy",
+        "level": "Hard",
+        "question_text": "Explain the term 'Underemployment' in the context of the service sector.",
+        "marking_scheme_points": [
+          "1 mark for explaining the concept (working less than potential).",
+          "1 mark for specific service sector example (casual laborers/painters)."
+        ],
+        "model_answer": "In the service sector, underemployment is seen among thousands of casual workers like painters, plumbers, and repair persons. They search for work daily but may not find it every day, or they work the whole day but earn very little, performing tasks below their potential.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 20,
+        "marks_awarded": 0.0,
+        "max_marks": 3,
+        "what_was_correct": "None",
+        "what_was_missing_or_wrong": "Not attempted",
+        "cbse_improvement_tip": "This is a frequent question. Focus on non-material factors like pollution-free environment, infectious diseases, and respect.",
+        "suggested_exact_answer": "1) Money cannot buy a pollution-free environment. 2) It cannot ensure protection from infectious diseases. 3) Quality of life depends on non-material things like freedom, security, and equal treatment.",
+        "chapter": "Development",
+        "level": "Medium",
+        "question_text": "'Money in your pocket cannot buy all the goods and services that you may need to live well.' Justify this statement with three suitable arguments.",
+        "marking_scheme_points": [
+          "1 mark for pollution-free environment argument.",
+          "1 mark for protection from infectious diseases/public health.",
+          "1 mark for social factors like respect, freedom, and security."
+        ],
+        "model_answer": "1) Money cannot buy a pollution-free environment or ensure that you get unadulterated medicines. 2) It cannot protect you from infectious diseases unless the whole community takes preventive steps. 3) Quality of life also depends on non-material things like equal treatment, freedom, security, and respect of others, which cannot be bought with money.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 21,
+        "marks_awarded": 3.0,
+        "max_marks": 3,
+        "what_was_correct": "Accurate comparison of working conditions, job security, and government regulations.",
+        "what_was_missing_or_wrong": "None.",
+        "cbse_improvement_tip": "Using a table for comparison is the best way to secure full marks in Section C.",
+        "suggested_exact_answer": "The Organized sector is registered with the government and offers job security and fixed hours. The Unorganized sector consists of small units outside government control with low-paid, insecure jobs and no benefits.",
+        "chapter": "Sectors of the Indian Economy",
+        "level": "Medium",
+        "question_text": "Compare and contrast the 'Organized Sector' and the 'Unorganized Sector' based on working conditions and rules.",
+        "marking_scheme_points": [
+          "1 mark for registration and rules (Organized vs Unorganized).",
+          "1 mark for job security and benefits.",
+          "1 mark for working hours and overtime."
+        ],
+        "model_answer": "The Organized sector is registered with the government, follows formal procedures, and provides job security, fixed working hours, and benefits like paid leave. In contrast, the Unorganized sector consists of small, scattered units outside government control. Jobs here are low-paid, insecure, have no provision for overtime or paid leave, and workers can be asked to leave without reason.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 22,
+        "marks_awarded": 1.5,
+        "max_marks": 3,
+        "what_was_correct": "Mentioning MGNREGA as a policy for employment is correct.",
+        "what_was_missing_or_wrong": "Providing 'education' and 'poetry' are vague and do not directly address economic 'ways to increase employment' as per the marking scheme (e.g., cold storage, dal mills).",
+        "cbse_improvement_tip": "Focus on economic infrastructure like cold storage, transport, or small-scale industries like honey collection.",
+        "suggested_exact_answer": "1) Setting up small-scale industries like dal mills. 2) Improving rural infrastructure like cold storage. 3) Promoting regional tourism or local crafts.",
+        "chapter": "Sectors of the Indian Economy",
+        "level": "Hard",
+        "question_text": "Suggest any three ways to increase employment opportunities in rural areas without relying solely on the agricultural sector.",
+        "marking_scheme_points": [
+          "1 mark for promoting cottage/small-scale industries (e.g., dal mills).",
+          "1 mark for improving infrastructure (cold storage/transport).",
+          "1 mark for promoting tourism or regional craft industries."
+        ],
+        "model_answer": "1) Setting up small-scale industries like dal mills or honey collection centers near villages. 2) Improving rural infrastructure such as cold storage facilities, which allows farmers to store and sell produce at better prices, creating logistics jobs. 3) Promoting regional tourism or local crafts can provide alternative livelihoods to rural youth.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 23,
+        "marks_awarded": 4.0,
+        "max_marks": 4,
+        "what_was_correct": "Correct identification of Haryana, clear explanation for Kerala's success, and accurate assessment of Bihar's status.",
+        "what_was_missing_or_wrong": "None.",
+        "cbse_improvement_tip": "When analyzing data, always mention the specific indicators (IMR, Literacy) to make your answer more robust.",
+        "suggested_exact_answer": "1. Haryana. 2. Kerala has better indicators because of high investment in health and education facilities. 3. Bihar lags in both income and social indicators, showing low human development.",
+        "chapter": "Development",
+        "level": "Medium",
+        "question_text": "Read the following data and answer the questions:\nState | Per Capita Income ($2018-19$) | IMR (per $1000$) | Literacy Rate ($\\%$)\n--- | --- | --- | ---\nHaryana | $2,36,147$ | $30$ | $82$\nKerala | $2,04,105$ | $7$ | $94$\nBihar | $40,982$ | $32$ | $62$\n\n1. Which state has the highest Per Capita Income? (1M)\n2. Why does Kerala have a better Literacy Rate and lower IMR despite lower income than Haryana? (2M)\n3. What does the data of Bihar suggest about its development status? (1M)",
+        "marking_scheme_points": [
+          "1 mark for Haryana.",
+          "2 marks for explaining public facilities and health/education investment in Kerala.",
+          "1 mark for identifying Bihar as lagging in both income and social indicators."
+        ],
+        "model_answer": "1. Haryana has the highest Per Capita Income. 2. Kerala performs better because it has invested heavily in public facilities, health, and education over decades, ensuring basic services reach everyone. 3. Bihar's data suggests it is a low-income state with poor social indicators, indicating a low level of overall human development.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 24,
+        "marks_awarded": 3.5,
+        "max_marks": 4,
+        "what_was_correct": "Full form and number of days are correct. The concept of 'Right to Work' is understood.",
+        "what_was_missing_or_wrong": "The explanation for 'Right to Work' could be more technical by mentioning the 'unemployment allowance' if work is not provided.",
+        "cbse_improvement_tip": "Always mention that if the government fails to provide work within 15 days, it must pay an unemployment allowance.",
+        "suggested_exact_answer": "1. Mahatma Gandhi National Rural Employment Guarantee Act. 2. 100 days. 3. It is called 'Right to Work' because it is a legal guarantee; if the government fails to provide work, it must pay an unemployment allowance.",
+        "chapter": "Sectors of the Indian Economy",
+        "level": "Medium",
+        "question_text": "Read the passage and answer the questions:\n'The Right to Work is a fundamental concept where the government ensures employment to those who are able and in need of work. In India, the MGNREGA $2005$ was implemented to realize this. If the government fails in its duty to provide employment, it must give unemployment allowances to the people.'\n\n1. What is the full form of MGNREGA? (1M)\n2. How many days of employment are guaranteed under this Act? (1M)\n3. Why is this Act often referred to as 'Right to Work'? (2M)",
+        "marking_scheme_points": [
+          "1 mark for Mahatma Gandhi National Rural Employment Guarantee Act.",
+          "1 mark for $100$ days.",
+          "2 marks for explaining the legal guarantee and the unemployment allowance provision."
+        ],
+        "model_answer": "1. Mahatma Gandhi National Rural Employment Guarantee Act. 2. It guarantees $100$ days of employment. 3. It is called 'Right to Work' because it makes the provision of employment a legal obligation of the government. If the government fails to provide work within $15$ days, it is legally bound to pay an unemployment allowance to the applicant.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 25,
+        "marks_awarded": 2.0,
+        "max_marks": 4,
+        "what_was_correct": "Correct identification of the Primary sector and the role of new manufacturing methods.",
+        "what_was_missing_or_wrong": "Part 3 (shift in employment) was not answered.",
+        "cbse_improvement_tip": "In India, the shift in GDP is not matched by employment because the secondary and tertiary sectors did not create enough jobs, leaving people 'disguisedly unemployed' in agriculture.",
+        "suggested_exact_answer": "1. Primary sector. 2. New manufacturing methods and expansion of factories. 3. In India, the Tertiary sector grew in GDP but not in job creation, leaving more than half the workers in agriculture.",
+        "chapter": "Sectors of the Indian Economy",
+        "level": "Hard",
+        "question_text": "Read the following excerpt and answer the questions:\n'Historically, the primary sector was the most important sector of economic activity. As farming methods changed and the sector began to prosper, it produced much more food than before. Many people could now take up other activities. Over a long time, and especially because new methods of manufacturing were introduced, factories came up and started expanding.'\n\n1. Which sector was dominant in the early stages of civilization? (1M)\n2. What led to the shift from the Primary to the Secondary sector? (1M)\n3. In the context of India, why has the shift in GDP not been matched by a shift in employment? (2M)",
+        "marking_scheme_points": [
+          "1 mark for Primary sector.",
+          "1 mark for new manufacturing methods and factory expansion.",
+          "2 marks for explaining that secondary/tertiary sectors didn't create enough jobs, leaving labor surplus in agriculture."
+        ],
+        "model_answer": "1. The Primary sector was dominant. 2. The introduction of new manufacturing methods and the rise of factories led to the shift. 3. In India, while the Tertiary sector's contribution to GDP grew massively, it didn't create enough jobs. Consequently, more than half of the workers remain in the Primary sector (agriculture) producing only a small fraction of the GDP, leading to disguised unemployment.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 26,
+        "marks_awarded": 0.0,
+        "max_marks": 5,
+        "what_was_correct": "None",
+        "what_was_missing_or_wrong": "Not attempted",
+        "cbse_improvement_tip": "This is a high-weightage question. Practice the 3Rs (Reduce, Reuse, Recycle) and renewable energy points.",
+        "suggested_exact_answer": "The statement reflects that greed leads to over-exploitation. Measures: 1) Shift to renewable energy. 2) Implement 3Rs. 3) Community-based resource management.",
+        "chapter": "Development",
+        "level": "Hard",
+        "question_text": "'The Earth has enough resources to meet the needs of all but not enough to satisfy the greed of even one person.' Justify this statement in the context of sustainable development and resource management. Suggest three measures to ensure sustainability.",
+        "marking_scheme_points": [
+          "2 marks for justifying the statement (over-exploitation vs needs).",
+          "3 marks for three measures (Renewable energy, recycling, community participation/decentralization)."
+        ],
+        "model_answer": "This statement by Mahatma Gandhi highlights that environmental degradation is not just a technical issue but a result of greed and over-consumption. 1) Resource depletion: We are using non-renewable resources like crude oil at a rate that will exhaust them in a few decades. 2) Environmental damage: Overuse leads to pollution and climate change. \nMeasures for sustainability: \n1) Shift to renewable energy sources like solar and wind to reduce dependence on fossil fuels. \n2) Implement the $3$Rs (Reduce, Reuse, Recycle) in industrial and domestic waste management. \n3) Decentralized planning: Involving local communities in managing their own natural resources (like water harvesting) ensures more equitable and careful use.",
+        "time_spent_sec": 0
+      },
+      {
+        "q_no": 27,
+        "marks_awarded": 0.0,
+        "max_marks": 5,
+        "what_was_correct": "None",
+        "what_was_missing_or_wrong": "Not attempted",
+        "cbse_improvement_tip": "Underemployment (disguised unemployment) is a core concept. Link it to low productivity and the need for rural credit/skill development.",
+        "suggested_exact_answer": "Underemployment is prevalent in agriculture because of a lack of alternative jobs. It leads to low productivity. Initiatives: MGNREGA and promoting rural industries/tourism.",
+        "chapter": "Sectors of the Indian Economy",
+        "level": "Hard",
+        "question_text": "Analyze the problem of underemployment in the Indian economy. Why is it more prevalent in the agricultural sector, and how does it affect the overall economic growth? Suggest two government initiatives to tackle this.",
+        "marking_scheme_points": [
+          "2 marks for analyzing underemployment in agriculture (disguised unemployment).",
+          "1 mark for impact on growth (low productivity/poverty).",
+          "2 marks for initiatives (MGNREGA and Skill India/Rural credit)."
+        ],
+        "model_answer": "Underemployment, or disguised unemployment, occurs when people work less than their potential. In India, it is most prevalent in agriculture because there are few alternative job opportunities in rural areas, forcing entire families to work on small plots. \nImpact: It leads to low labor productivity and keeps rural incomes low, which reduces the overall demand in the economy and slows down growth. \nGovernment Initiatives: \n1) MGNREGA $2005$: Provides a legal guarantee of $100$ days of work, creating rural assets and providing income. \n2) Promotion of Tertiary activities: Government investment in rural tourism, cold chains, and credit facilities for small businesses helps diversify the rural economy away from agriculture.",
+        "time_spent_sec": 0
+      }
+    ],
+    "overall_written_feedback": "The student shows a good understanding of basic concepts and uses excellent presentation techniques like tables and bullet points. However, several high-mark questions were not attempted, and there are frequent minor spelling errors. Focus on completing the paper and refining technical definitions from the NCERT textbook."
+  }
+}

@@ -2532,5 +2532,304 @@
         "is_correct": false
       }
     ]
+  },
+  {
+    "exam_id": "exam_20261231_155214_77113a",
+    "completed_at": "2026-12-31T17:06:21",
+    "title": "CBSE Class 10 Social Science Board Practice Paper (2026-27) - Economics",
+    "subject": "Social Science",
+    "chapters": [
+      "Economics Ch 1: Development",
+      "Economics Ch 2: Sectors of the Indian Economy"
+    ],
+    "score": 33.5,
+    "max_marks": 54.0,
+    "percentage": 62.0,
+    "time_taken_min": 73.8,
+    "duration_min": 101,
+    "question_timings": [
+      {
+        "q_no": 1,
+        "marks": 1.0,
+        "level": "Easy",
+        "chapter": "Development",
+        "time_sec": 21,
+        "visits": 1,
+        "answered_at_sec": 19,
+        "is_correct": true
+      },
+      {
+        "q_no": 2,
+        "marks": 1.0,
+        "level": "Medium",
+        "chapter": "Sectors of the Indian Economy",
+        "time_sec": 18,
+        "visits": 1,
+        "answered_at_sec": 35,
+        "is_correct": true
+      },
+      {
+        "q_no": 3,
+        "marks": 1.0,
+        "level": "Hard",
+        "chapter": "Development",
+        "time_sec": 45,
+        "visits": 1,
+        "answered_at_sec": 73,
+        "is_correct": false
+      },
+      {
+        "q_no": 4,
+        "marks": 1.0,
+        "level": "Medium",
+        "chapter": "Sectors of the Indian Economy",
+        "time_sec": 17,
+        "visits": 1,
+        "answered_at_sec": 97,
+        "is_correct": true
+      },
+      {
+        "q_no": 5,
+        "marks": 1.0,
+        "level": "Hard",
+        "chapter": "Development",
+        "time_sec": 8,
+        "visits": 1,
+        "answered_at_sec": 115,
+        "is_correct": true
+      },
+      {
+        "q_no": 6,
+        "marks": 1.0,
+        "level": "Medium",
+        "chapter": "Sectors of the Indian Economy",
+        "time_sec": 37,
+        "visits": 1,
+        "answered_at_sec": 123,
+        "is_correct": true
+      },
+      {
+        "q_no": 7,
+        "marks": 1.0,
+        "level": "Medium",
+        "chapter": "Development",
+        "time_sec": 10,
+        "visits": 1,
+        "answered_at_sec": 160,
+        "is_correct": true
+      },
+      {
+        "q_no": 8,
+        "marks": 1.0,
+        "level": "Hard",
+        "chapter": "Sectors of the Indian Economy",
+        "time_sec": 34,
+        "visits": 1,
+        "answered_at_sec": 204,
+        "is_correct": true
+      },
+      {
+        "q_no": 9,
+        "marks": 1.0,
+        "level": "Easy",
+        "chapter": "Development",
+        "time_sec": 9,
+        "visits": 1,
+        "answered_at_sec": 170,
+        "is_correct": true
+      },
+      {
+        "q_no": 10,
+        "marks": 1.0,
+        "level": "Medium",
+        "chapter": "Sectors of the Indian Economy",
+        "time_sec": 17,
+        "visits": 1,
+        "answered_at_sec": 213,
+        "is_correct": true
+      },
+      {
+        "q_no": 11,
+        "marks": 1.0,
+        "level": "Medium",
+        "chapter": "Development",
+        "time_sec": 11,
+        "visits": 1,
+        "answered_at_sec": 230,
+        "is_correct": true
+      },
+      {
+        "q_no": 12,
+        "marks": 1.0,
+        "level": "Easy",
+        "chapter": "Sectors of the Indian Economy",
+        "time_sec": 66,
+        "visits": 1,
+        "answered_at_sec": 241,
+        "is_correct": true
+      },
+      {
+        "q_no": 13,
+        "marks": 1.0,
+        "level": "Hard",
+        "chapter": "Development",
+        "time_sec": 72,
+        "visits": 1,
+        "answered_at_sec": 307,
+        "is_correct": true
+      },
+      {
+        "q_no": 14,
+        "marks": 1.0,
+        "level": "Medium",
+        "chapter": "Sectors of the Indian Economy",
+        "time_sec": 18,
+        "visits": 1,
+        "answered_at_sec": 385,
+        "is_correct": true
+      },
+      {
+        "q_no": 15,
+        "marks": 1.0,
+        "level": "Easy",
+        "chapter": "Development",
+        "time_sec": 0,
+        "visits": 1,
+        "answered_at_sec": 396,
+        "is_correct": true
+      },
+      {
+        "q_no": 16,
+        "marks": 2.0,
+        "level": "Medium",
+        "chapter": "Development",
+        "time_sec": 0,
+        "visits": 0,
+        "marked_answered": true,
+        "answered_at_sec": 864,
+        "is_correct": true
+      },
+      {
+        "q_no": 17,
+        "marks": 2.0,
+        "level": "Medium",
+        "chapter": "Sectors of the Indian Economy",
+        "time_sec": 4,
+        "visits": 1,
+        "marked_answered": true,
+        "answered_at_sec": 929,
+        "is_correct": true
+      },
+      {
+        "q_no": 18,
+        "marks": 2.0,
+        "level": "Easy",
+        "chapter": "Development",
+        "time_sec": 0,
+        "visits": 1,
+        "marked_answered": false,
+        "answered_at_sec": null,
+        "is_correct": true
+      },
+      {
+        "q_no": 19,
+        "marks": 2.0,
+        "level": "Hard",
+        "chapter": "Sectors of the Indian Economy",
+        "time_sec": 0,
+        "visits": 0,
+        "marked_answered": false,
+        "answered_at_sec": null,
+        "is_correct": false
+      },
+      {
+        "q_no": 20,
+        "marks": 3.0,
+        "level": "Medium",
+        "chapter": "Development",
+        "time_sec": 0,
+        "visits": 0,
+        "marked_answered": false,
+        "answered_at_sec": null,
+        "is_correct": false
+      },
+      {
+        "q_no": 21,
+        "marks": 3.0,
+        "level": "Medium",
+        "chapter": "Sectors of the Indian Economy",
+        "time_sec": 0,
+        "visits": 0,
+        "marked_answered": true,
+        "answered_at_sec": 3228,
+        "is_correct": true
+      },
+      {
+        "q_no": 22,
+        "marks": 3.0,
+        "level": "Hard",
+        "chapter": "Sectors of the Indian Economy",
+        "time_sec": 0,
+        "visits": 0,
+        "marked_answered": true,
+        "answered_at_sec": 3404,
+        "is_correct": false
+      },
+      {
+        "q_no": 23,
+        "marks": 4.0,
+        "level": "Medium",
+        "chapter": "Development",
+        "time_sec": 0,
+        "visits": 0,
+        "marked_answered": true,
+        "answered_at_sec": 3620,
+        "is_correct": true
+      },
+      {
+        "q_no": 24,
+        "marks": 4.0,
+        "level": "Medium",
+        "chapter": "Sectors of the Indian Economy",
+        "time_sec": 0,
+        "visits": 0,
+        "marked_answered": true,
+        "answered_at_sec": 4098,
+        "is_correct": true
+      },
+      {
+        "q_no": 25,
+        "marks": 4.0,
+        "level": "Hard",
+        "chapter": "Sectors of the Indian Economy",
+        "time_sec": 0,
+        "visits": 1,
+        "marked_answered": true,
+        "answered_at_sec": 4363,
+        "is_correct": false
+      },
+      {
+        "q_no": 26,
+        "marks": 5.0,
+        "level": "Hard",
+        "chapter": "Development",
+        "time_sec": 0,
+        "visits": 1,
+        "marked_answered": false,
+        "answered_at_sec": null,
+        "is_correct": false
+      },
+      {
+        "q_no": 27,
+        "marks": 5.0,
+        "level": "Hard",
+        "chapter": "Sectors of the Indian Economy",
+        "time_sec": 0,
+        "visits": 0,
+        "marked_answered": false,
+        "answered_at_sec": null,
+        "is_correct": false
+      }
+    ]
   }
 ]

@@ -1,0 +1,581 @@
+{
+  "exam_id": "exam_20261231_154851_c3bd13",
+  "created_at": "2026-12-31T15:48:51",
+  "subject": "Social Science",
+  "chapters": [
+    "Economics Ch 1: Development",
+    "Economics Ch 2: Sectors of the Indian Economy"
+  ],
+  "difficulty": "CBSE Standard Mix",
+  "duration_min": 101,
+  "total_marks": 54,
+  "title": "CBSE Class 10 Social Science Periodic Assessment - 2026-27",
+  "instructions": [
+    "Total Duration: 101 minutes.",
+    "The paper consists of 27 questions totaling 54 marks.",
+    "Section A: Q1-Q15 are MCQs (1 mark each).",
+    "Section B: Q16-Q19 are VSA (2 marks each).",
+    "Section C: Q20-Q22 are SA (3 marks each).",
+    "Section D: Q23-Q25 are Case-Based (4 marks each).",
+    "Section E: Q26-Q27 are LA (5 marks each).",
+    "Use of calculators is not permitted. Use LaTeX for mathematical expressions."
+  ],
+  "questions": [
+    {
+      "q_no": 1,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Easy",
+      "chapter": "Development",
+      "question_text": "Which of the following is the most common indicator used by the World Bank to classify countries into different development categories?",
+      "options": [
+        "A) Gross Enrolment Ratio",
+        "B) Life Expectancy at Birth",
+        "C) Per Capita Income",
+        "D) Infant Mortality Rate"
+      ],
+      "correct_option": "C",
+      "explanation": "The World Bank's World Development Report uses Per Capita Income (Average Income) as the primary criterion for classifying countries into high, middle, and low-income groups.",
+      "marking_scheme_points": [
+        "1 mark for correct option C."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 2,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Sectors of the Indian Economy",
+      "question_text": "In a small village, a family of $8$ members works on a plot of land that actually requires only $5$ people to be productive. The remaining $3$ members are experiencing which type of unemployment?",
+      "options": [
+        "A) Seasonal Unemployment",
+        "B) Disguised Unemployment",
+        "C) Structural Unemployment",
+        "D) Frictional Unemployment"
+      ],
+      "correct_option": "B",
+      "explanation": "Disguised unemployment occurs when more people are working than necessary, and their marginal productivity is zero.",
+      "marking_scheme_points": [
+        "1 mark for correct option B."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 3,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Power-sharing",
+      "question_text": "Identify the 'Moral' reason for power sharing from the following statements:",
+      "options": [
+        "A) It helps to reduce the possibility of conflict between social groups.",
+        "B) It is a good way to ensure the stability of political order.",
+        "C) It ensures that the majority does not impose its will on the minority.",
+        "D) It emphasizes that the very act of giving people a say in how they are governed is valuable."
+      ],
+      "correct_option": "D",
+      "explanation": "Moral reasons emphasize the intrinsic value of power sharing as the spirit of democracy, whereas prudential reasons focus on outcomes like stability.",
+      "marking_scheme_points": [
+        "1 mark for correct option D."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 4,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Federalism",
+      "question_text": "In the Indian federal system, if there is a conflict between a law made by the State Government and a law made by the Central Government on a subject in the 'Concurrent List', which law prevails?",
+      "options": [
+        "A) The law made by the State Government.",
+        "B) Both laws are declared null and void.",
+        "C) The law made by the Union Government.",
+        "D) The Supreme Court decides which law is more beneficial."
+      ],
+      "correct_option": "C",
+      "explanation": "According to the Constitution, in case of a conflict on Concurrent List subjects, the Union law prevails over the State law.",
+      "marking_scheme_points": [
+        "1 mark for correct option C."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 5,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Development",
+      "question_text": "Assertion (A): Sustainable development is crucial for the future of mankind.\nReason (R): Resources are being over-exploited and the environment is being degraded by current developmental activities.",
+      "options": [
+        "A) Both A and R are true and R is the correct explanation of A.",
+        "B) Both A and R are true but R is not the correct explanation of A.",
+        "C) A is true but R is false.",
+        "D) A is false but R is true."
+      ],
+      "correct_option": "A",
+      "explanation": "Sustainable development is needed precisely because current resource use patterns are non-renewable and damaging to the ecosystem.",
+      "marking_scheme_points": [
+        "1 mark for correct option A."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 6,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Sectors of the Indian Economy",
+      "question_text": "Which of the following activities belongs to the Quaternary sector, a specialized part of the Tertiary sector?",
+      "options": [
+        "A) Fishing and Forestry",
+        "B) Information Technology and Research",
+        "C) Textile Manufacturing",
+        "D) Brick Kiln working"
+      ],
+      "correct_option": "B",
+      "explanation": "Knowledge-based activities like IT and research are specialized services within the service (tertiary) sector.",
+      "marking_scheme_points": [
+        "1 mark for correct option B."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 7,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Power-sharing",
+      "question_text": "In the Belgian model, the 'Community Government' is elected by people belonging to one language community. Which of the following powers does this government specifically hold?",
+      "options": [
+        "A) Powers regarding defense and external affairs.",
+        "B) Powers regarding law and order within Brussels.",
+        "C) Cultural, educational, and language-related issues.",
+        "D) Financial powers to tax the entire country."
+      ],
+      "correct_option": "C",
+      "explanation": "The Community Government in Belgium was designed specifically to handle sensitive cultural and linguistic matters to prevent communal friction.",
+      "marking_scheme_points": [
+        "1 mark for correct option C."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 8,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Federalism",
+      "question_text": "Which of the following was a major step taken in $1992$ to make the third tier of democracy more powerful and effective in India?",
+      "options": [
+        "A) The Central Government took over the powers of the State Governments.",
+        "B) It was made constitutionally mandatory to hold regular elections to local government bodies.",
+        "C) The State Governments were given the power to dissolve local bodies at will.",
+        "D) All local bodies were brought under the direct control of the President."
+      ],
+      "correct_option": "B",
+      "explanation": "The 73rd and 74th Amendments made regular elections and reservation of seats mandatory for local bodies.",
+      "marking_scheme_points": [
+        "1 mark for correct option B."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 9,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Development",
+      "question_text": "If a person's weight is $60$ kg and their height is $1.6$ meters, calculate their Body Mass Index (BMI) and determine their nutritional status.",
+      "options": [
+        "A) $23.4$ - Normal",
+        "B) $18.2$ - Underweight",
+        "C) $28.5$ - Overweight",
+        "D) $32.1$ - Obese"
+      ],
+      "correct_option": "A",
+      "explanation": "BMI = $\\frac{60}{1.6^2} = \\frac{60}{2.56} \\approx 23.4$. Since it is between $18.5$ and $25$, the person is normal.",
+      "marking_scheme_points": [
+        "1 mark for correct option A."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 10,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Easy",
+      "chapter": "Sectors of the Indian Economy",
+      "question_text": "Which sector has emerged as the largest producing sector in India in terms of GDP share in $2023-24$?",
+      "options": [
+        "A) Primary Sector",
+        "B) Secondary Sector",
+        "C) Tertiary Sector",
+        "D) Agriculture Sector"
+      ],
+      "correct_option": "C",
+      "explanation": "The Tertiary (Service) sector has overtaken the Primary sector to become the largest contributor to India's GDP.",
+      "marking_scheme_points": [
+        "1 mark for correct option C."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 11,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Power-sharing",
+      "question_text": "The 'Act of $1956$' in Sri Lanka was a turning point in ethnic relations because it:",
+      "options": [
+        "A) Established a federal system of government.",
+        "B) Recognized Tamil as an official language alongside Sinhala.",
+        "C) Recognized Sinhala as the only official language, disregarding Tamil.",
+        "D) Provided equal job opportunities to all ethnic groups."
+      ],
+      "correct_option": "C",
+      "explanation": "This act institutionalized majoritarianism and led to the alienation of the Sri Lankan Tamils.",
+      "marking_scheme_points": [
+        "1 mark for correct option C."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 12,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Federalism",
+      "question_text": "Identify the grouping that correctly matches the subject with its respective List in the Indian Constitution:",
+      "options": [
+        "A) Banking - State List",
+        "B) Agriculture - Union List",
+        "C) Education - Concurrent List",
+        "D) Police - Concurrent List"
+      ],
+      "correct_option": "C",
+      "explanation": "Education, Forests, and Trade Unions are in the Concurrent List. Banking is Union, and Agriculture/Police are State List.",
+      "marking_scheme_points": [
+        "1 mark for correct option C."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 13,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Development",
+      "question_text": "The Human Development Index (HDI) published by UNDP compares countries based on which of the following sets of parameters?",
+      "options": [
+        "A) Per Capita Income, Literacy Rate, and Health Status",
+        "B) GDP, Export Volume, and Industrial Growth",
+        "C) Population Size, Military Strength, and Territory",
+        "D) Poverty Line, Unemployment Rate, and Inflation"
+      ],
+      "correct_option": "A",
+      "explanation": "HDI is a holistic measure that includes economic (income), educational (literacy/schooling), and health (life expectancy) indicators.",
+      "marking_scheme_points": [
+        "1 mark for correct option A."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 14,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Sectors of the Indian Economy",
+      "question_text": "Under MGNREGA $2005$, if the government fails in its duty to provide employment within $15$ days, what is the provision for the applicant?",
+      "options": [
+        "A) They are given a job in the private sector.",
+        "B) They are given an unemployment allowance.",
+        "C) They are provided with free food grains.",
+        "D) They are exempted from paying taxes."
+      ],
+      "correct_option": "B",
+      "explanation": "The 'Right to Work' under MGNREGA includes a legal guarantee of an unemployment allowance if work is not provided.",
+      "marking_scheme_points": [
+        "1 mark for correct option B."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 15,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Power-sharing",
+      "question_text": "Which of the following is an example of 'Vertical' division of power?",
+      "options": [
+        "A) Power shared between the Legislature, Executive, and Judiciary.",
+        "B) Power shared between different religious and linguistic groups.",
+        "C) Power shared between the Union Government and the State Governments.",
+        "D) Power shared between political parties and pressure groups."
+      ],
+      "correct_option": "C",
+      "explanation": "Vertical division involves different levels of government (top to bottom), whereas horizontal involves different organs at the same level.",
+      "marking_scheme_points": [
+        "1 mark for correct option C."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 16,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Medium",
+      "chapter": "Development",
+      "question_text": "Why is 'Per Capita Income' not considered an ideal indicator of development despite being widely used? Give two reasons.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "It hides disparities/inequalities in income distribution (1 mark).",
+        "It does not account for non-material factors like health, education, and freedom (1 mark)."
+      ],
+      "model_answer": "Per Capita Income is not an ideal indicator because: 1. It hides income inequalities; a high average doesn't mean wealth is distributed equally among the population. 2. It ignores essential non-material aspects of life such as healthcare, literacy levels, and environmental quality, which are vital for true development.",
+      "word_limit": "30-40 words"
+    },
+    {
+      "q_no": 17,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Easy",
+      "chapter": "Sectors of the Indian Economy",
+      "question_text": "Define Gross Domestic Product (GDP). How is it calculated for a country?",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Definition: Value of all final goods and services produced within a country in a year (1 mark).",
+        "Calculation: Sum of production in primary, secondary, and tertiary sectors (1 mark)."
+      ],
+      "model_answer": "Gross Domestic Product (GDP) is the total money value of all final goods and services produced within the domestic territory of a country during a specific year. It is calculated by adding the value of output from the primary, secondary, and tertiary sectors.",
+      "word_limit": "30-40 words"
+    },
+    {
+      "q_no": 18,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Medium",
+      "chapter": "Power-sharing",
+      "question_text": "Explain the concept of 'Coalition Government' in the context of power sharing.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Formed when no single party gets a majority (1 mark).",
+        "Two or more parties join hands to form a government and share power (1 mark)."
+      ],
+      "model_answer": "A coalition government is formed when two or more political parties join together to run the government because no single party won a clear majority in the elections. This is a form of power sharing among different political groups with varying ideologies.",
+      "word_limit": "30-40 words"
+    },
+    {
+      "q_no": 19,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Hard",
+      "chapter": "Federalism",
+      "question_text": "Differentiate between 'Coming Together' and 'Holding Together' federations with one example each.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Coming Together: Independent states join to form a bigger unit (e.g., USA) (1 mark).",
+        "Holding Together: Large country divides power between constituent states (e.g., India) (1 mark)."
+      ],
+      "model_answer": "'Coming Together' federations involve independent states pooling their sovereignty to increase security (e.g., USA). 'Holding Together' federations involve a large country deciding to divide its power between the central authority and constituent states (e.g., India).",
+      "word_limit": "40 words"
+    },
+    {
+      "q_no": 20,
+      "section": "Section C",
+      "type": "written",
+      "marks": 3,
+      "level": "Hard",
+      "chapter": "Development",
+      "question_text": "\"Money in your pocket cannot buy all the goods and services that you may need to live well.\" Justify this statement with three suitable examples.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Pollution-free environment (1 mark).",
+        "Protection from infectious diseases/public health (1 mark).",
+        "Social peace and non-discrimination (1 mark)."
+      ],
+      "model_answer": "Money alone cannot ensure a high quality of life because: 1. It cannot buy a pollution-free environment or ensure that you get unadulterated medicines. 2. It cannot protect you from infectious diseases unless the whole community takes preventive steps. 3. It cannot buy you respect, freedom, or security from social discrimination, which are essential for well-being.",
+      "word_limit": "60 words"
+    },
+    {
+      "q_no": 21,
+      "section": "Section C",
+      "type": "written",
+      "marks": 3,
+      "level": "Medium",
+      "chapter": "Sectors of the Indian Economy",
+      "question_text": "Suggest three ways to increase employment opportunities in the rural sector of India.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Investment in irrigation and infrastructure (1 mark).",
+        "Promotion of small-scale industries/agro-processing (1 mark).",
+        "Improvement in rural tourism or local services (1 mark)."
+      ],
+      "model_answer": "Employment in rural areas can be increased by: 1. Investing in irrigation projects like dams and canals so farmers can grow multiple crops. 2. Setting up agro-based industries like cold storage or honey collection centers in villages. 3. Improving rural infrastructure like roads and transport, which creates jobs in the construction and service sectors.",
+      "word_limit": "60 words"
+    },
+    {
+      "q_no": 22,
+      "section": "Section C",
+      "type": "written",
+      "marks": 3,
+      "level": "Medium",
+      "chapter": "Power-sharing",
+      "question_text": "How did the Belgian model of power sharing successfully resolve the ethnic conflict between the Dutch and French-speaking populations?",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Equal representation in the Central Government (1 mark).",
+        "State governments not subordinate to the Central government (1 mark).",
+        "Separate government in Brussels with equal representation (1 mark)."
+      ],
+      "model_answer": "The Belgian leaders amended their constitution four times to accommodate everyone. They ensured: 1. Equal number of Dutch and French-speaking ministers in the Central Government. 2. Many powers of the Central Government were given to State Governments. 3. Brussels was given a separate government where both communities have equal representation, ensuring mutual respect.",
+      "word_limit": "60 words"
+    },
+    {
+      "q_no": 23,
+      "section": "Section D",
+      "type": "written",
+      "marks": 4,
+      "level": "Medium",
+      "chapter": "Sectors of the Indian Economy",
+      "question_text": "Read the following passage and answer the questions:\n'In the last $100$ years, there has been a further shift from secondary to tertiary sector in developed countries. The service sector has become the most important in terms of total production. Most of the working people are also employed in the service sector. This is the general pattern observed in developed countries. In India, while there has been a change in the share of GDP, a similar shift has not taken place in employment.'\n\nQuestions:\n1. Why has the tertiary sector become so important in India? (2M)\n2. Why has the shift in employment not followed the shift in GDP in India? (2M)",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Importance: Demand for basic services (hospitals, banks) and growth of IT/communication (2 marks).",
+        "Employment gap: Not enough jobs created in secondary/tertiary sectors; people remain stuck in agriculture (2 marks)."
+      ],
+      "model_answer": "1. The tertiary sector is important because of the rising demand for basic services like healthcare, education, and banking, and the development of new services like IT and outsourcing. \n2. The shift in employment hasn't happened because industrial and service sector output grew significantly without creating a proportional number of jobs, leaving nearly half of India's workforce still dependent on agriculture.",
+      "word_limit": "100 words"
+    },
+    {
+      "q_no": 24,
+      "section": "Section D",
+      "type": "written",
+      "marks": 4,
+      "level": "Hard",
+      "chapter": "Federalism",
+      "question_text": "Read the source and answer the questions:\n'The basic idea behind decentralization is that there are a large number of problems and issues which are best settled at the local level. People have better knowledge of problems in their localities. They also have better ideas on where to spend money and how to manage things more efficiently.'\n\nQuestions:\n1. Define Decentralization. (1M)\n2. Mention any two constitutional provisions made in $1992$ to strengthen local self-government. (2M)\n3. How does decentralization help in deepening democracy? (1M)",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Definition: Taking power from Central/State and giving it to local govt (1 mark).",
+        "Provisions: Reserved seats for SC/ST/OBC and $1/3$rd reservation for women (2 marks).",
+        "Deepening democracy: Direct participation of people in decision making (1 mark)."
+      ],
+      "model_answer": "1. Decentralization is the process of taking power away from Central and State governments and giving it to local governments. \n2. Two provisions are: (a) Mandatory regular elections for local bodies, and (b) Reservation of at least one-third of all positions for women. \n3. It deepens democracy by allowing citizens to participate directly in decision-making, fostering a habit of democratic participation.",
+      "word_limit": "100 words"
+    },
+    {
+      "q_no": 25,
+      "section": "Section D",
+      "type": "written",
+      "marks": 4,
+      "level": "Medium",
+      "chapter": "Development",
+      "question_text": "Read the following data and answer the questions:\n'Groundwater is an example of renewable resources. However, even these resources may be overused. For example, in the case of groundwater, if we use more than what is being replenished by rain then we would be overusing this resource.'\n\nQuestions:\n1. Why is groundwater considered a renewable resource? (1M)\n2. What are the consequences of over-exploitation of groundwater? (1M)\n3. Suggest two measures to ensure the sustainability of water resources for future generations. (2M)",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Renewable: Replenished by nature/rain (1 mark).",
+        "Consequences: Decline in water table, water scarcity (1 mark).",
+        "Measures: Rainwater harvesting, drip irrigation, or strict regulation of industrial use (2 marks)."
+      ],
+      "model_answer": "1. Groundwater is renewable because it is naturally replenished by rainwater seeping through the soil. \n2. Over-exploitation leads to a drastic fall in the water table, making it difficult for farmers to irrigate and causing acute drinking water shortages. \n3. Sustainability can be ensured by: (a) Implementing widespread rainwater harvesting systems, and (b) Adopting water-efficient farming techniques like drip irrigation.",
+      "word_limit": "100 words"
+    },
+    {
+      "q_no": 26,
+      "section": "Section E",
+      "type": "written",
+      "marks": 5,
+      "level": "Hard",
+      "chapter": "Power-sharing",
+      "question_text": "Examine how power sharing accommodates social diversities and reduces the possibility of conflict between social groups. Use the Belgian and Sri Lankan experiences to support your answer.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Power sharing as a tool for stability (1 mark).",
+        "Belgian example: Accommodation through equal representation and community govt (2 marks).",
+        "Sri Lankan example: Conflict due to majoritarianism and lack of sharing (2 marks)."
+      ],
+      "model_answer": "Power sharing is essential to balance the interests of diverse social groups. \n1. In Belgium, the government recognized the existence of regional differences. By sharing power equally between Dutch and French speakers and creating a Community Government, they avoided civil strife and kept the country united. \n2. In contrast, Sri Lanka followed majoritarianism, where the Sinhala majority imposed its will on the Tamil minority. This lack of power sharing led to feelings of alienation, ethnic tension, and eventually a bloody civil war. \n3. Thus, power sharing is the 'spirit of democracy' because it ensures that all groups have a stake in the system, thereby reducing the risk of violence and political instability.",
+      "word_limit": "120 words"
+    },
+    {
+      "q_no": 27,
+      "section": "Section E",
+      "type": "written",
+      "marks": 5,
+      "level": "Medium",
+      "chapter": "Sectors of the Indian Economy",
+      "question_text": "Compare and contrast the Organized and Unorganized sectors of the economy with respect to employment conditions, benefits, and government control.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Registration: Organized is registered; Unorganized is not (1 mark).",
+        "Job Security: Fixed hours/security in Organized; no security in Unorganized (1 mark).",
+        "Benefits: Paid leave/PF in Organized; no benefits in Unorganized (1 mark).",
+        "Wages: Regular/Fair in Organized; low/irregular in Unorganized (1 mark).",
+        "Rules: Follows Factory Act/Minimum Wages Act in Organized; rules ignored in Unorganized (1 mark)."
+      ],
+      "model_answer": "The Organized and Unorganized sectors differ significantly: \n1. Employment Conditions: In the organized sector, jobs are regular and have fixed working hours. In the unorganized sector, jobs are low-paid, irregular, and often involve long hours without overtime pay. \n2. Benefits: Workers in the organized sector enjoy paid leave, provident fund, medical benefits, and pensions. Unorganized workers have no such social security. \n3. Job Security: Organized workers have security of employment and cannot be dismissed without reason. Unorganized workers can be asked to leave anytime. \n4. Government Control: The organized sector is registered with the government and follows laws like the Factories Act. The unorganized sector consists of small, scattered units largely outside government control, where laws are frequently ignored.",
+      "word_limit": "120 words"
+    }
+  ],
+  "status": "not_attempted"
+}

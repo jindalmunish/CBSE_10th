@@ -1,0 +1,582 @@
+{
+  "exam_id": "exam_20261231_151534_07eb2b",
+  "created_at": "2026-12-31T15:15:34",
+  "subject": "Social Science",
+  "chapters": [
+    "Economics Ch 1: Development",
+    "Economics Ch 2: Sectors of the Indian Economy"
+  ],
+  "difficulty": "CBSE Standard Mix",
+  "duration_min": 101,
+  "total_marks": 54,
+  "title": "Class X Social Science (Economics) - Unit Test 2026-27",
+  "instructions": [
+    "Total Marks: 54",
+    "Time Allowed: 101 Minutes",
+    "Section A: 15 MCQs (1 mark each)",
+    "Section B: 4 VSA (2 marks each)",
+    "Section C: 3 SA (3 marks each)",
+    "Section D: 3 Case-Based Questions (4 marks each)",
+    "Section E: 2 LA (5 marks each)",
+    "Use of LaTeX for all mathematical expressions is mandatory."
+  ],
+  "questions": [
+    {
+      "q_no": 1,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Development",
+      "question_text": "A prosperous farmer from Punjab is likely to have which of the following as a primary developmental goal?",
+      "options": [
+        "A) Higher support prices for crops and hardworking laborers.",
+        "B) To get better wages for daily manual work.",
+        "C) To settle his children in local government schools.",
+        "D) To receive free electricity for domestic use only."
+      ],
+      "correct_option": "A",
+      "explanation": "Prosperous farmers seek high family income through higher support prices and cheap labor to ensure their children can be settled abroad.",
+      "marking_scheme_points": [
+        "1 mark for the correct option."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 2,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Easy",
+      "chapter": "Development",
+      "question_text": "If a person's weight is $63\text{ kg}$ and their height is $1.5\text{ metres}$, what is their Body Mass Index (BMI)?",
+      "options": [
+        "A) $25.0$",
+        "B) $28.0$",
+        "C) $42.0$",
+        "D) $18.5$"
+      ],
+      "correct_option": "B",
+      "explanation": "BMI is calculated as $\text{Weight} / (\text{Height})^2$. Here, $63 / (1.5 \times 1.5) = 63 / 2.25 = 28.0$.",
+      "marking_scheme_points": [
+        "1 mark for correct calculation/option."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 3,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Development",
+      "question_text": "Assertion (A): Per Capita Income is not a reliable indicator of development when used alone.\nReason (R): It hides disparities and does not tell us how income is distributed among people.",
+      "options": [
+        "A) Both A and R are true and R is the correct explanation of A.",
+        "B) Both A and R are true but R is not the correct explanation of A.",
+        "C) A is true but R is false.",
+        "D) A is false but R is true."
+      ],
+      "correct_option": "A",
+      "explanation": "PCI is an average and fails to show the gap between the rich and the poor, making it an incomplete measure of actual well-being.",
+      "marking_scheme_points": [
+        "1 mark for identifying the correct relationship between Assertion and Reason."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 4,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Sectors of the Indian Economy",
+      "question_text": "Which of the following activities is NOT part of the Tertiary sector?",
+      "options": [
+        "A) A call center employee providing technical support.",
+        "B) A priest performing religious ceremonies.",
+        "C) A potter making clay pots for the market.",
+        "D) A lawyer defending a case in court."
+      ],
+      "correct_option": "C",
+      "explanation": "Pottery involves the transformation of natural resources (clay) into a product, which is a Secondary sector activity.",
+      "marking_scheme_points": [
+        "1 mark for correct identification."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 5,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Sectors of the Indian Economy",
+      "question_text": "In a village, 5 members of a family work on a small plot of land that actually requires only 3 people to manage efficiently. This situation is known as:",
+      "options": [
+        "A) Seasonal Unemployment",
+        "B) Disguised Unemployment",
+        "C) Structural Unemployment",
+        "D) Frictional Unemployment"
+      ],
+      "correct_option": "B",
+      "explanation": "Disguised unemployment occurs when more people are working than necessary, and their marginal productivity is zero.",
+      "marking_scheme_points": [
+        "1 mark for the correct term."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 6,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Sectors of the Indian Economy",
+      "question_text": "The value of all final goods and services produced within a country during a particular year is called:",
+      "options": [
+        "A) Net National Product",
+        "B) Gross Domestic Product",
+        "C) Per Capita Income",
+        "D) Total National Income"
+      ],
+      "correct_option": "B",
+      "explanation": "GDP is the sum of the value of final goods and services produced in the three sectors of an economy.",
+      "marking_scheme_points": [
+        "1 mark for the correct definition."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 7,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Development",
+      "question_text": "Which organization publishes the Human Development Report?",
+      "options": [
+        "A) World Bank",
+        "B) International Monetary Fund",
+        "C) United Nations Development Programme",
+        "D) World Health Organization"
+      ],
+      "correct_option": "C",
+      "explanation": "UNDP publishes the HDR, which compares countries based on health, education, and income.",
+      "marking_scheme_points": [
+        "1 mark for the correct organization."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 8,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Sectors of the Indian Economy",
+      "question_text": "Suppose a farmer sells wheat to a flour mill for $₹ 25$ per kg. The mill sells the flour to a biscuit company for $₹ 35$ per kg. The company uses flour, sugar, and oil to make 10 packets of biscuits and sells them for $₹ 200$ total. What amount will be included in the GDP?",
+      "options": [
+        "A) $₹ 260$",
+        "B) $₹ 200$",
+        "C) $₹ 60$",
+        "D) $₹ 35$"
+      ],
+      "correct_option": "B",
+      "explanation": "Only the value of the final good (biscuits) is counted in GDP to avoid double counting of intermediate goods like wheat and flour.",
+      "marking_scheme_points": [
+        "1 mark for the correct value."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 9,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Easy",
+      "chapter": "Sectors of the Indian Economy",
+      "question_text": "Which of the following is a feature of the Organized sector?",
+      "options": [
+        "A) Jobs are not regular.",
+        "B) No provision for paid leave.",
+        "C) Employees enjoy security of employment.",
+        "D) Employers do not follow government regulations."
+      ],
+      "correct_option": "C",
+      "explanation": "The organized sector is registered with the government and offers job security and benefits.",
+      "marking_scheme_points": [
+        "1 mark for the correct feature."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 10,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Development",
+      "question_text": "The 'Net Attendance Ratio' is defined as the number of children of age group _______ attending school as a percentage of total number of children in the same age group.",
+      "options": [
+        "A) $6-10$ years",
+        "B) $14-15$ years",
+        "C) $5-14$ years",
+        "D) $18-21$ years"
+      ],
+      "correct_option": "B",
+      "explanation": "As per the latest CBSE curriculum and standard data, Net Attendance Ratio focuses on the $14-15$ age group.",
+      "marking_scheme_points": [
+        "1 mark for the correct age group."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 11,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Sectors of the Indian Economy",
+      "question_text": "Identify the sector: It provides the base for all other products that we subsequently make.",
+      "options": [
+        "A) Tertiary Sector",
+        "B) Secondary Sector",
+        "C) Primary Sector",
+        "D) Information Technology Sector"
+      ],
+      "correct_option": "C",
+      "explanation": "The Primary sector involves the extraction and collection of natural resources, forming the base for other sectors.",
+      "marking_scheme_points": [
+        "1 mark for the correct sector."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 12,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Development",
+      "question_text": "Sustainable development focuses on:",
+      "options": [
+        "A) Rapid industrialization at any cost.",
+        "B) Utilizing resources for the present generation only.",
+        "C) Development that meets the needs of the present without compromising the future.",
+        "D) Increasing Per Capita Income by depleting groundwater."
+      ],
+      "correct_option": "C",
+      "explanation": "Sustainability ensures that resources are available for future generations while meeting current needs.",
+      "marking_scheme_points": [
+        "1 mark for the correct definition."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 13,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Easy",
+      "chapter": "Sectors of the Indian Economy",
+      "question_text": "The Mahatma Gandhi National Rural Employment Guarantee Act (MGNREGA 2005) guarantees how many days of employment in a year?",
+      "options": [
+        "A) $150$ days",
+        "B) $100$ days",
+        "C) $365$ days",
+        "D) $50$ days"
+      ],
+      "correct_option": "B",
+      "explanation": "MGNREGA guarantees 100 days of wage employment to every rural household whose adult members volunteer to do unskilled manual work.",
+      "marking_scheme_points": [
+        "1 mark for the correct number of days."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 14,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Medium",
+      "chapter": "Sectors of the Indian Economy",
+      "question_text": "Which of the following is an example of a Public Sector enterprise?",
+      "options": [
+        "A) Reliance Industries Limited",
+        "B) TISCO",
+        "C) Steel Authority of India Limited (SAIL)",
+        "D) HDFC Bank"
+      ],
+      "correct_option": "C",
+      "explanation": "SAIL is owned and managed by the government, making it a public sector enterprise.",
+      "marking_scheme_points": [
+        "1 mark for the correct example."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 15,
+      "section": "Section A",
+      "type": "mcq",
+      "marks": 1,
+      "level": "Hard",
+      "chapter": "Sectors of the Indian Economy",
+      "question_text": "Which sector has shown the maximum growth in terms of share in GDP in India over the last 40 years?",
+      "options": [
+        "A) Primary Sector",
+        "B) Secondary Sector",
+        "C) Tertiary Sector",
+        "D) Quaternary Sector"
+      ],
+      "correct_option": "C",
+      "explanation": "The Tertiary sector has emerged as the largest producing sector in India, replacing the primary sector in terms of GDP share.",
+      "marking_scheme_points": [
+        "1 mark for the correct sector."
+      ],
+      "model_answer": "",
+      "word_limit": "N/A"
+    },
+    {
+      "q_no": 16,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Medium",
+      "chapter": "Development",
+      "question_text": "Why do different people have different goals for development? Give one example.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "People come from different backgrounds and have different needs/aspirations (1 mark).",
+        "Example: A girl might want as much freedom as her brother, while a farmer wants high crop prices (1 mark)."
+      ],
+      "model_answer": "Different people have different developmental goals because their life situations and needs vary. What may be development for one may not be development for another. For example, a landless laborer seeks more days of work and better wages, whereas a rich farmer seeks high support prices for his crops and cheap labor.",
+      "word_limit": "30-40 words"
+    },
+    {
+      "q_no": 17,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Easy",
+      "chapter": "Sectors of the Indian Economy",
+      "question_text": "Distinguish between 'Final Goods' and 'Intermediate Goods'.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Final goods reach the consumer; intermediate goods are used in production (1 mark).",
+        "Only final goods are counted in GDP (1 mark)."
+      ],
+      "model_answer": "Final goods are those goods that are used for final consumption or investment (e.g., a shirt bought by a consumer). Intermediate goods are used as raw materials for further production (e.g., cotton used to make the shirt). Only the value of final goods is included in GDP to avoid double counting.",
+      "word_limit": "30-40 words"
+    },
+    {
+      "q_no": 18,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Medium",
+      "chapter": "Development",
+      "question_text": "Why is the issue of sustainability important for development?",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Resources are limited/non-renewable (1 mark).",
+        "To ensure future generations have access to resources (1 mark)."
+      ],
+      "model_answer": "Sustainability is important because many resources like groundwater and fossil fuels are non-renewable or being overused. If we exhaust them today, future generations will face a crisis. Sustainable development ensures that we progress without damaging the environment or depleting resources for the future.",
+      "word_limit": "30-40 words"
+    },
+    {
+      "q_no": 19,
+      "section": "Section B",
+      "type": "written",
+      "marks": 2,
+      "level": "Hard",
+      "chapter": "Sectors of the Indian Economy",
+      "question_text": "Explain the concept of 'Underemployment' with reference to the service sector.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Definition: People working less than their potential (1 mark).",
+        "Service sector example: Casual laborers/painters who don't find work every day (1 mark)."
+      ],
+      "model_answer": "Underemployment in the service sector refers to people working but not to their full potential. For example, thousands of casual workers like painters, plumbers, and repair persons in cities search for daily work. They may spend the whole day but earn very little, as they do not find work every day.",
+      "word_limit": "30-40 words"
+    },
+    {
+      "q_no": 20,
+      "section": "Section C",
+      "type": "written",
+      "marks": 3,
+      "level": "Medium",
+      "chapter": "Development",
+      "question_text": "'Money in your pocket cannot buy all the goods and services that you may need to live well.' Justify this statement with three suitable arguments.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Pollution-free environment (1 mark).",
+        "Protection from infectious diseases (1 mark).",
+        "Public facilities like schools/hospitals (1 mark)."
+      ],
+      "model_answer": "Money alone is not a sufficient indicator of development because: 1) It cannot buy a pollution-free environment or ensure unadulterated medicines. 2) It cannot protect a person from infectious diseases unless the whole community takes preventive steps. 3) Many vital services like education and health are best provided collectively through public facilities rather than individual spending.",
+      "word_limit": "60 words"
+    },
+    {
+      "q_no": 21,
+      "section": "Section C",
+      "type": "written",
+      "marks": 3,
+      "level": "Hard",
+      "chapter": "Sectors of the Indian Economy",
+      "question_text": "Why is the Tertiary sector becoming so important in India? Give three reasons.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Basic services (hospitals, schools) provided by government (1 mark).",
+        "Development of Primary/Secondary sectors leads to demand for services (1 mark).",
+        "Rise in income levels leads to demand for tourism/shopping (1 mark)."
+      ],
+      "model_answer": "The Tertiary sector is growing because: 1) The government provides basic services like hospitals, educational institutions, and defense. 2) The development of agriculture and industry leads to a demand for services like transport, trade, and storage. 3) As income levels rise, people demand more services like private schools, tourism, and professional training.",
+      "word_limit": "60 words"
+    },
+    {
+      "q_no": 22,
+      "section": "Section C",
+      "type": "written",
+      "marks": 3,
+      "level": "Medium",
+      "chapter": "Sectors of the Indian Economy",
+      "question_text": "Compare the employment conditions of the Organized sector with those of the Unorganized sector.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Security of employment vs no security (1 mark).",
+        "Fixed working hours vs long/unfixed hours (1 mark).",
+        "Benefits like paid leave/PF vs no benefits (1 mark)."
+      ],
+      "model_answer": "In the Organized sector, employees enjoy job security, fixed working hours, and benefits like paid leave and medical insurance. In contrast, the Unorganized sector is characterized by low-paid, irregular jobs with no security. Workers there often work long hours without overtime pay and have no provision for paid leave or pensions.",
+      "word_limit": "60 words"
+    },
+    {
+      "q_no": 23,
+      "section": "Section D",
+      "type": "written",
+      "marks": 4,
+      "level": "Medium",
+      "chapter": "Development",
+      "question_text": "Read the data given below and answer the questions:\n\nState | IMR per 1000 (2018) | Literacy Rate % (2017-18) | Net Attendance Ratio (2017-18)\n--- | --- | --- | ---\nHaryana | $30$ | $82$ | $61$\nKerala | $7$ | $94$ | $83$\nBihar | $32$ | $62$ | $43$\n\n(i) Which state has the highest literacy rate? (1M)\n(ii) Why does Kerala have a low Infant Mortality Rate (IMR)? (1M)\n(iii) Despite having higher Per Capita Income than Kerala, why is Haryana lagging in other attributes? (2M)",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "(i) Kerala (1 mark).",
+        "(ii) Adequate provision of basic health and educational facilities (1 mark).",
+        "(iii) Income is not the only factor; lack of public facilities and social awareness in Haryana (2 marks)."
+      ],
+      "model_answer": "(i) Kerala has the highest literacy rate at $94\\%$.\n(ii) Kerala has a low IMR because it has adequate provision of basic health and educational facilities.\n(iii) Haryana lags because high income does not automatically guarantee better health or education. It requires government investment in public facilities and social development, which Kerala has prioritized more effectively than Haryana.",
+      "word_limit": "100 words"
+    },
+    {
+      "q_no": 24,
+      "section": "Section D",
+      "type": "written",
+      "marks": 4,
+      "level": "Hard",
+      "chapter": "Sectors of the Indian Economy",
+      "question_text": "Read the following passage and answer the questions:\n'The central government in India made a law implementing the Right to Work in about 625 districts of India. It is called MGNREGA 2005. Under this, all those who are able to, and are in need of, work are guaranteed 100 days of employment in a year by the government. If the government fails in its duty to provide employment, it will give unemployment allowances to the people.'\n\n(i) What is the full form of MGNREGA? (1M)\n(ii) What happens if the government fails to provide the guaranteed 100 days of work? (1M)\n(iii) How does MGNREGA help in increasing the income of rural people? (2M)",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "(i) Mahatma Gandhi National Rural Employment Guarantee Act (1 mark).",
+        "(ii) Government gives unemployment allowances (1 mark).",
+        "(iii) Provides guaranteed wages and focuses on works that increase land productivity (2 marks)."
+      ],
+      "model_answer": "(i) Mahatma Gandhi National Rural Employment Guarantee Act.\n(ii) If the government fails to provide work, it must provide unemployment allowances to the eligible applicants.\n(iii) MGNREGA provides a safety net of 100 days of paid labor, ensuring a minimum annual income. Furthermore, it prioritizes projects like irrigation and land development, which help improve agricultural productivity and long-term rural income.",
+      "word_limit": "100 words"
+    },
+    {
+      "q_no": 25,
+      "section": "Section D",
+      "type": "written",
+      "marks": 4,
+      "level": "Medium",
+      "chapter": "Sectors of the Indian Economy",
+      "question_text": "Read the source and answer the questions:\n'Initially, the primary sector was the most important sector of economic activity. As farming methods changed and the agriculture sector began to prosper, it produced much more food than before. Many people could now take up other activities. Over a long time, and especially because new methods of manufacturing were introduced, factories came up and started expanding.'\n\n(i) Which sector was dominant during the early stages of civilization? (1M)\n(ii) What led to the shift from the Primary to the Secondary sector? (1M)\n(iii) Explain the interdependence of the three sectors with an example. (2M)",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "(i) Primary Sector (1 mark).",
+        "(ii) New methods of manufacturing and the rise of factories (1 mark).",
+        "(iii) Example: Cotton (Primary) is processed in mills (Secondary) and transported by trucks (Tertiary) (2 marks)."
+      ],
+      "model_answer": "(i) The Primary sector was the most important.\n(ii) The introduction of new manufacturing methods and the expansion of factories led to the shift.\n(iii) The sectors are highly interdependent. For example, sugarcane produced in the primary sector is processed into sugar in the secondary sector (factories). To move the sugarcane and the finished sugar, services like transport and banking (tertiary sector) are essential.",
+      "word_limit": "100 words"
+    },
+    {
+      "q_no": 26,
+      "section": "Section E",
+      "type": "written",
+      "marks": 5,
+      "level": "Hard",
+      "chapter": "Development",
+      "question_text": "'Developmental goals of one may be destructive for another.' Justify this statement with at least two detailed examples.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Introduction: Development is subjective and can be conflicting (1 mark).",
+        "Example 1: Construction of a large dam (Industrialist vs Tribals) (2 marks).",
+        "Example 2: High wages (Laborer vs Employer) or Land acquisition for highways (2 marks)."
+      ],
+      "model_answer": "Developmental goals are often conflicting. What is progress for one group may lead to the ruin of another. \n1) Construction of Dams: To get more electricity, industrialists may want large dams. However, this leads to the submergence of land and disrupts the lives of people (like tribals) who are displaced. For the industrialist, it is development; for the tribal, it is destruction.\n2) Land Acquisition for Special Economic Zones (SEZs): The government and corporations see SEZs as a way to boost manufacturing and GDP. However, farmers whose fertile land is acquired lose their livelihood and heritage. \nThus, different people have different goals, and sometimes these goals can be mutually destructive.",
+      "word_limit": "120 words"
+    },
+    {
+      "q_no": 27,
+      "section": "Section E",
+      "type": "written",
+      "marks": 5,
+      "level": "Hard",
+      "chapter": "Sectors of the Indian Economy",
+      "question_text": "Suggest five ways to create more employment opportunities in rural India.",
+      "options": [],
+      "correct_option": "",
+      "explanation": "",
+      "marking_scheme_points": [
+        "Provision of cheap agricultural credit (1 mark).",
+        "Investment in infrastructure like dams/canals (1 mark).",
+        "Promotion of semi-rural industries (e.g., dal mills) (1 mark).",
+        "Improving storage and marketing facilities (1 mark).",
+        "Focus on education and health services (1 mark)."
+      ],
+      "model_answer": "To create more employment in rural areas, the following steps can be taken: 1) The government can invest in irrigation projects like dams and canals, allowing farmers to grow a second crop. 2) Providing cheap credit through banks so farmers can buy seeds and fertilizers. 3) Identifying and promoting industries in semi-rural areas, such as cold storage or honey collection centers. 4) Improving rural infrastructure like roads and transport, which allows farmers to sell their produce in towns, creating jobs in the transport sector. 5) Investing in schools and health centers, which creates direct employment for teachers, doctors, and support staff while improving the human capital of the village.",
+      "word_limit": "120 words"
+    }
+  ],
+  "status": "not_attempted"
+}

@@ -116,6 +116,18 @@
     ]
   },
   {
+    "subject": "Social Science",
+    "chapter": "Sectors of the Indian Economy",
+    "attempts": 14,
+    "incorrect_count": 4,
+    "recent_mistakes": [
+      "Analyze the problem of underemployment in the Indian economy. Why is it more prevalent in the agricultural sector, and h",
+      "Read the following excerpt and answer the questions:\n'Historically, the primary sector was the most important sector of ",
+      "Suggest any three ways to increase employment opportunities in rural areas without relying solely on the agricultural se",
+      "Explain the term 'Underemployment' in the context of the service sector."
+    ]
+  },
+  {
     "subject": "Mathematics",
     "chapter": "Some Applications of Trigonometry",
     "attempts": 10,
@@ -124,6 +136,17 @@
       "Case Study 2: A statue, 1.6 m tall, stands on the top of a pedestal. From a point on the ground, the angle of elevation ",
       "Case Study 1: A group of students of class X visited India Gate on an educational trip. The teacher asked them to measur",
       "Direction: In the following question, a statement of Assertion (A) is followed by a statement of Reason (R). \nAssertion "
+    ]
+  },
+  {
+    "subject": "Social Science",
+    "chapter": "Development",
+    "attempts": 13,
+    "incorrect_count": 3,
+    "recent_mistakes": [
+      "'The Earth has enough resources to meet the needs of all but not enough to satisfy the greed of even one person.' Justif",
+      "'Money in your pocket cannot buy all the goods and services that you may need to live well.' Justify this statement with",
+      "An adult whose weight is $65$ kg and height is $1.6$ meters has a Body Mass Index (BMI) of approximately $25.4$. Based o"
     ]
   },
   {
